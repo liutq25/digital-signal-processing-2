@@ -19,6 +19,51 @@ def require(cond: bool, msg: str):
         raise AssertionError(msg)
 
 
+def audit_fixed_replay(archive, manifest):
+    from run_generalization_study import scene_bootstrap
+    replay = json.loads((EXT / "fixed_weight_replay.json").read_bytes())
+    require(replay["evaluator_sha256"] == digest(ROOT / "evaluate_fixed_weights.py"), "Fixed-weight evaluator changed")
+    require(replay["manifest_sha256"] == digest(ROOT / "data/external_v2/manifest.json"), "Fixed-weight manifest changed")
+    seeds = {"511", "733", "947"}
+    cells = {"none", "CF", "CV", "QF", "QV"}
+    models = {"course_B", "course_D", "unet_B", "unet_D"}
+    require(replay["scenes"] == len(manifest["scenes"]) and
+            {str(seed) for seed in replay["seeds"]} == seeds, "Wrong fixed-weight replay design")
+    anchors = {"course_B_raw":"B_course", "course_D_dsp":"demod_course",
+               "unet_B_raw":"B_unet", "unet_D_dsp":"demod_unet"}
+    pairs = {(r["scene"], r["cell"]): r for r in replay["rows"]}
+    require(len(pairs) == len(replay["rows"]) == len(manifest["scenes"]) * len(cells), "Wrong replay size")
+    weight_names = set()
+    for kind, directory in (("course", "results/factorial"), ("unet", "results/paper_extension/unet_jpeg")):
+        for arm in ("B", "D"):
+            for seed in seeds:
+                name = f"{arm}_{'unet_' if kind == 'unet' else ''}{seed}.pt"
+                weight_names.add(name)
+                require(replay["weight_sha256"][name] == digest(ROOT / directory / name), f"Replay weight changed: {name}")
+    require(set(replay["weight_sha256"]) == weight_names, "Wrong replay weight set")
+    for idx, scene in enumerate(manifest["scenes"]):
+        packet = json.loads((archive / f"cases_256/scene_{idx:02d}.json").read_bytes())
+        require({r["cell"] for r in packet["rows"]} == cells, "Missing historical condition")
+        for original in packet["rows"]:
+            row = pairs[idx, original["cell"]]
+            require(row["jpeg_sha256"] == original["input_sha256"] and row["source"] == scene["name"], "Different replay input")
+            require(set(row["psnr"]) == {f"{m}_{s}" for m in models for s in ("dsp", "raw")} and
+                    all(set(scores) == seeds for scores in row["psnr"].values()), "Incomplete replay scores")
+            for key, historical in anchors.items():
+                expected = {s: original["scores"][historical]["seeds"][s]["psnr"] for s in seeds}
+                require(expected == row["psnr"][key], f"Historical score mismatch: {idx}/{row['cell']}/{key}")
+    for group, conditions in (("striped", sorted(cells - {"none"})), ("no_stripe", ["none"])):
+        require(set(replay["contrasts_db"][group]) == models, f"Incomplete contrasts: {group}")
+        for model, stats in replay["contrasts_db"][group].items():
+            by_scene = []
+            for idx in range(len(manifest["scenes"])):
+                scores = [pairs[idx, cell]["psnr"] for cell in conditions]
+                gaps = [s[model + "_dsp"][k] - s[model + "_raw"][k] for s in scores for k in sorted(seeds)]
+                by_scene.append(sum(gaps) / len(gaps))
+            require(scene_bootstrap(by_scene) == stats, f"Incorrect contrast: {group}/{model}")
+    return len(pairs)
+
+
 def check_experiments():
     checks = 0
     # 1. External dataset manifest & zero overlap
@@ -101,10 +146,12 @@ def check_experiments():
     require(v2_sum["protocol_sha256"] == digest(v2_dir / "protocol.json"), "V2 protocol mismatch")
     require(v2_proto["v2_manifest_sha256"] == digest(v2_man_p), "V2 manifest hash mismatch")
     for name, sha in v2_proto["code_sha256"].items():
-        require(digest(ROOT / name) == sha, f"Changed V2 code {name}")
+        source = v2_dir / (name + ".txt") if name == "run_v2_universality_study.py" else ROOT / name
+        require(digest(source) == sha, f"Changed archived V2 code {name}")
         checks += 1
     require(v2_sum["texture_controls"]["classic_fp"] == 0, "V2 classic texture FP must be 0")
     checks += 3
+    checks += audit_fixed_replay(v2_dir, v2_man)
 
     dual_dir = EXT / "dualres_moire"
     d_sum = json.loads((dual_dir / "summary.json").read_text(encoding="utf-8"))

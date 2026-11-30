@@ -18,7 +18,7 @@
 \maketitle
 
 \begin{abstract}
-Periodic and quasi-periodic interference in real photography, surveillance, and JPEG transmission---including spatially varying chromatic chirps, CMOS rolling-shutter AC flicker, interline CCD vertical smear, and screen-capture moir\'e---exhibits distinct physical formation models. Classical integer-grid FFT notch filters fail under curved frequency sweeps and multiplicative gain modulation, while pure CNNs degrade sharply under resolution scaling ($256 \to 512$ px). We present a modular physics-informed DSP + lightweight CNN framework introducing: (1) analytical-gradient Variable Projection (VarPro) for 2nd/3rd-order polynomial-phase chirps in normalized coordinates; (2) a Lambertian Rank-1 Collinearity Theorem yielding a dual chromatic-energy and singular-value-ratio (Rank-2) texture gate; (3) checkerboard cross-validated coherent lock-in envelope demodulation; and (4) a gated real-sensor DSP stage for dual-axis linear-light rolling-shutter debanding (via 3-strip coherent cross-spectral density) and midtone-linearized Tikhonov CCD smear suppression. Across 21 SHA-256-locked experimental archives ($>2{,}000$ observations across five deduplicated domains), our front-end provides backbone-agnostic gains across BM3D ($+6.53$~dB), 32.6M DRUNet ($+6.44$~dB), 57.5k CourseCNN ($+2.46$~dB), and 57.2k 2D-FFT SpectralResUNet ($+2.01$~dB), reaches $25.94$~dB on zero-retrain 512~px 3rd-order variable-amplitude stripes ($+5.46$~dB over pure CourseCNN), eliminates classic texture false positives ($4/16 \to 0/16$), achieves $+4.75$~dB and $+11.30$~dB on controlled rolling-shutter and CCD smear benchmarks ($0/36$ clean/Urban false positives), and provides an honest failure-mode taxonomy on five out-of-distribution real moir\'e captures.
+Periodic and quasi-periodic interference in real photography, surveillance, and JPEG transmission---including spatially varying chromatic chirps, CMOS rolling-shutter AC flicker, interline CCD vertical smear, and screen-capture moir\'e---exhibits distinct physical formation models. Classical integer-grid FFT notch filters fail under curved frequency sweeps and multiplicative gain modulation, and the two resolution groups in our CNN evaluation use different scenes and noise draws. We present a modular physics-informed DSP + lightweight CNN framework introducing: (1) analytical-gradient Variable Projection (VarPro) for 2nd/3rd-order polynomial-phase chirps in normalized coordinates; (2) a Lambertian Rank-1 Collinearity Theorem yielding a dual chromatic-energy and singular-value-ratio (Rank-2) texture gate; (3) checkerboard cross-validated coherent lock-in envelope demodulation; and (4) a gated real-sensor DSP stage for dual-axis linear-light rolling-shutter debanding (via 3-strip coherent cross-spectral density) and midtone-linearized Tikhonov CCD smear suppression. Across 21 SHA-256-locked experimental archives ($>2{,}000$ observations across five deduplicated domains), the evaluated pipelines (including different CNN weights in the learned comparisons) improve over their baselines for BM3D ($+6.53$~dB), 32.6M DRUNet ($+6.44$~dB), 57.5k CourseCNN ($+2.46$~dB), and 57.2k 2D-FFT SpectralResUNet ($+2.01$~dB). The CourseCNN pipeline reaches $25.94$~dB on zero-retrain 512~px 3rd-order variable-amplitude stripes ($+5.46$~dB over pure CourseCNN), eliminates classic texture false positives ($4/16 \to 0/16$), achieves $+4.75$~dB and $+11.30$~dB on controlled rolling-shutter and CCD smear benchmarks ($0/36$ clean/Urban false positives), and provides an honest failure-mode taxonomy on five out-of-distribution real moir\'e captures.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -26,7 +26,7 @@ Variable Projection, Rank-2 Phase Gating, Coherent Lock-in Demodulation, Rolling
 \end{IEEEkeywords}
 
 \section{Introduction}
-Real-world image restoration frequently confronts structured periodic and sensor-level interference compounded by broadband noise and JPEG 4:2:0 chroma subsampling. Fixed-frequency notch filters~\cite{gonzalez2018} suffer spectral leakage under non-stationary phase curvature and cannot invert multiplicative rolling-shutter exposure gain~\cite{sheinin2018} or localized non-periodic CCD vertical smear~\cite{theuwissen1995}. Conversely, pure CNN denoisers~\cite{zhang2017,zhang2022} and even 2D-FFT multi-scale networks~\cite{chi2020} suffer severe resolution sensitivity when trained at $256$~px and evaluated at $512$~px, while small-sample end-to-end demoir\'eing models over-smooth sharp text and fabric weaves.
+Real-world image restoration frequently confronts structured periodic and sensor-level interference compounded by broadband noise and JPEG 4:2:0 chroma subsampling. Fixed-frequency notch filters~\cite{gonzalez2018} suffer spectral leakage under non-stationary phase curvature and cannot invert multiplicative rolling-shutter exposure gain~\cite{sheinin2018} or localized non-periodic CCD vertical smear~\cite{theuwissen1995}. We evaluate pure CNN denoisers~\cite{zhang2017,zhang2022} and 2D-FFT multi-scale networks~\cite{chi2020} at two long-side limits. Some small-sample end-to-end models also over-smooth sharp text and fabric weaves.
 
 We unify physics-grounded DSP estimation with lightweight neural denoisers and validate every design choice via strict SHA-256 protocol locks, 64-bit dHash cross-dataset deduplication, and scene-clustered 95\% bootstrap confidence intervals~\cite{bouthillier2021}.
 
@@ -53,9 +53,7 @@ Given constant-amplitude waveforms $u_k(y,x)$, we estimate smooth scalar envelop
 \begin{equation}
 \widehat{\delta E}_k = \frac{G_{\sigma} * (\langle R, u_k\rangle \cdot \mathcal{M}_{\text{even}})}{G_{\sigma} * (\|u_k\|_2^2 \cdot \mathcal{M}_{\text{even}}) + \epsilon}.
 \end{equation}
-\begin{proposition}[Unbiased Odd-Pixel Gating]
-Under zero-mean spatially independent noise across $\mathcal{M}_{\text{even}}$ and $\mathcal{M}_{\text{odd}}$, accepting $\widehat{\delta E}_k$ only when residual MSE drops by $\ge\max(1.5\times 10^{-4}, 0.8\%)$ on disjoint odd pixels prevents overfitting on clean and constant-amplitude images ($0/30$ clean triggers, $0.00$~dB delta).
-\end{proposition}
+Odd-pixel residual energy gates updates. Carrier estimation, high-pass filtering and accepted full-grid updates use both pixel sets; the score is a heuristic. Using clean references for scoring only, demodulation improved DSP PSNR by 0.98 and 0.69~dB in the two variable-amplitude conditions (30/30 triggers in each). The two constant-amplitude conditions also triggered 10/30 and 7/30 times. Unstriped controls had zero triggers in 30 scenes.
 
 \subsection{Real Camera Sensor Artifacts: Rolling Shutter and CCD Smear}
 For CMOS rolling-shutter flicker $Y_c^{\gamma}(y,x)\approx g_c(y)X_c^{\gamma}(y,x)$ ($\gamma=2.2$), we apply per-column vertical high-pass normalization before horizontal median profiling and select candidate frequencies via 3-strip coherent cross-spectral density:
@@ -65,8 +63,8 @@ P_{\text{coh}}(f) = \max\!\Big(0,\; \operatorname{Re}\big[F_1 F_2^* + F_2 F_3^* 
 gated by minimum pairwise phasor cosine $\ge 0.90$ and leave-one-strip-out $R^2 \ge 0.30$ across both horizontal and transposed vertical orientations. For nighttime CCD smear $Y_c^{\gamma_s}\approx X_c^{\gamma_s}+S_c(y,x)$ ($\gamma_s=1.5$), saturated column intervals gated by top-bottom dark correlation ($\ge 0.40$, median $\le 0.30$) are restored via column-wise Tikhonov-smoothed Huber-IRLS with saturated lamp-core protection.
 
 \section{Experimental Results}
-\subsection{Backbone-Agnostic Universality and Scale Invariance}
-Table~\ref{tab:v2} summarizes our 30-scene V2 confirmation (strictly disjoint Urban100/BSD100~\cite{huang2015,martin2001}). While pure CNNs degrade by $\sim 2$~dB from $256$ to $512$~px, our normalized VarPro + Rank-2 + lock-in front-end remains scale-invariant (Fig.~\ref{fig:scale}, Fig.~\ref{fig:v2}).
+\subsection{Paired Pipeline Comparisons at Two Long-Side Limits}
+Table~\ref{tab:v2} summarizes our 30-scene V2 confirmation (strictly disjoint Urban100/BSD100~\cite{huang2015,martin2001}). The 512-pixel condition uses a subset of 12 scenes, with different noise draws. Replaying the 256-pixel observations while holding each set of weights fixed gave DSP gains of 1.21 and 4.11~dB for CourseCNN (B and D), and 1.07 and 3.61~dB for SpectralUNet. Gains were zero on all 30 unstriped scenes. Six source images in the larger group have a long side of 480 pixels; the scale effect is not isolated (Fig.~\ref{fig:scale}, Fig.~\ref{fig:v2}).
 
 \begin{table}[t]
 \centering
@@ -97,12 +95,12 @@ Condition / Backbone & No DSP & Old Cubic & Ours (V2) & Gain vs.\ No DSP (95\% C
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{results/paper_extension/fig5_v2_universality_demod.png}
-\caption{V2 backbone-agnostic universality across four denoiser families and checkerboard lock-in demodulation ablation.}
+\caption{V2 pipeline comparisons across four denoiser families and checkerboard lock-in demodulation ablation.}
 \label{fig:v2}
 \end{figure}
 
 \subsection{Real Sensor Benchmarks, Sensitivity, and Runtime Profiling}
-Fig.~\ref{fig:sensor} and Fig.~\ref{fig:supp} present real-capture restoration, controlled $N=30$ V2 sensor benchmarks, $\tau_{\text{rank}}$ sensitivity, and 4-thread CPU profiling. On controlled dual-axis rolling-shutter flicker ($N=60$), blind restoration achieves $+4.75$~dB ($25.13 \to 29.88$~dB, SSIM $0.9392$ exceeding oracle-$f_0$ additive subtraction $0.9372$; real supermarket FFT peak $-84.4\%$ on both horizontal and $90^\circ$-rotated views). On nighttime CCD smear ($N=30$), full-image PSNR improves by $+11.30$~dB ($23.27 \to 34.57$~dB, $+15.71$~dB in smear columns, $60/60$ zone recall), while $\gamma_s=1.5$ linearization halves bright-bumper over-subtraction RMSE ($11.58 \to 5.85/255$); both modules incur $0/36$ false positives on clean/Urban controls. Across $\tau_{\text{rank}}\in[0.00,0.12]$, CV PSNR ($25.31$~dB) and classic FP ($0/8$) form a flat stability plateau before recall drops at $\tau \ge 0.16$.
+Fig.~\ref{fig:sensor} and Fig.~\ref{fig:supp} present real-capture restoration, controlled $N=30$ V2 sensor benchmarks, $\tau_{\text{rank}}$ sensitivity, and 4-thread CPU profiling. On controlled dual-axis rolling-shutter flicker ($N=60$), 31 of 60 cases triggered; all 31 had the correct axis. Across all cases restoration achieves $+4.75$~dB ($25.13 \to 29.88$~dB, SSIM $0.9392$ exceeding oracle-$f_0$ additive subtraction $0.9372$; real supermarket FFT peak $-84.4\%$ on both horizontal and $90^\circ$-rotated views). On nighttime CCD smear ($N=30$), full-image PSNR improves by $+11.30$~dB ($23.27 \to 34.57$~dB, $+15.71$~dB in smear columns, $57/60$ matched zones at column IoU $\geq 0.5$, three false positives and three misses), while $\gamma_s=1.5$ linearization halves bright-bumper over-subtraction RMSE ($11.58 \to 5.85/255$); both modules incur $0/36$ false positives on clean/Urban controls. Across $\tau_{\text{rank}}\in[0.00,0.12]$, CV PSNR ($25.31$~dB) and classic FP ($0/8$) form a flat stability plateau before recall drops at $\tau \ge 0.16$.
 
 \begin{figure}[t]
 \centering
@@ -136,7 +134,7 @@ On UHDM~\cite{yu2022}, per-image strength matching ($\le 0.0477$~dB) isolates $+
 \end{figure}
 
 \section{Conclusion}
-We demonstrated a verified, reproducible DSP + lightweight CNN restoration framework spanning 2nd/3rd-order chromatic chirps, dual-axis rolling-shutter flicker, nighttime CCD vertical smear, and text-preserving UI demoir\'eing, backed by 21 locked archives, 60 passing unit tests, 12 zero-failure SHA-256 audits, and transparent OOD failure analysis.
+We demonstrated a verified, reproducible DSP + lightweight CNN restoration framework spanning 2nd/3rd-order chromatic chirps, dual-axis rolling-shutter flicker, nighttime CCD vertical smear, and text-preserving UI demoir\'eing, with improvements on controlled stripes and documented failures on intentional texture and unfamiliar devices. On seven Huawei P9 display-resolution panels, the frozen deployed model averaged 2.57~dB below the input. Bypassing candidates with whole-image RGB mean shift above eight intensity levels reduced the deficit to 1.66~dB; five panels still regressed.
 
 \begin{thebibliography}{15}
 \bibitem{gonzalez2018} R.~C. Gonzalez and R.~E. Woods, \emph{Digital Image Processing}, 4th~ed. Pearson, 2018.

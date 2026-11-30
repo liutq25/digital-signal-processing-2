@@ -62,13 +62,17 @@ def collect_files(include_checkpoints: bool = False):
     files.extend(p for p in (ROOT / "third_party").rglob("*") if p.is_file() and
                  (p.suffix in {".py", ".md", ".json"} or p.name == "LICENSE"))
     files.extend((ROOT / "results/moire_strength/test").glob("*/scores.json"))
+    files.extend((ROOT / "results/paper_extension/v2_universality/cases_256").glob("scene_*.json"))
     files.extend((ROOT / "report_assets").glob("*.png"))
-    files.extend([ROOT / SAMPLE, ROOT / BASE_WEIGHT])
+    files.extend([ROOT / SAMPLE, ROOT / BASE_WEIGHT,
+                  ROOT / "results/paper_extension/v2_universality/run_v2_universality_study.py.txt"])
     files.extend(ROOT.glob("kodim*.png"))
     for p in sorted((ROOT / "results").rglob("*")):
         if not p.is_file():
             continue
         rel_parts = set(p.relative_to(ROOT).parts)
+        if p.is_relative_to(ROOT / "results/paper_extension/reruns"):
+            continue
         if rel_parts & EXCLUDE_DIR_PARTS:
             continue
         if p.suffix.lower() not in RESULT_KEEP_SUFFIXES:

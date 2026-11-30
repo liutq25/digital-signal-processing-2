@@ -27,7 +27,7 @@ Get-ChildItem ../dsp-course-assets -Filter '*.zip' | ForEach-Object { Expand-Arc
 
 | 板块 | 核心问题与验证规模 | 关键实测指标（均来自锁定 `summary.json`） | 汇报页与报告 |
 |---|---|---|---|
-| **0. 论文级终稿：学术论文手稿 + LaTeX + 全量展厅**（最新） | 21 组锁定/实测归档（`>2,000` 观测）+ `S1` 敏感性平台 + `S2a/S2b` `N=30` 传感器定量基准 + `S3` P95 延迟/内存剖析 | V2 四家族普适增益 `BM3D +6.53` / `DRUNet +6.44` / `Course +2.46` / `UNet +2.01 dB`；512px `CV` **`25.94 dB`**（`+5.46 dB`）；受控卷帘 **`+4.75 dB`**（实拍 `-84.4%`）、CCD 拖影 **`+11.30 / +15.71 dB`**（亮部过扣 `-49.5%`）；全库 `0/16` & `0/36` 零误触发 | [全量成果展厅](EXPERIMENT_COMPENDIUM.html) · [完整学术论文](ACADEMIC_PAPER_FULL.md) · [LaTeX 源码](paper_manuscript.tex) · [Word 论文](课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx) · [答辩 PPTX](答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx) |
+| **0. 论文级终稿：学术论文手稿 + LaTeX + 全量展厅**（最新） | 21 组锁定/实测归档（`>2,000` 观测）+ `S1` 敏感性平台 + `S2a/S2b` `N=30` 传感器定量基准 + `S3` P95 延迟/内存剖析 | V2 四条管线的整体增益 `BM3D +6.53` / `DRUNet +6.44` / `Course +2.46` / `UNet +2.01 dB`；512px `CV` **`25.94 dB`**（`+5.46 dB`）；受控卷帘 **`+4.75 dB`**（实拍 `-84.4%`）、CCD 拖影 **`+11.30 / +15.71 dB`**（亮部过扣 `-49.5%`）；经典纹理 0/16、Urban 纹理 2/12，传感器负对照 0/36 | [全量成果展厅](EXPERIMENT_COMPENDIUM.html) · [完整学术论文](ACADEMIC_PAPER_FULL.md) · [LaTeX 源码](paper_manuscript.tex) · [Word 论文](课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx) · [答辩 PPTX](答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx) |
 | **0b. 真实相机传感器扩展与分布外莫尔纹边界测试**（新增） | 2 张真实相机硬件退化图（超市卷帘频闪、夜间车灯 CCD 拖影）+ 36 张干净/Urban 负对照 + 5 张分布外实拍莫尔纹压力测试 | 双轴卷帘去频闪主频峰值 **`-84.1%`**（横/竖拍一致）；夜间车灯 CCD 垂直拖影抑制 **`-90.7%～-97.9%`**；36 张负对照误触发 **`0/36`**；5 张 OOD 莫尔纹明确归档能力命中区（Win10 UI `-35.8%` 锐利）与强弯曲彩纹/单色弧纹/布料混叠三类失效边界 | [传感器模块](real_sensor_artifacts.py) · [实测结果图](results/paper_extension/fig7_real_sensor_artifacts.png) · [边界剖析图](results/paper_extension/fig8_moire_boundary_taxonomy.png) |
 | **1. 强度匹配拍屏莫尔纹消融** | 84 训练对逐图对齐 RGB PSNR（最大误差 0.0477 dB ≤ 0.05 dB），36 个全新 UHDM 场景 | 强档匹配（实拍 − 合成，含频谱）**+0.346 dB**（95% CI **−0.349 至 +1.003**，跨零）；原未匹配配方 **+0.894 dB**（**+0.343 至 +1.493**）；验证选定权重 **18.427 dB**（相对输入 **+1.482 dB**） | [汇报图页](results/moire_strength/index.html) · [实验报告](results/moire_strength/README.md) |
 | **2. 拍屏训练来源与频谱消融** | 相同 84 底图、28 验证、36 新 UHDM 场景 | 均开频谱时实拍微调比合成微调高 **0.798 dB**（95% CI **+0.203 至 +1.425**，24/36 改善）；实拍微调后频谱差 **−0.051 dB**（跨零）；交付权重相对输入 **+1.235 dB** | [汇报图页](results/moire_training_ablation/index.html) · [六组消融](results/moire_training_ablation/README.md) |
@@ -35,6 +35,13 @@ Get-ChildItem ../dsp-course-assets -Filter '*.zip' | ForEach-Object { Expand-Arc
 | **4. 三阶彩色条纹盲估计** | 30 张新照片、300 配对观测 + 16 纹理负对照 | 120 个三阶观测同权重下 **21.54 → 25.38 dB**（**+3.84 dB**，95% CI **+3.20 至 +4.50**）；中心频率匹配 **22/280 → 273/280** | [离线汇报页](results/cubic/index.html) · [方法与复现](results/cubic/README.md) |
 | **5. 五组 JPEG 因子实验与追因** | 30 张独立照片 × 990 观测 + 240 追因观测（3 种子等预算） | 480 个常规条纹观测联合 DSP+CNN 比纯 CNN 高 **1.93 dB**（95% CI **+1.61 至 +2.27**）；追因确认三阶相位失配损失（**4.87 dB**）大于变幅损失（**0.95 dB**） | [五组报告](results/factorial/README.md) · [追因报告](results/stripe_ablation/README.md) |
 | **6. 全项目严谨性核查** | 协议锁、数据隔离、统计口径与局限边界 | 覆盖全部实验的统计与复现边界说明 | [严谨性核查](results/rigor_review/README.md) |
+
+## 评审复核与复现口径
+
+- **CCD 定位**使用注入幅值大于 0.04 的真实列区间、IoU ≥ 0.5 和一对一匹配。30 个受控场景共得到 57 个命中、3 个误检、3 个漏检。卷帘频闪另有 60 个受控观测，算法接受 31 个，其中 31 个方向正确。[逐场景真实区间、预测区间和匹配](results/paper_extension/supplements/summary.json)
+- **CNN 消融**对同一 JPEG 输入，交叉组合 B/D 权重与原图/DSP 输入。各模型各跑三个种子，按底图重采样。256 档固定 B/D 权重时，前端分别为 CourseCNN 带来 +1.21/+4.11 dB、为 SpectralUNet 带来 +1.07/+3.61 dB。执行 `python evaluate_fixed_weights.py` 可复算。原体系中两个自训练网络的跨权重比较描述整套管线的变化。[固定权重复算](results/paper_extension/fixed_weight_replay.json)
+- **V2 完整重跑**执行 `python run_v2_universality_study.py` 会创建独立输出目录。可用 `--out` 指定尚未创建的目录；每份新记录附本轮协议摘要。旧结果及其原版运行源码快照保存在 `results/paper_extension/v2_universality`。后加的隔离机制只能保证新运行的输出互不混用。
+- **适用边界**：棋盘格残差检查共享全图特征。彩色印刷、显示图案和真实干扰可能呈现同一波形。已知需保留这类内容时可以显式关闭周期扣除；若同时关闭 CNN，则可检验浮点像素旁路。拍屏模型的独立设备结果见[华为 P9 配对复核](results/moire_regressions/README.md)。
 
 ## 批量推理与复核
 
@@ -52,7 +59,7 @@ python run_paper_supplements.py --profile-only
 
 ```powershell
 $env:MKL_THREADING_LAYER='SEQUENTIAL'
-# 1. 单元测试（64 项）
+# 1. 单元测试
 python -m unittest discover -p "test_*.py" -v
 # 2. 冻结协议与交付校验（全部 12 项审计脚本）
 foreach ($s in Get-ChildItem audit_*.py, verify_*.py | Sort-Object Name) { python $s.Name }
@@ -63,6 +70,7 @@ python restore_rank2.py --noisy <高清干净卷帘频闪图.jpg> --sensor-artif
 python restore_image.py --noisy results/cubic/examples/CV/input.jpg --cubic-stripes --out results/cubic/demo
 python evaluate_moire_strength.py restore --input results/moire_strength/examples/median/input.png --output results/my_moire.png
 # 4. 可选：预览或打包不含原始大数据集的轻量作业提交压缩包
+python color_guard_moire.py restore --input results/moire_strength/examples/median/input.png --output results/my_guarded.png --limit 8
 python package_submission.py --dry-run
 ```
 

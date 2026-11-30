@@ -134,8 +134,8 @@ $$C^*(\Theta) = \big(\Phi(\Theta)^\top W \Phi(\Theta) + \lambda I\big)^{-1} \Phi
 
 针对 V1 发现的两个精细短板——（a）变幅条纹（`QV`/`CV`）约 `-1.0 dB` 残余包络损失与 `τ=0.12` 在 256px 下对近同相条纹的 `-0.69 dB` 召回代价，以及（b）UHDM 实拍中占比 33.5% 的整图全局色偏（`22.41/255` RMSE），本文在**严格不重叠的 30 张全新 V2 确认集**（[data/external_v2/manifest.json](data/external_v2/manifest.json)，15 Urban100 + 15 BSD100）及 36 场景 UHDM 上完成终极确认：
 
-1. **棋盘格交叉验证锁相包络解调（[demod_cubic_spectral.py](demod_cubic_spectral.py)）**：已知常幅拟合波形 $u_k(y, x)$ 后，采用偶像素归一化高斯低通估计标量空间包络增量 $\widehat{\delta E}_k(y, x) = (G_{\sigma} * \langle R, u_k \rangle_{\text{even}}) / (G_{\sigma} * \|u_k\|^2_{\text{even}} + \epsilon)$，严格在互斥奇像素上验证 MSE 下降后才启用全网格解调；同时在开发集上将 Rank-2 门槛校准为 `0.06`（经典纹理误检仍保持 **`0/16`**）。
-2. **全面超越旧版三阶且验证四类异构去噪器普适性**：
+1. **棋盘格交叉验证锁相包络解调（[demod_cubic_spectral.py](demod_cubic_spectral.py)）**：已知常幅拟合波形 $u_k(y, x)$ 后，采用偶像素归一化高斯低通估计标量空间包络增量 $\widehat{\delta E}_k(y, x) = (G_{\sigma} * \langle R, u_k \rangle_{\text{even}}) / (G_{\sigma} * \|u_k\|^2_{\text{even}} + \epsilon)$，在奇像素残差下降后启用全网格解调。全图载波估计和滤波使奇偶网格共享信息；同时在开发集上将 Rank-2 门槛校准为 `0.06`（经典纹理误检仍保持 **`0/16`**）。
+2. **全面超越旧版三阶且比较四种去噪管线**：
 
 ![V2 跨四家族普适性与锁相解调消融](results/paper_extension/fig5_v2_universality_demod.png)
 

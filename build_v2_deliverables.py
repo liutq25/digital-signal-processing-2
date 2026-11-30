@@ -165,8 +165,8 @@ def update_html_and_paper_and_word(data):
 
 针对 V1 发现的两个精细短板——（a）变幅条纹（`QV`/`CV`）约 `-1.0 dB` 残余包络损失与 `τ=0.12` 在 256px 下对近同相条纹的 `-0.69 dB` 召回代价，以及（b）UHDM 实拍中占比 33.5% 的整图全局色偏（`22.41/255` RMSE），本文在**严格不重叠的 30 张全新 V2 确认集**（[data/external_v2/manifest.json](data/external_v2/manifest.json)，15 Urban100 + 15 BSD100）及 36 场景 UHDM 上完成终极确认：
 
-1. **棋盘格交叉验证锁相包络解调（[demod_cubic_spectral.py](demod_cubic_spectral.py)）**：已知常幅拟合波形 $u_k(y, x)$ 后，采用偶像素归一化高斯低通估计标量空间包络增量 $\widehat{\delta E}_k(y, x) = (G_{\sigma} * \langle R, u_k \rangle_{\text{even}}) / (G_{\sigma} * \|u_k\|^2_{\text{even}} + \epsilon)$，严格在互斥奇像素上验证 MSE 下降后才启用全网格解调；同时在开发集上将 Rank-2 门槛校准为 `0.06`（经典纹理误检仍保持 **`0/16`**）。
-2. **全面超越旧版三阶且验证四类异构去噪器普适性**：
+1. **棋盘格交叉验证锁相包络解调（[demod_cubic_spectral.py](demod_cubic_spectral.py)）**：已知常幅拟合波形 $u_k(y, x)$ 后，采用偶像素归一化高斯低通估计标量空间包络增量 $\widehat{\delta E}_k(y, x) = (G_{\sigma} * \langle R, u_k \rangle_{\text{even}}) / (G_{\sigma} * \|u_k\|^2_{\text{even}} + \epsilon)$，在奇像素残差下降后启用全网格解调。全图载波估计和滤波使奇偶网格共享信息；同时在开发集上将 Rank-2 门槛校准为 `0.06`（经典纹理误检仍保持 **`0/16`**）。
+2. **全面超越旧版三阶且比较四种去噪管线**：
 
 """ + f"""![V2 跨四家族普适性与锁相解调消融](results/paper_extension/fig5_v2_universality_demod.png)
 
@@ -245,8 +245,8 @@ def update_html_and_paper_and_word(data):
     if "fig5_v2_universality_demod.png" not in htxt:
         v2_html = f"""
 <div class="card">
-<h2>5. V2 终极确认：棋盘锁相包络解调与四类去噪器跨家族普适性</h2>
-<p>在 30 张严格全新未见 V2 场景（15 Urban100 + 15 BSD100）上，将 Rank-2 校准至 <b>0.06</b>（经典纹理误检仍 <b>0/16</b>）并加入棋盘格交叉验证锁相包络解调后，256px 全条纹反超旧版三阶 <b>+0.38 dB</b>（95% CI [+0.26, +0.52]，匹配 276/280），512px <code>CV</code> 达 <b>25.94 dB</b>（相对纯 CourseCNN <b>+5.46 dB</b>，相对旧版 <b>+0.92 dB</b>，锁相解调净增 <b>+1.19 dB</b>）。且该前端对 <b>BM3D (+6.53 dB)</b>、<b>32.6M DRUNet (+6.44 dB)</b>、<b>57.5k CourseCNN (+2.46 dB)</b>、<b>57.2k SpectralUNet (+2.01 dB)</b> 四大家族全部普适有效。</p>
+<h2>5. V2 终极确认：棋盘锁相包络解调与四种去噪管线的配对比较</h2>
+<p>在 30 张严格全新未见 V2 场景（15 Urban100 + 15 BSD100）上，将 Rank-2 校准至 <b>0.06</b>（经典纹理误检仍 <b>0/16</b>）并加入棋盘格交叉验证锁相包络解调后，256px 全条纹反超旧版三阶 <b>+0.38 dB</b>（95% CI [+0.26, +0.52]，匹配 276/280），512px <code>CV</code> 达 <b>25.94 dB</b>（相对纯 CourseCNN <b>+5.46 dB</b>，相对旧版 <b>+0.92 dB</b>，锁相解调净增 <b>+1.19 dB</b>）。且该前端对 <b>BM3D (+6.53 dB)</b>、<b>32.6M DRUNet (+6.44 dB)</b>、<b>57.5k CourseCNN (+2.46 dB)</b>、<b>57.2k SpectralUNet (+2.01 dB)</b> 四种管线在该测试条件下均有改善，两个自训练网络的对照同时更换权重。</p>
 <img src="fig5_v2_universality_demod.png" alt="V2 普适性与锁相解调">
 </div>
 
@@ -318,7 +318,7 @@ def update_html_and_paper_and_word(data):
         "在两批严格 SHA-256 + 64-bit dHash 去重的 60 张全新公开外部场景（Urban100 / BSD100 / Set14，V1+V2）与 28 组纹理负对照上的实测表明："
         f"本文 V2 方法将经典纹理误检从 4/16 清零至 0/16，在 30 张 V2 场景 256px 全条纹上达 {v2_256['all_striped']['means']['demod_course']['psnr']:.2f} dB"
         f"（反超旧三阶 +0.38 dB，95% CI [+0.26, +0.52]，频率匹配 276/280），在 512px 零重训高分辨率三阶变幅条纹 CV 上达 {v2_512['cell_CV']['means']['demod_course']['psnr']:.2f} dB"
-        f"（相对纯 CourseCNN +5.46 dB，相对旧三阶 +0.92 dB，锁相解调净增 +1.19 dB）；并对 BM3D（+6.53 dB）、32.6M DRUNet（+6.44 dB）、CourseCNN（+2.46 dB）和 SpectralResUNet（+2.01 dB）四大家族去噪器全部普适有效。"
+        f"（相对纯 CourseCNN +5.46 dB，相对旧三阶 +0.92 dB，锁相解调净增 +1.19 dB）；并对 BM3D（+6.53 dB）、32.6M DRUNet（+6.44 dB）、CourseCNN（+2.46 dB）和 SpectralResUNet（+2.01 dB）四条管线均有改善，其中两种自训练网络同时更换了权重。"
         "在公开 UHDM 实拍库与课堂文字界面上，通过逐图等误差（≤0.0477 dB）匹配与三架构跨模型复现，厘清了退化强度混杂（+0.548 dB）、全局色差校准（22.41 → 19.34）与保字界面去彩纹（-90.3%～-93.5%）的完整边界。"
     )
 
@@ -346,7 +346,7 @@ def update_html_and_paper_and_word(data):
     doc.add_heading("2.2 棋盘格交叉验证相干锁相包络解调（V2 新增核心创新）", level=2)
     doc.add_paragraph(
         "常幅变量投影扣减后，变幅条纹（QV/CV）在高频细节残差 R 中的剩余调制为 δE_k(y, x) · u_k(y, x)。"
-        "本文利用已辨识波形 u_k(y, x) 执行标量相干锁相基带解调：在偶像素集合 M_even 上通过归一化高斯低通滤波估计平滑包络增量 δE_k，严格在互斥奇像素 M_odd 上验证残差能量显著下降后再应用全网格精修："
+        "本文利用已辨识波形 u_k(y, x) 执行标量相干锁相基带解调：在偶像素集合 M_even 上通过归一化高斯低通滤波估计平滑包络增量 δE_k，在奇像素 M_odd 上检查残差能量下降后再应用全网格精修。载波估计和高通滤波使用全图，奇像素评分只用于筛选候选更新："
     )
     add_omml_equation(doc, "δE_k(y, x) = ( G_σ * (⟨R, u_k⟩ · M_even) ) / ( G_σ * (||u_k||² · M_even) + ε )", "6")
 
@@ -368,8 +368,8 @@ def update_html_and_paper_and_word(data):
         ],
     )
     add_figure(doc, ROOT / "results/factorial/paired_summary.png", "图 1  五组等预算 JPEG 因子实验逐场景配对增益（30 场景 × 990 观测）")
-    add_figure(doc, EXT / "fig1_generalization_scale.png", "图 2  V1 多域（Urban100/BSD100/Set14）256px vs 512px 跨分辨率尺度不变性对比")
-    add_figure(doc, EXT / "fig2_texture_pareto.png", "图 3  Rank-2 双物理门控在砖墙、印刷页及 6 组未见 Urban100 建筑立面负对照上的误检消除")
+    add_figure(doc, EXT / "fig1_generalization_scale.png", "图 2  V1 多域两档长边上限的恢复结果（256 和 512 像素）")
+    add_figure(doc, EXT / "fig2_texture_pareto.png", "图 3  纹理负对照的误触发次数：经典纹理 0/16，Urban100 建筑立面 2/12")
 
     add_table(
         doc,
@@ -383,7 +383,7 @@ def update_html_and_paper_and_word(data):
             ["512px 三阶变幅 CV · CourseCNN (12图)", f"{v2_512['cell_CV']['means']['B_course']['psnr']:.2f}", f"{v2_512['cell_CV']['means']['old_course']['psnr']:.2f}", f"{v2_512['cell_CV']['means']['r2_course']['psnr']:.2f}", f"{v2_512['cell_CV']['means']['demod_course']['psnr']:.2f}", "+5.46 dB / 较旧版 +0.92 / 锁相 +1.19"],
         ],
     )
-    add_figure(doc, EXT / "fig5_v2_universality_demod.png", "图 4  V2 30 场景四家族去噪器普适性增益与棋盘锁相包络解调消融")
+    add_figure(doc, EXT / "fig5_v2_universality_demod.png", "图 4  四条恢复管线与锁相解调消融。256 档固定 B、D 权重重算，DSP 分别使 CourseCNN 提升 1.21、4.11 dB，使 SpectralUNet 提升 1.07、3.61 dB。")
     add_figure(doc, EXT / "fig3_multidomain_visuals.png", "图 5  512px 高分辨率未见多域三阶变幅条纹（CV）视觉恢复对照")
 
     doc.add_heading("4. 真实 UHDM 拍屏莫尔纹：强度解耦、三架构复现与课堂小字保真", level=1)
@@ -433,9 +433,9 @@ def update_html_and_paper_and_word(data):
             "为弥补实拍无真值短板，在 30 张未见 V2 场景上开展受控定量基准与参数敏感性、耗时剖析："
             f"（1）Rank-2 门槛 τ_rank 在 [0.00, 0.12] 区间保持 0/8 经典误检与 25.31 dB 稳定平台（τ ≥ 0.16 召回下滑）；"
             f"（2）双轴卷帘去频闪（N=60）相对输入提升 +{s2a['contrasts']['ours_minus_input']['mean']:.2f} dB"
-            f"（SSIM {s2a['means']['ours_lin']['ssim']:.4f} 优于已知 f0 加性基线 {s2a['means']['add_srgb']['ssim']:.4f}，方向准确 31/31）；"
+            f"（SSIM {s2a['means']['ours_lin']['ssim']:.4f} 优于已知 f0 加性基线 {s2a['means']['add_srgb']['ssim']:.4f}，{s2a['total_cases']} 例中接受 {s2a['accepted']} 例，其中方向正确 {s2a['axis_correct']} 例）；"
             f"（3）夜间 CCD 拖影（N=30）全图提升 +{s2b['contrasts']['ours_minus_input_full']['mean']:.2f} dB"
-            f"（灯柱区 +{s2b['contrasts']['ours_minus_input_zone']['mean']:.2f} dB，召回 60/60），γ=1.5 较 γ=1.0 使亮部保险杠过扣 RMSE 从 {s2b['means']['srgb_g10']['bumper_rmse_8bit']:.2f} 降至 {s2b['means']['ours_g15']['bumper_rmse_8bit']:.2f}（-49.5%）。"
+            f"（灯柱区 +{s2b['contrasts']['ours_minus_input_zone']['mean']:.2f} dB，按列区间 IoU≥0.5 匹配 {s2b['localization']['tp']}/{s2b['expected_zones']}，误检 {s2b['localization']['fp']}、漏检 {s2b['localization']['fn']}），γ=1.5 较 γ=1.0 使亮部保险杠过扣 RMSE 从 {s2b['means']['srgb_g10']['bumper_rmse_8bit']:.2f} 降至 {s2b['means']['ours_g15']['bumper_rmse_8bit']:.2f}（-49.5%）。"
         )
         doc.add_paragraph(f"每种分辨率、每个模块使用独立进程。预热 1 次后计时 {supp['s3_profiling']['runs']} 次。峰值为进程生命周期内的最高驻留内存，包含初始化与预热。")
         add_table(
@@ -473,7 +473,7 @@ def update_html_and_paper_and_word(data):
         "（1）在极端含真实光学色散的建筑图（如 urban_081.png）与高密条纹布料上，物理色散/织物纹与莫尔纹在底层频域存在固有不可辨识边界，未来需引入语义分割或生成式纹理先验加以区分；"
         "（2）84 张 UHDM 样本与 <200k 参数 CPU 预算决定了轻量化模型难以泛化到高饱和强弯曲彩纹（北极熊）与大尺度弧纹（鲨鱼），后续需在 GPU 算力下结合全量 UHDM/TIP2018（数千至上万对数据）开展大容量教师网络训练与轻量化知识蒸馏；"
         "（3）针对强弯曲色度主导莫尔纹，可探索 Lab/YCbCr 亮度-色度解耦的结构引导滤波（锁定亮度 L 100% 锐利）并结合噪声阈值自适应路由 --dsp-only；"
-        "（4）全项目 12 项 SHA-256 自动化审计脚本与 60 项单元测试全部通过，提供独立安全 CLI（restore_rank2.py，支持 --sensor-artifacts 与 --dsp-only）与轻量打包工具，形成严谨、透明、可复现的完整工程与学术闭环。"
+        "（4）在 7 个华为 P9 展示样本中，部署种子 511 的拍屏模型比输入平均低 2.57 dB。按整图色彩均值变化设 8 灰阶上限后，2 图旁路，余下 5 图仍退步，整体比输入低 1.66 dB。"
     )
 
     doc.add_heading("参考文献", level=1)

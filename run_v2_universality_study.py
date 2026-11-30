@@ -13,10 +13,14 @@ Demonstrates backbone-agnostic universality across FOUR distinct denoiser famili
 import os
 os.environ.setdefault("MKL_THREADING_LAYER", "SEQUENTIAL")
 
+import argparse
+from importlib.metadata import version
+import tempfile
 from hashlib import sha256
 import json
 from pathlib import Path
 import time
+import cv2
 import bm3d
 import numpy as np
 import torch
@@ -166,8 +170,19 @@ def summarize_rows(rows, include_heavy=True):
     return dict(n_obs=len(rows), n_scenes=len(sids), means=means, contrasts=contrasts, detection=det)
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
+def create_run_directory(requested=None):
+    if requested is None:
+        parent = OUT.parent / "reruns"
+        parent.mkdir(exist_ok=True)
+        return Path(tempfile.mkdtemp(prefix="v2-", dir=parent))
+    path = Path(requested)
+    path.mkdir(parents=True, exist_ok=False)
+    return path
+
+
+def main(output=None):
+    run = create_run_directory(output)
+    print(f"Fresh run: {run}", flush=True)
     torch.set_num_threads(8)
     man_v2 = json.loads(MANIFEST_V2.read_text(encoding="utf-8"))
     man_v1 = json.loads(MANIFEST_V1.read_text(encoding="utf-8"))
@@ -180,17 +195,24 @@ def main():
     )
     drunet = Restorer(device="cpu", threads=8)
 
+    sources = sorted(ROOT.glob("*.py")) + sorted((ROOT / "utils").glob("*.py"))
+    sources += sorted((ROOT / "third_party/dpir").glob("*.py"))
+    weights = list((ROOT / "results/checkpoints").glob("*.pth"))
+    for folder in ("results/factorial", "results/paper_extension/unet_jpeg"):
+        weights.extend((ROOT / folder).glob("*.pt"))
+    inputs = [ROOT / r["path"] for r in man_v2["scenes"] + man_v1["splits"]["urban_negative_controls"]]
     protocol = dict(
-        v2_manifest_sha256=digest(MANIFEST_V2),
-        locked_min_rank2_ratio=LOCKED_RANK2,
-        locked_sigma_frac=LOCKED_SIGMA_FRAC,
-        code_sha256={
-            "demod_cubic_spectral.py": digest(ROOT / "demod_cubic_spectral.py"),
-            "chromatic_cubic_spectral.py": digest(ROOT / "chromatic_cubic_spectral.py"),
-            "run_v2_universality_study.py": digest(Path(__file__)),
-        },
+        v2_manifest_sha256=digest(MANIFEST_V2), v1_manifest_sha256=digest(MANIFEST_V1),
+        locked_min_rank2_ratio=LOCKED_RANK2, locked_sigma_frac=LOCKED_SIGMA_FRAC,
+        code_sha256={p.relative_to(ROOT).as_posix(): digest(p) for p in sources},
+        weights_sha256={p.relative_to(ROOT).as_posix(): digest(p) for p in weights},
+        input_sha256={p.relative_to(ROOT).as_posix(): digest(p) for p in inputs},
+        classic_texture_sha256={key:digest(Path(path)) for key,path in TEXTURES.items()},
+        opencv_version=cv2.__version__,
+        versions={pkg:version(pkg) for pkg in ("torch","numpy","scipy","pillow","scikit-image","bm3d")},
     )
-    write_json(OUT / "protocol.json", protocol)
+    write_json(run / "protocol.json", protocol)
+    signature = digest(run / "protocol.json")
 
     # 1. Re-audit all 14 texture controls (28 obs) with locked r2=0.06 + demod
     print("=== V2 Phase 1: Texture Control Audit (r2=0.06 + Demod) ===", flush=True)
@@ -223,17 +245,14 @@ def main():
 
     # 2. Fresh V2 30-scene 256px Confirmation + 4-Backbone Universality (BM3D, CourseCNN, SpectralUNet, DRUNet)
     print("=== V2 Phase 2: Fresh 30-Scene 256px Confirmation + 4-Backbone Universality ===", flush=True)
-    c256_dir = OUT / "cases_256"
+    c256_dir = run / "cases_256"
     c256_dir.mkdir(parents=True, exist_ok=True)
-    ex_dir = OUT / "examples"
+    ex_dir = run / "examples"
     ex_dir.mkdir(parents=True, exist_ok=True)
 
     rows_256 = []
     for idx, rec in enumerate(man_v2["scenes"]):
         cf = c256_dir / f"scene_{idx:02d}.json"
-        if cf.exists():
-            rows_256.extend(json.loads(cf.read_text(encoding="utf-8"))["rows"])
-            continue
         clean = resize_max_side(ROOT / rec["path"], 256)
         noise, stim = stimuli(clean.shape, 60000 + idx, 0)
         srows = []
@@ -259,7 +278,7 @@ def main():
                 save(fdir / "clean.png", clean)
                 for k in ("bm3d_only", "demod_bm3d", "B_course", "demod_course", "B_unet", "demod_unet", "drunet_only", "demod_drunet", "old_dsp", "demod_dsp"):
                     save(fdir / f"{k}.png", preds[k])
-        write_json(cf, dict(scene=rec, rows=srows))
+        write_json(cf, dict(protocol_sha256=signature, scene=rec, rows=srows))
         rows_256.extend(srows)
         cv_r = next(r for r in srows if r["cell"] == "CV")
         print(
@@ -274,14 +293,11 @@ def main():
     # 3. Fresh V2 12-Scene 512px High-Res Confirmation (6 Urban100 + 6 BSD100 x none, QF, CV)
     print("=== V2 Phase 3: Fresh 12-Scene 512px High-Res Confirmation ===", flush=True)
     hr_scenes = man_v2["scenes"][:6] + man_v2["scenes"][15:21]
-    c512_dir = OUT / "cases_512"
+    c512_dir = run / "cases_512"
     c512_dir.mkdir(parents=True, exist_ok=True)
     rows_512 = []
     for idx, rec in enumerate(hr_scenes):
         cf = c512_dir / f"scene_{idx:02d}.json"
-        if cf.exists():
-            rows_512.extend(json.loads(cf.read_text(encoding="utf-8"))["rows"])
-            continue
         clean = resize_max_side(ROOT / rec["path"], 512)
         noise, stim = stimuli(clean.shape, 70000 + idx, 0)
         srows = []
@@ -303,7 +319,7 @@ def main():
                 demod_applied=res["demod_applied"], demod_components=res["demod_components"],
                 timing=res["timing"], scores=res["scores"],
             ))
-        write_json(cf, dict(scene=rec, rows=srows))
+        write_json(cf, dict(protocol_sha256=signature, scene=rec, rows=srows))
         rows_512.extend(srows)
         cv_r = next(r for r in srows if r["cell"] == "CV")
         print(
@@ -328,12 +344,12 @@ def main():
         return g
 
     summary = dict(
-        protocol_sha256=digest(OUT / "protocol.json"),
+        protocol_sha256=signature,
         texture_controls=tex_summary,
         v2_256=pack_groups(rows_256, CONDITIONS),
         v2_512=pack_groups(rows_512, ("none", "QF", "CV")),
     )
-    write_json(OUT / "summary.json", summary)
+    write_json(run / "summary.json", summary)
     print("\n=== V2 UNIVERSALITY & LOCK-IN DEMODULATION SUMMARY ===", flush=True)
     for label, blk in (
         ("256 all_striped", summary["v2_256"]["all_striped"]),
@@ -350,4 +366,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, help="New run directory (must not already exist)")
+    main(parser.parse_args().out)

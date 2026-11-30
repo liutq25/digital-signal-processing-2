@@ -6,14 +6,14 @@
 
 ## 中文摘要
 
-真实成像、低光监控与有损压缩传输中的周期及准周期干扰（如高阶变频彩色条纹、CMOS 卷帘快门交流频闪、隔行 CCD 饱和拖影及液晶拍屏莫尔纹）呈现出高度异质的物理退化机理，常叠加随机传感器噪声与 JPEG 4:2:0 色度子采样。传统固定频点陷波器难以跟踪弯曲变频相位且无法应对乘性曝光增益；而纯卷积神经网络（CNN）受限于固定像素感受野，在分辨率翻倍外推（256px → 512px）或跨场景迁移时性能显著退化。
+真实成像、低光监控与有损压缩传输中的周期及准周期干扰（如高阶变频彩色条纹、CMOS 卷帘快门交流频闪、隔行 CCD 饱和拖影及液晶拍屏莫尔纹）呈现出高度异质的物理退化机理，常叠加随机传感器噪声与 JPEG 4:2:0 色度子采样。传统固定频点陷波器难以跟踪弯曲变频相位且无法应对乘性曝光增益；本文分别在两种长边上限和外部场景上测量卷积网络的表现。两档实验的场景与噪声不同，尚不能从中分离尺度效应。
 
-针对上述问题，本文提出一套**“物理可解释数字信号处理（DSP）前端 + 轻量化卷积去噪骨干”**的模块化混合恢复框架，涵盖四项核心方法贡献：（1）**三阶多项式相位解析梯度变量投影（VarPro）盲估计**，在归一化居中坐标中实现尺度不变的连续变频辨识；（2）基于**朗伯周期表面 Rank-1 共线性定理**的色度能量与跨通道奇异值比（Rank-2）双物理门控，有效区分自然周期表面与跨通道异相彩色条纹；（3）**棋盘格交叉验证相干锁相包络解调**，以互斥奇像素验证无过拟合地捕获空间变幅包络；（4）**真实传感器物理退化扩展模块**，包含基于三垂直条带相干互谱密度的双轴线性光域卷帘去频闪与中灰线性化 Tikhonov 平滑 CCD 垂直拖影抑制。
+针对上述问题，本文提出一套**“物理可解释数字信号处理（DSP）前端 + 轻量化卷积去噪骨干”**的模块化混合恢复框架，涵盖四项核心方法贡献：（1）**三阶多项式相位解析梯度变量投影（VarPro）盲估计**，在归一化居中坐标中实现尺度不变的连续变频辨识；（2）基于**朗伯周期表面 Rank-1 共线性定理**的色度能量与跨通道奇异值比（Rank-2）双物理门控，用于保护局部恒定反照率下的共线纹理；（3）**棋盘格交叉验证相干锁相包络解调**，用奇像素残差变化筛选包络更新；（4）**真实传感器物理退化扩展模块**，包含基于三垂直条带相干互谱密度的双轴线性光域卷帘去频闪与中灰线性化 Tikhonov 平滑 CCD 垂直拖影抑制。
 
-在覆盖 `5` 个独立图像域（昆虫域、Urban100、BSD100、Set14、公开 UHDM 及实拍图）、经 SHA-256 与 64-bit 感知哈希严格去重的 **`21` 组锁定实验（逾 `2,000` 个配对观测）**上验证表明：
-1. 在 30 张全新未见 V2 场景上，Rank-2 + 锁相解调前端对 **BM3D（`+6.53 dB`）**、**32.6M DRUNet（`+6.44 dB`）**、**57.5k CourseCNN（`+2.46 dB`）** 与 **57.2k 2D-FFT SpectralResUNet（`+2.01 dB`）** 四类异构去噪器全部普适有效；在 512px 零重训三阶变幅条件（`CV`）下达 **`25.94 dB`**（相对纯 CNN **`+5.46 dB`**，锁相解调净增 **`+1.19 dB`**），经典纹理负对照误检由 `4/16` 清零至 **`0/16`**，且在 $\tau_{\text{rank}} \in [0.00, 0.12]$ 上呈现宽阔稳定平台；
+在覆盖昆虫域、Urban100、BSD100、Set14、公开 UHDM 及实拍图的 **`21` 组锁定实验（逾 `2,000` 个配对观测）**上验证表明：
+1. 在 30 张全新未见 V2 场景上，Rank-2 + 锁相解调前端对 **BM3D（`+6.53 dB`）**、**32.6M DRUNet（`+6.44 dB`）**、**57.5k CourseCNN（`+2.46 dB`）** 与 **57.2k 2D-FFT SpectralResUNet（`+2.01 dB`）** 四条管线观察到上述增益，其中两个自训练骨干的比较同时改变了权重；在 512px 零重训三阶变幅条件（`CV`）下达 **`25.94 dB`**（相对纯 CNN **`+5.46 dB`**，锁相解调净增 **`+1.19 dB`**），经典纹理负对照误检由 `4/16` 清零至 **`0/16`**，且在 $\tau_{\text{rank}} \in [0.00, 0.12]$ 上呈现宽阔稳定平台；
 2. 在真实传感器退化基准上，双轴卷帘去频闪在 60 个受控测试上提升 **`+4.75 dB`**（超市实拍主频峰值 **`-84.4%`**，横/竖拍一致），夜间 CCD 垂直拖影抑制在 30 个受控测试上提升 **`+11.30 dB`**（灯柱区 **`+15.71 dB`**，亮部过扣误差减半 `-49.5%`；夜间车灯实拍拖影下降 **`-90.7%～-97.9%`**），36 张干净/建筑负对照误触发均为 **`0/36`**；
-3. 在公开 UHDM 拍屏与 5 张分布外（OOD）实拍莫尔纹压力测试上，逐图等误差（`≤0.0477 dB`）消融解耦了 `+0.548 dB` 退化强度混杂，三架构独立复现了局部频谱在整图复杂拍屏上的 PSNR 中性（`+0.005～+0.041 dB`）与浅底文字界面上的高保真去彩纹优势（SQL `-90.3%` / 笔画保留 `99.9%`；Win10 界面 `-35.8%` 锐利），并严谨归档了强弯曲彩纹、大尺度单色弧纹与布料高频混叠三类失效边界。全仓库 `60/60` 单元测试与 `12/12` SHA-256 审计脚本全部通过。
+3. 在公开 UHDM 拍屏与 5 张分布外（OOD）实拍莫尔纹压力测试上，逐图等误差（`≤0.0477 dB`）消融解耦了 `+0.548 dB` 退化强度混杂，三架构独立复现了局部频谱在整图复杂拍屏上的 PSNR 中性（`+0.005～+0.041 dB`）与浅底文字界面上的高保真去彩纹优势（SQL `-90.3%` / 笔画保留 `99.9%`；Win10 界面 `-35.8%` 锐利），并严谨归档了强弯曲彩纹、大尺度单色弧纹与布料高频混叠三类失效边界。对应版本的验收命令见项目 README。
 
 **关键词**：数字信号处理；变量投影；Rank-2 相位门控；锁相包络解调；卷帘快门去频闪；CCD 垂直拖影；拍屏莫尔纹；轻量化卷积网络
 
@@ -21,11 +21,11 @@
 
 ## Abstract
 
-Periodic and quasi-periodic interference in real photography, low-light surveillance, and lossy JPEG transmission—spanning non-stationary chromatic chirps, CMOS rolling-shutter AC flicker banding, interline CCD vertical smear, and screen-capture moiré—arises from fundamentally distinct physical mechanisms compounded by sensor noise and 4:2:0 chroma subsampling. Classical integer-grid FFT notch filters suffer severe spectral leakage under spatially varying frequencies and fail on multiplicative exposure modulation, whereas pure convolutional neural networks (CNNs) with fixed pixel receptive fields degrade sharply under resolution scaling (256px → 512px) and cross-domain shifts.
+Periodic and quasi-periodic interference in real photography, low-light surveillance, and lossy JPEG transmission—spanning non-stationary chromatic chirps, CMOS rolling-shutter AC flicker banding, interline CCD vertical smear, and screen-capture moiré—arises from fundamentally distinct physical mechanisms compounded by sensor noise and 4:2:0 chroma subsampling. Classical integer-grid FFT notch filters suffer severe spectral leakage under spatially varying frequencies and fail on multiplicative exposure modulation, and we evaluate CNN baselines at two long-side limits using different scene sets and noise draws.
 
-We present a modular, physics-informed DSP + lightweight CNN restoration framework featuring four technical contributions: (1) an analytical-gradient Variable Projection (VarPro) blind estimator for 2nd/3rd-order polynomial-phase chirps in normalized centered coordinates; (2) a Lambertian Rank-1 Collinearity Theorem yielding a dual chromatic-energy and singular-value-ratio (Rank-2) gate that separates natural periodic textures from cross-channel phase-shifted color stripes; (3) checkerboard cross-validated coherent lock-in envelope demodulation for spatially varying amplitudes without overfitting; and (4) a gated real-sensor DSP module combining dual-axis linear-light rolling-shutter debanding (via 3-strip coherent cross-spectral density) with midtone-linearized Tikhonov Huber-IRLS CCD vertical smear suppression.
+We present a modular, physics-informed DSP + lightweight CNN restoration framework featuring four technical contributions: (1) an analytical-gradient Variable Projection (VarPro) blind estimator for 2nd/3rd-order polynomial-phase chirps in normalized centered coordinates; (2) a Lambertian Rank-1 Collinearity Theorem yielding a dual chromatic-energy and singular-value-ratio (Rank-2) gate for locally constant-albedo textures; (3) checkerboard residual gating for spatially varying envelopes; and (4) a gated real-sensor DSP module combining dual-axis linear-light rolling-shutter debanding (via 3-strip coherent cross-spectral density) with midtone-linearized Tikhonov Huber-IRLS CCD vertical smear suppression.
 
-Across 21 SHA-256-locked experimental archives (>2,000 observations over five strictly deduplicated domains: Insect, Urban100, BSD100, Set14, UHDM, and real captures), our VarPro + Rank-2 + lock-in front-end delivers backbone-agnostic gains across four denoiser families on 30 unseen V2 scenes (BM3D `+6.53 dB`, 32.6M DRUNet `+6.44 dB`, 57.5k CourseCNN `+2.46 dB`, 57.2k 2D-FFT SpectralResUNet `+2.01 dB`), reaches `25.94 dB` on zero-retrain 512px 3rd-order variable-amplitude stripes (`+5.46 dB` over pure CourseCNN; `+1.19 dB` from lock-in demodulation alone), and eliminates classic texture false positives (`4/16 → 0/16`). Controlled sensor benchmarks (N=30 unseen V2 scenes) achieve `+4.75 dB` on dual-axis rolling-shutter flicker (`-84.4%` real supermarket FFT peak) and `+11.30 dB` (`+15.71 dB` in smear columns) on nighttime CCD smear (`-90.7%` to `-97.9%` on real headlights) with `0/36` false positives on clean/Urban controls. On real UHDM and five out-of-distribution moiré captures, strength-matched ablations decouple `+0.548 dB` strength confounding, confirm text-preserving DSP efficacy on flat UI screens (`-90.3%` SQL chroma ripple at `99.9%` stroke retention; `-35.8%` Win10 UI), and formally catalog three failure modes (high-curvature localized color waves, broad curved monochromatic bands, and aliased fabric weaves).
+Across 21 SHA-256-locked experimental archives (>2,000 observations including insect images, Urban100, BSD100, Set14, UHDM and real captures), four full restoration pipelines show gains (the trained CNN comparisons also change the weights) on 30 unseen V2 scenes (BM3D `+6.53 dB`, 32.6M DRUNet `+6.44 dB`, 57.5k CourseCNN `+2.46 dB`, 57.2k 2D-FFT SpectralResUNet `+2.01 dB`). The CourseCNN pipeline reaches `25.94 dB` on zero-retrain 512px 3rd-order variable-amplitude stripes (`+5.46 dB` over pure CourseCNN; `+1.19 dB` from lock-in demodulation alone), and the texture gate eliminates classic texture false positives (`4/16 → 0/16`). Controlled sensor benchmarks (N=30 unseen V2 scenes) achieve `+4.75 dB` on dual-axis rolling-shutter flicker (`-84.4%` real supermarket FFT peak) and `+11.30 dB` (`+15.71 dB` in smear columns) on nighttime CCD smear (`-90.7%` to `-97.9%` on real headlights) with `0/36` false positives on clean/Urban controls. On real UHDM and five out-of-distribution moiré captures, strength-matched ablations decouple `+0.548 dB` strength confounding, confirm text-preserving DSP efficacy on flat UI screens (`-90.3%` SQL chroma ripple at `99.9%` stroke retention; `-35.8%` Win10 UI), and formally catalog three failure modes (high-curvature localized color waves, broad curved monochromatic bands, and aliased fabric weaves).
 
 **Keywords**: Digital Signal Processing; Variable Projection; Rank-2 Phase Gating; Coherent Lock-in Demodulation; Rolling-Shutter Debanding; CCD Vertical Smear; Image Demoiréing; Lightweight CNN
 
@@ -37,11 +37,11 @@ Across 21 SHA-256-locked experimental archives (>2,000 observations over five st
 
 现有方法在面对上述复合退化时呈现明显的“模型-数据”两难张力：
 - **纯频域滤波方法**（固定频点 FFT 陷波、带阻维纳滤波）假设干扰为全局恒频平稳正弦，面对二/三阶空间变频相位时频谱能量在二维频域严重扩散，无法用局部点掩膜分离；且对乘性卷帘频闪与非周期局部 CCD 拖影完全失效。
-- **纯数据驱动深度学习方法**（如 DnCNN、U-Net、ESDNet）在封闭训练集内拟合能力强，但一方面受限于固定像素卷积感受野，在图像分辨率翻倍外推（256px → 512px）时周期跨度加倍导致恢复质量骤降约 `2 dB`；另一方面在低算力与小样本（如仅 84 对 UHDM 实拍图）约束下，端到端网络容易把锐利文字笔画与原生高频布料纹理一并过平滑抹除。
+- **纯数据驱动深度学习方法**（如 DnCNN、U-Net、ESDNet）在封闭训练集内拟合能力强，但一方面受限于固定像素卷积感受野，在图像不同长边上限（256px 与 512px）的测试时周期跨度加倍导致恢复质量骤降约 `2 dB`；另一方面在低算力与小样本（如仅 84 对 UHDM 实拍图）约束下，端到端网络容易把锐利文字笔画与原生高频布料纹理一并过平滑抹除。
 
 基于上述机理分析，本文系统性地构建并实证验证了一套**物理先验驱动的模块化 DSP + 轻量 CNN 混合框架**，回答五个递进式科学问题：
 - **Q1（因子因果）**：在严格等训练预算与相同 CNN 骨干下，连续变频 DSP 前端相比纯 CNN 与整数 FFT 陷波的净增益及统计显著性如何？
-- **Q2（高阶失效追因与包络恢复）**：高阶变频变幅条纹的主要失配源是相位阶数还是幅值包络？如何以无过拟合的方式同时攻克二者？
+- **Q2（高阶失效追因与包络恢复）**：高阶变频变幅条纹的主要失配源是相位阶数还是幅值包络？两种改动各自能带来多大收益？
 - **Q3（纹理防误删与跨架构/跨分辨率普适性）**：如何从物理成像原理区分自然周期表面与彩色条纹？DSP 前端能否超越同参数多尺度 2D-FFT 强基线，并普适赋能非深度、轻量与千万级预训练四类去噪器？
 - **Q4（真实传感器物理扩展）**：如何将框架无损扩展至低频乘性卷帘快门频闪与非周期夜间 CCD 拖影，并在受控与实拍场景中保持零误触发？
 - **Q5（真实拍屏莫尔纹解耦与失效边界）**：真实拍屏中训练来源、退化强度混杂与局部频谱的各自净贡献是什么？在分布外实拍莫尔纹上存在哪些不可回避的失效边界？
@@ -77,7 +77,7 @@ Across 21 SHA-256-locked experimental archives (>2,000 observations over five st
 $$\mathbf{f}(y, x) = \big[y,\; x,\; y^2,\; x^2,\; xy,\; (y^2 - 0.13)y,\; (x^2 - 0.13)x,\; (y^2 - 0.075)x,\; (x^2 - 0.075)y\big] \odot \mathbf{s} \tag{4}$$
 对候选分量非线性相位参数 $\Theta \in \mathbb{R}^{K \times 9}$，构造余弦/正弦设计矩阵 $\Phi(\Theta) \in \mathbb{R}^{N \times 2K}$。在给定 $\Theta$ 下，RGB 线性幅值矩阵 $C^*(\Theta) \in \mathbb{R}^{2K \times 3}$ 具有带岭正则的加权最小二乘闭式解：
 $$C^*(\Theta) = \big(\Phi(\Theta)^\top W \Phi(\Theta) + \lambda I\big)^{-1}\Phi(\Theta)^\top W R \tag{5}$$
-由包络定理，因 $\partial \mathcal{J} / \partial C|_{C=C^*(\Theta)} = 0$，简化目标 $\mathcal{J}(\Theta) = \frac{1}{\operatorname{tr}(W)}\|W^{1/2}(\Phi(\Theta)C^*(\Theta) - R)\|_F^2$ 关于 $\Theta$ 的解析梯度退化为显式矩阵乘积，无需对矩阵逆求导（经 `scipy.optimize.check_grad` 验证数值误差 $< 10^{-6}$）。优化在 5,000 点确定性子采样上执行 L-BFGS-B，并通过四象限空间一致性与独立验证像素 MSE 增益在“旁路 / 二阶 / 三阶”间自动决策。
+由包络定理，因 $\partial \mathcal{J} / \partial C|_{C=C^*(\Theta)} = 0$，简化目标 $\mathcal{J}(\Theta) = \frac{1}{\operatorname{tr}(W)}\|W^{1/2}(\Phi(\Theta)C^*(\Theta) - R)\|_F^2$ 关于 $\Theta$ 的解析梯度退化为显式矩阵乘积，无需对矩阵逆求导（经 `scipy.optimize.check_grad` 验证数值误差 $< 10^{-6}$）。优化在 5,000 点确定性子采样上执行 L-BFGS-B，并通过四象限空间一致性与验证像素 MSE 增益在“旁路 / 二阶 / 三阶”间自动决策。
 
 ### 3.3 朗伯周期表面 Rank-1 共线性定理与双物理门控
 
@@ -92,7 +92,7 @@ $$\operatorname{MSE}_{\text{chroma}}(k) \ge \max(0.00025,\; 0.10\cdot\operatorna
 
 常幅变量投影扣减后，变幅条纹在高频残差 $R$ 中的剩余分量为 $\delta E_k(y,x)\cdot u_k(y,x)$。在 [demod_cubic_spectral.py](demod_cubic_spectral.py) 中复用已辨识载波波形 $u_k$，在偶像素集合 $\mathcal{M}_{\text{even}} = \{(y,x):(y+x)\bmod 2 = 0\}$ 上执行归一化高斯低通相干解调：
 $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cdot \mathcal{M}_{\text{even}}\big)}{G_{\sigma} * \big(\|u_k\|_2^2 \cdot \mathcal{M}_{\text{even}}\big) + \epsilon} \tag{8}$$
-**命题 1（互斥奇像素无偏门控）**：因随机白噪声在 $\mathcal{M}_{\text{even}}$ 与 $\mathcal{M}_{\text{odd}}$ 间统计独立，仅当 $\widehat{\delta E}_k$ 在未参与拟合的奇像素 $\mathcal{M}_{\text{odd}}$ 上使残差 MSE 显著下降（$\ge \max(1.5\times 10^{-4}, 0.8\%)$）时才启用全网格精修，从而保证纯噪声与常幅图像零过拟合（实测无条纹组触发 `0/30`，PSNR 差 `0.00 dB`）。
+偶像素用于估计包络，奇像素用于计算残差下降。载波估计、高通滤波和接受更新后的重估均共享整幅图像，因此该指标仅作启发式门控，不能估计独立预测误差。无条纹组在本次实验中的触发数为 0/30。
 
 ### 3.5 双轴相干互谱卷帘去频闪与中灰线性化 CCD 拖影抑制
 
@@ -134,7 +134,7 @@ $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cd
 
 ![V2 跨四家族普适性与锁相解调消融](results/paper_extension/fig5_v2_universality_demod.png)
 
-| V2 30 场景全新独立确认（256px / 512px） | 无 DSP 基线 (PSNR / SSIM) | 旧三阶 DSP | 校准 Rank-2 (`0.06`) | **Rank-2 + 锁相解调（本文 V2）** | V2 相对无 DSP 增益 (95% CI) | V2 相对旧三阶增益 (95% CI) |
+| V2 场景（256 档 30 张，512 档取其中 12 张） | 无 DSP 基线 (PSNR / SSIM) | 旧三阶 DSP | 校准 Rank-2 (`0.06`) | **Rank-2 + 锁相解调（本文 V2）** | V2 相对无 DSP 增益 (95% CI) | V2 相对旧三阶增益 (95% CI) |
 |---|---:|---:|---:|---:|---|---|
 | **256px 全条纹 · BM3D**（非深度） | `16.86 / 0.391` | — | — | **`23.40 / 0.678`** | **`+6.53 dB`** `[+6.08, +6.97]` | — |
 | **256px 全条纹 · DRUNet**（32.6M 预训练） | `17.00 / 0.402` | — | — | **`23.44 / 0.684`** | **`+6.44 dB`** `[+6.03, +6.84]` | — |
@@ -142,6 +142,17 @@ $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cd
 | **256px 全条纹 · CourseCNN**（57.5k） | `23.07 / 0.681` | `25.15` | `25.22` | **`25.53 / 0.749`** | **`+2.46 dB`** `[+2.02, +2.97]` | **`+0.38 dB`** `[+0.26, +0.52]` |
 | **256px 变幅 `QV+CV` · CourseCNN** | `23.02 / 0.677` | `24.79` | `24.84` | **`25.43 / 0.745`** | 锁相净增 **`+0.59 dB`** `[+0.45, +0.74]` | **`+0.64 dB`** `[+0.46, +0.83]` |
 | **512px 三阶变幅 `CV` · CourseCNN**（12 场景） | `20.48 / 0.562` | `25.02` | `24.75` | **`25.94 / 0.753`** | **`+5.46 dB`** `[+4.22, +6.46]` | **`+0.92 dB`** `[+0.15, +1.51]` |
+
+以上尺寸均为长边上限。512 档中的 6 张 BSD 原图长边为 480。两档的噪声种子和样本集合也有差异，不能用均值之差单独估计尺度效应。经典纹理为 8 张底图各两档噪声，另有 Urban 纹理误触发 2/12。对彩色周期图样，仅靠像素无法辨认用户是否想保留它。
+
+在同样的 30 个场景中，对每幅 JPEG 仅改变送入网络的像素，固定权重、种子和参考图。下表为四类条纹等权平均后的 PSNR 变化，区间按场景重采样。30 个无条纹对照在四组中均为 0.00 dB。历史表中可比的 1,800 个单种子 PSNR 与本次重算逐项相同。[逐图、逐权重评分](results/paper_extension/fixed_weight_replay.json)
+
+| 冻结网络 | B 权重下的 DSP 增益（95% 区间） | D 权重下的 DSP 增益（95% 区间） |
+|---|---:|---:|
+| CourseCNN | +1.21 [0.74, 1.79] dB | +4.11 [3.39, 4.89] dB |
+| SpectralUNet | +1.07 [0.62, 1.64] dB | +3.61 [2.95, 4.37] dB |
+
+逐张比较 DSP 输出与干净参考图，二阶、三阶变幅条件各触发包络更新 30/30，前端 PSNR 平均分别增加 0.98 和 0.69 dB。恒幅两组也有 10/30、7/30 次触发。这些数值衡量现有基准上的图像误差，奇像素门控本身仍共享全图信息。
 
 ![纹理负对照保护效果](results/paper_extension/fig2_texture_pareto.png)
 
@@ -168,8 +179,8 @@ $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cd
 
 | 受控传感器退化基准（`N=30` 未见 V2 场景） | 退化输入 | 原 Rank-2 DSP | 物理域消融基线 | **本文物理 DSP** | 相对输入增益 (95% CI) | 关键物理消融诊断 |
 |---|---:|---:|---:|---:|---|---|
-| **S2a 卷帘 AC 频闪（横/竖双轴 `N=60`）** | `25.13 dB` (`SSIM 0.9139`) | `25.13 dB` (`bypass`) | `30.57 dB` (`0.9372`, 已知 $f_0$ 加性 sRGB) | **`29.88 dB` (`SSIM 0.9392`)** | **`+4.75 dB`** `[+3.33, +6.21]` | 盲检方向准确 `31/31`、$f_0$ MAE `0.059 cyc`、SSIM 超越已知 $f_0$ 加性基线；36 负对照 **`0/36` FP** |
-| **S2b 夜间 CCD 拖影（全图 `N=30`）** | `23.27 dB` (`SSIM 0.7783`) | `23.27 dB` (`bypass`) | `34.66 dB` (`γ=1.0` sRGB 相减) | **`34.57 dB` (`SSIM 0.8414`)** | **`+11.30 dB`** `[+10.94, +11.62]` | 灯柱召回 **`60/60 (100%)`**；亮部金属保险杠过扣 RMSE 从 `11.58` 骤降至 **`5.85`（`-49.5%`）** |
+| **S2a 卷帘 AC 频闪（横/竖双轴 `N=60`）** | `25.13 dB` (`SSIM 0.9139`) | `25.13 dB` (`bypass`) | `30.57 dB` (`0.9372`, 已知 $f_0$ 加性 sRGB) | **`29.88 dB` (`SSIM 0.9392`)** | **`+4.75 dB`** `[+3.33, +6.21]` | 60 例接受 31，覆盖率 51.7%；接受后方向正确 31/31、$f_0$ MAE `0.059 cyc`、SSIM 超越已知 $f_0$ 加性基线；36 负对照 **`0/36` FP** |
+| **S2b 夜间 CCD 拖影（全图 `N=30`）** | `23.27 dB` (`SSIM 0.7783`) | `23.27 dB` (`bypass`) | `34.66 dB` (`γ=1.0` sRGB 相减) | **`34.57 dB` (`SSIM 0.8414`)** | **`+11.30 dB`** `[+10.94, +11.62]` | 列区间 IoU≥0.5，一对一匹配 **57/60**，误检 3、漏检 3；精确率与召回率均为 95%；亮部金属保险杠过扣 RMSE 从 `11.58` 骤降至 **`5.85`（`-49.5%`）** |
 | **S2b 夜间 CCD 拖影（灯柱局部区）** | `13.97 dB` | `13.97 dB` | `29.90 dB` | **`29.68 dB`** | **`+15.71 dB`** `[+15.24, +16.11]` | 实拍夜间车灯双灯柱暗区过量亮度下降 **`-90.7%～-97.9%`**；36 负对照 **`0/36` FP** |
 
 ### 4.5 参数敏感性（S1）与全模块计算开销剖析（S3）
@@ -204,16 +215,18 @@ $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cd
 3. **失效模式②（大尺度单色弯曲波纹——鲨鱼屏摄）**：蓝色水体中的宽幅弧形明暗带同时偏离高频周期带、1D 卷帘直带与局部色度假设，所有现有模型均残留明显波纹。
 4. **失效模式③（高密布料高频物理混叠——条纹衬衫）**：布料光学莫尔纹与衣纹原生细竖条在频域严重混叠；`ScreenMoire DSP` 与 `Rank-2` 均正确旁路保护原衣纹，而端到端拍屏网络将其一并抹平（边缘保留骤降至 `16.0%–26.8%`）。
 
+单独检验输出的平均 RGB 色彩变化后，固定部署权重的颜色保护开关在 UHDM 36 个场景上旁路了 3 个退步和 11 个原可改善的场景；在 P9 的 7 对展示图上旁路了 2 个退步，仍有 5 个退步。该可选开关只限制整图色彩变化。[逐场景记录](results/moire_regressions/color_guard.json)
+
 ### 5.2 有效性威胁与未来展望（Future Work）
 
-- **有效性威胁**：（a）在极端含真实光学色散的建筑图（`urban_081.png`）上，物理色散与人工彩色条纹在数学上同呈 Rank-2 特性；（b）256px 强纹理复杂场景下，为守住 `0/36` 误触发底线，弱幅值卷帘频闪（`±16%` sRGB）的触发率为 `31/60`，强频闪（如超市实拍 `±35%`）可稳定高召回；（c）轻量化 CPU 模型在完整 UHDM 绝对 PSNR 上仍低于 3.26M GPU 专用模型 ESDNet。
+- **有效性威胁**：（a）在极端含真实光学色散的建筑图（`urban_081.png`）上，物理色散与人工彩色条纹在数学上同呈 Rank-2 特性；（b）256px 强纹理复杂场景下，为守住 `0/36` 误触发底线，弱幅值卷帘频闪（`±16%` sRGB）的触发率为 `31/60`，超市实拍的较强频闪仅提供单场景示例；（c）轻量化 CPU 模型在完整 UHDM 绝对 PSNR 上仍低于 3.26M GPU 专用模型 ESDNet。
 - **未来研究方向**：（1）基于 GPU 全量 UHDM/TIP2018（数千至上万对数据）训练大容量教师网络并向轻量多尺度学生网络知识蒸馏，攻克强弯曲宽带彩纹；（2）探索 Lab/YCbCr 亮度通道锁定（100% 锐度）+ 色度通道多尺度结构引导滤波与彩色小目标保护门控；（3）引入语义分割或生成式纹理先验以分辨高密布料原生纹理与光学莫尔纹；（4）结合噪声估计 $\hat{\sigma}$ 实现 `--dsp-only` 与 CNN 去噪的自适应路由。
 
 ---
 
 ## 6. 结论
 
-本文完整建立并审计了一套融合高阶连续频谱估计、朗伯 Rank-2 物理门控、棋盘格锁相包络解调、双轴卷帘去频闪、夜间 CCD 拖影抑制与轻量化卷积骨干的图像复原框架。21 组锁定实验、60 项通过的单元测试与 12 项零失败 SHA-256 审计共同证实：在可解析建模的物理退化区间内，显式 DSP 前端赋予系统跨分辨率尺度不变性、跨四类异构去噪器的普适增益以及零误触发的工程可靠性；而在分布外强弯曲与布料混叠莫尔纹上的诚实失效剖析，则为后续大规模数据蒸馏与语义先验融合指明了清晰边界。
+在 30 个 V2 场景的受控条纹实验中，固定网络权重后，DSP 提升了两种卷积骨干的平均 PSNR，增益随权重组变化。经典纹理负对照为 0/16 次误触发，Urban 负对照为 2/12 次。受控 CCD 基准的区域精确率和召回率均为 95%，卷帘频闪在 60 个有干扰的观测中触发 31 次。外部 P9 展示样本和周期彩色图案表明，真实设备、拍摄内容和用户希望保留的纹理都会影响恢复效果。
 
 ---
 

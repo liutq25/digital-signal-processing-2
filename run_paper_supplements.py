@@ -298,6 +298,26 @@ def run_s2a_rolling_shutter(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
 # =============================================================================
 # S2b: Controlled CCD Vertical Smear Benchmark (N=30 darkened V2 scenes)
 # =============================================================================
+def match_ccd_columns(truth_mask, zones, minimum_iou=0.5):
+    """One-to-one matches on inclusive x intervals. Maximize TP first, then total IoU."""
+    from scipy.optimize import linear_sum_assignment
+    edges = np.diff(np.r_[False, truth_mask, False].astype(int))
+    truth = list(zip(np.flatnonzero(edges == 1).tolist(), (np.flatnonzero(edges == -1) - 1).tolist()))
+    pred = [(int(z["x0"]), int(z["x1"])) for z in zones]
+    ious = np.zeros((len(truth), len(pred)))
+    for i, (lo, hi) in enumerate(truth):
+        for j, (left, right) in enumerate(pred):
+            intersection = max(0, min(hi, right) - max(lo, left) + 1)
+            ious[i, j] = intersection / (hi - lo + right - left + 2 - intersection)
+    eligible = ious >= minimum_iou
+    weights = np.where(eligible, min(ious.shape) + 1 + ious, 0)
+    rows, cols = linear_sum_assignment(-weights)
+    matches = [dict(truth=int(i), prediction=int(j), iou=float(ious[i,j]))
+               for i,j in zip(rows, cols) if eligible[i,j]]
+    return dict(truth=truth, predictions=pred, matches=matches, tp=len(matches),
+                fp=len(pred)-len(matches), fn=len(truth)-len(matches))
+
+
 def run_s2b_ccd_smear(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
     print("[S2b] Running controlled nighttime CCD smear benchmark (30 unseen V2 scenes)...", flush=True)
     methods = ("input", "rank2", "srgb_g10", "ours_g15")
@@ -306,7 +326,7 @@ def run_s2b_ccd_smear(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
     zone_psnrs = {m: [] for m in methods}
     bright_err = {m: [] for m in methods}
     accepted = 0
-    total_zones_det = 0
+    locations = []
 
     h = w = 256
     yy, xx = np.mgrid[:h, :w].astype(np.float32)
@@ -348,7 +368,7 @@ def run_s2b_ccd_smear(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
         g15_out, info = remove_ccd_vertical_smear(obs, gamma=1.5)
         if info.get("accepted"):
             accepted += 1
-            total_zones_det += len(info.get("zones", []))
+        locations.append(dict(scene=sid, **match_ccd_columns(sm_mask, info.get("zones", []))))
 
         for m, arr in (("input", obs), ("rank2", r2_out), ("srgb_g10", g10_out), ("ours_g15", g15_out)):
             psnrs[m].append(psnr_f(arr, clean))
@@ -360,10 +380,13 @@ def run_s2b_ccd_smear(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
     g_in, ci_in = boot_ci([a - b for a, b in zip(psnrs["ours_g15"], psnrs["input"])])
     g_srgb, ci_srgb = boot_ci([a - b for a, b in zip(psnrs["ours_g15"], psnrs["srgb_g10"])])
     g_zone, ci_zone = boot_ci([a - b for a, b in zip(zone_psnrs["ours_g15"], zone_psnrs["input"])])
+    tp, fp, fn = (sum(r[k] for r in locations) for k in ("tp", "fp", "fn"))
     res = dict(
         scenes=len(v2_scenes),
         accepted=accepted,
-        zones_detected=total_zones_det,
+        zones_detected=tp + fp,
+        localization=dict(minimum_iou=0.5, truth_amplitude_threshold=0.04, tp=tp, fp=fp, fn=fn,
+                          precision=tp/(tp+fp) if tp+fp else None, recall=tp/(tp+fn), scenes=locations),
         expected_zones=len(v2_scenes) * 2,
         means={
             m: dict(
@@ -381,7 +404,7 @@ def run_s2b_ccd_smear(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
         ),
     )
     print(
-        f"  [S2b] acc={accepted}/30 zones={total_zones_det}/60 "
+        f"  [S2b] acc={accepted}/30 localization TP/FP/FN={tp}/{fp}/{fn} "
         f"| full PSNR: in={res['means']['input']['psnr']:.2f} r2={res['means']['rank2']['psnr']:.2f} "
         f"g1.0={res['means']['srgb_g10']['psnr']:.2f} g1.5={res['means']['ours_g15']['psnr']:.2f} dB "
         f"| bumper RMSE: g1.0={res['means']['srgb_g10']['bumper_rmse_8bit']:.2f} vs g1.5={res['means']['ours_g15']['bumper_rmse_8bit']:.2f}",

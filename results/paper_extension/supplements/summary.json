@@ -168,6 +168,1142 @@
     "scenes": 30,
     "accepted": 30,
     "zones_detected": 60,
+    "localization": {
+      "minimum_iou": 0.5,
+      "truth_amplitude_threshold": 0.04,
+      "tp": 57,
+      "fp": 3,
+      "fn": 3,
+      "precision": 0.95,
+      "recall": 0.95,
+      "scenes": [
+        {
+          "scene": "urban_002.png",
+          "truth": [
+            [
+              70,
+              84
+            ],
+            [
+              178,
+              191
+            ]
+          ],
+          "predictions": [
+            [
+              65,
+              88
+            ],
+            [
+              173,
+              197
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.625
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_008.png",
+          "truth": [
+            [
+              58,
+              70
+            ],
+            [
+              168,
+              182
+            ]
+          ],
+          "predictions": [
+            [
+              52,
+              76
+            ],
+            [
+              163,
+              187
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.52
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.6
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_014.png",
+          "truth": [
+            [
+              58,
+              71
+            ],
+            [
+              188,
+              200
+            ]
+          ],
+          "predictions": [
+            [
+              53,
+              76
+            ],
+            [
+              182,
+              206
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5833333333333334
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.52
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_020.png",
+          "truth": [
+            [
+              71,
+              84
+            ],
+            [
+              180,
+              193
+            ]
+          ],
+          "predictions": [
+            [
+              65,
+              90
+            ],
+            [
+              174,
+              199
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5384615384615384
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5384615384615384
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_023.png",
+          "truth": [
+            [
+              74,
+              87
+            ],
+            [
+              169,
+              182
+            ]
+          ],
+          "predictions": [
+            [
+              70,
+              92
+            ],
+            [
+              163,
+              188
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6086956521739131
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5384615384615384
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_026.png",
+          "truth": [
+            [
+              56,
+              68
+            ],
+            [
+              171,
+              185
+            ]
+          ],
+          "predictions": [
+            [
+              50,
+              75
+            ],
+            [
+              166,
+              190
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.6
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_032.png",
+          "truth": [
+            [
+              62,
+              76
+            ],
+            [
+              173,
+              186
+            ]
+          ],
+          "predictions": [
+            [
+              58,
+              80
+            ],
+            [
+              168,
+              192
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6521739130434783
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_035.png",
+          "truth": [
+            [
+              69,
+              81
+            ],
+            [
+              176,
+              188
+            ]
+          ],
+          "predictions": [
+            [
+              63,
+              87
+            ],
+            [
+              169,
+              194
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.52
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_038.png",
+          "truth": [
+            [
+              74,
+              87
+            ],
+            [
+              178,
+              190
+            ]
+          ],
+          "predictions": [
+            [
+              69,
+              92
+            ],
+            [
+              172,
+              196
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5833333333333334
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.52
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_044.png",
+          "truth": [
+            [
+              56,
+              68
+            ],
+            [
+              176,
+              188
+            ]
+          ],
+          "predictions": [
+            [
+              50,
+              74
+            ],
+            [
+              170,
+              194
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.52
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.52
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_047.png",
+          "truth": [
+            [
+              72,
+              85
+            ],
+            [
+              185,
+              199
+            ]
+          ],
+          "predictions": [
+            [
+              66,
+              91
+            ],
+            [
+              180,
+              204
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5384615384615384
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.6
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_050.png",
+          "truth": [
+            [
+              65,
+              79
+            ],
+            [
+              184,
+              198
+            ]
+          ],
+          "predictions": [
+            [
+              60,
+              84
+            ],
+            [
+              178,
+              203
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5769230769230769
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_056.png",
+          "truth": [
+            [
+              60,
+              74
+            ],
+            [
+              183,
+              197
+            ]
+          ],
+          "predictions": [
+            [
+              55,
+              78
+            ],
+            [
+              178,
+              201
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.625
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.625
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_059.png",
+          "truth": [
+            [
+              68,
+              82
+            ],
+            [
+              169,
+              182
+            ]
+          ],
+          "predictions": [
+            [
+              63,
+              87
+            ],
+            [
+              163,
+              188
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5384615384615384
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "urban_062.png",
+          "truth": [
+            [
+              70,
+              83
+            ],
+            [
+              172,
+              185
+            ]
+          ],
+          "predictions": [
+            [
+              65,
+              89
+            ],
+            [
+              167,
+              191
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.56
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_070.png",
+          "truth": [
+            [
+              75,
+              89
+            ],
+            [
+              185,
+              198
+            ]
+          ],
+          "predictions": [
+            [
+              70,
+              94
+            ],
+            [
+              179,
+              203
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_072.png",
+          "truth": [
+            [
+              57,
+              70
+            ],
+            [
+              180,
+              192
+            ]
+          ],
+          "predictions": [
+            [
+              51,
+              76
+            ],
+            [
+              173,
+              199
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5384615384615384
+            }
+          ],
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "scene": "bsd_074.png",
+          "truth": [
+            [
+              72,
+              85
+            ],
+            [
+              169,
+              182
+            ]
+          ],
+          "predictions": [
+            [
+              66,
+              91
+            ],
+            [
+              164,
+              188
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5384615384615384
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_076.png",
+          "truth": [
+            [
+              69,
+              82
+            ],
+            [
+              181,
+              195
+            ]
+          ],
+          "predictions": [
+            [
+              64,
+              86
+            ],
+            [
+              176,
+              200
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6086956521739131
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.6
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_078.png",
+          "truth": [
+            [
+              56,
+              69
+            ],
+            [
+              176,
+              189
+            ]
+          ],
+          "predictions": [
+            [
+              51,
+              74
+            ],
+            [
+              170,
+              195
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5833333333333334
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5384615384615384
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_080.png",
+          "truth": [
+            [
+              55,
+              69
+            ],
+            [
+              169,
+              182
+            ]
+          ],
+          "predictions": [
+            [
+              51,
+              74
+            ],
+            [
+              163,
+              187
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.625
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_082.png",
+          "truth": [
+            [
+              65,
+              79
+            ],
+            [
+              171,
+              184
+            ]
+          ],
+          "predictions": [
+            [
+              60,
+              84
+            ],
+            [
+              165,
+              189
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_084.png",
+          "truth": [
+            [
+              73,
+              86
+            ],
+            [
+              183,
+              197
+            ]
+          ],
+          "predictions": [
+            [
+              67,
+              92
+            ],
+            [
+              178,
+              202
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.5384615384615384
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.6
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_086.png",
+          "truth": [
+            [
+              66,
+              79
+            ],
+            [
+              177,
+              189
+            ]
+          ],
+          "predictions": [
+            [
+              60,
+              84
+            ],
+            [
+              170,
+              196
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.56
+            }
+          ],
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        {
+          "scene": "bsd_088.png",
+          "truth": [
+            [
+              65,
+              79
+            ],
+            [
+              177,
+              190
+            ]
+          ],
+          "predictions": [
+            [
+              61,
+              84
+            ],
+            [
+              172,
+              195
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.625
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5833333333333334
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_090.png",
+          "truth": [
+            [
+              59,
+              73
+            ],
+            [
+              182,
+              196
+            ]
+          ],
+          "predictions": [
+            [
+              54,
+              78
+            ],
+            [
+              177,
+              201
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.6
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_092.png",
+          "truth": [
+            [
+              74,
+              86
+            ],
+            [
+              175,
+              188
+            ]
+          ],
+          "predictions": [
+            [
+              68,
+              92
+            ],
+            [
+              170,
+              194
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.52
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.56
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_094.png",
+          "truth": [
+            [
+              67,
+              79
+            ],
+            [
+              174,
+              187
+            ]
+          ],
+          "predictions": [
+            [
+              61,
+              85
+            ],
+            [
+              169,
+              192
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.52
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.5833333333333334
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_096.png",
+          "truth": [
+            [
+              68,
+              82
+            ],
+            [
+              172,
+              184
+            ]
+          ],
+          "predictions": [
+            [
+              63,
+              87
+            ],
+            [
+              166,
+              190
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 0,
+              "prediction": 0,
+              "iou": 0.6
+            },
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.52
+            }
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        {
+          "scene": "bsd_098.png",
+          "truth": [
+            [
+              67,
+              79
+            ],
+            [
+              174,
+              186
+            ]
+          ],
+          "predictions": [
+            [
+              60,
+              86
+            ],
+            [
+              168,
+              192
+            ]
+          ],
+          "matches": [
+            {
+              "truth": 1,
+              "prediction": 1,
+              "iou": 0.52
+            }
+          ],
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        }
+      ]
+    },
     "expected_zones": 60,
     "means": {
       "input": {

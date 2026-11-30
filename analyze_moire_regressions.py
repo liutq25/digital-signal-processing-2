@@ -62,6 +62,7 @@ def diagnose():
 
 def evaluate_p9(pdf):
     import pymupdf
+    from color_guard_moire import color_shift
     content = pdf.read_bytes()
     if sha256(content).hexdigest() != PDF_SHA:
         raise ValueError("Huawei P9 supplement differs from the inspected edition")
@@ -98,10 +99,16 @@ def evaluate_p9(pdf):
                     continue
                 fft = frequency_input(obs)
                 features = fft, sigma(fft)
-                scores = {arm: {str(seed): psnr8(predict(models[arm, seed], features), gt)
-                                for seed in SEEDS} for arm in ARMS}
+                scores, shifts = {}, {}
+                for arm in ARMS:
+                    scores[arm], shifts[arm] = {}, {}
+                    for seed in SEEDS:
+                        candidate = predict(models[arm, seed], features)
+                        scores[arm][str(seed)] = psnr8(candidate, gt)
+                        shifts[arm][str(seed)] = color_shift(obs, candidate)
                 cases.append(dict(id=key, size=list(obs.shape[:2]), input_sha256=sha256(obs.tobytes()).hexdigest(),
                                   target_sha256=sha256(gt.tobytes()).hexdigest(), input_db=psnr8(obs, gt), scores=scores,
+                                  color_shift_8bit=shifts,
                                   real_minus_synthetic_db=mean(scores[ARMS[0]].values()) - mean(scores[ARMS[1]].values())))
     return dict(device="Huawei P9 (EVA-AL10)", source=PDF_URL, source_sha256=PDF_SHA,
                 scope="All equal-sized input/reference panels on pages 29-30, author's display-resolution examples",
