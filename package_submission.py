@@ -6,7 +6,14 @@ Includes:
   - Small trained weights (.pt / .pth) for CourseCNN and SpectralResUNet (excluding huge raw data/ & .npz caches)
 """
 import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
@@ -37,6 +44,10 @@ EXCLUDE_DIR_PARTS = {
 }
 
 
+SAMPLE = Path("results/cubic/examples/CV/input.jpg")
+BASE_WEIGHT = Path("results/checkpoints/course_cnn.pth")
+
+
 def collect_files(include_checkpoints: bool = False):
     files = []
     for name in INCLUDE_TOP_DOCS:
@@ -47,6 +58,13 @@ def collect_files(include_checkpoints: bool = False):
         files.append(p)
     for p in sorted((ROOT / "utils").glob("*.py")):
         files.append(p)
+    files.extend((ROOT / "data").rglob("*.json"))
+    files.extend(p for p in (ROOT / "third_party").rglob("*") if p.is_file() and
+                 (p.suffix in {".py", ".md", ".json"} or p.name == "LICENSE"))
+    files.extend((ROOT / "results/moire_strength/test").glob("*/scores.json"))
+    files.extend((ROOT / "report_assets").glob("*.png"))
+    files.extend([ROOT / SAMPLE, ROOT / BASE_WEIGHT])
+    files.extend(ROOT.glob("kodim*.png"))
     for p in sorted((ROOT / "results").rglob("*")):
         if not p.is_file():
             continue
@@ -60,7 +78,49 @@ def collect_files(include_checkpoints: bool = False):
         if p.stat().st_size > 20 * 1024 * 1024:  # skip >20MB single blobs (e.g. DRUNet 130MB)
             continue
         files.append(p)
-    return sorted(set(files))
+    files = set(files)
+    for page in [p for p in files if p.suffix == ".html"]:
+        html = page.read_text(encoding="utf-8")
+        for ref in re.findall(r'''(?:href|src)=["']([^"']+)["']''', html):
+            url = urlsplit(ref)
+            if url.scheme or url.netloc or not url.path:
+                continue
+            target = (page.parent / unquote(url.path)).resolve()
+            if target.is_relative_to(ROOT) and target.is_file():
+                files.add(target)
+        # The final and extreme galleries construct PNG URLs from their case records.
+        for folder in set(re.findall(r'"artifacts"\s*:\s*"(cases/[^"]+)"', html)):
+            target = (page.parent / folder).resolve()
+            if target.is_relative_to(ROOT):
+                files.update(target.glob("*.png"))
+    return sorted(files)
+
+
+def build_archive(destination, files):
+    destination = destination.resolve()
+    if destination.suffix.lower() != ".zip":
+        raise ValueError("Choose a .zip output path")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=destination.parent, prefix=".submission-") as temp:
+        work = Path(temp)
+        archive = work / "submission.zip"
+        with ZipFile(archive, "w", compression=ZIP_DEFLATED, compresslevel=6) as out:
+            for source in files:
+                out.write(source, source.relative_to(ROOT).as_posix())
+        extracted = work / "project"
+        with ZipFile(archive) as packed:
+            packed.extractall(extracted)
+        output = work / "smoke-output"
+        subprocess.run([sys.executable, "restore_rank2.py", "--noisy", str(SAMPLE),
+                        "--out", str(output)], cwd=extracted, check=True,
+                       env={k: v for k, v in os.environ.items() if k.upper() != "PYTHONPATH"})
+        from PIL import Image
+        info = json.loads((output / "inference.json").read_bytes())
+        with Image.open(extracted / SAMPLE) as photo, Image.open(output / "restored.png") as restored:
+            restored.load()
+            if restored.size != photo.size or restored.mode != "RGB" or info["weight_file"] != "D_511.pt":
+                raise ValueError("Packaged CourseCNN failed its end-to-end smoke test")
+        archive.replace(destination)
 
 
 def main():
@@ -74,9 +134,7 @@ def main():
     print(f"Selected {len(files)} files ({total_mb:.1f} MB uncompressed)")
     if args.dry_run:
         return
-    with ZipFile(args.out, "w", compression=ZIP_DEFLATED, compresslevel=6) as zf:
-        for p in files:
-            zf.write(p, p.relative_to(ROOT).as_posix())
+    build_archive(args.out, files)
     print(f"Created {args.out} ({args.out.stat().st_size / (1024 * 1024):.1f} MB compressed)")
 
 

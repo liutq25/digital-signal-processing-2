@@ -1,0 +1,209 @@
+{
+  "device": "Huawei P9 (EVA-AL10)",
+  "source": "https://yujingsun.github.io/suppMaterials/imageDemoire.pdf",
+  "source_sha256": "c58631f38d288b390fe12397536e80ca717bdd82016eebbfc4acaa2a0512e1b2",
+  "scope": "All equal-sized input/reference panels on pages 29-30, author's display-resolution examples",
+  "seeds": [
+    511,
+    733,
+    947
+  ],
+  "weights_sha256": {
+    "real_high_fft": {
+      "511": "33cb84bfad07438920ae9a0e3c14212f1e9a1a0916cfa6ed86b75024eca9893c",
+      "733": "e2ad4db374f35074718f7b7b96db1cb4965fb44a0ad24811eacb4eee631d7012",
+      "947": "3fbea9c22c1714f30fe5c3bf0fede69c27372152b5087232d2552ca31542912b"
+    },
+    "synthetic_high_fft": {
+      "511": "4738255d4436c49b8d302cbfd42b913342055f3a74b9909abe2092edffd51eae",
+      "733": "160c22526eead21ac0cf28a0bbfe8a7f56c6110e65f06866a78ff4870f9114a9",
+      "947": "071069afd15c2a0e91eac31a6a1760e558a1388f3df0b70ded284cf3227484fc"
+    }
+  },
+  "excluded": [
+    {
+      "id": "p30-row4",
+      "input_shape": [
+        162,
+        162,
+        3
+      ],
+      "reference_shape": [
+        166,
+        166,
+        3
+      ]
+    }
+  ],
+  "n": 7,
+  "mean_input_db": 19.894659079204448,
+  "mean_psnr_db": {
+    "real_high_fft": 17.135147277166347,
+    "synthetic_high_fft": 19.09888713112907
+  },
+  "mean_real_minus_synthetic_db": -1.9637398539627242,
+  "real_wins": 0,
+  "scenes": [
+    {
+      "id": "p29-row1",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "a305aacc97f12075a6213b9bf268b56cff39bf3a4189e4dcc693cc1608aabe5c",
+      "target_sha256": "6c2a54ace02133512d050870c1da8b7a14293160436158d23aed251bfa37883a",
+      "input_db": 16.430388724146777,
+      "scores": {
+        "real_high_fft": {
+          "511": 15.144939746801978,
+          "733": 14.906078060106925,
+          "947": 14.639029691521504
+        },
+        "synthetic_high_fft": {
+          "511": 15.69753587736432,
+          "733": 15.815264669292816,
+          "947": 16.216687986852627
+        }
+      },
+      "real_minus_synthetic_db": -1.0131470116931194
+    },
+    {
+      "id": "p29-row2",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "830cfdd0b440259431bb4a5e43f11592ed98125d93e0d6425aa40e4a7b7652d4",
+      "target_sha256": "e91e068c5e4da1c661bdd8bcb8a4229ded4054a9f0902801b82f3cd87e4150f8",
+      "input_db": 19.35529975814307,
+      "scores": {
+        "real_high_fft": {
+          "511": 16.715682977121315,
+          "733": 16.482329990877357,
+          "947": 16.35245499673095
+        },
+        "synthetic_high_fft": {
+          "511": 18.956385280502072,
+          "733": 19.148641645787148,
+          "947": 19.75752893853066
+        }
+      },
+      "real_minus_synthetic_db": -2.7706959666967528
+    },
+    {
+      "id": "p29-row3",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "6eddc2a7d9ebbd8e4e999de0a48e87cf17a84b3ec82d337e42f2d82e7e2caf0f",
+      "target_sha256": "0d789080660b75b23ad354ea76444dd075f663d4e50ddfad809f5843b0700ceb",
+      "input_db": 18.43991946073043,
+      "scores": {
+        "real_high_fft": {
+          "511": 16.413426448356393,
+          "733": 16.31899203979377,
+          "947": 16.058563664396694
+        },
+        "synthetic_high_fft": {
+          "511": 18.193442078983637,
+          "733": 18.29660693524921,
+          "947": 18.916957050148064
+        }
+      },
+      "real_minus_synthetic_db": -2.2053413039446816
+    },
+    {
+      "id": "p29-row4",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "3b2aa6a94b56300f3010d35fe4a3c6027704118e96926d20f4619311ae202b6e",
+      "target_sha256": "d651382fb90cf6efb10946eae5765ca3983a5d6245d8a8f8e72ee5597fe075e0",
+      "input_db": 19.628258995677683,
+      "scores": {
+        "real_high_fft": {
+          "511": 15.876821475186969,
+          "733": 15.45599786399925,
+          "947": 15.37159285305668
+        },
+        "synthetic_high_fft": {
+          "511": 18.002203171985144,
+          "733": 18.098099354209626,
+          "947": 18.512196533416272
+        }
+      },
+      "real_minus_synthetic_db": -2.6360289557893832
+    },
+    {
+      "id": "p30-row1",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "64c2f17e0b181f9e188832978e93a9ea5caafcecc7fbcb828cfbaba28f158ed4",
+      "target_sha256": "9c82ef36bb080811c8c9c3488287bc09d3aba3af3f0b07840666b62dbe51995a",
+      "input_db": 18.72983682785774,
+      "scores": {
+        "real_high_fft": {
+          "511": 15.911717302682835,
+          "733": 15.719578503880651,
+          "947": 15.633306647577385
+        },
+        "synthetic_high_fft": {
+          "511": 17.24750188946678,
+          "733": 17.315749578901688,
+          "947": 17.35371121687682
+        }
+      },
+      "real_minus_synthetic_db": -1.5507867437014742
+    },
+    {
+      "id": "p30-row2",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "43d656d23c98e9b6a02529fd329507a6af92be4644d32ab8b37be7674c5b2dbc",
+      "target_sha256": "f7714a96f0ba6bc17e7d781dc0a77ba0990d67027717a5d76af0f0e5dcaabcca",
+      "input_db": 23.17539019302838,
+      "scores": {
+        "real_high_fft": {
+          "511": 19.903085790972543,
+          "733": 19.92802884170549,
+          "947": 19.59655073752428
+        },
+        "synthetic_high_fft": {
+          "511": 21.499872550794116,
+          "733": 21.612077282290187,
+          "947": 21.673120123377174
+        }
+      },
+      "real_minus_synthetic_db": -1.7858015287530549
+    },
+    {
+      "id": "p30-row3",
+      "size": [
+        162,
+        162
+      ],
+      "input_sha256": "77d5e02931d9319fa280993fe194c70012295fb64a1a9ed404fb1065a5683e8b",
+      "target_sha256": "59021eeb80a86dd8207bee38dc65e5d696004f3c678292f636e3d925f697aa86",
+      "input_db": 23.50351959484705,
+      "scores": {
+        "real_high_fft": {
+          "511": 21.308932906826218,
+          "733": 21.084096898244216,
+          "947": 21.01688538312992
+        },
+        "synthetic_high_fft": {
+          "511": 22.895694000666,
+          "733": 22.970784209987176,
+          "947": 22.89656937902899
+        }
+      },
+      "real_minus_synthetic_db": -1.7843774671606027
+    }
+  ]
+}

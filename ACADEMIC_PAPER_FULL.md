@@ -125,7 +125,7 @@ $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cd
 | | E3-2 三架构跨模型复现与课堂保字 | `CourseCNN` / `SpectralUNet` / `DualResNet` + 课堂界面 | [results/paper_extension/dualres_moire/summary.json](results/paper_extension/dualres_moire/summary.json) | 三次独立复现 UHDM 整图 `fft-raw≈0`；`DualResNet` 降全局色差 `22.41→19.34`；保字 DSP 使 SQL 彩纹 `-90.3%`（笔画 `99.9%`） |
 | **第四阶段：真实传感器与论文补充实验** | S1 $\tau_{\text{rank}}$ 敏感性扫描 | 9 档阈值 ×（14 纹理负对照 + 12 V2 CV） | [results/paper_extension/supplements/summary.json](results/paper_extension/supplements/summary.json) | $\tau \in [0.00, 0.12]$ 呈平坦稳定平台（`0/8` 经典误检、`25.31 dB`），$\tau \ge 0.16$ 召回跌落 |
 | | S2a/S2b 传感器受控基准 + 实拍验证 | 30 未见 V2 图（60 卷帘 + 30 CCD）+ 36 负对照 + 2 实拍 | [results/paper_extension/supplements/summary.json](results/paper_extension/supplements/summary.json) | 卷帘 `+4.75 dB`（实拍 `-84.4%`）；CCD 拖影 `+11.30 dB` / 灯柱区 `+15.71 dB`（实拍 `-91%～-98%`）；`0/36` 误触发 |
-| | S3 全模块 P95 延迟与峰值内存 | `256×256` & `512×512` 4 核 CPU 全模块实测 | [results/paper_extension/supplements/summary.json](results/paper_extension/supplements/summary.json) | 锁相解调仅增 `+6.8%` 耗时；卷帘 `71.6 ms`、CCD `5.6 ms`、`SpectralUNet` 较 `CourseCNN` 快 `15%–27%` |
+| | S3 模块延迟与进程峰值内存 | 7 个模块 × 2 种尺寸 × 30 次计时 | [逐次测量](results/paper_extension/supplements/s3_profile_v2.json) | 512×512 的 CourseCNN 平均 115.3 ms，P95 为 130.9 ms |
 | | B1 分布外实拍莫尔纹压力测试 | 5 张跨设备实拍 OOD 莫尔纹（未改模型原样测） | [results/user_moire_cases/summary.json](results/user_moire_cases/summary.json) | Win10 UI DSP `-35.8%` 且锐利；明确归档强弯曲彩纹/单色弧纹/布料混叠三类失效边界 |
 
 ### 4.2 跨多域高分辨率泛化与四家族去噪器普适性（V1 + V2）
@@ -176,15 +176,17 @@ $$\widehat{\delta E}_k(y, x) = \frac{G_{\sigma} * \big(\langle R, u_k\rangle \cd
 
 ![论文补充实验：Rank-2 敏感性、传感器定量基准与 CPU 开销剖析](results/paper_extension/fig9_paper_supplements.png)
 
-| 模块名称 | 参数量 | `256×256` Mean / P95 (ms) | `256×256` Peak RSS (MB) | `512×512` Mean / P95 (ms) | `512×512` Peak RSS (MB) | 工程定位 |
+每种尺寸与模块分别在独立进程中运行，PyTorch 使用 4 个线程，预热 1 次后在同一张图上计时 30 次。P95 描述本机重复运行的波动。峰值来自操作系统的进程生命周期最高驻留内存，包含库加载、模型初始化和预热。[逐次延迟与内存记录](results/paper_extension/supplements/s3_profile_v2.json)
+
+| 模块名称 | 参数量 | `256×256` Mean / P95 (ms) | `256×256` 进程峰值 (MiB) | `512×512` Mean / P95 (ms) | `512×512` 进程峰值 (MiB) | 工程定位 |
 |---|---:|---:|---:|---:|---:|---|
-| `CCD Smear DSP` | `0` | **`5.6` / `6.4`** | `399.7` | **`31.3` / `38.6`** | `435.2` | 实时级夜间车灯拖影抑制 |
-| `Rolling-Shutter DSP`（双轴） | `0` | **`71.6` / `75.5`** | `399.7` | **`193.2` / `199.0`** | `435.0` | 毫秒级双轴交流频闪去除 |
-| `CourseCNN` | `57,539` | `27.5` / `27.9` | `405.9` | `109.3` / `113.9` | `568.2` | 轻量级平面残差去噪骨干 |
-| `SpectralResUNet-Matched` | `57,227` | **`23.3` / `24.1`** | `411.7` | **`79.8` / `80.8`** | `601.0` | 较 `CourseCNN` 快 `15%–27%` |
-| `DualResSpectralNet` | `197,578` | `45.6` / `45.9` | `426.2` | `104.3` / `106.6` | `687.7` | 全局色偏 + 局部莫尔纹骨干 |
-| `Rank-2 Cubic VarPro` | `0` | `1589.9` / `1608.1` | `396.6` | `6441.8` / `6491.8` | `435.0` | 高阶变频条纹非线性精估 |
-| `Rank-2 + Lock-in Demod` | `0` | `1698.6` / `1719.3` | `399.6` | `7370.4` / `7378.7` | `435.0` | 锁相解调仅增 `+6.8%～+14.4%` 耗时 |
+| `CCD Smear DSP` | `0` | 5.0 / 5.2 | 234.4 | 28.4 / 32.5 | 252.1 | 夜间车灯拖影抑制 |
+| `Rolling-Shutter DSP`（双轴） | `0` | 198.2 / 229.3 | 246.5 | 890.4 / 947.7 | 285.1 | 毫秒级双轴交流频闪去除 |
+| `CourseCNN` | `57,539` | 25.0 / 25.8 | 310.7 | 115.3 / 130.9 | 448.3 | 轻量级平面残差去噪骨干 |
+| `SpectralResUNet-Matched` | `57,227` | 22.9 / 27.1 | 318.7 | 85.2 / 91.8 | 474.7 | 多尺度空间与频谱骨干 |
+| `DualResSpectralNet` | `197,578` | 42.5 / 44.6 | 338.2 | 107.1 / 117.2 | 521.5 | 全局色偏 + 局部莫尔纹骨干 |
+| `Rank-2 Cubic VarPro` | `0` | 1584.2 / 1686.2 | 268.1 | 8082.2 / 9076.0 | 354.5 | 高阶变频条纹非线性精估 |
+| `Rank-2 + Lock-in Demod` | `0` | 1784.6 / 1955.2 | 267.8 | 7662.8 / 8566.9 | 354.7 | 高阶拟合与锁相幅值恢复 |
 
 - **$\tau_{\text{rank}}$ 敏感性稳定平台（S1）**：在 $\tau_{\text{rank}} \in [0.00, 0.12]$ 全区间内，经典纹理误检恒为 `0/8`（`28.70 dB`）、Urban 负对照恒为 `1/6`（仅含真实光学色散的 `urban_081.png`）、V2 `CV` 条纹检测率恒为 `12/12`（`25.31 dB`）；仅当 $\tau \ge 0.16$ 时才出现召回下滑（`11/12`, `24.86 dB`），证实 $\tau = 0.06$ 处于宽阔稳健工作区间中央。
 

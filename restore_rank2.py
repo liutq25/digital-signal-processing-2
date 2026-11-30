@@ -8,20 +8,21 @@ import os
 os.environ.setdefault("MKL_THREADING_LAYER", "SEQUENTIAL")
 
 import argparse
+from functools import lru_cache
 from hashlib import sha256
+from io import BytesIO
 import json
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageOps
 import torch
 
-from benchmark_refined import digest
 from demod_cubic_spectral import estimate_demod_chromatic_cubic
-from factorial_infer import load_arm
 from factorial_train import OUT as FACTORIAL_OUT, ROOT, infer, input_array
-from jpeg_restoration import tensor_features
+from jpeg_restoration import make_model, tensor_features
 from real_sensor_artifacts import suppress_real_sensor_artifacts
-from train_spectral_unet_jpeg import OUT as UNET_OUT, load_unet_arm
+from spectral_unet import SpectralResUNet
+from train_spectral_unet_jpeg import CFG, OUT as UNET_OUT
 
 
 def read_rgb_safe(path: Path):
@@ -56,22 +57,39 @@ def save_rgb_safe(path: Path, array: np.ndarray, icc_profile=None):
     tmp.replace(path)
 
 
-def load_verified_backbone(backbone: str, seed: int = 511):
+def backbone_paths(backbone, seed):
     if backbone == "course":
-        name = f"D_{seed}.pt"
-        expected = json.loads((FACTORIAL_OUT / "frozen_weights.json").read_text(encoding="utf-8"))["weights"][name]
-        actual = digest(FACTORIAL_OUT / name)
-        if actual != expected:
-            raise ValueError(f"Checkpoint hash mismatch for {name}")
-        return load_arm("D", seed), name, actual
+        return FACTORIAL_OUT, f"D_{seed}.pt"
     if backbone == "unet":
-        name = f"D_unet_{seed}.pt"
-        expected = json.loads((UNET_OUT / "frozen_weights.json").read_text(encoding="utf-8"))["weights"][name]
-        actual = digest(UNET_OUT / name)
-        if actual != expected:
-            raise ValueError(f"Checkpoint hash mismatch for {name}")
-        return load_unet_arm("D", seed), name, actual
+        return UNET_OUT, f"D_unet_{seed}.pt"
     raise ValueError(f"Unknown backbone: {backbone}")
+
+
+def load_verified_backbone(backbone: str, seed: int = 511):
+    folder, name = backbone_paths(backbone, seed)
+    expected = json.loads((folder / "frozen_weights.json").read_bytes())["weights"][name]
+    payload = (folder / name).read_bytes()
+    actual = sha256(payload).hexdigest()
+    if actual != expected:
+        raise ValueError(f"Checkpoint hash mismatch for {name}")
+    checkpoint = torch.load(BytesIO(payload), weights_only=True, map_location="cpu")
+    if backbone == "course":
+        model = make_model("adapted_rgb").to(memory_format=torch.channels_last)
+    else:
+        model = SpectralResUNet(**CFG)
+    model.load_state_dict(checkpoint["model"])
+    return model.eval().requires_grad_(False), name, actual
+
+
+def file_version(path):
+    stat = path.stat()
+    return path, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns
+
+
+@lru_cache(maxsize=6)
+def _inference_backbone(backbone, seed, versions):
+    # Keep inference instances private. A changed checkpoint or lock forces verification again.
+    return load_verified_backbone(backbone, seed)
 
 
 def restore_array(
@@ -104,7 +122,12 @@ def restore_array(
         output = np.clip(filtered, 0.0, 1.0).astype(np.float32)
         weight_name, weight_sha = None, None
     else:
-        model, weight_name, weight_sha = load_verified_backbone(backbone, seed)
+        folder, name = backbone_paths(backbone, seed)
+        paths = [folder / name, folder / "frozen_weights.json"]
+        if backbone == "course":
+            paths.append(ROOT / "results/checkpoints/course_cnn.pth")
+        versions = tuple(file_version(path) for path in paths)
+        model, weight_name, weight_sha = _inference_backbone(backbone, seed, versions)
         tensor = tensor_features(input_array(filtered))
         output = infer(model, tensor)
     info = dict(
@@ -124,7 +147,7 @@ def restore_array(
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--noisy", type=Path, required=True, help="Input RGB/grayscale/16-bit JPEG or PNG path")
+    parser.add_argument("--noisy", type=Path, nargs="+", required=True, help="One or more input images; batches get one output directory per stem")
     parser.add_argument("--out", type=Path, default=ROOT / "results/my_rank2", help="Output directory")
     parser.add_argument("--backbone", choices=("course", "unet"), default="course",
                         help="CNN denoiser backbone: course (57.5k CourseCNN) or unet (57.2k SpectralResUNet)")
@@ -141,42 +164,48 @@ def main():
                         help="Skip the CNN denoiser stage (useful for clean high-res photos with sensor banding)")
     args = parser.parse_args()
 
-    if not args.noisy.is_file():
-        parser.error(f"Input file does not exist: {args.noisy}")
-    dest_img = args.out / "restored.png"
-    if args.noisy.resolve() == dest_img.resolve():
-        parser.error("Choose a different --out directory to avoid overwriting the input image")
+    folders = [args.out] if len(args.noisy) == 1 else [args.out / p.stem for p in args.noisy]
+    if len({p.resolve() for p in folders}) != len(folders):
+        parser.error("Batch input names must have distinct stems")
+    inputs = {path.resolve() for path in args.noisy}
+    for path, folder in zip(args.noisy, folders):
+        if not path.is_file():
+            parser.error(f"Input file does not exist: {path}")
+        if any((folder / name).resolve() in inputs for name in ("restored.png", "inference.json", "restored.part.png")):
+            parser.error("Choose a different --out directory to avoid overwriting an input")
     if not np.isfinite(args.min_rank2) or args.min_rank2 < 0:
         parser.error("--min-rank2 must be finite and >= 0")
 
-    obs, fmt, icc = read_rgb_safe(args.noisy)
-    if min(obs.shape[:2]) < 16:
-        parser.error("Input image must be at least 16x16 pixels")
-
     torch.set_num_threads(4)
-    protect = not args.allow_achromatic
-    min_r2 = 0.0 if args.allow_achromatic else args.min_rank2
-    output, info = restore_array(
-        obs,
-        backbone=args.backbone,
-        seed=args.seed,
-        periodic=not args.no_periodic,
-        protect_achromatic=protect,
-        min_rank2_ratio=min_r2,
-        enable_demod=not args.no_demod,
-        sensor_artifacts=args.sensor_artifacts,
-        skip_cnn=args.dsp_only,
-    )
-    args.out.mkdir(parents=True, exist_ok=True)
-    save_rgb_safe(dest_img, output, icc_profile=icc)
-    info.update(
-        input_format=fmt,
-        input_shape=list(obs.shape),
-        input_sha256=sha256(args.noisy.read_bytes()).hexdigest(),
-        preserved_icc=bool(icc),
-    )
-    (args.out / "inference.json").write_text(json.dumps(info, indent=2, allow_nan=False), encoding="utf-8")
-    print(dest_img)
+    for path, folder in zip(args.noisy, folders):
+        obs, fmt, icc = read_rgb_safe(path)
+        if min(obs.shape[:2]) < 16:
+            parser.error("Input image must be at least 16x16 pixels")
+
+        protect = not args.allow_achromatic
+        min_r2 = 0.0 if args.allow_achromatic else args.min_rank2
+        output, info = restore_array(
+            obs,
+            backbone=args.backbone,
+            seed=args.seed,
+            periodic=not args.no_periodic,
+            protect_achromatic=protect,
+            min_rank2_ratio=min_r2,
+            enable_demod=not args.no_demod,
+            sensor_artifacts=args.sensor_artifacts,
+            skip_cnn=args.dsp_only,
+        )
+        folder.mkdir(parents=True, exist_ok=True)
+        dest_img = folder / "restored.png"
+        save_rgb_safe(dest_img, output, icc_profile=icc)
+        info.update(
+            input_format=fmt,
+            input_shape=list(obs.shape),
+            input_sha256=sha256(path.read_bytes()).hexdigest(),
+            preserved_icc=bool(icc),
+        )
+        (folder / "inference.json").write_text(json.dumps(info, indent=2, allow_nan=False), encoding="utf-8")
+        print(dest_img)
 
 
 if __name__ == "__main__":

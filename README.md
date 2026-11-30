@@ -36,11 +36,23 @@ Get-ChildItem ../dsp-course-assets -Filter '*.zip' | ForEach-Object { Expand-Arc
 | **5. 五组 JPEG 因子实验与追因** | 30 张独立照片 × 990 观测 + 240 追因观测（3 种子等预算） | 480 个常规条纹观测联合 DSP+CNN 比纯 CNN 高 **1.93 dB**（95% CI **+1.61 至 +2.27**）；追因确认三阶相位失配损失（**4.87 dB**）大于变幅损失（**0.95 dB**） | [五组报告](results/factorial/README.md) · [追因报告](results/stripe_ablation/README.md) |
 | **6. 全项目严谨性核查** | 协议锁、数据隔离、统计口径与局限边界 | 覆盖全部实验的统计与复现边界说明 | [严谨性核查](results/rigor_review/README.md) |
 
+## 批量推理与复核
+
+同一进程可连续处理多张图片。批量输入需使用不同的文件主名；每张图的结果分别保存在输出目录下的同名子目录。相同骨干与种子复用已校验的模型。
+
+```powershell
+python restore_rank2.py --noisy kodim04_girl.png kodim08_house.png --out results/my_batch
+python package_submission.py
+python run_paper_supplements.py --profile-only
+```
+
+打包命令会在临时目录解压 ZIP，用内置样图运行 CourseCNN，验证输出后生成 `submission_lightweight.zip`。S3 复测覆盖 7 个模块和 2 种尺寸，每组保存 30 次计时及进程最高驻留内存。拍屏退步分析包含全部 11 个 UHDM 退步场景和华为 P9 的 7 对展示样本。[性能原始记录](results/paper_extension/supplements/s3_profile_v2.json) · [拍屏误差分解及独立设备复核](results/moire_regressions/README.md)
+
 ## 快速验收命令（Windows PowerShell，项目根目录运行）
 
 ```powershell
 $env:MKL_THREADING_LAYER='SEQUENTIAL'
-# 1. 单元测试（60 项）
+# 1. 单元测试（64 项）
 python -m unittest discover -p "test_*.py" -v
 # 2. 冻结协议与交付校验（全部 12 项审计脚本）
 foreach ($s in Get-ChildItem audit_*.py, verify_*.py | Sort-Object Name) { python $s.Name }

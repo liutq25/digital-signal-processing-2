@@ -437,19 +437,20 @@ def update_html_and_paper_and_word(data):
             f"（3）夜间 CCD 拖影（N=30）全图提升 +{s2b['contrasts']['ours_minus_input_full']['mean']:.2f} dB"
             f"（灯柱区 +{s2b['contrasts']['ours_minus_input_zone']['mean']:.2f} dB，召回 60/60），γ=1.5 较 γ=1.0 使亮部保险杠过扣 RMSE 从 {s2b['means']['srgb_g10']['bumper_rmse_8bit']:.2f} 降至 {s2b['means']['ours_g15']['bumper_rmse_8bit']:.2f}（-49.5%）。"
         )
+        doc.add_paragraph(f"每种分辨率、每个模块使用独立进程。预热 1 次后计时 {supp['s3_profiling']['runs']} 次。峰值为进程生命周期内的最高驻留内存，包含初始化与预热。")
         add_table(
             doc,
-            ["模块名称", "参数量", "256×256 Mean/P95 (ms)", "512×512 Mean/P95 (ms)", "512px Peak RSS (MB)"],
+            ["模块名称", "参数量", "256×256 Mean/P95 (ms)", "512×512 Mean/P95 (ms)", "512px 进程峰值 (MiB)"],
             [
-                ["CCD 垂直拖影 DSP", "0", f"{m256['ccd_smear_dsp']['mean_ms']} / {m256['ccd_smear_dsp']['p95_ms']}", f"{m512['ccd_smear_dsp']['mean_ms']} / {m512['ccd_smear_dsp']['p95_ms']}", f"{m512['ccd_smear_dsp']['peak_rss_mb']}"],
-                ["双轴卷帘去频闪 DSP", "0", f"{m256['rolling_shutter_dsp']['mean_ms']} / {m256['rolling_shutter_dsp']['p95_ms']}", f"{m512['rolling_shutter_dsp']['mean_ms']} / {m512['rolling_shutter_dsp']['p95_ms']}", f"{m512['rolling_shutter_dsp']['peak_rss_mb']}"],
-                ["CourseCNN", "57,539", f"{m256['course_cnn']['mean_ms']} / {m256['course_cnn']['p95_ms']}", f"{m512['course_cnn']['mean_ms']} / {m512['course_cnn']['p95_ms']}", f"{m512['course_cnn']['peak_rss_mb']}"],
-                ["SpectralResUNet-Matched", "57,227", f"{m256['spectral_res_unet']['mean_ms']} / {m256['spectral_res_unet']['p95_ms']}", f"{m512['spectral_res_unet']['mean_ms']} / {m512['spectral_res_unet']['p95_ms']}", f"{m512['spectral_res_unet']['peak_rss_mb']}"],
-                ["DualResSpectralNet", "197,578", f"{m256['dual_res_spectral_net']['mean_ms']} / {m256['dual_res_spectral_net']['p95_ms']}", f"{m512['dual_res_spectral_net']['mean_ms']} / {m512['dual_res_spectral_net']['p95_ms']}", f"{m512['dual_res_spectral_net']['peak_rss_mb']}"],
-                ["Rank-2 + 锁相解调 DSP", "0", f"{m256['rank2_demod_dsp']['mean_ms']} / {m256['rank2_demod_dsp']['p95_ms']}", f"{m512['rank2_demod_dsp']['mean_ms']} / {m512['rank2_demod_dsp']['p95_ms']}", f"{m512['rank2_demod_dsp']['peak_rss_mb']}"],
+                ["CCD 垂直拖影 DSP", "0", f"{m256['ccd_smear_dsp']['mean_ms']:.1f} / {m256['ccd_smear_dsp']['p95_ms']:.1f}", f"{m512['ccd_smear_dsp']['mean_ms']:.1f} / {m512['ccd_smear_dsp']['p95_ms']:.1f}", f"{m512['ccd_smear_dsp']['peak_rss_mb']:.1f}"],
+                ["双轴卷帘去频闪 DSP", "0", f"{m256['rolling_shutter_dsp']['mean_ms']:.1f} / {m256['rolling_shutter_dsp']['p95_ms']:.1f}", f"{m512['rolling_shutter_dsp']['mean_ms']:.1f} / {m512['rolling_shutter_dsp']['p95_ms']:.1f}", f"{m512['rolling_shutter_dsp']['peak_rss_mb']:.1f}"],
+                ["CourseCNN", "57,539", f"{m256['course_cnn']['mean_ms']:.1f} / {m256['course_cnn']['p95_ms']:.1f}", f"{m512['course_cnn']['mean_ms']:.1f} / {m512['course_cnn']['p95_ms']:.1f}", f"{m512['course_cnn']['peak_rss_mb']:.1f}"],
+                ["SpectralResUNet-Matched", "57,227", f"{m256['spectral_res_unet']['mean_ms']:.1f} / {m256['spectral_res_unet']['p95_ms']:.1f}", f"{m512['spectral_res_unet']['mean_ms']:.1f} / {m512['spectral_res_unet']['p95_ms']:.1f}", f"{m512['spectral_res_unet']['peak_rss_mb']:.1f}"],
+                ["DualResSpectralNet", "197,578", f"{m256['dual_res_spectral_net']['mean_ms']:.1f} / {m256['dual_res_spectral_net']['p95_ms']:.1f}", f"{m512['dual_res_spectral_net']['mean_ms']:.1f} / {m512['dual_res_spectral_net']['p95_ms']:.1f}", f"{m512['dual_res_spectral_net']['peak_rss_mb']:.1f}"],
+                ["Rank-2 + 锁相解调 DSP", "0", f"{m256['rank2_demod_dsp']['mean_ms']:.1f} / {m256['rank2_demod_dsp']['p95_ms']:.1f}", f"{m512['rank2_demod_dsp']['mean_ms']:.1f} / {m512['rank2_demod_dsp']['p95_ms']:.1f}", f"{m512['rank2_demod_dsp']['peak_rss_mb']:.1f}"],
             ],
         )
-        add_figure(doc, EXT / "fig9_paper_supplements.png", "图 10  论文补充实验：(a) τ_rank 敏感性平台；(b) N=30 传感器定量基准；(c) 4 核 CPU 耗时缩放")
+        add_figure(doc, EXT / "fig9_paper_supplements.png", "图 10  论文补充实验：(a) τ_rank 敏感性平台；(b) N=30 传感器定量基准；(c) 4 个 PyTorch 线程下的单图耗时")
 
     doc.add_heading("6. 局限性、分布外莫尔纹失效模式剖析与未来展望", level=1)
     doc.add_paragraph(

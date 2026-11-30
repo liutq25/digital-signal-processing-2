@@ -5,7 +5,7 @@ os.environ.setdefault("MKL_THREADING_LAYER", "SEQUENTIAL")
 import json
 from pathlib import Path
 import re
-import numpy as np
+from tempfile import NamedTemporaryFile
 
 from benchmark_refined import digest
 from restoration import ROOT
@@ -19,7 +19,7 @@ def require(cond: bool, msg: str):
         raise AssertionError(msg)
 
 
-def main():
+def check_experiments():
     checks = 0
     # 1. External dataset manifest & zero overlap
     require(MANIFEST.is_file(), "Missing external benchmark manifest")
@@ -85,39 +85,37 @@ def main():
 
     # 4b. Experiment V2: Disjoint 30-scene Universality & Lock-in Demodulation + DualResSpectralNet
     v2_man_p = ROOT / "data/external_v2/manifest.json"
-    if v2_man_p.is_file():
-        v2_man = json.loads(v2_man_p.read_text(encoding="utf-8"))
-        v2_sha = set()
-        for r in v2_man["scenes"]:
-            p = ROOT / r["path"]
-            require(p.is_file(), f"Missing V2 image {r['path']}")
-            h = digest(p)
-            require(h == r["sha256"], f"Changed V2 image {r['path']}")
-            require(h not in seen_sha and h not in prior_sha and h not in v2_sha, f"V2 leakage: {r['path']}")
-            v2_sha.add(h)
-            checks += 1
-        v2_dir = EXT / "v2_universality"
-        v2_proto = json.loads((v2_dir / "protocol.json").read_text(encoding="utf-8"))
-        v2_sum = json.loads((v2_dir / "summary.json").read_text(encoding="utf-8"))
-        require(v2_sum["protocol_sha256"] == digest(v2_dir / "protocol.json"), "V2 protocol mismatch")
-        require(v2_proto["v2_manifest_sha256"] == digest(v2_man_p), "V2 manifest hash mismatch")
-        for name, sha in v2_proto["code_sha256"].items():
-            require(digest(ROOT / name) == sha, f"Changed V2 code {name}")
-            checks += 1
-        require(v2_sum["texture_controls"]["classic_fp"] == 0, "V2 classic texture FP must be 0")
-        checks += 3
+    v2_man = json.loads(v2_man_p.read_text(encoding="utf-8"))
+    v2_sha = set()
+    for r in v2_man["scenes"]:
+        p = ROOT / r["path"]
+        require(p.is_file(), f"Missing V2 image {r['path']}")
+        h = digest(p)
+        require(h == r["sha256"], f"Changed V2 image {r['path']}")
+        require(h not in seen_sha and h not in prior_sha and h not in v2_sha, f"V2 leakage: {r['path']}")
+        v2_sha.add(h)
+        checks += 1
+    v2_dir = EXT / "v2_universality"
+    v2_proto = json.loads((v2_dir / "protocol.json").read_text(encoding="utf-8"))
+    v2_sum = json.loads((v2_dir / "summary.json").read_text(encoding="utf-8"))
+    require(v2_sum["protocol_sha256"] == digest(v2_dir / "protocol.json"), "V2 protocol mismatch")
+    require(v2_proto["v2_manifest_sha256"] == digest(v2_man_p), "V2 manifest hash mismatch")
+    for name, sha in v2_proto["code_sha256"].items():
+        require(digest(ROOT / name) == sha, f"Changed V2 code {name}")
+        checks += 1
+    require(v2_sum["texture_controls"]["classic_fp"] == 0, "V2 classic texture FP must be 0")
+    checks += 3
 
     dual_dir = EXT / "dualres_moire"
-    if (dual_dir / "summary.json").is_file():
-        d_sum = json.loads((dual_dir / "summary.json").read_text(encoding="utf-8"))
-        for name, sha in d_sum["weights"].items():
-            require(digest(dual_dir / "weights" / name) == sha, f"Changed DualRes weight {name}")
-            checks += 1
-        for name, sha in d_sum["code_sha256"].items():
-            require(digest(ROOT / name) == sha, f"Changed DualRes code {name}")
-            checks += 1
-        require(d_sum["test"]["n"] == 36, "Expected 36 DualRes UHDM test scenes")
+    d_sum = json.loads((dual_dir / "summary.json").read_text(encoding="utf-8"))
+    for name, sha in d_sum["weights"].items():
+        require(digest(dual_dir / "weights" / name) == sha, f"Changed DualRes weight {name}")
         checks += 1
+    for name, sha in d_sum["code_sha256"].items():
+        require(digest(ROOT / name) == sha, f"Changed DualRes code {name}")
+        checks += 1
+    require(d_sum["test"]["n"] == 36, "Expected 36 DualRes UHDM test scenes")
+    checks += 1
 
     report = dict(
         passed=True,
@@ -133,20 +131,38 @@ def main():
         uhdm_unet_fft_psnr=round(m_sum["test"]["means"]["unet_real_fft"]["psnr"], 3),
         uhdm_course_fft_psnr=round(m_sum["test"]["means"]["course_real_fft"]["psnr"], 3),
     )
-    (EXT / "audit.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    return report
 
-    # 5. Report assets & HTML links (after audit.json is written)
-    html_path = EXT / "index.html"
-    if html_path.is_file():
-        htxt = html_path.read_text(encoding="utf-8")
-        refs = re.findall(r'''(?:href|src)=["']([^"']+)["']''', htxt)
-        for ref in refs:
+
+def audit_report(folder, check):
+    destination = folder / "audit.json"
+    def publish(record):
+        with NamedTemporaryFile(dir=folder, delete=False) as tmp:
+            path = Path(tmp.name)
+        try:
+            path.write_text(json.dumps(record, indent=2), encoding="utf-8")
+            path.replace(destination)
+        finally:
+            path.unlink(missing_ok=True)
+
+    try:
+        report = check()
+        html = (folder / "index.html").read_text(encoding="utf-8")
+        for ref in re.findall(r'''(?:href|src)=["']([^"']+)["']''', html):
             if ref.startswith(("http://", "https://", "#")):
                 continue
-            require((html_path.parent / ref.split("#")[0]).exists(), f"Broken HTML link: {ref}")
-            checks += 1
-    report["checks"] = checks
-    (EXT / "audit.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+            target = (folder / ref.split("#")[0]).resolve()
+            require(target == destination.resolve() or target.exists(), f"Broken HTML link: {ref}")
+            report["checks"] += 1
+    except Exception as exc:
+        publish(dict(passed=False, error=str(exc)))
+        raise
+    publish(report)
+    return report
+
+
+def main():
+    report = audit_report(EXT, check_experiments)
     print(json.dumps(report, indent=2))
 
 

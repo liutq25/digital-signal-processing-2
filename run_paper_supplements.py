@@ -19,12 +19,11 @@ from __future__ import annotations
 import os
 os.environ.setdefault("MKL_THREADING_LAYER", "SEQUENTIAL")
 
+import argparse
 import json
-import time
 from pathlib import Path
 import numpy as np
 from PIL import Image
-import psutil
 import torch
 import matplotlib
 matplotlib.use("Agg")
@@ -34,7 +33,7 @@ from skimage.metrics import peak_signal_noise_ratio, structural_similarity
 from chromatic_cubic_spectral import estimate_chromatic_cubic
 from cubic_study import TEXTURES, stimuli
 from demod_cubic_spectral import estimate_demod_chromatic_cubic
-from dual_res_moire import DualResSpectralNet
+from profile_cpu import profile_modules
 from factorial_confirm import compose
 from factorial_infer import load_arm
 from factorial_train import ROOT, infer, input_array
@@ -43,9 +42,7 @@ from real_sensor_artifacts import (
     remove_ccd_vertical_smear,
     remove_rolling_shutter_banding,
 )
-from spectral_unet import count_parameters
 from train_jpeg_course import encode
-from train_spectral_unet_jpeg import load_unet_arm
 
 EXT = ROOT / "results/paper_extension"
 OUT = EXT / "supplements"
@@ -396,15 +393,7 @@ def run_s2b_ccd_smear(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
 # =============================================================================
 # S3: Runtime (Mean / P95 ms) & Peak Memory (RSS) Profiling
 # =============================================================================
-def run_s3_profiling(v2_scenes: list[tuple[str, np.ndarray]], course_model) -> dict:
-    print("[S3] Running CPU latency (Mean/P95) & Peak RSS profiling...", flush=True)
-    torch.set_num_threads(4)
-    proc = psutil.Process(os.getpid())
-
-    unet_model = load_unet_arm("D", 511)
-    dual_model = DualResSpectralNet(coarse_size=192)
-    dual_model.eval()
-
+def run_s3_profiling(v2_scenes, runs=30):
     img256 = v2_scenes[0][1]
     img512 = np.asarray(
         Image.fromarray(np.rint(img256 * 255).astype(np.uint8)).resize((512, 512), Image.Resampling.BICUBIC),
@@ -417,65 +406,7 @@ def run_s3_profiling(v2_scenes: list[tuple[str, np.ndarray]], course_model) -> d
     n512, st512 = stimuli(img512.shape, 90002, 0)
     obs512, _ = encode(compose(img512, n512, st512["CV"][0], 25, True), 75, 2)
 
-    def profile_fn(fn, n_runs: int = 5):
-        fn()  # warmup
-        times = []
-        peak_rss = 0.0
-        for _ in range(n_runs):
-            t0 = time.perf_counter()
-            fn()
-            times.append((time.perf_counter() - t0) * 1000.0)
-            peak_rss = max(peak_rss, proc.memory_info().rss / (1024.0 ** 2))
-        return dict(
-            mean_ms=round(float(np.mean(times)), 1),
-            p95_ms=round(float(np.percentile(times, 95)), 1),
-            peak_rss_mb=round(peak_rss, 1),
-        )
-
-    entries = []
-    # Parameter counts
-    course_params = sum(p.numel() for p in course_model.parameters())
-    unet_params = count_parameters(unet_model)
-    dual_params = count_parameters(dual_model)
-
-    for res_lbl, obs in (("256x256", obs256), ("512x512", obs512)):
-        t_r2 = profile_fn(lambda: estimate_chromatic_cubic(obs, protect_achromatic=True, min_rank2_ratio=0.06), n_runs=3)
-        t_demod = profile_fn(
-            lambda: estimate_demod_chromatic_cubic(obs, protect_achromatic=True, min_rank2_ratio=0.06, enable_demod=True),
-            n_runs=3,
-        )
-        t_rs = profile_fn(lambda: remove_rolling_shutter_banding(obs, axis="auto"), n_runs=4)
-        t_ccd = profile_fn(lambda: remove_ccd_vertical_smear(obs), n_runs=4)
-        tens = tensor_features(input_array(obs))
-        t_course = profile_fn(lambda: infer(course_model, tens), n_runs=5)
-        t_unet = profile_fn(lambda: infer(unet_model, tens), n_runs=5)
-
-        h, w = obs.shape[:2]
-        inp4 = torch.from_numpy(np.ascontiguousarray(np.dstack((obs, np.full((h, w), 0.05, np.float32))).transpose(2, 0, 1)))[None]
-        with torch.inference_mode():
-            t_dual = profile_fn(lambda: dual_model(inp4), n_runs=5)
-
-        entries.append(
-            dict(
-                resolution=res_lbl,
-                modules=dict(
-                    rank2_cubic_dsp=dict(params=0, **t_r2),
-                    rank2_demod_dsp=dict(params=0, **t_demod),
-                    rolling_shutter_dsp=dict(params=0, **t_rs),
-                    ccd_smear_dsp=dict(params=0, **t_ccd),
-                    course_cnn=dict(params=course_params, **t_course),
-                    spectral_res_unet=dict(params=unet_params, **t_unet),
-                    dual_res_spectral_net=dict(params=dual_params, **t_dual),
-                ),
-            )
-        )
-        print(
-            f"  [S3 {res_lbl}] Rank2={t_r2['mean_ms']}ms Demod={t_demod['mean_ms']}ms "
-            f"RS={t_rs['mean_ms']}ms CCD={t_ccd['mean_ms']}ms "
-            f"CourseCNN={t_course['mean_ms']}ms UNet={t_unet['mean_ms']}ms DualRes={t_dual['mean_ms']}ms",
-            flush=True,
-        )
-    return dict(threads=4, cpu_count=os.cpu_count(), entries=entries)
+    return profile_modules({"256x256": obs256, "512x512": obs512}, runs)
 
 
 # =============================================================================
@@ -560,7 +491,7 @@ def build_fig9(s1: dict, s2a: dict, s2b: dict, s3: dict):
     ax.set_xticklabels(lbls, fontsize=8.0)
     ax.set_ylabel("CPU 单图耗时 ms（对数刻度）")
     ax.set_ylim(5, max(y512) * 3.0)
-    ax.set_title("(c) 全模块计算开销与分辨率缩放（4 核 CPU）", fontsize=10.2)
+    ax.set_title("(c) 全模块计算开销与分辨率缩放（4 个 PyTorch 线程）", fontsize=10.2)
     ax.legend(loc="upper left", frameon=False, fontsize=8.2)
     ax.grid(axis="y", alpha=0.25)
 
@@ -570,16 +501,38 @@ def build_fig9(s1: dict, s2a: dict, s2b: dict, s3: dict):
     print(f"Saved {out_fig}", flush=True)
 
 
+def save_profile(profile):
+    from train_jpeg_course import write_json
+    write_json(OUT / "s3_profile_v2.json", profile)
+    archive = OUT / "summary.json"
+    if archive.is_file():
+        summary = json.loads(archive.read_bytes())
+        summary["s3_profiling"] = profile
+        build_fig9(summary["s1_tau_sweep"], summary["s2a_rolling_shutter"], summary["s2b_ccd_smear"], profile)
+        write_json(archive, summary)
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--profile-only", action="store_true", help="Measure S3 separately from the archived S1/S2 results")
+    parser.add_argument("--runs", type=int, default=30)
+    args = parser.parse_args()
+    if args.runs < 20:
+        parser.error("--runs must be at least 20")
     torch.set_num_threads(4)
     v2_scenes = load_v2_scenes()
+    if args.profile_only:
+        save_profile(run_s3_profiling(v2_scenes, args.runs))
+        return
     course_model = load_arm("D", 511)
     s1 = run_s1_tau_sweep(v2_scenes, course_model)
     s2a = run_s2a_rolling_shutter(v2_scenes)
     s2b = run_s2b_ccd_smear(v2_scenes)
-    s3 = run_s3_profiling(v2_scenes, course_model)
+    s3 = run_s3_profiling(v2_scenes, args.runs)
+    from train_jpeg_course import write_json
+    write_json(OUT / "s3_profile_v2.json", s3)
     summary = dict(s1_tau_sweep=s1, s2a_rolling_shutter=s2a, s2b_ccd_smear=s2b, s3_profiling=s3)
-    (OUT / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    write_json(OUT / "summary.json", summary)
     build_fig9(s1, s2a, s2b, s3)
     print("All supplementary paper experiments complete.", flush=True)
 
