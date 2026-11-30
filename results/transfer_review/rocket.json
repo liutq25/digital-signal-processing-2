@@ -1,0 +1,169 @@
+{
+  "image": "rocket.jpg",
+  "source_sha256": "c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c",
+  "seed": 20261423,
+  "sigma_before_clipping": 0.09803921568627451,
+  "shape": [
+    171,
+    256,
+    3
+  ],
+  "skimage": "0.25.0",
+  "rows": [
+    {
+      "condition": "lossless_stripes",
+      "input": {
+        "psnr": 15.218888282775879,
+        "ssim": 0.11603366583585739
+      },
+      "matching": {
+        "expected": 3,
+        "detected": 3,
+        "matched": 3,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.006859375741322885,
+            "curvature_mae": 0.028402514280120156
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 2,
+            "frequency_cycles": 0.01894199135658602,
+            "curvature_mae": 0.01830850000792224
+          },
+          {
+            "truth_index": 2,
+            "peak_index": 1,
+            "frequency_cycles": 0.009473212794556693,
+            "curvature_mae": 0.023737300234857095
+          }
+        ]
+      },
+      "backends": {
+        "course": {
+          "v2": {
+            "psnr": 27.982715606689453,
+            "ssim": 0.763453483581543
+          },
+          "v3": {
+            "psnr": 30.341970443725586,
+            "ssim": 0.8138038516044617
+          },
+          "sigma": 0.09892445802688599,
+          "updates": 4
+        },
+        "drunet": {
+          "v2": {
+            "psnr": 28.0717830657959,
+            "ssim": 0.738762378692627
+          },
+          "v3": {
+            "psnr": 33.8988037109375,
+            "ssim": 0.9296244978904724
+          },
+          "sigma": 0.09829656034708023,
+          "updates": 4
+        }
+      }
+    },
+    {
+      "condition": "jpeg75_stripes",
+      "input": {
+        "psnr": 15.755463600158691,
+        "ssim": 0.12103580683469772
+      },
+      "matching": {
+        "expected": 3,
+        "detected": 3,
+        "matched": 3,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.004850917850480545,
+            "curvature_mae": 0.04170433873547663
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 2,
+            "frequency_cycles": 0.027143865709596166,
+            "curvature_mae": 0.03714572102811305
+          },
+          {
+            "truth_index": 2,
+            "peak_index": 1,
+            "frequency_cycles": 0.01184001249396132,
+            "curvature_mae": 0.037096383108527954
+          }
+        ]
+      },
+      "backends": {
+        "course": {
+          "v2": {
+            "psnr": 26.292186737060547,
+            "ssim": 0.6187986135482788
+          },
+          "v3": {
+            "psnr": 27.286996841430664,
+            "ssim": 0.6517398953437805
+          },
+          "sigma": 0.06548363715410233,
+          "updates": 4
+        },
+        "drunet": {
+          "v2": {
+            "psnr": 22.97971534729004,
+            "ssim": 0.33507755398750305
+          },
+          "v3": {
+            "psnr": 23.27660369873047,
+            "ssim": 0.3352932035923004
+          },
+          "sigma": 0.0624680332839489,
+          "updates": 4
+        }
+      }
+    },
+    {
+      "condition": "lossless_gaussian",
+      "input": {
+        "psnr": 20.44477081298828,
+        "ssim": 0.22173535823822021
+      },
+      "matching": {
+        "expected": 0,
+        "detected": 0,
+        "matched": 0,
+        "errors": []
+      },
+      "backends": {
+        "course": {
+          "v2": {
+            "psnr": 30.445024490356445,
+            "ssim": 0.8171187043190002
+          },
+          "v3": {
+            "psnr": 30.46820640563965,
+            "ssim": 0.8149421811103821
+          },
+          "sigma": 0.09884016960859299,
+          "updates": 4
+        },
+        "drunet": {
+          "v2": {
+            "psnr": 34.03263854980469,
+            "ssim": 0.9313018918037415
+          },
+          "v3": {
+            "psnr": 34.2134895324707,
+            "ssim": 0.9339303970336914
+          },
+          "sigma": 0.09884016960859299,
+          "updates": 4
+        }
+      }
+    }
+  ]
+}

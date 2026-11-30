@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+*.part
+/submission_lightweight.zip
+/results/my_*/
+
+# Full-resolution inputs, gallery images and floating-point observations are release assets.
+/data/**/*.png
+/data/**/*.jpg
+/data/**/*.bin
+/results/**/*.png
+/results/**/*.jpg
+/results/**/*.npy
+/results/**/*.npz
+!/results/*/*.png
+!/results/paper_extension/*/*.png
+!/results/jpeg_course/evaluation/*.png
+!/results/cubic/examples/CV/input.jpg
+!/results/paper_extension/generalization/examples/512/Urban100_urban_017_CV/input.jpg
+!/results/moire_strength/examples/median/input.png
+!/results/photo_cases/inputs/sunset.jpg
+
+# Downloadable upstream models.
+/results/checkpoints/drunet_color.pth
+/third_party/esdnet/uhdm_checkpoint.pth

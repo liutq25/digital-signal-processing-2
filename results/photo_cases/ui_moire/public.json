@@ -1,0 +1,263 @@
+{
+  "protocol_sha256": "1d9a0dac83a1534dfdd5d12a04eb29aed2ca41234bce6ebf1b3d22d4252d0c88",
+  "dataset": "UHDM",
+  "authors": "https://xinyu-andy.github.io/uhdm-page/",
+  "mirror_revision": "9b06328be55fbc609c6bb1d60ddc3fdab179c4b2",
+  "rows": [
+    {
+      "id": "0000",
+      "crop": [
+        1408,
+        568,
+        2432,
+        1592
+      ],
+      "source_sha256": "93f64bf80f4b413ebde917e745619687d053ee8b6456cd2f1bbbb3e140bf3a1c",
+      "reference_sha256": "a37e7942b9595a1b606489288285363443a24a116a2fa35c68f1a0872118d1e8",
+      "scores": {
+        "input": {
+          "psnr": 24.348791122436523,
+          "ssim": 0.7286214232444763,
+          "palette_mae": 13.239121413935656,
+          "edge_mae": 20.48247827305859
+        },
+        "chroma_blur": {
+          "psnr": 23.968036651611328,
+          "ssim": 0.7213010787963867,
+          "palette_mae": 13.599537862736927,
+          "edge_mae": 20.626296607793666
+        },
+        "cnn": {
+          "psnr": 24.35518455505371,
+          "ssim": 0.7319087982177734,
+          "palette_mae": 13.239045011825619,
+          "edge_mae": 20.501541911970847
+        },
+        "dsp": {
+          "psnr": 23.951515197753906,
+          "ssim": 0.7171146869659424,
+          "palette_mae": 13.245297091992445,
+          "edge_mae": 20.753294084664983
+        },
+        "screen": {
+          "psnr": 23.96516990661621,
+          "ssim": 0.7208116054534912,
+          "palette_mae": 13.24495423752366,
+          "edge_mae": 20.759742080179425
+        },
+        "previous_page": {
+          "psnr": 24.348791122436523,
+          "ssim": 0.7286214232444763
+        },
+        "previous_global": {
+          "psnr": 24.468162536621094,
+          "ssim": 0.7933201789855957
+        }
+      },
+      "record": {
+        "accepted": true,
+        "octaves": [
+          {
+            "scale": 1,
+            "windows": 1089,
+            "accepted_windows": 15
+          },
+          {
+            "scale": 2,
+            "windows": 289,
+            "accepted_windows": 108
+          },
+          {
+            "scale": 4,
+            "windows": 81,
+            "accepted_windows": 55
+          },
+          {
+            "scale": 8,
+            "windows": 25,
+            "accepted_windows": 9
+          },
+          {
+            "scale": 16,
+            "windows": 9,
+            "accepted_windows": 0
+          }
+        ],
+        "window_pixels": 64,
+        "hop_pixels": 32,
+        "reason": "local chromatic peaks",
+        "cnn_support_mean": 0.11933992803096771
+      }
+    },
+    {
+      "id": "0001",
+      "crop": [
+        1408,
+        568,
+        2432,
+        1592
+      ],
+      "source_sha256": "b3185cdc7c1c59364b824ea1fc4aecad8b86d31c95a45bf6d1d37b59e7fd2a61",
+      "reference_sha256": "6f51852faee4df431a2237ee5de8da423baf2b09c22f8d75a36cbacec51816f3",
+      "scores": {
+        "input": {
+          "psnr": 17.75336456298828,
+          "ssim": 0.5360273122787476,
+          "palette_mae": 25.329087557228252,
+          "edge_mae": 35.71647138801136
+        },
+        "chroma_blur": {
+          "psnr": 17.82590103149414,
+          "ssim": 0.5401000380516052,
+          "palette_mae": 25.191728745935468,
+          "edge_mae": 35.80444942082883
+        },
+        "cnn": {
+          "psnr": 17.758819580078125,
+          "ssim": 0.5431779623031616,
+          "palette_mae": 25.30801501021948,
+          "edge_mae": 35.71041175137628
+        },
+        "dsp": {
+          "psnr": 17.891971588134766,
+          "ssim": 0.5330042839050293,
+          "palette_mae": 25.05501013140272,
+          "edge_mae": 35.61820023726689
+        },
+        "screen": {
+          "psnr": 17.89888572692871,
+          "ssim": 0.5415658950805664,
+          "palette_mae": 25.03111862686327,
+          "edge_mae": 35.61300702469975
+        },
+        "previous_page": {
+          "psnr": 17.75336456298828,
+          "ssim": 0.5360273122787476
+        },
+        "previous_global": {
+          "psnr": 17.76557731628418,
+          "ssim": 0.6362336277961731
+        }
+      },
+      "record": {
+        "accepted": true,
+        "octaves": [
+          {
+            "scale": 1,
+            "windows": 1089,
+            "accepted_windows": 113
+          },
+          {
+            "scale": 2,
+            "windows": 289,
+            "accepted_windows": 109
+          },
+          {
+            "scale": 4,
+            "windows": 81,
+            "accepted_windows": 49
+          },
+          {
+            "scale": 8,
+            "windows": 25,
+            "accepted_windows": 17
+          },
+          {
+            "scale": 16,
+            "windows": 9,
+            "accepted_windows": 0
+          }
+        ],
+        "window_pixels": 64,
+        "hop_pixels": 32,
+        "reason": "local chromatic peaks",
+        "cnn_support_mean": 0.20959584414958954
+      }
+    },
+    {
+      "id": "0002",
+      "crop": [
+        1408,
+        568,
+        2432,
+        1592
+      ],
+      "source_sha256": "f3a1c538c1ceb356b00737de694495bcae8ee140ad88033e177bd2a5e9271a11",
+      "reference_sha256": "4d2a37b0626ceb92d0998ea89830687d578bed4cb500038238d134a4e731838c",
+      "scores": {
+        "input": {
+          "psnr": 16.622692108154297,
+          "ssim": 0.5053209662437439,
+          "palette_mae": 29.12619526607641,
+          "edge_mae": 52.95827480944622
+        },
+        "chroma_blur": {
+          "psnr": 16.785625457763672,
+          "ssim": 0.5175381302833557,
+          "palette_mae": 28.903147617264572,
+          "edge_mae": 53.692173717624584
+        },
+        "cnn": {
+          "psnr": 16.634109497070312,
+          "ssim": 0.523697555065155,
+          "palette_mae": 29.07632668023558,
+          "edge_mae": 52.95958574451748
+        },
+        "dsp": {
+          "psnr": 16.983463287353516,
+          "ssim": 0.5044763684272766,
+          "palette_mae": 28.32891802724465,
+          "edge_mae": 52.93400378298406
+        },
+        "screen": {
+          "psnr": 16.9957275390625,
+          "ssim": 0.5244066119194031,
+          "palette_mae": 28.280752600355832,
+          "edge_mae": 52.93743094181321
+        },
+        "previous_page": {
+          "psnr": 16.622692108154297,
+          "ssim": 0.5053209662437439
+        },
+        "previous_global": {
+          "psnr": 17.376890182495117,
+          "ssim": 0.7732457518577576
+        }
+      },
+      "record": {
+        "accepted": true,
+        "octaves": [
+          {
+            "scale": 1,
+            "windows": 1089,
+            "accepted_windows": 0
+          },
+          {
+            "scale": 2,
+            "windows": 289,
+            "accepted_windows": 0
+          },
+          {
+            "scale": 4,
+            "windows": 81,
+            "accepted_windows": 65
+          },
+          {
+            "scale": 8,
+            "windows": 25,
+            "accepted_windows": 13
+          },
+          {
+            "scale": 16,
+            "windows": 9,
+            "accepted_windows": 0
+          }
+        ],
+        "window_pixels": 64,
+        "hop_pixels": 32,
+        "reason": "local chromatic peaks",
+        "cnn_support_mean": 0.3874029517173767
+      }
+    }
+  ]
+}

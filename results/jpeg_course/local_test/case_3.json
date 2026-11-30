@@ -1,0 +1,144 @@
+[
+  {
+    "image": "motorcycle_left",
+    "seed": 271427,
+    "stripes": true,
+    "repeat": 0,
+    "matching": {
+      "expected": 3,
+      "detected": 3,
+      "matched": 3,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 1,
+          "frequency_cycles": 0.0028857803910089627,
+          "curvature_mae": 0.031630987494689546
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 0,
+          "frequency_cycles": 0.013908131323415378,
+          "curvature_mae": 0.07710566716516984
+        },
+        {
+          "truth_index": 2,
+          "peak_index": 2,
+          "frequency_cycles": 0.01753625645514677,
+          "curvature_mae": 0.03844536150807973
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 24.906021118164062,
+        "ssim": 0.806969940662384
+      },
+      "local": {
+        "psnr": 24.950714111328125,
+        "ssim": 0.8105402588844299
+      },
+      "V3_Course": {
+        "psnr": 24.09699249267578,
+        "ssim": 0.7529487609863281
+      }
+    }
+  },
+  {
+    "image": "motorcycle_left",
+    "seed": 271427,
+    "stripes": false,
+    "repeat": 0,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 25.1842041015625,
+        "ssim": 0.843027651309967
+      },
+      "local": {
+        "psnr": 25.1842041015625,
+        "ssim": 0.843027651309967
+      },
+      "V3_Course": {
+        "psnr": 25.513004302978516,
+        "ssim": 0.8012883067131042
+      }
+    }
+  },
+  {
+    "image": "motorcycle_left",
+    "seed": 271428,
+    "stripes": true,
+    "repeat": 1,
+    "matching": {
+      "expected": 3,
+      "detected": 3,
+      "matched": 3,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 1,
+          "frequency_cycles": 0.029072110559221865,
+          "curvature_mae": 0.05956913652929805
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 0,
+          "frequency_cycles": 0.01161979972428774,
+          "curvature_mae": 0.027420253893474068
+        },
+        {
+          "truth_index": 2,
+          "peak_index": 2,
+          "frequency_cycles": 0.006377091977444477,
+          "curvature_mae": 0.02388197207011074
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 23.038497924804688,
+        "ssim": 0.7201473116874695
+      },
+      "local": {
+        "psnr": 23.021934509277344,
+        "ssim": 0.7210450172424316
+      },
+      "V3_Course": {
+        "psnr": 22.424205780029297,
+        "ssim": 0.684109628200531
+      }
+    }
+  },
+  {
+    "image": "motorcycle_left",
+    "seed": 271428,
+    "stripes": false,
+    "repeat": 1,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 23.1766414642334,
+        "ssim": 0.7360584139823914
+      },
+      "local": {
+        "psnr": 23.1766414642334,
+        "ssim": 0.7360584139823914
+      },
+      "V3_Course": {
+        "psnr": 22.946613311767578,
+        "ssim": 0.7024300694465637
+      }
+    }
+  }
+]

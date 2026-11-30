@@ -1,0 +1,239 @@
+{
+  "architecture": "DualResSpectralNet",
+  "coarse_size": 192,
+  "patch": 128,
+  "batch": 6,
+  "steps": 600,
+  "parameters": 197578,
+  "course_cnn_parameters": 57539,
+  "esdnet_parameters": 3262080,
+  "loss": "Charbonnier + 0.08 FFT_Mag (local) + 0.5 * (Charbonnier + 0.04 FFT_Mag) (global)",
+  "seeds": [
+    511,
+    733,
+    947
+  ],
+  "code_sha256": {
+    "dual_res_moire.py": "0121ccdc364cf7636ad3c0948549e9aebdd4513b418991146ba9cce0cea96132",
+    "train_eval_dualres_moire.py": "0874138c849ed08d58dbb86f0833d12724f4cadaf6e25ca72235862fc8a753aa"
+  },
+  "weights": {
+    "real_raw_511.pt": "fc12721b63f250869aad6a09ef991c66439d768da51c8b300fa8df1313bfcbdc",
+    "real_fft_511.pt": "2ec58da9b1dc818ce6987c3078991d5ae2d7b524e3eead5d6d05c20f1332a9d7",
+    "real_raw_733.pt": "82ef691eac4c3182d735241d5b1c24c395495446791b9a8dc41e2f18ced1b48c",
+    "real_fft_733.pt": "5028895915d0d67bceecb5b335fd48838227cca29e315172a67953fe5e8c534d",
+    "real_raw_947.pt": "b8c89d0be6663d5c63c9c306f9fb5d55f1eec4d80d1b2035e96ce5a327de19fa",
+    "real_fft_947.pt": "e609b01de3f42b47001d7f24521baf54d06e4cfc7f224eb2662b871f36e515c4"
+  },
+  "selection": {
+    "selected": "real_fft",
+    "deployment_seed": 511,
+    "validation_means": {
+      "real_raw": 19.947049156529822,
+      "real_fft": 19.98838482075054
+    }
+  },
+  "test": {
+    "n": 36,
+    "means": {
+      "input": {
+        "psnr": 16.94412097275048,
+        "ssim": 0.42857017926871777,
+        "mean_color_rmse": 22.405520107262284,
+        "spatial_rmse": 31.584650804075423
+      },
+      "course_real_raw": {
+        "psnr": 18.395301881176973,
+        "ssim": 0.6681730294669116,
+        "mean_color_rmse": 21.454297988030486,
+        "spatial_rmse": 24.356762874797273
+      },
+      "course_real_fft": {
+        "psnr": 18.435918024673256,
+        "ssim": 0.6688668129068834,
+        "mean_color_rmse": 21.218785828216507,
+        "spatial_rmse": 24.421465977601912
+      },
+      "dualres_real_raw": {
+        "psnr": 18.258227526389256,
+        "ssim": 0.6057111420841129,
+        "mean_color_rmse": 19.255157577074353,
+        "spatial_rmse": 25.38291129083556
+      },
+      "dualres_real_fft": {
+        "psnr": 18.269037288687805,
+        "ssim": 0.6048363171241902,
+        "mean_color_rmse": 19.336510264580355,
+        "spatial_rmse": 25.31016067823144
+      }
+    },
+    "effects": {
+      "dualres_raw_minus_course_fft": {
+        "mean": -0.17769049828400016,
+        "ci95": [
+          -1.0250198420832626,
+          0.5913566456045025
+        ],
+        "median": 0.41313541678849486,
+        "minimum": -7.4945228336266005,
+        "maximum": 3.9554764980579886,
+        "positive": 19,
+        "zero": 0,
+        "negative": 17,
+        "n": 36,
+        "seed_means": {
+          "511": -0.19964513856366872,
+          "733": -0.19617958409646852,
+          "947": -0.1372467721918628
+        }
+      },
+      "dualres_fft_minus_course_fft": {
+        "mean": -0.16688073598544662,
+        "ci95": [
+          -0.9930745194229921,
+          0.5795367491652732
+        ],
+        "median": 0.09293415848206443,
+        "minimum": -7.805727077022267,
+        "maximum": 3.885773954295667,
+        "positive": 18,
+        "zero": 0,
+        "negative": 18,
+        "n": 36,
+        "seed_means": {
+          "511": -0.12437610153906824,
+          "733": -0.180742410523438,
+          "947": -0.19552369589383212
+        }
+      },
+      "dualres_raw_minus_input": {
+        "mean": 1.3141065536387788,
+        "ci95": [
+          0.34010595165012913,
+          2.202607887799594
+        ],
+        "median": 1.494682211125073,
+        "minimum": -7.6056827345732305,
+        "maximum": 7.121690121502361,
+        "positive": 29,
+        "zero": 0,
+        "negative": 7,
+        "n": 36,
+        "seed_means": {
+          "511": 1.282839353256621,
+          "733": 1.3152184377731961,
+          "947": 1.3442618698865185
+        }
+      },
+      "dualres_fft_minus_input": {
+        "mean": 1.3249163159373323,
+        "ci95": [
+          0.3858031123943442,
+          2.192477746377736
+        ],
+        "median": 1.2548250576659203,
+        "minimum": -6.861560262401014,
+        "maximum": 7.051987577740039,
+        "positive": 28,
+        "zero": 0,
+        "negative": 8,
+        "n": 36,
+        "seed_means": {
+          "511": 1.3581083902812214,
+          "733": 1.3306556113462267,
+          "947": 1.2859849461845492
+        }
+      },
+      "dualres_fft_minus_dualres_raw": {
+        "mean": 0.010809762298553535,
+        "ci95": [
+          -0.0972879620286365,
+          0.11504561568679902
+        ],
+        "median": -0.0007182274241959163,
+        "minimum": -0.7939178895719827,
+        "maximum": 0.7441224721722168,
+        "positive": 18,
+        "zero": 0,
+        "negative": 18,
+        "n": 36,
+        "seed_means": {
+          "511": 0.0752690370246005,
+          "733": 0.01543717357303049,
+          "947": -0.0582769237019693
+        }
+      }
+    },
+    "mean_infer_1024_seconds": 0.45674992314798146
+  },
+  "controls": {
+    "ui": {
+      "real_raw": {
+        "psnr": 23.263531281070566,
+        "ssim": 0.7830051531394323,
+        "edge_mae": 34.0195658404724,
+        "fraction_ge5": 0.8527807908587985
+      },
+      "real_fft": {
+        "psnr": 23.20087365769099,
+        "ssim": 0.7977397702634335,
+        "edge_mae": 34.061499211698646,
+        "fraction_ge5": 0.8369747074150745
+      }
+    },
+    "clean_ui": {
+      "real_raw": {
+        "ssim": 0.8375901660571495,
+        "edge_mae": 33.62293637641029,
+        "fraction_ge5": 0.8085663569611287
+      },
+      "real_fft": {
+        "ssim": 0.846628405774633,
+        "edge_mae": 33.764840177033214,
+        "fraction_ge5": 0.7547752341713926
+      }
+    }
+  },
+  "captures": {
+    "sql": {
+      "real_raw": {
+        "flat_opponent_rms": 1.3034143047693332,
+        "input_edge_gradient_ratio": 0.16376896868115298,
+        "mean_rgb_shift": [
+          40.65043392757898,
+          28.02091402676243,
+          25.78965414048138
+        ]
+      },
+      "real_fft": {
+        "flat_opponent_rms": 0.0,
+        "input_edge_gradient_ratio": 0.18727174715414316,
+        "mean_rgb_shift": [
+          40.80437347697833,
+          28.014090889658416,
+          25.784399982899405
+        ]
+      }
+    },
+    "explorer": {
+      "real_raw": {
+        "flat_opponent_rms": 2.674757306163586,
+        "input_edge_gradient_ratio": 0.47440000597371607,
+        "mean_rgb_shift": [
+          37.07766341755376,
+          31.225504467530246,
+          31.199312769868754
+        ]
+      },
+      "real_fft": {
+        "flat_opponent_rms": 1.0150931061238502,
+        "input_edge_gradient_ratio": 0.46992545799981555,
+        "mean_rgb_shift": [
+          37.977158950023515,
+          31.42775747082211,
+          32.300626309264246
+        ]
+      }
+    }
+  }
+}

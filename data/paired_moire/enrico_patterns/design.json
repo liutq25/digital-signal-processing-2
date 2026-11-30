@@ -1,0 +1,15 @@
+{
+  "title": "Enrico screens with externally generated moire layers. Supplementary controlled experiment.",
+  "clean_source": "https://github.com/luileito/enrico",
+  "clean_revision": "2292f72ef2604139a2a205e291e688270f132943",
+  "screens_zip": "https://userinterfaces.aalto.fi/enrico/resources/screenshots.zip",
+  "screens_zip_bytes": 115135063,
+  "layers_source": "https://huggingface.co/datasets/99eren99/synthetic-moire-patterns",
+  "layers_revision": "7451fb6648478ecebe83ff20ea4c42df0153493b",
+  "layers_representation": "Revision-addressed JPEG assets of the public dataset viewer at their provided dimensions; retain exact downloaded bytes and SHA256.",
+  "sampling": "From Enrico screens with both an archive member and a topic label, exclude IDs on the authors' list of screenshot issues at any severity. Select the first 30 by the base protocol ranking using dataset key enrico_patterns. Independently rank row index strings 1 to 999 (no zero padding) with key synthetic_layers and pair in rank order. Row 0 was used solely for checking the source.",
+  "composition": "Use native oriented Enrico size. Isotropically cover the screen with the layer using bilinear interpolation and center-crop the excess. In RGB code values, subtract each layer channel's spatial mean and divide by its pooled RMS. Clip the normalized field to [-3,3]. Multiply linear-light screenshot RGB by 1 + 0.15 * field; clip, convert to sRGB and round to 8 bits. Save clean and corrupted PNGs. Neither the algorithms nor scoring receive the layer.",
+  "negative_control": "Run the same automatic screen branch on the clean screenshots. Report exact equality, mean absolute RGB shift in 8-bit levels and the fraction of pixels changed by at least 5 levels in any channel. A perfect pass-through has zero error. Do not average infinite PSNR.",
+  "estimation": "One screen and one layer per observation; each screen and layer is selected once. Estimates are conditional on this generator, strength and screenshot sample. UI identifiers are not guaranteed to correspond to distinct apps.",
+  "source_unavailable": {"dataset": "AIM 2019 LCDMoire validation", "clear": "https://data.vision.ee.ethz.ch/timofter/AIM19demoire/ValidationClear.zip", "moire": "https://data.vision.ee.ethz.ch/timofter/AIM19demoire/ValidationMoire.zip", "public_zip_responses": [404, 404], "competition": "https://competitions.codalab.org/competitions/20165", "public_participation_page": "Sign in to access competition data", "archive_org_snapshots_of_zips": 0}
+}

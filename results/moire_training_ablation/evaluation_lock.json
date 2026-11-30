@@ -1,0 +1,14 @@
+{
+  "scoring_plan_sha256": "c9e31a03715f309d33978f74ca180b175d506988d25df073cf2936bdf9945bdd",
+  "selection_sha256": "5d79132f131e7faec2f156ce34ba4af639923a16e102cf7893da2c673416ab49",
+  "train_lock_sha256": "dc540e481425b7dad340ea0248a783d378ad1dcf7c880752ad465b16cd882a23",
+  "evaluation_sha256": "2a046137b1dce3acbc349df83364c47b9c0a888290fae732cb245c14a3955432",
+  "previous_lock_sha256": "30690cd021cb5a1b1ee425a21591b2ba7c6b9b934fff47e74961bb740d575f38",
+  "public_protocol_sha256": "b3b8bbe6e7792dee7d27524087b58ff225087ac8b76bd8c4017443777d9b2284",
+  "photo_summary_sha256": "c674828866f6da03127fb3eb511ca098ba2b00cadf178e1862a14599e4079747",
+  "capture_measure_code_sha256": "4932acccdc9f2b663b6b4bd84aa4acf2c545a1c2dfa76b46203746db25f99c81",
+  "primary": "real_fft - synthetic_fft in RGB PSNR. Average schedules within scene, then bootstrap scenes.",
+  "secondary_ui": "Generate the full native Enrico observation, then score the central crop in display sRGB.",
+  "color_diagnostic": "Descriptive, fixed before validation/test scoring. Decompose a scene's RGB MSE into mean squared channel biases and residual spatial MSE; report their square roots in 8-bit levels.",
+  "negative_control": "Evaluate each model on the same 24 uncorrupted native Enrico crops. RGB MAE on 0..255, edge RGB MAE on reference luma Sobel magnitude >=12 and fraction with any channel changed by >=5."
+}

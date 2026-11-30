@@ -1,0 +1,834 @@
+{
+  "protocol": "23525259e358574d2647d4041eb5bc60aeac4103b9fb6f38c3a58080fb4b19c6",
+  "scene": 27,
+  "draw": 1,
+  "category": "bees",
+  "reference_sha256": "10d0136bf07d2bbed941367cdb18c13477d4c9862b9ccdae6a87e2125c61e14f",
+  "control_jpeg_sha256": "a577352043a9b46ae9af62330001ab96dc62e502d320f5a03c66e79bf8b7364c",
+  "gaussian_sha256": "7c5ef3fece7ecc769b902666fd7f512dd600b137861f80a5ded07cede7c8d368",
+  "truth": [
+    {
+      "ky": -31.189862648681906,
+      "kx": 23.339164580635554,
+      "qxx": -0.8807253209816572,
+      "qyy": -2.2451593977828166,
+      "qxy": -0.852114541609883
+    },
+    {
+      "ky": -30.420942538773982,
+      "kx": 20.52621682230622,
+      "qxx": 1.8214354479375476,
+      "qyy": -1.2025590358989382,
+      "qxy": -0.32292336797623045
+    },
+    {
+      "ky": -43.18986264868191,
+      "kx": 33.339164580635554,
+      "qxx": 0.03448371396507488,
+      "qyy": -1.8322369439624453,
+      "qxy": -0.50404999185716
+    }
+  ],
+  "rows": [
+    {
+      "cell": "QF",
+      "jpeg_sha256": "c6a5e5c4d993e3dc2e5e5427988480637e497d70cd9991d074f57658f89d5892",
+      "stripe_rms": 0.17336232036171523,
+      "energy_scale": 1.0,
+      "clipped_fraction": 0.10152363184079602,
+      "effective_stripe_rms": 0.1677006119249366,
+      "counterfactual_energy_reduction": 0.7697562356761115,
+      "attempts": {
+        "accepted": 3
+      },
+      "detection": {
+        "expected": 3,
+        "detected": 3,
+        "matched": 3,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 1,
+            "frequency_cycles": 0.006604348850267291,
+            "curvature_mae": 0.033218486018754656
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 2,
+            "frequency_cycles": 0.0527765343150403,
+            "curvature_mae": 0.0984240729328063
+          },
+          {
+            "truth_index": 2,
+            "peak_index": 0,
+            "frequency_cycles": 0.0016697587550513172,
+            "curvature_mae": 0.015609467386616338
+          }
+        ]
+      },
+      "peaks": [
+        {
+          "peak_ratio": 29.17455127822624,
+          "conditional_validation_mse_reduction": 0.009252647089764546,
+          "joint_condition": 31.144395083460555,
+          "conditional_block_mse_reductions": [
+            0.01166222596179313,
+            0.007704112164527266,
+            0.007960052409879771,
+            0.00962617793992352
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 17,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9975189435285767,
+            0.9954883937502285,
+            0.9997018357479649,
+            0.9978560260362273
+          ],
+          "ky": 43.18820065888876,
+          "kx": -33.33932546639483,
+          "fy": 0.2148666699447202,
+          "fx": -0.13023174010310481,
+          "qyy": 1.8105375060797204,
+          "qxx": -0.05663096085989122,
+          "qxy": 0.5010682744748522,
+          "amplitude_rgb": [
+            0.14045615889306517,
+            0.13291955003377134,
+            0.11104895259544531
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 25,
+          "joint_fit_samples": 51456
+        },
+        {
+          "peak_ratio": 18.967691226129116,
+          "conditional_validation_mse_reduction": 0.005449478495675765,
+          "joint_condition": 31.14693655746612,
+          "conditional_block_mse_reductions": [
+            0.00900866179109018,
+            -0.003441991807217916,
+            0.007102711610575949,
+            0.009273949738669754
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 29,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9979807359077312,
+            0.9949316117556457,
+            0.9972297013905512,
+            0.9978091723586939
+          ],
+          "ky": 31.188588193413455,
+          "kx": -23.345644795717227,
+          "fy": 0.15516710543986795,
+          "fx": -0.09119392498327042,
+          "qyy": 2.291651439367209,
+          "qxx": 0.8787625678693171,
+          "qxy": 0.9033152049694142,
+          "amplitude_rgb": [
+            0.11680253777022896,
+            0.1191471286608961,
+            0.12349073953752024
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 25,
+          "joint_fit_samples": 51456
+        },
+        {
+          "peak_ratio": 16.238290892228402,
+          "conditional_validation_mse_reduction": 0.007478527108402841,
+          "joint_condition": 31.15131896638121,
+          "conditional_block_mse_reductions": [
+            0.006196026724914198,
+            0.012016771319727733,
+            0.0070985284302944665,
+            0.004506069488998711
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 37,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9966029336219538,
+            0.9848716113286349,
+            0.9970504215882264,
+            0.9954534098183088
+          ],
+          "ky": 30.45186164327852,
+          "kx": -20.568987975563342,
+          "fy": 0.15150179922029114,
+          "fx": -0.0803476092795443,
+          "qyy": 1.1222956624787945,
+          "qxx": -1.9282763822590214,
+          "qxy": 0.4310912790330319,
+          "amplitude_rgb": [
+            0.12479733016609884,
+            0.0827827883542785,
+            0.09994193535633811
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 25,
+          "joint_fit_samples": 51456
+        }
+      ],
+      "scores": {
+        "input": {
+          "psnr": 15.054045677185059,
+          "ssim": 0.14649218320846558
+        },
+        "front": {
+          "psnr": 20.247783660888672,
+          "ssim": 0.27523037791252136
+        },
+        "known_quadratic": {
+          "psnr": 20.251941680908203,
+          "ssim": 0.2758003771305084
+        },
+        "known_phase": {
+          "psnr": 20.251941680908203,
+          "ssim": 0.2758003771305084
+        },
+        "known_full": {
+          "psnr": 20.251941680908203,
+          "ssim": 0.2758003771305084
+        },
+        "B_511": {
+          "psnr": 26.139009475708008,
+          "ssim": 0.6873835921287537
+        },
+        "B_733": {
+          "psnr": 26.0541934967041,
+          "ssim": 0.6827108860015869
+        },
+        "B_947": {
+          "psnr": 26.28369140625,
+          "ssim": 0.6964009404182434
+        },
+        "D_511": {
+          "psnr": 28.127155303955078,
+          "ssim": 0.7994611859321594
+        },
+        "D_733": {
+          "psnr": 27.962987899780273,
+          "ssim": 0.7973297238349915
+        },
+        "D_947": {
+          "psnr": 28.049211502075195,
+          "ssim": 0.7967454791069031
+        },
+        "oracle_D_511": {
+          "psnr": 28.140674591064453,
+          "ssim": 0.801118791103363
+        },
+        "oracle_D_733": {
+          "psnr": 27.97779083251953,
+          "ssim": 0.7990730404853821
+        },
+        "oracle_D_947": {
+          "psnr": 28.062103271484375,
+          "ssim": 0.7983713746070862
+        },
+        "raw_D_511": {
+          "psnr": 23.238758087158203,
+          "ssim": 0.4280737340450287
+        },
+        "raw_D_733": {
+          "psnr": 23.020740509033203,
+          "ssim": 0.4173375070095062
+        },
+        "raw_D_947": {
+          "psnr": 23.127851486206055,
+          "ssim": 0.4225839674472809
+        }
+      }
+    },
+    {
+      "cell": "QV",
+      "jpeg_sha256": "aabc3d6ee83b65a2cfccfc050d4fdf3f7880216a9d25e4534458f0da70393329",
+      "stripe_rms": 0.17336232035763802,
+      "energy_scale": 1.1679956537123464,
+      "clipped_fraction": 0.10326622097844113,
+      "effective_stripe_rms": 0.16265295706712915,
+      "counterfactual_energy_reduction": 0.6524729293862531,
+      "attempts": {
+        "accepted": 3,
+        "amplitude_condition_or_spacing": 3
+      },
+      "detection": {
+        "expected": 3,
+        "detected": 3,
+        "matched": 3,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 1,
+            "frequency_cycles": 0.033496182669363286,
+            "curvature_mae": 0.06057030556996871
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 2,
+            "frequency_cycles": 0.04507471394113871,
+            "curvature_mae": 0.11386441960851364
+          },
+          {
+            "truth_index": 2,
+            "peak_index": 0,
+            "frequency_cycles": 0.0054218555977626525,
+            "curvature_mae": 0.024415853727418172
+          }
+        ]
+      },
+      "peaks": [
+        {
+          "peak_ratio": 29.23911256829231,
+          "conditional_validation_mse_reduction": 0.007973263730511854,
+          "joint_condition": 31.144429784103504,
+          "conditional_block_mse_reductions": [
+            0.005988571773254528,
+            0.010242672966613249,
+            0.010718862396026464,
+            0.0049616004524936225
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 14,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9953102589542051,
+            0.9949086191932897,
+            0.999448053480599,
+            0.9965616927549257
+          ],
+          "ky": 43.185109571498714,
+          "kx": -33.34177317708069,
+          "fy": 0.2148512914004911,
+          "fx": -0.13024130147297144,
+          "qyy": 1.7827998312236069,
+          "qxx": -0.04766755836467214,
+          "qxy": 0.4934233878133412,
+          "amplitude_rgb": [
+            0.15863603347065566,
+            0.1470511505089342,
+            0.12301751626161733
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 30,
+          "joint_fit_samples": 51456
+        },
+        {
+          "peak_ratio": 17.935997300733362,
+          "conditional_validation_mse_reduction": 0.002907322232045685,
+          "joint_condition": 31.147133735337977,
+          "conditional_block_mse_reductions": [
+            0.0036960077723628415,
+            -0.004875605321127602,
+            0.008666070248034556,
+            0.004384207628088575
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 31,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9979211059484981,
+            0.9925034366733688,
+            0.9969877703535454,
+            0.9942933594190946
+          ],
+          "ky": 31.159923593891932,
+          "kx": -23.354186140198472,
+          "fy": 0.15502449549199968,
+          "fx": -0.09122728961015028,
+          "qyy": 2.2438945953878173,
+          "qxx": 0.8450365917680619,
+          "qxy": 0.7073571565085714,
+          "amplitude_rgb": [
+            0.13074717288299098,
+            0.133321004474813,
+            0.13648964758872464
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 30,
+          "joint_fit_samples": 51456
+        },
+        {
+          "peak_ratio": 17.68785341652967,
+          "conditional_validation_mse_reduction": 0.007126515478709294,
+          "joint_condition": 31.151564302969845,
+          "conditional_block_mse_reductions": [
+            0.001723652558787786,
+            0.016306930112226482,
+            0.008792634150633933,
+            0.001617879378253001
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 39,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9859097946204497,
+            0.9899894950264679,
+            0.9954056532261026,
+            0.9971952494538996
+          ],
+          "ky": 30.465549816163414,
+          "kx": -20.53269143741276,
+          "fy": 0.15156989958290257,
+          "fx": -0.08020582592739359,
+          "qyy": 1.1472190650670449,
+          "qxx": -1.8387061248773802,
+          "qxy": 0.5919059790300455,
+          "amplitude_rgb": [
+            0.13937500975431574,
+            0.09069738123679304,
+            0.11233862002324085
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 30,
+          "joint_fit_samples": 51456
+        }
+      ],
+      "scores": {
+        "input": {
+          "psnr": 15.267288208007812,
+          "ssim": 0.15835021436214447
+        },
+        "front": {
+          "psnr": 19.140771865844727,
+          "ssim": 0.24804668128490448
+        },
+        "known_quadratic": {
+          "psnr": 19.13057518005371,
+          "ssim": 0.24857394397258759
+        },
+        "known_phase": {
+          "psnr": 19.13057518005371,
+          "ssim": 0.24857394397258759
+        },
+        "known_full": {
+          "psnr": 20.117324829101562,
+          "ssim": 0.2741234004497528
+        },
+        "B_511": {
+          "psnr": 25.752775192260742,
+          "ssim": 0.6831271052360535
+        },
+        "B_733": {
+          "psnr": 25.66301727294922,
+          "ssim": 0.6780598759651184
+        },
+        "B_947": {
+          "psnr": 25.88880729675293,
+          "ssim": 0.6895107626914978
+        },
+        "D_511": {
+          "psnr": 27.05168914794922,
+          "ssim": 0.7398176789283752
+        },
+        "D_733": {
+          "psnr": 26.88067626953125,
+          "ssim": 0.7355615496635437
+        },
+        "D_947": {
+          "psnr": 26.96923828125,
+          "ssim": 0.7361237406730652
+        },
+        "oracle_D_511": {
+          "psnr": 27.57509994506836,
+          "ssim": 0.78867506980896
+        },
+        "oracle_D_733": {
+          "psnr": 27.410411834716797,
+          "ssim": 0.786243200302124
+        },
+        "oracle_D_947": {
+          "psnr": 27.50170135498047,
+          "ssim": 0.7859496474266052
+        },
+        "raw_D_511": {
+          "psnr": 23.097780227661133,
+          "ssim": 0.47591349482536316
+        },
+        "raw_D_733": {
+          "psnr": 22.880184173583984,
+          "ssim": 0.4658762216567993
+        },
+        "raw_D_947": {
+          "psnr": 22.989700317382812,
+          "ssim": 0.47066357731819153
+        }
+      }
+    },
+    {
+      "cell": "CF",
+      "jpeg_sha256": "4a79a059ab1789d1b3ddf1bc9b03bca45b99d4a177153c15044cf2e1b791df95",
+      "stripe_rms": 0.17336232034198276,
+      "energy_scale": 1.0000039718872789,
+      "clipped_fraction": 0.10061670812603649,
+      "effective_stripe_rms": 0.16757723289598875,
+      "counterfactual_energy_reduction": 0.06975375495823832,
+      "attempts": {
+        "global_gain": 4,
+        "amplitude_condition_or_spacing": 2,
+        "accepted": 1
+      },
+      "detection": {
+        "expected": 3,
+        "detected": 2,
+        "matched": 1,
+        "errors": [
+          {
+            "truth_index": 1,
+            "peak_index": 1,
+            "frequency_cycles": 0.3307068313269664,
+            "curvature_mae": 1.489691161228003
+          }
+        ]
+      },
+      "peaks": [
+        {
+          "peak_ratio": 13.720923813959176,
+          "conditional_validation_mse_reduction": 0.0020274847832009377,
+          "joint_condition": 31.150070580402886,
+          "conditional_block_mse_reductions": [
+            -0.0016902210378745147,
+            0.0038099578156864586,
+            0.0006502023424855286,
+            0.005441330004399218
+          ],
+          "initialization": "split_peak",
+          "accepted_group_size": 2,
+          "optimizer_success": true,
+          "optimizer_iterations": 53,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9353354483979542,
+            0.9741839355180688,
+            0.9576519855666721,
+            0.9368870973471972
+          ],
+          "ky": 31.306079094082694,
+          "kx": -22.045151025958706,
+          "fy": 0.1557516372839935,
+          "fx": -0.0861138711951512,
+          "qyy": 1.2492066289149597,
+          "qxx": -6.0,
+          "qxy": 3.4102433288832907,
+          "amplitude_rgb": [
+            0.11018109840278378,
+            0.08597973687612312,
+            0.09863912630112194
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 30,
+          "joint_fit_samples": 51456
+        },
+        {
+          "peak_ratio": 13.720923813959176,
+          "conditional_validation_mse_reduction": 0.0020274847832009377,
+          "joint_condition": 31.150070580402886,
+          "conditional_block_mse_reductions": [
+            -0.0016902210378745147,
+            0.0038099578156864586,
+            0.0006502023424855286,
+            0.005441330004399218
+          ],
+          "initialization": "split_peak",
+          "accepted_group_size": 2,
+          "optimizer_success": true,
+          "optimizer_iterations": 53,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.8762059978419322,
+            0.9898460931289867,
+            0.9743589198103378,
+            0.9071265283676914
+          ],
+          "ky": 30.750529618049782,
+          "kx": -20.499025546853055,
+          "fy": 0.15298770954253624,
+          "fx": -0.08007431854239475,
+          "qyy": 0.4503681253227785,
+          "qxx": -4.612170742005678,
+          "qxy": 1.2490706470159492,
+          "amplitude_rgb": [
+            0.08465386413021747,
+            0.07283703833035397,
+            0.07411361789601874
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 30,
+          "joint_fit_samples": 51456
+        }
+      ],
+      "scores": {
+        "input": {
+          "psnr": 15.06755256652832,
+          "ssim": 0.14689020812511444
+        },
+        "front": {
+          "psnr": 15.460132598876953,
+          "ssim": 0.15840843319892883
+        },
+        "known_quadratic": {
+          "psnr": 14.985143661499023,
+          "ssim": 0.17091290652751923
+        },
+        "known_phase": {
+          "psnr": 20.015106201171875,
+          "ssim": 0.2705177962779999
+        },
+        "known_full": {
+          "psnr": 20.015106201171875,
+          "ssim": 0.2705177962779999
+        },
+        "B_511": {
+          "psnr": 26.074731826782227,
+          "ssim": 0.6802870631217957
+        },
+        "B_733": {
+          "psnr": 26.01353645324707,
+          "ssim": 0.6796693801879883
+        },
+        "B_947": {
+          "psnr": 26.200218200683594,
+          "ssim": 0.6861506104469299
+        },
+        "D_511": {
+          "psnr": 23.749435424804688,
+          "ssim": 0.4620406925678253
+        },
+        "D_733": {
+          "psnr": 23.51978302001953,
+          "ssim": 0.45010605454444885
+        },
+        "D_947": {
+          "psnr": 23.633935928344727,
+          "ssim": 0.4556173086166382
+        },
+        "oracle_D_511": {
+          "psnr": 28.1070499420166,
+          "ssim": 0.8033289313316345
+        },
+        "oracle_D_733": {
+          "psnr": 27.945171356201172,
+          "ssim": 0.8013126254081726
+        },
+        "oracle_D_947": {
+          "psnr": 28.025867462158203,
+          "ssim": 0.8005204200744629
+        },
+        "raw_D_511": {
+          "psnr": 23.576114654541016,
+          "ssim": 0.4490353763103485
+        },
+        "raw_D_733": {
+          "psnr": 23.348960876464844,
+          "ssim": 0.43747591972351074
+        },
+        "raw_D_947": {
+          "psnr": 23.459915161132812,
+          "ssim": 0.44298216700553894
+        }
+      }
+    },
+    {
+      "cell": "CV",
+      "jpeg_sha256": "af1a54e9d739a507919b9828c838a5c4c9fe273c649f21420f55800f950d8b0e",
+      "stripe_rms": 0.17336232034467958,
+      "energy_scale": 1.1679967484913627,
+      "clipped_fraction": 0.10208074212271974,
+      "effective_stripe_rms": 0.16256514054778354,
+      "counterfactual_energy_reduction": -0.00420983852274337,
+      "attempts": {
+        "global_gain": 3,
+        "amplitude_condition_or_spacing": 1,
+        "accepted": 1
+      },
+      "detection": {
+        "expected": 3,
+        "detected": 2,
+        "matched": 0,
+        "errors": []
+      },
+      "peaks": [
+        {
+          "peak_ratio": 18.39654289933289,
+          "conditional_validation_mse_reduction": 0.0012319222240700714,
+          "joint_condition": 31.15092899640159,
+          "conditional_block_mse_reductions": [
+            0.0021913445932238013,
+            0.000693401901579592,
+            0.0005200231152411999,
+            0.0014966906054531756
+          ],
+          "initialization": "split_peak",
+          "accepted_group_size": 2,
+          "optimizer_success": true,
+          "optimizer_iterations": 67,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9819861521754698,
+            0.9631231668697067,
+            0.948866970981357,
+            0.9805733569587852
+          ],
+          "ky": 43.6244938819356,
+          "kx": -34.13217913849766,
+          "fy": 0.21703728299470448,
+          "fx": -0.1333288247597565,
+          "qyy": 1.4975320820307247,
+          "qxx": 0.17919855137884919,
+          "qxy": 0.28317993498048555,
+          "amplitude_rgb": [
+            0.12399327871479762,
+            0.1142382584797861,
+            0.09522013021751707
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 54,
+          "joint_fit_samples": 51456
+        },
+        {
+          "peak_ratio": 18.39654289933289,
+          "conditional_validation_mse_reduction": 0.0012319222240700714,
+          "joint_condition": 31.15092899640159,
+          "conditional_block_mse_reductions": [
+            0.0021913445932238013,
+            0.000693401901579592,
+            0.0005200231152411999,
+            0.0014966906054531756
+          ],
+          "initialization": "split_peak",
+          "accepted_group_size": 2,
+          "optimizer_success": true,
+          "optimizer_iterations": 67,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 3,
+          "block_cosines": [
+            0.9850354585727866,
+            0.8619440717881589,
+            0.87067184900685,
+            0.936272855880127
+          ],
+          "ky": 43.81321019016609,
+          "kx": -32.64669503280096,
+          "fy": 0.2179761701003288,
+          "fx": -0.12752615247187876,
+          "qyy": 2.126586155141838,
+          "qxx": 0.05877529683789719,
+          "qxy": -0.2593566255677105,
+          "amplitude_rgb": [
+            0.05897955274264657,
+            0.0480816229468526,
+            0.04471568813140736
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 54,
+          "joint_fit_samples": 51456
+        }
+      ],
+      "scores": {
+        "input": {
+          "psnr": 15.283259391784668,
+          "ssim": 0.15910543501377106
+        },
+        "front": {
+          "psnr": 15.410472869873047,
+          "ssim": 0.1679290384054184
+        },
+        "known_quadratic": {
+          "psnr": 15.019679069519043,
+          "ssim": 0.16905368864536285
+        },
+        "known_phase": {
+          "psnr": 18.97751235961914,
+          "ssim": 0.24542629718780518
+        },
+        "known_full": {
+          "psnr": 19.93905258178711,
+          "ssim": 0.2707020938396454
+        },
+        "B_511": {
+          "psnr": 25.690021514892578,
+          "ssim": 0.6737096905708313
+        },
+        "B_733": {
+          "psnr": 25.61676025390625,
+          "ssim": 0.6715182662010193
+        },
+        "B_947": {
+          "psnr": 25.815860748291016,
+          "ssim": 0.6784038543701172
+        },
+        "D_511": {
+          "psnr": 23.008769989013672,
+          "ssim": 0.5115984082221985
+        },
+        "D_733": {
+          "psnr": 22.784122467041016,
+          "ssim": 0.5025374293327332
+        },
+        "D_947": {
+          "psnr": 22.89559555053711,
+          "ssim": 0.5068382024765015
+        },
+        "oracle_D_511": {
+          "psnr": 27.596267700195312,
+          "ssim": 0.7939918041229248
+        },
+        "oracle_D_733": {
+          "psnr": 27.430316925048828,
+          "ssim": 0.7914378046989441
+        },
+        "oracle_D_947": {
+          "psnr": 27.520540237426758,
+          "ssim": 0.7912108302116394
+        },
+        "raw_D_511": {
+          "psnr": 23.325157165527344,
+          "ssim": 0.4935716688632965
+        },
+        "raw_D_733": {
+          "psnr": 23.0985107421875,
+          "ssim": 0.48289361596107483
+        },
+        "raw_D_947": {
+          "psnr": 23.211448669433594,
+          "ssim": 0.4880521297454834
+        }
+      }
+    }
+  ]
+}

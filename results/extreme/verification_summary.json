@@ -1,0 +1,139 @@
+{
+  "complete": true,
+  "n": 76,
+  "groups": [
+    {
+      "mode": "clipped_close",
+      "n": 38,
+      "images": 19,
+      "metrics": {
+        "Input": {
+          "psnr": 14.159128289473685,
+          "ssim": 0.17944874830151858
+        },
+        "V2_DRUNet": {
+          "psnr": 27.387105891579075,
+          "ssim": 0.7718588725516671
+        },
+        "Optimized_DRUNet": {
+          "psnr": 29.710573597958213,
+          "ssim": 0.8313226872368863
+        },
+        "Optimized_CourseCNN": {
+          "psnr": 27.345381385401677,
+          "ssim": 0.7346088494125166
+        },
+        "V2_CourseCNN": {
+          "psnr": 26.031719910471065,
+          "ssim": 0.7160014353300396
+        }
+      },
+      "seconds": {
+        "V2_DRUNet": 1.4099152499984484,
+        "Optimized_DRUNet": 4.154436423689875,
+        "Optimized_CourseCNN": 1.0127298921089325,
+        "V2_CourseCNN": 0.8795501079064132
+      },
+      "gains": {
+        "Optimized_DRUNet_vs_V2_DRUNet": {
+          "mean": 2.3234677063791374,
+          "image_bootstrap95": [
+            1.6120320997740092,
+            3.18625945542988
+          ],
+          "min": 0.0724945068359375,
+          "max": 8.655485153198242,
+          "wins_over_point1": 37,
+          "losses_below_minus_point1": 0
+        },
+        "Optimized_CourseCNN_vs_V2_CourseCNN": {
+          "mean": 1.3136614749306126,
+          "image_bootstrap95": [
+            0.9233102484753257,
+            1.8577009878660502
+          ],
+          "min": 0.34490394592285156,
+          "max": 5.376533508300781,
+          "wins_over_point1": 38,
+          "losses_below_minus_point1": 0
+        }
+      },
+      "detection": {
+        "expected": 90,
+        "detected": 90,
+        "matched": 90
+      },
+      "noise_mae": {
+        "sigma_estimate": 0.015453123844106619,
+        "middle_sigma": 0.003155437862294869
+      }
+    },
+    {
+      "mode": "clipped_gaussian",
+      "n": 38,
+      "images": 19,
+      "metrics": {
+        "Input": {
+          "psnr": 17.635103978608782,
+          "ssim": 0.286136746798691
+        },
+        "V2_DRUNet": {
+          "psnr": 29.19249153137207,
+          "ssim": 0.8213041926685133
+        },
+        "Optimized_DRUNet": {
+          "psnr": 30.094544561285723,
+          "ssim": 0.840887000686244
+        },
+        "Optimized_CourseCNN": {
+          "psnr": 27.502387046813965,
+          "ssim": 0.7394962075509524
+        },
+        "V2_CourseCNN": {
+          "psnr": 27.055019328468724,
+          "ssim": 0.7377600026758093
+        }
+      },
+      "seconds": {
+        "V2_DRUNet": 0.5705723131541163,
+        "Optimized_DRUNet": 3.377419515788604,
+        "Optimized_CourseCNN": 0.18986386842688693,
+        "V2_CourseCNN": 0.06253045789995476
+      },
+      "gains": {
+        "Optimized_DRUNet_vs_V2_DRUNet": {
+          "mean": 0.9020530299136513,
+          "image_bootstrap95": [
+            0.41568501372086375,
+            1.6279382241399656
+          ],
+          "min": 4.57763671875e-05,
+          "max": 7.063409805297852,
+          "wins_over_point1": 31,
+          "losses_below_minus_point1": 0
+        },
+        "Optimized_CourseCNN_vs_V2_CourseCNN": {
+          "mean": 0.44736771834524053,
+          "image_bootstrap95": [
+            0.22465683911976062,
+            0.7915301586452277
+          ],
+          "min": 0.0064296722412109375,
+          "max": 3.8346214294433594,
+          "wins_over_point1": 26,
+          "losses_below_minus_point1": 0
+        }
+      },
+      "detection": {
+        "expected": 0,
+        "detected": 0,
+        "matched": 0
+      },
+      "noise_mae": {
+        "sigma_estimate": 0.009693453640084022,
+        "middle_sigma": 0.003176374862622181
+      }
+    }
+  ],
+  "scope": "Exposed scene identities; regression or new-noise verification, not new-image confirmation"
+}

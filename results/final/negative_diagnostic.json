@@ -1,0 +1,30 @@
+{
+  "complete": true,
+  "cases": [
+    {
+      "name": "global_natural_periodic",
+      "removed_rms": 0.14137811885758164,
+      "psnr_before": 33.99090423302455,
+      "psnr_after": 16.905566329475143,
+      "detected": 1,
+      "artifacts": "negative/global_natural_periodic"
+    },
+    {
+      "name": "local_natural_periodic",
+      "removed_rms": 1.3584856249583725e-08,
+      "psnr_before": 33.99090423302455,
+      "psnr_after": 33.99090422153955,
+      "detected": 0,
+      "artifacts": "negative/local_natural_periodic"
+    },
+    {
+      "name": "gaussian_only",
+      "removed_rms": 1.3583389018641038e-08,
+      "psnr_before": 33.99090423302455,
+      "psnr_after": 33.99090423053466,
+      "detected": 0,
+      "artifacts": "negative/gaussian_only"
+    }
+  ],
+  "conclusion": "Global natural periodic texture is not identifiable from additive periodic interference from one observation alone. Disable periodic subtraction when appropriate."
+}

@@ -1,0 +1,1243 @@
+{
+  "protocol": "Post-hoc diagnostic, not a preregistered detection statistic. Hungarian matching by min distance to conjugate center frequencies; accept distance<=0.5 cycles/image. Signs of all five phase parameters change together. Ground truth is never fed to restoration.",
+  "methods": {
+    "Quadratic": {
+      "truth_components": 72,
+      "detected_components": 65,
+      "matched": 65,
+      "missed": 7,
+      "unmatched_detections": 0,
+      "matched_fraction": 0.9027777777777778,
+      "matched_center_error_mean": 0.010076190289651557,
+      "matched_center_error_max": 0.07776400982598483,
+      "matched_curvature_mae": 0.02710240245474038,
+      "matched_amplitude_mae": 0.0016302973830314663,
+      "initial_optimizer_failures": 0,
+      "observations_with_joint_failure": 0,
+      "records": [
+        {
+          "image": "0050.png",
+          "seed": 20261004,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.008663143804105284,
+          "curvature_mae": 0.03175839358412724,
+          "amplitude_mae": 0.0009767318379770341
+        },
+        {
+          "image": "0050.png",
+          "seed": 20261005,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.020239989988810665,
+          "curvature_mae": 0.13004067415631881,
+          "amplitude_mae": 0.0013379378630587098
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261104,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.0066371764965146,
+          "curvature_mae": 0.015798777903632405,
+          "amplitude_mae": 0.0011568040615698393
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261104,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.004821415042186901,
+          "curvature_mae": 0.016554746651075702,
+          "amplitude_mae": 0.0008289433407096027
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261105,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.011364896909107861,
+          "curvature_mae": 0.02424690873631402,
+          "amplitude_mae": 0.0018007119996255316
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261105,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.011074626870840114,
+          "curvature_mae": 0.01450394341547187,
+          "amplitude_mae": 0.001286314470092605
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261105,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.006400128726939127,
+          "curvature_mae": 0.03599842601198235,
+          "amplitude_mae": 0.002525371862571934
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261204,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.009459694509612326,
+          "curvature_mae": 0.02226993922603515,
+          "amplitude_mae": 0.0021336238262994467
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261204,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.0016319244559335434,
+          "curvature_mae": 0.03093400717099352,
+          "amplitude_mae": 0.003168676512383136
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261204,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.016327532846981102,
+          "curvature_mae": 0.06641874495925637,
+          "amplitude_mae": 0.00425337879879122
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261205,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.015611903603469385,
+          "curvature_mae": 0.028853275259695537,
+          "amplitude_mae": 0.003943350841948023
+        },
+        {
+          "image": "0053.png",
+          "seed": 20261304,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.002762869921643127,
+          "curvature_mae": 0.0049465056193676955,
+          "amplitude_mae": 0.0008774297534228833
+        },
+        {
+          "image": "0053.png",
+          "seed": 20261305,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.01146251170326121,
+          "curvature_mae": 0.012566626781541098,
+          "amplitude_mae": 0.0012196947833013523
+        },
+        {
+          "image": "0053.png",
+          "seed": 20261305,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.014585938038881642,
+          "curvature_mae": 0.008852113624583158,
+          "amplitude_mae": 0.0017573525571696197
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261404,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.00041412938163167093,
+          "curvature_mae": 0.03123411948074491,
+          "amplitude_mae": 0.001140122398363937
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261404,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.002108625939647867,
+          "curvature_mae": 0.017349617310583414,
+          "amplitude_mae": 0.0010229407841430744
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261405,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.011109023799967695,
+          "curvature_mae": 0.06873025549881094,
+          "amplitude_mae": 0.0021871531176673362
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261405,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.0020084905371664814,
+          "curvature_mae": 0.012180078321199236,
+          "amplitude_mae": 0.000631909534497932
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261504,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.01678808654265563,
+          "curvature_mae": 0.049459499750266867,
+          "amplitude_mae": 0.001257964345061387
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261504,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.008654068122896437,
+          "curvature_mae": 0.013050136150208558,
+          "amplitude_mae": 0.0025517811195608455
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261504,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.00438681047536318,
+          "curvature_mae": 0.011481562446770233,
+          "amplitude_mae": 0.0006209952591262521
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261505,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.005906064170074159,
+          "curvature_mae": 0.026844241997086477,
+          "amplitude_mae": 0.002782136483182577
+        },
+        {
+          "image": "0056.png",
+          "seed": 20261604,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.010650440788828899,
+          "curvature_mae": 0.01868412160157192,
+          "amplitude_mae": 0.0019904674253748977
+        },
+        {
+          "image": "0056.png",
+          "seed": 20261605,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.004384058833332289,
+          "curvature_mae": 0.036516680023529424,
+          "amplitude_mae": 0.003301229570970255
+        },
+        {
+          "image": "0056.png",
+          "seed": 20261605,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.011402304280659992,
+          "curvature_mae": 0.02336895482428199,
+          "amplitude_mae": 0.0026368721199040296
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261704,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.006828470821394615,
+          "curvature_mae": 0.024671324192788946,
+          "amplitude_mae": 0.0008656474410829821
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261704,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.00511674290051299,
+          "curvature_mae": 0.02229803493127021,
+          "amplitude_mae": 0.000976753226902466
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261705,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.011819264408964409,
+          "curvature_mae": 0.007971575364652686,
+          "amplitude_mae": 0.0010618382929920521
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261705,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.004349690294738511,
+          "curvature_mae": 0.017072017789572642,
+          "amplitude_mae": 0.0013614700470555203
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261705,
+          "truth_index": 2,
+          "peak_index": 2,
+          "center_error": 0.016509358841605423,
+          "curvature_mae": 0.04406436166990805,
+          "amplitude_mae": 0.001018906733258181
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261804,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.007027028815349293,
+          "curvature_mae": 0.017201629679138037,
+          "amplitude_mae": 0.0007739152113965253
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261804,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.008869805830628635,
+          "curvature_mae": 0.019128588161498688,
+          "amplitude_mae": 0.0011360090890106533
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261804,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.008107935559171576,
+          "curvature_mae": 0.015508709908265755,
+          "amplitude_mae": 0.0010141029412810236
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261805,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.012984225965062384,
+          "curvature_mae": 0.03151846350668667,
+          "amplitude_mae": 0.002373498001569487
+        },
+        {
+          "image": "0059.png",
+          "seed": 20261904,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.007223891994816935,
+          "curvature_mae": 0.008559214173707494,
+          "amplitude_mae": 0.0006851515922263185
+        },
+        {
+          "image": "0059.png",
+          "seed": 20261905,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.004760725531972291,
+          "curvature_mae": 0.005098570600939841,
+          "amplitude_mae": 0.0016014027501960043
+        },
+        {
+          "image": "0059.png",
+          "seed": 20261905,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0025119260087391815,
+          "curvature_mae": 0.017679075272644156,
+          "amplitude_mae": 0.0015009874705601
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262004,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.013643445362064872,
+          "curvature_mae": 0.030773455481598485,
+          "amplitude_mae": 0.0004706777260218055
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262004,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0059024955899722505,
+          "curvature_mae": 0.008452664355521203,
+          "amplitude_mae": 0.0008975698870639185
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262005,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.007477739793253176,
+          "curvature_mae": 0.02733995612439642,
+          "amplitude_mae": 0.0021493675099349594
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262005,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.007536625541897173,
+          "curvature_mae": 0.026035998777644533,
+          "amplitude_mae": 0.00032512512062449667
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262005,
+          "truth_index": 2,
+          "peak_index": 2,
+          "center_error": 0.01431997923096434,
+          "curvature_mae": 0.018064756298357104,
+          "amplitude_mae": 0.0014151499829186814
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262104,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.011556386162459206,
+          "curvature_mae": 0.02274249075646595,
+          "amplitude_mae": 0.0014520579132677642
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262104,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.003291740642634402,
+          "curvature_mae": 0.00410608682105341,
+          "amplitude_mae": 0.0011190509255866639
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262104,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.0033390991817609204,
+          "curvature_mae": 0.010875936674401268,
+          "amplitude_mae": 0.0009754866933982485
+        },
+        {
+          "image": "0062.png",
+          "seed": 20262204,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.013186653418488448,
+          "curvature_mae": 0.01616001440417089,
+          "amplitude_mae": 0.0024165070491848997
+        },
+        {
+          "image": "0062.png",
+          "seed": 20262205,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.007074426982168902,
+          "curvature_mae": 0.04977151410928363,
+          "amplitude_mae": 0.0013145113767154732
+        },
+        {
+          "image": "0062.png",
+          "seed": 20262205,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.011669496978601266,
+          "curvature_mae": 0.015472137467275751,
+          "amplitude_mae": 0.0011086059117517977
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262304,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.00922521787993557,
+          "curvature_mae": 0.009393055913613784,
+          "amplitude_mae": 0.0011782458669811525
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262305,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.00514244593260051,
+          "curvature_mae": 0.0198093738065519,
+          "amplitude_mae": 0.0011107197986762463
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262305,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.006815119027097985,
+          "curvature_mae": 0.02516130225977122,
+          "amplitude_mae": 0.0008625177314789864
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262404,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.014049290554227285,
+          "curvature_mae": 0.02854702823873882,
+          "amplitude_mae": 0.002134083814575055
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262404,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.010158392390926727,
+          "curvature_mae": 0.020451520879433298,
+          "amplitude_mae": 0.0010568419752003584
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262404,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.024233730713142096,
+          "curvature_mae": 0.041806425363699995,
+          "amplitude_mae": 0.0005581058134223604
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262405,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.014475858613224774,
+          "curvature_mae": 0.012842068705418569,
+          "amplitude_mae": 0.0015939765190798316
+        },
+        {
+          "image": "0065.png",
+          "seed": 20262504,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.005316299825291665,
+          "curvature_mae": 0.01621986190472746,
+          "amplitude_mae": 0.000470335791448571
+        },
+        {
+          "image": "0065.png",
+          "seed": 20262505,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0012073550631194578,
+          "curvature_mae": 0.01590034369653202,
+          "amplitude_mae": 0.0036787898273458832
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262604,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.009215091065951343,
+          "curvature_mae": 0.0031512671226496813,
+          "amplitude_mae": 0.0006555729251530215
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262604,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0028084979134641204,
+          "curvature_mae": 0.018669353909885406,
+          "amplitude_mae": 0.0005116916452744443
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262605,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.007150788817802299,
+          "curvature_mae": 0.023070273197530782,
+          "amplitude_mae": 0.001810855988071583
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262605,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.01441359148492913,
+          "curvature_mae": 0.00926633958904007,
+          "amplitude_mae": 0.0010037161670926331
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262605,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.028509738083923594,
+          "curvature_mae": 0.019745522863243825,
+          "amplitude_mae": 0.0020853297091455217
+        },
+        {
+          "image": "0067.png",
+          "seed": 20262704,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0008957165439157458,
+          "curvature_mae": 0.005826097759308017,
+          "amplitude_mae": 0.0015073231214563405
+        },
+        {
+          "image": "0067.png",
+          "seed": 20262704,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.07776400982598483,
+          "curvature_mae": 0.2524447287637564,
+          "amplitude_mae": 0.00868839544388116
+        },
+        {
+          "image": "0067.png",
+          "seed": 20262705,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.009608213444081644,
+          "curvature_mae": 0.0261426685575325,
+          "amplitude_mae": 0.001659140197988675
+        }
+      ]
+    },
+    "Refined": {
+      "truth_components": 72,
+      "detected_components": 69,
+      "matched": 69,
+      "missed": 3,
+      "unmatched_detections": 0,
+      "matched_fraction": 0.9583333333333334,
+      "matched_center_error_mean": 0.010424101196657602,
+      "matched_center_error_max": 0.07776354900362069,
+      "matched_curvature_mae": 0.02798253361524995,
+      "matched_amplitude_mae": 0.001709865014394889,
+      "initial_optimizer_failures": 0,
+      "observations_with_joint_failure": 0,
+      "records": [
+        {
+          "image": "0050.png",
+          "seed": 20261004,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.008663023788458697,
+          "curvature_mae": 0.03176429432805761,
+          "amplitude_mae": 0.000976731385612643
+        },
+        {
+          "image": "0050.png",
+          "seed": 20261005,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.020239833975964485,
+          "curvature_mae": 0.1300402511749985,
+          "amplitude_mae": 0.0013379373952986477
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261104,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.006636993779063781,
+          "curvature_mae": 0.015798306881325875,
+          "amplitude_mae": 0.0011568023825967028
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261104,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.004821357233232217,
+          "curvature_mae": 0.01654874922596002,
+          "amplitude_mae": 0.0008287369384596353
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261105,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.01136469382995186,
+          "curvature_mae": 0.024253991957969883,
+          "amplitude_mae": 0.0018007235708518143
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261105,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.011074308511982227,
+          "curvature_mae": 0.01450916003481805,
+          "amplitude_mae": 0.0012863165958983032
+        },
+        {
+          "image": "0051.png",
+          "seed": 20261105,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.00637629456111706,
+          "curvature_mae": 0.03579531991790542,
+          "amplitude_mae": 0.002526477939553092
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261204,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.009452120638264816,
+          "curvature_mae": 0.022320340841192315,
+          "amplitude_mae": 0.00213278958910329
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261204,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.0018497920296901053,
+          "curvature_mae": 0.031390876597218155,
+          "amplitude_mae": 0.003185731281795917
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261204,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.017363234729324196,
+          "curvature_mae": 0.06697595150497022,
+          "amplitude_mae": 0.0037955216857055857
+        },
+        {
+          "image": "0052.png",
+          "seed": 20261205,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.015612894203091341,
+          "curvature_mae": 0.02885347141047286,
+          "amplitude_mae": 0.003943354538277248
+        },
+        {
+          "image": "0053.png",
+          "seed": 20261304,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.002763309559127553,
+          "curvature_mae": 0.004949051855745438,
+          "amplitude_mae": 0.0008774300491927225
+        },
+        {
+          "image": "0053.png",
+          "seed": 20261305,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.011461459175633383,
+          "curvature_mae": 0.012558014964165707,
+          "amplitude_mae": 0.0012196655275849937
+        },
+        {
+          "image": "0053.png",
+          "seed": 20261305,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.014585005963145164,
+          "curvature_mae": 0.008848065868749236,
+          "amplitude_mae": 0.0017573528554631114
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261404,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.0004134167423503315,
+          "curvature_mae": 0.031232533219730556,
+          "amplitude_mae": 0.001140122451591628
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261404,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.002108108654151624,
+          "curvature_mae": 0.01734854031384932,
+          "amplitude_mae": 0.0010229420485945672
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261405,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.011103936309084234,
+          "curvature_mae": 0.06873073665416769,
+          "amplitude_mae": 0.0021869565786231207
+        },
+        {
+          "image": "0054.png",
+          "seed": 20261405,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.0020100229082087645,
+          "curvature_mae": 0.012168089384643496,
+          "amplitude_mae": 0.0006319158539583961
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261504,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.01678894142520778,
+          "curvature_mae": 0.04946114538881637,
+          "amplitude_mae": 0.0012579638344420857
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261504,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.008654375174690837,
+          "curvature_mae": 0.013047086993105195,
+          "amplitude_mae": 0.0025517809886703574
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261504,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.004386986353629938,
+          "curvature_mae": 0.011457540384523327,
+          "amplitude_mae": 0.0006210127829103426
+        },
+        {
+          "image": "0055.png",
+          "seed": 20261505,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.005907212039640808,
+          "curvature_mae": 0.026826158369388415,
+          "amplitude_mae": 0.0027821269755851225
+        },
+        {
+          "image": "0056.png",
+          "seed": 20261604,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.0106530947966083,
+          "curvature_mae": 0.018684558132373425,
+          "amplitude_mae": 0.001990469771411161
+        },
+        {
+          "image": "0056.png",
+          "seed": 20261605,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.0043851112932538575,
+          "curvature_mae": 0.03651227696856028,
+          "amplitude_mae": 0.0033012298148957877
+        },
+        {
+          "image": "0056.png",
+          "seed": 20261605,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.011400782936245177,
+          "curvature_mae": 0.023362158849600467,
+          "amplitude_mae": 0.002636871120226545
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261704,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.006829590802147779,
+          "curvature_mae": 0.024668363610865145,
+          "amplitude_mae": 0.000865647979269644
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261704,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.00511679861785342,
+          "curvature_mae": 0.02229345039377496,
+          "amplitude_mae": 0.0009767538846428188
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261705,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.011816730653822256,
+          "curvature_mae": 0.007955612738013521,
+          "amplitude_mae": 0.001062519536722516
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261705,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.004349318737327072,
+          "curvature_mae": 0.017073527848249854,
+          "amplitude_mae": 0.001361457452624217
+        },
+        {
+          "image": "0057.png",
+          "seed": 20261705,
+          "truth_index": 2,
+          "peak_index": 2,
+          "center_error": 0.01650949529762621,
+          "curvature_mae": 0.044065260250916206,
+          "amplitude_mae": 0.001018896328630281
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261804,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.007025655951911861,
+          "curvature_mae": 0.017197902149263904,
+          "amplitude_mae": 0.000773919305069796
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261804,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.008870760818067468,
+          "curvature_mae": 0.019109249914242992,
+          "amplitude_mae": 0.0011360482255359284
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261804,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.008108555531071903,
+          "curvature_mae": 0.015506508196198988,
+          "amplitude_mae": 0.001014100063202202
+        },
+        {
+          "image": "0058.png",
+          "seed": 20261805,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.012984237468366612,
+          "curvature_mae": 0.031516979731215033,
+          "amplitude_mae": 0.0023734963746320226
+        },
+        {
+          "image": "0059.png",
+          "seed": 20261904,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.007223745728905168,
+          "curvature_mae": 0.008559366040374957,
+          "amplitude_mae": 0.0006851513566335834
+        },
+        {
+          "image": "0059.png",
+          "seed": 20261905,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.004760889865783777,
+          "curvature_mae": 0.005094890162367564,
+          "amplitude_mae": 0.0016014029208386155
+        },
+        {
+          "image": "0059.png",
+          "seed": 20261905,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.00251272100158186,
+          "curvature_mae": 0.017682782466282077,
+          "amplitude_mae": 0.0015010455991520584
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262004,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.013643606801817478,
+          "curvature_mae": 0.030771470729511474,
+          "amplitude_mae": 0.00047067643939398735
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262004,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.005903730562559307,
+          "curvature_mae": 0.008449906398545556,
+          "amplitude_mae": 0.0008974763706088712
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262005,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.0053919234048116415,
+          "curvature_mae": 0.020135773172979876,
+          "amplitude_mae": 0.0019264481615731226
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262005,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.007508263870805776,
+          "curvature_mae": 0.025701907253493236,
+          "amplitude_mae": 0.00033364160004617505
+        },
+        {
+          "image": "0060.png",
+          "seed": 20262005,
+          "truth_index": 2,
+          "peak_index": 2,
+          "center_error": 0.014320390845591401,
+          "curvature_mae": 0.018065260054396664,
+          "amplitude_mae": 0.001415149238508102
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262104,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.011556410106529863,
+          "curvature_mae": 0.022745199925057358,
+          "amplitude_mae": 0.0014520551163700046
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262104,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0032628325822545087,
+          "curvature_mae": 0.003873242945843784,
+          "amplitude_mae": 0.001119128862854211
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262104,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.0033368013546912524,
+          "curvature_mae": 0.010875414444024234,
+          "amplitude_mae": 0.0009753357049517158
+        },
+        {
+          "image": "0061.png",
+          "seed": 20262105,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.005725562677286993,
+          "curvature_mae": 0.030936798601543563,
+          "amplitude_mae": 0.0009383216005470161
+        },
+        {
+          "image": "0062.png",
+          "seed": 20262204,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.013186525005627767,
+          "curvature_mae": 0.016164608321174622,
+          "amplitude_mae": 0.002416506605357411
+        },
+        {
+          "image": "0062.png",
+          "seed": 20262205,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.007074055338671201,
+          "curvature_mae": 0.04977101152391935,
+          "amplitude_mae": 0.0013144618955773467
+        },
+        {
+          "image": "0062.png",
+          "seed": 20262205,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.011655376837455465,
+          "curvature_mae": 0.01456947833479825,
+          "amplitude_mae": 0.0011076091904508683
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262304,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.009222319239990241,
+          "curvature_mae": 0.009447059996685806,
+          "amplitude_mae": 0.0011736169684466262
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262304,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.018387419045274515,
+          "curvature_mae": 0.030015102103670106,
+          "amplitude_mae": 0.001166651670806998
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262305,
+          "truth_index": 0,
+          "peak_index": 2,
+          "center_error": 0.034134521815241674,
+          "curvature_mae": 0.062408266189984386,
+          "amplitude_mae": 0.007413445941561893
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262305,
+          "truth_index": 1,
+          "peak_index": 1,
+          "center_error": 0.0051425712955958745,
+          "curvature_mae": 0.019807000658468448,
+          "amplitude_mae": 0.0011107207916202695
+        },
+        {
+          "image": "0063.png",
+          "seed": 20262305,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.006816364738233168,
+          "curvature_mae": 0.025156814852132576,
+          "amplitude_mae": 0.0008625094337736302
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262404,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.01405200793981064,
+          "curvature_mae": 0.028542692909716488,
+          "amplitude_mae": 0.002134935019775746
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262404,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.010158370361187892,
+          "curvature_mae": 0.02045143376970683,
+          "amplitude_mae": 0.0010568412396471938
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262404,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.02422973546272589,
+          "curvature_mae": 0.041779670884569776,
+          "amplitude_mae": 0.0005587779695858478
+        },
+        {
+          "image": "0064.png",
+          "seed": 20262405,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.014475764751322092,
+          "curvature_mae": 0.01284253592392814,
+          "amplitude_mae": 0.0015939777822499186
+        },
+        {
+          "image": "0065.png",
+          "seed": 20262504,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.005317859443009379,
+          "curvature_mae": 0.016223598053812644,
+          "amplitude_mae": 0.00047033350080629327
+        },
+        {
+          "image": "0065.png",
+          "seed": 20262505,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.006994759665689433,
+          "curvature_mae": 0.053324727598557,
+          "amplitude_mae": 0.003143568384346022
+        },
+        {
+          "image": "0065.png",
+          "seed": 20262505,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0012083084608459208,
+          "curvature_mae": 0.015894661401722947,
+          "amplitude_mae": 0.00367879450119001
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262604,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.009213560624433938,
+          "curvature_mae": 0.003153290038503879,
+          "amplitude_mae": 0.0006555712403709021
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262604,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0028085576008556132,
+          "curvature_mae": 0.018669283711434725,
+          "amplitude_mae": 0.0005116919236974234
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262605,
+          "truth_index": 0,
+          "peak_index": 1,
+          "center_error": 0.007149993254765032,
+          "curvature_mae": 0.023072924681317497,
+          "amplitude_mae": 0.0018108418187686576
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262605,
+          "truth_index": 1,
+          "peak_index": 2,
+          "center_error": 0.014413564838466546,
+          "curvature_mae": 0.009262785346132544,
+          "amplitude_mae": 0.0010037179640066212
+        },
+        {
+          "image": "0066.png",
+          "seed": 20262605,
+          "truth_index": 2,
+          "peak_index": 0,
+          "center_error": 0.02852055526821702,
+          "curvature_mae": 0.020113012220980647,
+          "amplitude_mae": 0.0020936348580750572
+        },
+        {
+          "image": "0067.png",
+          "seed": 20262704,
+          "truth_index": 1,
+          "peak_index": 0,
+          "center_error": 0.0008948582588917663,
+          "curvature_mae": 0.005825190601560226,
+          "amplitude_mae": 0.001507326365027345
+        },
+        {
+          "image": "0067.png",
+          "seed": 20262704,
+          "truth_index": 2,
+          "peak_index": 1,
+          "center_error": 0.07776354900362069,
+          "curvature_mae": 0.2524431287212078,
+          "amplitude_mae": 0.00868837307485395
+        },
+        {
+          "image": "0067.png",
+          "seed": 20262705,
+          "truth_index": 0,
+          "peak_index": 0,
+          "center_error": 0.009608051027510453,
+          "curvature_mae": 0.02614100335879299,
+          "amplitude_mae": 0.0016591417751415927
+        }
+      ]
+    }
+  }
+}

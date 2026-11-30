@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拍屏莫尔纹 · 原尺寸对照</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; color: #202c31; background: #f8f8f4; font: 16px/1.55 "Microsoft YaHei", sans-serif }
+main { max-width: 1250px; padding: 18px clamp(12px, 3vw, 36px) 30px; margin: auto }
+h1 { font-size: clamp(22px, 3.4vw, 34px); margin: 0 0 8px }
+p { margin: 8px 0 13px }
+label { display: inline-flex; gap: 6px; align-items: center }
+.controls, .modes, .links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+.controls { justify-content: space-between; margin: 12px 0 9px }
+select, button { border: 1px solid #77847e; color: inherit; border-radius: 4px; font: inherit; padding: 5px 9px; background: #fff }
+button { cursor: pointer }
+button[aria-pressed="true"] { background: #184f48; color: #fff; border-color: #184f48 }
+button[hidden] { display: none }
+#viewport { width: 100%; height: clamp(260px, 65vh, 780px); overflow: auto; background: #172024; border: 1px solid #50605d; border-radius: 4px }
+#photo { display: block; width: 100%; height: 100%; object-fit: contain }
+#viewport.native #photo { width: auto; height: auto; max-width: none }
+.links { gap: 8px 18px }
+a { color: #155d56 }
+</style>
+</head><body><main>
+<h1>拍屏莫尔纹的原尺寸对照</h1>
+<p>切换同一位置的原图和恢复图，观察空白背景、细笔画及图标颜色。文件资源管理器额外提供手工框选单色面板后的结果。</p>
+<div class="controls">
+  <label>照片 <select id="scene"><option value="sql">SQL 编辑器</option><option value="explorer">文件资源管理器</option></select></label>
+  <div class="modes" role="group" aria-label="显示版本">
+    <button type="button" data-mode="input" aria-pressed="true">拍屏原图</button>
+    <button type="button" data-mode="auto" aria-pressed="false">自动处理</button>
+    <button type="button" data-mode="panel" aria-pressed="false" hidden>自动处理 + 框选面板</button>
+  </div>
+  <label>位置 <select id="location"><option value="fit">整张适配</option><option value="text">原尺寸 · 文字</option><option value="flat">原尺寸 · 空白背景</option><option value="detail">原尺寸 · 预选局部</option></select></label>
+</div>
+<div id="viewport" tabindex="0"><img id="photo" src="../inputs/screen_sql.png" width="1794" height="1026" alt="SQL 编辑器拍屏原图"></div>
+<p id="status" aria-live="polite"></p>
+<div class="links"><a id="full" href="../inputs/screen_sql.png">打开当前原尺寸图片</a><a href="comparison.png">两张实拍对照</a><a href="text_detail.png">笔画与图标放大</a><a href="panel_comparison.png">文件列表的三种结果</a><a href="README.md">实验记录与复现</a></div>
+</main>
+<script>
+const samples = {
+  sql: {width:1794, height:1026, input:"../inputs/screen_sql.png", auto:"sql/restored_srgb.png", text:[38,295], flat:[650,200], detail:[410,175]},
+  explorer: {width:4115, height:2273, input:"explorer/input_srgb.png", auto:"explorer/restored_srgb.png", panel:"explorer/panel/restored_srgb.png", text:[774,267], flat:[1470,985], detail:[960,200]}
+};
+const scene = document.getElementById("scene"), position = document.getElementById("location");
+const viewport = document.getElementById("viewport"), photo = document.getElementById("photo");
+const buttons = Array.from(document.querySelectorAll("[data-mode]"));
+let mode = "input";
+function show() {
+  const sample = samples[scene.value];
+  buttons.forEach(button => {
+    button.hidden = !sample[button.dataset.mode];
+    button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
+  });
+  photo.width = sample.width;
+  photo.height = sample.height;
+  photo.src = sample[mode];
+  photo.alt = scene.selectedOptions[0].text + " · " + buttons.find(button => button.dataset.mode === mode).textContent;
+  document.getElementById("full").href = sample[mode];
+  document.getElementById("status").textContent = photo.alt + "　" + sample.width + " × " + sample.height + " 像素";
+}
+function locate() {
+  const native = position.value !== "fit";
+  viewport.classList.toggle("native", native);
+  const point = native ? samples[scene.value][position.value] : [0,0];
+  viewport.scrollTo(...point);
+}
+buttons.forEach(button => button.addEventListener("click", () => { mode = button.dataset.mode; show() }));
+scene.addEventListener("change", () => {mode = "input"; show(); locate()});
+position.addEventListener("change", locate);
+show();
+</script>
+</body></html>

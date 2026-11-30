@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "assertions": 1646,
+  "observations": {
+    "development": 70,
+    "confirmation": 108,
+    "traditional": 36,
+    "resolution": 3,
+    "texture_controls": 2
+  },
+  "exported_observations": 48,
+  "resource_links": 355,
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.12.0",
+      "numpy": "2.1.3",
+      "opencv-python": {
+        "version": "4.10.0",
+        "provenance": "Imported module; pip metadata absent (e.g. Conda package)"
+      },
+      "scipy": "1.15.3",
+      "scikit-image": "0.25.0",
+      "matplotlib": "3.10.0",
+      "bm3d": "4.0.3",
+      "bm4d": "4.2.5"
+    }
+  },
+  "limitations": [
+    "Unit tests were executed separately:15/15 passed",
+    "Does not certify pretrained CNN training independence or universally safe texture preservation"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "protocol": "19 images x 2 noise levels x 4 conditions =152; longest side256; all methods use the same observation",
+  "config": {
+    "threshold": 6.0,
+    "max_pairs": 6,
+    "sample_limit": 20000,
+    "candidate_limit": 8,
+    "refine_limit": 80000
+  },
+  "modes": [
+    "gaussian",
+    "separated",
+    "close",
+    "clipped_close"
+  ],
+  "sigma": [
+    0.09803921568627451,
+    0.19607843137254902
+  ],
+  "close_spacing_cycles": [
+    1.0,
+    3.5
+  ],
+  "curvature_bounds": [
+    [
+      -3,
+      3
+    ],
+    [
+      -3,
+      3
+    ],
+    [
+      -1.5,
+      1.5
+    ]
+  ],
+  "seeds": [
+    20261006,
+    20261007,
+    20261106,
+    20261107,
+    20261206,
+    20261207,
+    20261306,
+    20261307,
+    20261406,
+    20261407,
+    20261506,
+    20261507,
+    20261606,
+    20261607,
+    20261706,
+    20261707,
+    20261806,
+    20261807,
+    20261906,
+    20261907,
+    20262006,
+    20262007,
+    20262106,
+    20262107,
+    20262206,
+    20262207,
+    20262306,
+    20262307,
+    20262406,
+    20262407,
+    20262506,
+    20262507,
+    20262606,
+    20262607,
+    20262706,
+    20262707,
+    20262806,
+    20262807
+  ],
+  "images": [
+    {
+      "image": "kodim01.png",
+      "sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd"
+    },
+    {
+      "image": "kodim02.png",
+      "sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd"
+    },
+    {
+      "image": "kodim03.png",
+      "sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db"
+    },
+    {
+      "image": "kodim06.png",
+      "sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18"
+    },
+    {
+      "image": "kodim07.png",
+      "sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4"
+    },
+    {
+      "image": "kodim09.png",
+      "sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d"
+    },
+    {
+      "image": "kodim10.png",
+      "sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23"
+    },
+    {
+      "image": "kodim11.png",
+      "sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6"
+    },
+    {
+      "image": "kodim12.png",
+      "sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980"
+    },
+    {
+      "image": "kodim13.png",
+      "sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08"
+    },
+    {
+      "image": "kodim14.png",
+      "sha256": "55a94550ff18f3246c4074fd32b77b0c74447c26b6ad274d564d999c0450ba6e"
+    },
+    {
+      "image": "kodim15.png",
+      "sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683"
+    },
+    {
+      "image": "kodim16.png",
+      "sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54"
+    },
+    {
+      "image": "kodim17.png",
+      "sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b"
+    },
+    {
+      "image": "kodim18.png",
+      "sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa"
+    },
+    {
+      "image": "kodim19.png",
+      "sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc"
+    },
+    {
+      "image": "kodim20.png",
+      "sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a"
+    },
+    {
+      "image": "kodim22.png",
+      "sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29"
+    },
+    {
+      "image": "kodim24.png",
+      "sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96"
+    }
+  ],
+  "code_sha256": {
+    "joint_spectral.py": "d4d269f87f7fec43e6257a9a5eecd47bb295a317343a42035225801fbd5567d2",
+    "final_restoration.py": "ce80412a6433d5e01e7b9af06289a66f7deed012d1c589254af6789cb03a9212",
+    "tiny_cnn.py": "fad0c2a58bbc2366ca6cad2bfdac4a7f4974f4feda90addbc92a51a3324c66fb",
+    "restoration.py": "c40121d580715f0863bb567cdb45bf4f4230c4e9df0fc3817107da4d34f12d37",
+    "robust_spectral.py": "b71d90a74bb2be17bb80eda7f12b8baec30e24481b1b0ab84a8fa916ebe1c87d",
+    "benchmark_final.py": "bd42bf10a22960b6cf1635da60a00ed3f521fd350f2ac106ca8e2868d5be392b",
+    "benchmark_refined.py": "aeedb0aba56a20b7a1a90ae351f7f59949afd20ecce0dc274e350f8933d13767"
+  },
+  "weights_sha256": {
+    "drunet_color.pth": "479abe3c5327dfd10ff54a80ec7d4098ca80752a5c9492cdff31cee430bec4b4",
+    "course_cnn.pth": "a283da09736514ca9aedb4b57338733448b0d018952f5fcb944a3602bcca29d3"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.12.0+cpu",
+    "numpy": "2.1.3",
+    "device": "cpu",
+    "threads": 4
+  },
+  "limitation": "New to project DSP tuning and course training; public DRUNet overlap unaudited; synthetic, resized evaluation"
+}

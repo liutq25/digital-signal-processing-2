@@ -1,0 +1,217 @@
+{
+  "protocol_sha256": "1d9a0dac83a1534dfdd5d12a04eb29aed2ca41234bce6ebf1b3d22d4252d0c88",
+  "source": {
+    "source_format": "JPEG",
+    "source_profile": "sRGB EOTF with DCI-P3 Color Gamut",
+    "source_orientation": 0,
+    "embedded_icc_sha256": "3b445aca649bb6b62acbc3fd4ae67ded178d4b2b5f5c1e23815f2b725d41cc98",
+    "output_size": [
+      4115,
+      2273
+    ]
+  },
+  "input_sha256": "91cd0c22a05797407a77ed6a9d6e689f1ce01cd21967bb2204b1e1748365c345",
+  "previous_page": {
+    "accepted": false,
+    "fit_cells": 1001,
+    "validation_cells": 232,
+    "step": 28,
+    "reason": "insufficient flat background",
+    "region": [
+      0,
+      0,
+      4115,
+      2273
+    ],
+    "subtracted": false,
+    "cnn_calls": 0
+  },
+  "scores": {
+    "input": {
+      "flat_chroma_rms": 12.56909547878588,
+      "flat_luma_rms": 9.599206376631358,
+      "flat_chroma_by_box": [
+        13.666613660466576,
+        16.15956059723192,
+        13.397543908219143,
+        2.1276123252652903
+      ],
+      "text_edge_gradient_ratio": 1.0,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 0.0,
+      "palette_mean_shifts": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "palette_max_abs_shift": 0.0
+    },
+    "previous_page": {
+      "flat_chroma_rms": 12.56909547878588,
+      "flat_luma_rms": 9.599206376631358,
+      "flat_chroma_by_box": [
+        13.666613660466576,
+        16.15956059723192,
+        13.397543908219143,
+        2.1276123252652903
+      ],
+      "text_edge_gradient_ratio": 1.0,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 0.0,
+      "palette_mean_shifts": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "palette_max_abs_shift": 0.0
+    },
+    "chroma_blur": {
+      "flat_chroma_rms": 8.702643799709081,
+      "flat_luma_rms": 9.596586346668209,
+      "flat_chroma_by_box": [
+        9.266980583984028,
+        13.31926325358961,
+        6.237603495200002,
+        0.8698484309171522
+      ],
+      "text_edge_gradient_ratio": 0.9999691672982285,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 3.089474758668961,
+      "palette_mean_shifts": [
+        [
+          4.945755693581781,
+          -0.6492753623188321,
+          -8.685300207039347
+        ],
+        [
+          5.593772893772893,
+          -1.0652014652014543,
+          -5.955311355311352
+        ],
+        [
+          -0.7029761904761926,
+          0.13908730158732396,
+          0.2831349206349216
+        ]
+      ],
+      "palette_max_abs_shift": 8.685300207039347
+    },
+    "dsp": {
+      "flat_chroma_rms": 9.131544774102554,
+      "flat_luma_rms": 8.830143803581969,
+      "flat_chroma_by_box": [
+        6.850065029820077,
+        14.193835308137174,
+        9.086000244276992,
+        1.6114241339484912
+      ],
+      "text_edge_gradient_ratio": 1.0000645553686072,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 0.010751747401985088,
+      "palette_mean_shifts": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.7300366300366363,
+          -0.4010989010988908,
+          -0.111721611721606
+        ],
+        [
+          -0.41031746031745797,
+          -1.4259920634920604,
+          -1.1182539682539527
+        ]
+      ],
+      "palette_max_abs_shift": 1.4259920634920604
+    },
+    "cnn": {
+      "flat_chroma_rms": 12.370376209503288,
+      "flat_luma_rms": 9.366514629291148,
+      "flat_chroma_by_box": [
+        13.258665340469427,
+        16.09576539772728,
+        13.147247275700419,
+        2.0949579902536004
+      ],
+      "text_edge_gradient_ratio": 0.9999438628297156,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 0.001487357461576599,
+      "palette_mean_shifts": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.02454212454212268,
+          0.01941391941392112,
+          0.013186813186820245
+        ],
+        [
+          0.04682539682539755,
+          0.014880952380963208,
+          0.05158730158731828
+        ]
+      ],
+      "palette_max_abs_shift": 0.05158730158731828
+    },
+    "screen": {
+      "flat_chroma_rms": 9.119151444282336,
+      "flat_luma_rms": 8.603394841303407,
+      "flat_chroma_by_box": [
+        6.812036892071682,
+        14.194004269987614,
+        9.06836763327214,
+        1.5895901633680303
+      ],
+      "text_edge_gradient_ratio": 1.0000065036828287,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 0.010887845470364645,
+      "palette_mean_shifts": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.693772893772902,
+          -0.36849816849817785,
+          -0.09853479853478575
+        ],
+        [
+          -0.3813492063491992,
+          -1.3753968253968196,
+          -1.0551587301587233
+        ]
+      ],
+      "palette_max_abs_shift": 1.3753968253968196
+    }
+  }
+}

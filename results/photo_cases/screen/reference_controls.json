@@ -1,0 +1,261 @@
+{
+  "seed": 91342,
+  "noise_8bit": 1.2,
+  "jpeg_quality": 85,
+  "jpeg_subsampling": "4:2:0",
+  "rows": [
+    {
+      "page": "digital",
+      "condition": "no_added_band",
+      "input_sha256": "ce71212f93311fafd89e3074882fe53c4f4f5c1496dbb4d29b8f891754f1e132",
+      "accepted": false,
+      "reason": "periodic estimate did not predict validation blocks",
+      "output_identical_to_input": true,
+      "scores": {
+        "input": {
+          "psnr": 39.60361862182617,
+          "ssim": 0.9861047267913818
+        },
+        "previous": {
+          "psnr": 35.10866928100586,
+          "ssim": 0.9875410199165344
+        },
+        "dsp": {
+          "psnr": 39.60361862182617,
+          "ssim": 0.9861047267913818
+        },
+        "matched_cnn": {
+          "psnr": 39.60361862182617,
+          "ssim": 0.9861047267913818
+        },
+        "screen": {
+          "psnr": 39.60361862182617,
+          "ssim": 0.9861047267913818
+        }
+      }
+    },
+    {
+      "page": "digital",
+      "condition": "sinusoid",
+      "input_sha256": "c8035cd399d79db0f2572633abdb0d5a969cbcbf1d5ba9afb2bca2e5a3950916",
+      "accepted": true,
+      "reason": "validated repeating background",
+      "output_identical_to_input": false,
+      "scores": {
+        "input": {
+          "psnr": 37.02768325805664,
+          "ssim": 0.9834945201873779
+        },
+        "previous": {
+          "psnr": 33.99329376220703,
+          "ssim": 0.9850433468818665
+        },
+        "dsp": {
+          "psnr": 39.157875061035156,
+          "ssim": 0.9836852550506592
+        },
+        "matched_cnn": {
+          "psnr": 37.07699203491211,
+          "ssim": 0.9847772717475891
+        },
+        "screen": {
+          "psnr": 39.278438568115234,
+          "ssim": 0.9857573509216309
+        }
+      }
+    },
+    {
+      "page": "digital",
+      "condition": "triangle",
+      "input_sha256": "696247c799dc5684e8464e8c4c1ba6a73bae62c4e4a70965389ed97c8b528d99",
+      "accepted": true,
+      "reason": "validated repeating background",
+      "output_identical_to_input": false,
+      "scores": {
+        "input": {
+          "psnr": 36.47907638549805,
+          "ssim": 0.9801488518714905
+        },
+        "previous": {
+          "psnr": 33.691558837890625,
+          "ssim": 0.981757402420044
+        },
+        "dsp": {
+          "psnr": 38.918418884277344,
+          "ssim": 0.9823880195617676
+        },
+        "matched_cnn": {
+          "psnr": 36.52267837524414,
+          "ssim": 0.9814537167549133
+        },
+        "screen": {
+          "psnr": 39.03150177001953,
+          "ssim": 0.984612762928009
+        }
+      }
+    },
+    {
+      "page": "digital",
+      "condition": "local_chirp",
+      "input_sha256": "0773bdf8ea71f6e44affbc5af6b3b55a4700628a0dc7356b91964b72cc88791f",
+      "accepted": false,
+      "reason": "periodic estimate did not predict validation blocks",
+      "output_identical_to_input": true,
+      "scores": {
+        "input": {
+          "psnr": 38.72483825683594,
+          "ssim": 0.9845595359802246
+        },
+        "previous": {
+          "psnr": 34.77027130126953,
+          "ssim": 0.9861063361167908
+        },
+        "dsp": {
+          "psnr": 38.72483825683594,
+          "ssim": 0.9845595359802246
+        },
+        "matched_cnn": {
+          "psnr": 38.72483825683594,
+          "ssim": 0.9845595359802246
+        },
+        "screen": {
+          "psnr": 38.72483825683594,
+          "ssim": 0.9845595359802246
+        }
+      }
+    },
+    {
+      "page": "handwriting",
+      "condition": "no_added_band",
+      "input_sha256": "f7a57caf0d328f9f654472933495c89ab86966976097bbcdf65050ef6caad6aa",
+      "accepted": false,
+      "reason": "periodic estimate did not predict validation blocks",
+      "output_identical_to_input": true,
+      "scores": {
+        "input": {
+          "psnr": 39.278873443603516,
+          "ssim": 0.9483420252799988
+        },
+        "previous": {
+          "psnr": 37.19385528564453,
+          "ssim": 0.9330293536186218
+        },
+        "dsp": {
+          "psnr": 39.278873443603516,
+          "ssim": 0.9483420252799988
+        },
+        "matched_cnn": {
+          "psnr": 39.278873443603516,
+          "ssim": 0.9483420252799988
+        },
+        "screen": {
+          "psnr": 39.278873443603516,
+          "ssim": 0.9483420252799988
+        }
+      }
+    },
+    {
+      "page": "handwriting",
+      "condition": "sinusoid",
+      "input_sha256": "d2a3da7d91b3017061830daa3d114d8858d12a162f4f74864a88b3d7f69e8f8e",
+      "accepted": false,
+      "reason": "periodic estimate did not predict validation blocks",
+      "output_identical_to_input": true,
+      "scores": {
+        "input": {
+          "psnr": 38.307884216308594,
+          "ssim": 0.9477136731147766
+        },
+        "previous": {
+          "psnr": 36.53208923339844,
+          "ssim": 0.9325191378593445
+        },
+        "dsp": {
+          "psnr": 38.307884216308594,
+          "ssim": 0.9477136731147766
+        },
+        "matched_cnn": {
+          "psnr": 38.307884216308594,
+          "ssim": 0.9477136731147766
+        },
+        "screen": {
+          "psnr": 38.307884216308594,
+          "ssim": 0.9477136731147766
+        }
+      }
+    },
+    {
+      "page": "handwriting",
+      "condition": "triangle",
+      "input_sha256": "96f57bbe33b4b901ed514fc18636384e8c9eb334fad0183ccf81a8f002a392ae",
+      "accepted": true,
+      "reason": "validated repeating background",
+      "output_identical_to_input": false,
+      "scores": {
+        "input": {
+          "psnr": 38.047889709472656,
+          "ssim": 0.9470188617706299
+        },
+        "previous": {
+          "psnr": 36.33726501464844,
+          "ssim": 0.9317281246185303
+        },
+        "dsp": {
+          "psnr": 38.925357818603516,
+          "ssim": 0.9469019770622253
+        },
+        "matched_cnn": {
+          "psnr": 38.168663024902344,
+          "ssim": 0.949812650680542
+        },
+        "screen": {
+          "psnr": 39.14502716064453,
+          "ssim": 0.9506950378417969
+        }
+      }
+    },
+    {
+      "page": "handwriting",
+      "condition": "local_chirp",
+      "input_sha256": "ccab34ceacb67f25951489946d423fcc0c301d59d527069ece6438da1cf3f069",
+      "accepted": false,
+      "reason": "periodic estimate did not predict validation blocks",
+      "output_identical_to_input": true,
+      "scores": {
+        "input": {
+          "psnr": 39.00104904174805,
+          "ssim": 0.9481938481330872
+        },
+        "previous": {
+          "psnr": 36.98604965209961,
+          "ssim": 0.9327678084373474
+        },
+        "dsp": {
+          "psnr": 39.00104904174805,
+          "ssim": 0.9481938481330872
+        },
+        "matched_cnn": {
+          "psnr": 39.00104904174805,
+          "ssim": 0.9481938481330872
+        },
+        "screen": {
+          "psnr": 39.00104904174805,
+          "ssim": 0.9481938481330872
+        }
+      }
+    }
+  ],
+  "intentional_slide_pattern": {
+    "input_sha256": "c8035cd399d79db0f2572633abdb0d5a969cbcbf1d5ba9afb2bca2e5a3950916",
+    "scores": {
+      "input": {
+        "psnr": 39.5563850402832,
+        "ssim": 0.985362708568573
+      },
+      "screen": {
+        "psnr": 37.63544464111328,
+        "ssim": 0.984341561794281
+      }
+    }
+  }
+}

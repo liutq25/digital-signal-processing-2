@@ -1,0 +1,30 @@
+{
+  "local_references": 97,
+  "checks": {
+    "sklearn/datasets/images/china.jpg": {
+      "closest": "kodim20.png",
+      "mean_thumbnail_rgb_error": 0.19073733660130718
+    },
+    "sklearn/datasets/images/flower.jpg": {
+      "closest": "rocket.jpg",
+      "mean_thumbnail_rgb_error": 0.17088822508169935
+    },
+    "matplotlib/mpl-data/sample_data/grace_hopper.jpg": {
+      "closest": "0002.png",
+      "mean_thumbnail_rgb_error": 0.18434180964052285
+    },
+    "skimage/data/motorcycle_left.png": {
+      "closest": "0034.png",
+      "mean_thumbnail_rgb_error": 0.17399024714052289
+    },
+    "skimage/data/hubble_deep_field.jpg": {
+      "closest": "0016.png",
+      "mean_thumbnail_rgb_error": 0.17842881944444444
+    },
+    "skimage/data/retina.jpg": {
+      "closest": "kodim02.png",
+      "mean_thumbnail_rgb_error": 0.19083563112745097
+    }
+  },
+  "limitation": "Thumbnail comparison of available local source images; crops and public model training sets unaudited."
+}

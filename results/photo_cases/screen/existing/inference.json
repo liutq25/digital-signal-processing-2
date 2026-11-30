@@ -1,0 +1,103 @@
+{
+  "source_profile": "Display P3",
+  "source_orientation": 1,
+  "embedded_icc_sha256": "e468e89239fc0493d5e8fb9b014e91b210c6caa73c81edf04c3d21a734f377cc",
+  "output_size": [
+    1279,
+    1706
+  ],
+  "model": "D_511.pt",
+  "weights_sha256": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+  "peaks": [
+    {
+      "peak_ratio": 7.843970564110043,
+      "conditional_validation_mse_reduction": 0.0010073029532242095,
+      "joint_condition": 31.10245269347602,
+      "conditional_block_mse_reductions": [
+        0.0005023185492623178,
+        0.0006043058957594383,
+        0.0012014609957682193,
+        0.0017426519594229833
+      ],
+      "initialization": "split_peak",
+      "accepted_group_size": 2,
+      "optimizer_success": true,
+      "optimizer_iterations": 52,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 3,
+      "block_cosines": [
+        0.920248482507437,
+        0.9344630095372346,
+        0.9425168952938634,
+        0.9898164926395654
+      ],
+      "ky": 31.222438620383937,
+      "kx": -0.6482123068678297,
+      "fy": 0.018301546670799494,
+      "fx": -0.0005068118114682015,
+      "qyy": 6.0,
+      "qxx": 0.240843568581483,
+      "qxy": 0.8834834537365822,
+      "amplitude_rgb": [
+        0.035333146397464266,
+        0.034730506501585975,
+        0.027307582248514924
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 31,
+      "joint_fit_samples": 80000
+    },
+    {
+      "peak_ratio": 7.843970564110043,
+      "conditional_validation_mse_reduction": 0.0010073029532242095,
+      "joint_condition": 31.10245269347602,
+      "conditional_block_mse_reductions": [
+        0.0005023185492623178,
+        0.0006043058957594383,
+        0.0012014609957682193,
+        0.0017426519594229833
+      ],
+      "initialization": "split_peak",
+      "accepted_group_size": 2,
+      "optimizer_success": true,
+      "optimizer_iterations": 52,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.8133488547145964,
+        0.8827890618696458,
+        0.9551222900666713,
+        0.9972666966735223
+      ],
+      "ky": 32.062908091383584,
+      "kx": -0.38310713465195845,
+      "fy": 0.018794201694832112,
+      "fx": -0.0002995364618076297,
+      "qyy": 2.5114005317926495,
+      "qxx": 0.18822899842734833,
+      "qxy": -0.05383429198872353,
+      "amplitude_rgb": [
+        0.057123312332137105,
+        0.05671668846898802,
+        0.04227586748796803
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 31,
+      "joint_fit_samples": 80000
+    }
+  ],
+  "phase": {
+    "selected": "quadratic",
+    "validation_mse_gain": 0.0
+  },
+  "periodic": true,
+  "source_sha256": "5f620b2df920f9f753a2618b67da78672d6d8c42f60b2f13c5efd79911a8e77a",
+  "output_icc_sha256": "e468e89239fc0493d5e8fb9b014e91b210c6caa73c81edf04c3d21a734f377cc",
+  "portable_profile": "sRGB",
+  "rendering_intent": "relative colorimetric",
+  "keep_tone_requested": true,
+  "keep_tone_applied": false,
+  "tone_sigma_pixels": null
+}

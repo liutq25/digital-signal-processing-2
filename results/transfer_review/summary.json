@@ -1,0 +1,205 @@
+{
+  "scenes": [
+    "astronaut.png",
+    "coffee.png",
+    "chelsea.png",
+    "rocket.jpg"
+  ],
+  "observations": 12,
+  "frozen_protocol_sha256": "47b64b292c2fc5b3153bb6ac0518aab3f41b754440d76d2c0c0801bd5955e88d",
+  "exact_rgb_duplicates": 0,
+  "local_files_compared": 93,
+  "groups": {
+    "lossless_stripes": {
+      "course": {
+        "v2": {
+          "psnr": 27.237170219421387,
+          "ssim": 0.7617981284856796
+        },
+        "v3": {
+          "psnr": 29.418675422668457,
+          "ssim": 0.8215253949165344
+        }
+      },
+      "drunet": {
+        "v2": {
+          "psnr": 27.989115715026855,
+          "ssim": 0.7760374248027802
+        },
+        "v3": {
+          "psnr": 32.47164297103882,
+          "ssim": 0.9047047197818756
+        }
+      },
+      "detection": {
+        "matched": 10,
+        "detected": 10,
+        "expected": 10
+      }
+    },
+    "jpeg75_stripes": {
+      "course": {
+        "v2": {
+          "psnr": 25.42745065689087,
+          "ssim": 0.6540286988019943
+        },
+        "v3": {
+          "psnr": 26.177316188812256,
+          "ssim": 0.6747298091650009
+        }
+      },
+      "drunet": {
+        "v2": {
+          "psnr": 23.131675243377686,
+          "ssim": 0.4930587485432625
+        },
+        "v3": {
+          "psnr": 23.50468635559082,
+          "ssim": 0.4992682859301567
+        }
+      },
+      "detection": {
+        "matched": 10,
+        "detected": 10,
+        "expected": 10
+      }
+    },
+    "lossless_gaussian": {
+      "course": {
+        "v2": {
+          "psnr": 29.2903151512146,
+          "ssim": 0.804894745349884
+        },
+        "v3": {
+          "psnr": 29.60307741165161,
+          "ssim": 0.8295252472162247
+        }
+      },
+      "drunet": {
+        "v2": {
+          "psnr": 32.118130683898926,
+          "ssim": 0.8824231624603271
+        },
+        "v3": {
+          "psnr": 32.9064359664917,
+          "ssim": 0.9178321361541748
+        }
+      },
+      "detection": {
+        "matched": 0,
+        "detected": 0,
+        "expected": 0
+      }
+    }
+  },
+  "phase_controls": [
+    {
+      "image": "kodim22.png",
+      "seed": 20262715,
+      "rank": "middle",
+      "max_curvature_mae": 0.0411853892323128,
+      "group_median": 0.04128849597235702,
+      "metrics": {
+        "estimated": {
+          "psnr": 27.99451446533203,
+          "ssim": 0.7363348603248596,
+          "estimated_sigma": 0.19278240203857422
+        },
+        "oracle_frequency_curvature": {
+          "psnr": 27.990568161010742,
+          "ssim": 0.7365078926086426,
+          "estimated_sigma": 0.1923762559890747
+        }
+      }
+    },
+    {
+      "image": "kodim19.png",
+      "seed": 20262514,
+      "rank": "worst",
+      "max_curvature_mae": 0.5864227870505238,
+      "group_median": 0.04128849597235702,
+      "metrics": {
+        "estimated": {
+          "psnr": 24.181135177612305,
+          "ssim": 0.6813240051269531,
+          "estimated_sigma": 0.10104625672101974
+        },
+        "oracle_frequency_curvature": {
+          "psnr": 31.88869285583496,
+          "ssim": 0.8654613494873047,
+          "estimated_sigma": 0.09985987842082977
+        }
+      }
+    }
+  ],
+  "jpeg_sampling_followup": {
+    "image": "astronaut.png",
+    "seed": 20261123,
+    "quality": 75,
+    "selection": "First listed scene, exploratory follow-up",
+    "metrics": {
+      "444": {
+        "psnr": 25.20895004272461,
+        "ssim": 0.7288004755973816,
+        "sigma": 0.0984237864613533,
+        "matching": {
+          "expected": 3,
+          "detected": 3,
+          "matched": 3,
+          "errors": [
+            {
+              "truth_index": 0,
+              "peak_index": 0,
+              "frequency_cycles": 0.001539521511068717,
+              "curvature_mae": 0.04461926035214626
+            },
+            {
+              "truth_index": 1,
+              "peak_index": 1,
+              "frequency_cycles": 0.0036023085454332084,
+              "curvature_mae": 0.09397825164454325
+            },
+            {
+              "truth_index": 2,
+              "peak_index": 2,
+              "frequency_cycles": 0.0036746391270731545,
+              "curvature_mae": 0.03125003984955629
+            }
+          ]
+        }
+      },
+      "420": {
+        "psnr": 22.19620132446289,
+        "ssim": 0.5556328296661377,
+        "sigma": 0.0633421540260315,
+        "matching": {
+          "expected": 3,
+          "detected": 3,
+          "matched": 3,
+          "errors": [
+            {
+              "truth_index": 0,
+              "peak_index": 0,
+              "frequency_cycles": 0.0034409035852341193,
+              "curvature_mae": 0.039883507696055864
+            },
+            {
+              "truth_index": 1,
+              "peak_index": 1,
+              "frequency_cycles": 0.005473062033407544,
+              "curvature_mae": 0.0926551194928545
+            },
+            {
+              "truth_index": 2,
+              "peak_index": 2,
+              "frequency_cycles": 0.004304867640905927,
+              "curvature_mae": 0.03903252446980543
+            }
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Four packaged skimage photographs; one seed per photo at 25/255. Synthetic observations. Lossless means no added compression after noise. Public DRUNet training overlap unknown.",
+  "review_script_sha256": "2f0b3436fb29cd758c0fde28814d81629e66f9767580a0e4fedccc8ffd6ed76c"
+}

@@ -1,0 +1,67 @@
+{
+  "lock": "1f329d0460ff628386eac86506b7e25494d190ee4687bef058d8083d2e64cdd0",
+  "seed": 511,
+  "steps": 480,
+  "weights": {
+    "synthetic_high_raw": "a16a2700d00e9f9da5c8304d5b2d026255bd9343d6f6dff60b339207131add15",
+    "synthetic_high_fft": "4738255d4436c49b8d302cbfd42b913342055f3a74b9909abe2092edffd51eae",
+    "real_low_raw": "7dbbf9f8a75bb6bf8fa6edc3d0b77dce2edf438f22690d3c0ba2e01730376295",
+    "real_low_fft": "e9aaa52829b7e3abb4c9f1500e2d79ca8d637ac92265c82d120a6f08260e8b52"
+  },
+  "trace": [
+    {
+      "step": 80,
+      "mean_mse": {
+        "synthetic_high_raw": 0.01729225522140041,
+        "synthetic_high_fft": 0.017341334046795963,
+        "real_low_raw": 0.0015489531084313056,
+        "real_low_fft": 0.001657004996377509
+      }
+    },
+    {
+      "step": 160,
+      "mean_mse": {
+        "synthetic_high_raw": 0.015430230606580154,
+        "synthetic_high_fft": 0.015442961413646117,
+        "real_low_raw": 0.0013998942013131455,
+        "real_low_fft": 0.0014526425416988785
+      }
+    },
+    {
+      "step": 240,
+      "mean_mse": {
+        "synthetic_high_raw": 0.014417106498149224,
+        "synthetic_high_fft": 0.014457756342017092,
+        "real_low_raw": 0.0012913847538584377,
+        "real_low_fft": 0.0014084278853260912
+      }
+    },
+    {
+      "step": 320,
+      "mean_mse": {
+        "synthetic_high_raw": 0.01583828337606974,
+        "synthetic_high_fft": 0.01589024017448537,
+        "real_low_raw": 0.0012671165008214303,
+        "real_low_fft": 0.0013517307481379249
+      }
+    },
+    {
+      "step": 400,
+      "mean_mse": {
+        "synthetic_high_raw": 0.01350143784948159,
+        "synthetic_high_fft": 0.013562996714608744,
+        "real_low_raw": 0.001253550435649231,
+        "real_low_fft": 0.001353666124487063
+      }
+    },
+    {
+      "step": 480,
+      "mean_mse": {
+        "synthetic_high_raw": 0.014711099737905898,
+        "synthetic_high_fft": 0.014832253957865759,
+        "real_low_raw": 0.0012165115273091941,
+        "real_low_fft": 0.0013636963340104558
+      }
+    }
+  ]
+}

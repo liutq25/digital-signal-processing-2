@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拍屏原图与恢复图 · 同位置盲评</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #f7f6f0; color: #202826; font: 16px/1.55 "Microsoft YaHei", sans-serif }
+  main { max-width: 1120px; margin: auto; padding: 24px 18px }
+  h1 { font-size: clamp(22px, 3.2vw, 32px); margin: 0 0 6px }
+  p { margin: 6px 0 14px }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px }
+  button, select { padding: 7px 13px; border: 1px solid #81908a; border-radius: 4px; color: inherit; background: white; font: inherit }
+  button { cursor: pointer }
+  button[aria-pressed="true"] { background: #164b42; border-color: #164b42; color: white }
+  #frame { background: #222; width: 100%; height: 65vh; min-height: 220px; overflow: auto; border-radius: 4px }
+  #frame img { display: block; width: 100%; height: 100%; object-fit: contain }
+  #frame.native img { width: auto; height: auto; max-width: none }
+  #answer { min-height: 1.6em; color: #164b42; font-weight: 600 }
+  a { color: #15564c; margin-right: 14px }
+</style>
+<main>
+  <h1>实拍屏幕上的弱斜纹</h1>
+  <p>先切换 A、B 看浅色底纹，再看同一行字的细笔画。两项都可以回答“看不出差别”。每次打开页面会随机分配 A、B。</p>
+  <div class="controls">
+    <button id="a" type="button" aria-pressed="true">A</button>
+    <button id="b" type="button" aria-pressed="false">B</button>
+    <select id="zoom" aria-label="查看区域">
+      <option value="all">全图</option><option value="text">原尺寸 · 文字</option><option value="blank">原尺寸 · 页底空白</option>
+    </select>
+    <button id="reveal" type="button">揭晓图片来源</button>
+  </div>
+  <div id="frame" tabindex="0"><img id="photo" width="1279" height="1706" alt="当前盲评画面"></div>
+  <p id="answer" aria-live="polite"></p>
+  <p><a href="comparison.png">查看带标注的对照图</a> <a href="restored/restored_srgb.png">打开完整恢复图</a> <a href="display_reference.png">打开可拍摄的已知参考页</a></p>
+</main>
+<script>
+  const files = ["original_srgb.png", "restored/restored_srgb.png"];
+  const labels = ["拍屏原图", "新版恢复图"];
+  const order = Math.random() < .5 ? [0, 1] : [1, 0];
+  const frame = document.getElementById("frame"), photo = document.getElementById("photo");
+  const zoom = document.getElementById("zoom");
+  function show(index) {
+    photo.src = files[order[index]];
+    document.getElementById("a").setAttribute("aria-pressed", String(index === 0));
+    document.getElementById("b").setAttribute("aria-pressed", String(index === 1));
+  }
+  document.getElementById("a").onclick = () => show(0);
+  document.getElementById("b").onclick = () => show(1);
+  document.getElementById("reveal").onclick = () => {
+    document.getElementById("answer").textContent = "A 为" + labels[order[0]] + "，B 为" + labels[order[1]] + "。";
+  };
+  zoom.onchange = () => {
+    frame.classList.toggle("native", zoom.value !== "all");
+    frame.scrollLeft = zoom.value === "text" ? 135 : 0;
+    frame.scrollTop = zoom.value === "text" ? 480 : zoom.value === "blank" ? 1260 : 0;
+  };
+  show(0);
+  const preload = new Image();
+  preload.src = files[order[1]];
+</script>
+</html>

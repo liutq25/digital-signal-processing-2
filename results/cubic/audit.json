@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "locked_sha256": "b8927543c1c97e7330143e26255672e1ad555065ebab2b2c60d403e0fd4c3202",
+  "summary_sha256": "03cf69e76c439d936a3fdb34013b9738025d510212c99e70106749df696d52cf",
+  "unique_new_sources": 30,
+  "prior_sources_excluded": 60,
+  "regenerated_inputs": 318,
+  "max_input_psnr_error_db": 2.3582522317155963e-06,
+  "primary_and_interval_recomputed": true,
+  "fallback_predictions_checked": 177,
+  "normal_cli_bit_identical": true,
+  "default_cli_rmse_gap": 5.544499388762669e-06,
+  "texture_bypass_bit_identical": true,
+  "printed_page_opencv_pillow_pixels_identical": true,
+  "bypass_diagnostics": [
+    {
+      "name": "brick",
+      "sigma": 0,
+      "automatic": 26.297760009765625,
+      "bypass": 37.53319549560547
+    },
+    {
+      "name": "brick",
+      "sigma": 25,
+      "automatic": 25.204788208007812,
+      "bypass": 31.020776748657227
+    },
+    {
+      "name": "page",
+      "sigma": 0,
+      "automatic": 22.71794319152832,
+      "bypass": 26.5166072845459
+    },
+    {
+      "name": "page",
+      "sigma": 25,
+      "automatic": 21.744285583496094,
+      "bypass": 24.85800552368164
+    },
+    {
+      "name": "intentional_grating",
+      "sigma": 0,
+      "automatic": 18.358489990234375,
+      "bypass": 20.03189468383789
+    },
+    {
+      "name": "intentional_grating",
+      "sigma": 25,
+      "automatic": 18.262197494506836,
+      "bypass": 19.257057189941406
+    }
+  ],
+  "restored_png_sha256": "b82bd93a16afb9acfaefe1bd61ebbcf3962082651d3c0827522c67f2f36cf131",
+  "cli_folder": "cli/CV_cubic-stripes"
+}

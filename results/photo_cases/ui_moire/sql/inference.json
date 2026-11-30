@@ -1,0 +1,64 @@
+{
+  "source_format": "PNG",
+  "source_profile": "untagged (assumed sRGB)",
+  "source_orientation": 1,
+  "embedded_icc_sha256": null,
+  "output_size": [
+    1794,
+    1026
+  ],
+  "model": "D_511.pt",
+  "weights_sha256": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+  "cnn_calls": 17,
+  "noise_sigma": 0.0008615631377324462,
+  "peaks": [],
+  "phase": {
+    "selected": "local_screen_spectra"
+  },
+  "screen_moire": {
+    "accepted": true,
+    "octaves": [
+      {
+        "scale": 1,
+        "windows": 1972,
+        "accepted_windows": 958
+      },
+      {
+        "scale": 2,
+        "windows": 540,
+        "accepted_windows": 304
+      },
+      {
+        "scale": 4,
+        "windows": 160,
+        "accepted_windows": 0
+      },
+      {
+        "scale": 8,
+        "windows": 54,
+        "accepted_windows": 0
+      },
+      {
+        "scale": 16,
+        "windows": 20,
+        "accepted_windows": 0
+      }
+    ],
+    "window_pixels": 64,
+    "hop_pixels": 32,
+    "reason": "local chromatic peaks",
+    "cnn_support_mean": 0.435206800699234,
+    "subtracted": true,
+    "cnn_calls": 17,
+    "cnn_detail_fraction": 0.25,
+    "cnn_limit_8bit": 2.0
+  },
+  "periodic": true,
+  "source_sha256": "08c8551bb43e0e4ec562d08175618116be16e66f0d879aaae668d08b78c129b5",
+  "output_icc_sha256": "3c7f9ad51f4ed0eebbb116572f69bb703e8dde2d75f58c8d0e2d989696f185bb",
+  "portable_profile": "sRGB",
+  "rendering_intent": "relative colorimetric",
+  "keep_tone_requested": false,
+  "keep_tone_applied": true,
+  "tone_sigma_pixels": 8.0
+}

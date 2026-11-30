@@ -1,0 +1,166 @@
+{
+  "development": "SQL capture and light UI controls. Both attachments were visible initially.",
+  "transfer": "Apply the same algorithm to the Explorer capture, two UI backgrounds and UHDM 0000..0002. No tuning on their scores.",
+  "public_crop": [
+    1408,
+    568,
+    2432,
+    1592
+  ],
+  "public_ids": [
+    "0000",
+    "0001",
+    "0002"
+  ],
+  "algorithm": {
+    "restore_photo.py": "b0bc3eb6b7326d73a5afb27d3a81e36046bacac9128eada601d46a42c3953180",
+    "screen_moire.py": "5bb9fff92fbc0966efdb63ee64cefe1b823897744c66b0ed3d5ef12a4f3a8849",
+    "screen_banding.py": "161c0f22c3c8843f2df2e8ed11f06f4d7b3045bda91f838c38d287f7fca18e7e"
+  },
+  "weights": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+  "cases": {
+    "sql": {
+      "source": "screen_sql.png",
+      "sha256": "08c8551bb43e0e4ec562d08175618116be16e66f0d879aaae668d08b78c129b5",
+      "flat": [
+        [
+          652,
+          192,
+          912,
+          324
+        ],
+        [
+          920,
+          410,
+          1208,
+          555
+        ],
+        [
+          650,
+          708,
+          935,
+          860
+        ],
+        [
+          1410,
+          740,
+          1698,
+          888
+        ]
+      ],
+      "text": [
+        [
+          58,
+          194,
+          550,
+          411
+        ],
+        [
+          29,
+          674,
+          477,
+          925
+        ]
+      ],
+      "color": [
+        [
+          125,
+          32,
+          1120,
+          68
+        ],
+        [
+          35,
+          132,
+          170,
+          147
+        ],
+        [
+          820,
+          343,
+          1340,
+          352
+        ]
+      ],
+      "detail": [
+        410,
+        175,
+        1100,
+        514
+      ]
+    },
+    "explorer": {
+      "source": "screen_explorer.jpg",
+      "sha256": "91cd0c22a05797407a77ed6a9d6e689f1ce01cd21967bb2204b1e1748365c345",
+      "flat": [
+        [
+          920,
+          620,
+          1432,
+          1036
+        ],
+        [
+          1510,
+          1020,
+          2022,
+          1436
+        ],
+        [
+          2120,
+          1250,
+          2632,
+          1666
+        ],
+        [
+          3200,
+          1250,
+          3712,
+          1666
+        ]
+      ],
+      "text": [
+        [
+          828,
+          268,
+          1150,
+          454
+        ],
+        [
+          1340,
+          265,
+          2049,
+          454
+        ]
+      ],
+      "color": [
+        [
+          10,
+          56,
+          125,
+          98
+        ],
+        [
+          75,
+          300,
+          110,
+          378
+        ],
+        [
+          787,
+          323,
+          827,
+          449
+        ]
+      ],
+      "detail": [
+        960,
+        200,
+        2340,
+        878
+      ]
+    }
+  },
+  "flat_statistic": "Pooled RMS of R-G and B-G after independent planar detrending per fixed box, in native 8-bit encoded RGB.",
+  "text_statistic": "Sum of output Sobel luma gradient magnitude divided by input sum on input-defined edges >=12.",
+  "palette_statistic": "Largest absolute mean RGB channel shift across three prespecified interface color boxes."
+}

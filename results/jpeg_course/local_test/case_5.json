@@ -1,0 +1,132 @@
+[
+  {
+    "image": "retina",
+    "seed": 271629,
+    "stripes": true,
+    "repeat": 0,
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 1,
+          "frequency_cycles": 0.01038911627606685,
+          "curvature_mae": 0.027789082789018732
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 0,
+          "frequency_cycles": 0.015614815235669422,
+          "curvature_mae": 0.02122271879160424
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 27.47113037109375,
+        "ssim": 0.5938865542411804
+      },
+      "local": {
+        "psnr": 27.6552734375,
+        "ssim": 0.6043951511383057
+      },
+      "V3_Course": {
+        "psnr": 24.991567611694336,
+        "ssim": 0.39546528458595276
+      }
+    }
+  },
+  {
+    "image": "retina",
+    "seed": 271629,
+    "stripes": false,
+    "repeat": 0,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 27.77887535095215,
+        "ssim": 0.7015244364738464
+      },
+      "local": {
+        "psnr": 27.77887535095215,
+        "ssim": 0.7015244364738464
+      },
+      "V3_Course": {
+        "psnr": 26.833194732666016,
+        "ssim": 0.438884973526001
+      }
+    }
+  },
+  {
+    "image": "retina",
+    "seed": 271630,
+    "stripes": true,
+    "repeat": 1,
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 1,
+          "frequency_cycles": 0.009843573818243523,
+          "curvature_mae": 0.0788829332081004
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 0,
+          "frequency_cycles": 0.007393535759691014,
+          "curvature_mae": 0.04783434083768564
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 26.162073135375977,
+        "ssim": 0.5238491892814636
+      },
+      "local": {
+        "psnr": 26.224231719970703,
+        "ssim": 0.5294895172119141
+      },
+      "V3_Course": {
+        "psnr": 23.437637329101562,
+        "ssim": 0.36016741394996643
+      }
+    }
+  },
+  {
+    "image": "retina",
+    "seed": 271630,
+    "stripes": false,
+    "repeat": 1,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 26.767452239990234,
+        "ssim": 0.5785407423973083
+      },
+      "local": {
+        "psnr": 26.767452239990234,
+        "ssim": 0.5785407423973083
+      },
+      "V3_Course": {
+        "psnr": 24.154150009155273,
+        "ssim": 0.364799827337265
+      }
+    }
+  }
+]

@@ -1,0 +1,27 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>真实拍屏训练数据消融 · DSP 课程实验</title><style>
+body{font:17px/1.75 "Microsoft YaHei",sans-serif;color:#172f39;background:#fbfbf8;max-width:1050px;margin:0 auto;padding:3vw}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.2}h2{margin-top:2em;font-size:24px}a{color:#09695e}img{max-width:100%;height:auto}
+table{border-collapse:collapse;width:min(100%,700px);font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #ccd7d7;padding:.32em .65em;text-align:right}
+th:first-child{text-align:left}figcaption{color:#475c63;font-size:15px}figure{margin:1.3em 0}nav{display:flex;gap:1.25em;flex-wrap:wrap}nav a{white-space:nowrap}
+.compare{position:relative;max-width:680px;aspect-ratio:1;--split:50%}.compare img{position:absolute;width:100%;inset:0}.compare .after{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.compare:after{position:absolute;content:"";top:0;bottom:0;left:var(--split);border-left:2px solid white;box-shadow:0 0 2px #333}
+input[type=range]{width:min(100%,680px);accent-color:#09695e}select{padding:.25em .45em;font:inherit}
+</style><main><nav><a href="../paired_moire/index.html">前一轮拍屏对照</a><a href="README.md">完整实验说明</a><a href="summary.json">逐项统计</a></nav>
+<h1>真实拍屏训练数据能改善多少</h1><p>同一轻量 CNN、同一批底图、相同训练步数，开启局部频谱处理后，实拍微调相对合成微调在 36 个新实拍场景上的平均差值为 +0.798 dB（95% 区间 +0.203 至 +1.425）。其中 24 个场景上升、0 个持平、12 个下降。区间完全位于零以上，支持在这批实拍样本上采用实拍微调。</p><p>28 个验证场景选中 实拍 · 频谱 + CNN，三个训练种子的验证均值为 19.018 dB。预定交付的种子 511 在新实拍上达到 18.106 dB / SSIM 0.6602，相对输入为 +1.235 dB，相对微调前课程 CNN 为 +0.781 dB。</p><h2>36 个新场景的配对表现</h2><figure><a href="paired_effects.png"><img src="paired_effects.png" loading="lazy" alt="每个实拍场景的主差值与六种训练方案的增益"></a><figcaption>每个实拍场景的主差值与六种训练方案的增益</figcaption></figure><h2>下中位样本与最低差值样本</h2><figure><a href="paired_cases.png"><img src="paired_cases.png" loading="lazy" alt="同位置的实拍输入、合成微调、实拍微调与配对参考"></a><figcaption>同位置的实拍输入、合成微调、实拍微调与配对参考</figcaption></figure><label>完整实拍裁块 <select id="example"><option value="median">下中位样本 0388</option>
+<option value="worst">最低差值样本 0200</option></select></label>
+<p>左侧为验证集选中的模型，右侧为拍摄输入。拖动滑块比较同一位置。</p>
+<div class="compare" id="frame"><img id="before" src="examples/median/input.png" alt="原始拍摄输入">
+<img id="after" class="after" src="examples/median/real_fft.png" alt="选定模型输出"></div>
+<input id="slider" type="range" min="0" max="100" value="50" aria-label="移动处理前后分界">
+<p><a id="gt" href="examples/median/reference.png">打开此场景的原尺寸干净参考</a></p>
+<script>
+const slider=document.getElementById("slider"),frame=document.getElementById("frame");
+slider.addEventListener("input",()=>frame.style.setProperty("--split",slider.value+"%"));
+document.getElementById("example").addEventListener("change",event=>{
+  const folder="examples/"+event.target.value+"/";
+  document.getElementById("before").src=folder+"input.png";
+  document.getElementById("after").src=folder+"real_fft.png";
+  document.getElementById("gt").href=folder+"reference.png";
+});
+</script><h2>课堂照片的小字保留程度</h2><figure><a href="capture_details.png"><img src="capture_details.png" loading="lazy" alt="SQL 与文件列表中的原图、保字分支与验证优胜模型"></a><figcaption>SQL 与文件列表中的原图、保字分支与验证优胜模型</figcaption></figure><p>在 SQL 照片上，交付模型把背景彩纹起伏从 11.33 压到 0.78，小字梯度降至输入的 26.4%。原界面分支将背景压到 1.10，笔画梯度为 99.9%。课堂展示小字时选用原界面分支。展示复杂自然画面的拍屏恢复时，使用实拍微调权重，并同时展示中位和回退样本。</p><nav><a href="captures/sql/selected_full.png">SQL 整幅输出</a><a href="captures/explorer/selected_full.png">文件列表整幅输出</a><a href="captures/sql/selected.png">SQL 实测裁块</a><a href="captures/explorer/selected.png">文件列表实测裁块</a></nav><h2>实拍测试的平均成绩</h2><table><thead><tr><th>方法</th><th>PSNR（dB）</th><th>RGB SSIM</th></tr></thead><tbody><tr><th>拍摄输入</th><td>16.871</td><td>0.4250</td></tr><tr><th>微调前 CNN</th><td>17.325</td><td>0.5722</td></tr><tr><th>原界面保字分支</th><td>16.877</td><td>0.4292</td></tr><tr><th>合成 · CNN</th><td>17.406</td><td>0.5410</td></tr><tr><th>合成 · 频谱 + CNN</th><td>17.367</td><td>0.5347</td></tr><tr><th>混合 · CNN</th><td>17.950</td><td>0.6622</td></tr><tr><th>混合 · 频谱 + CNN</th><td>17.912</td><td>0.6605</td></tr><tr><th>实拍 · CNN</th><td>18.216</td><td>0.6635</td></tr><tr><th>实拍 · 频谱 + CNN（验证优胜）</th><td>18.165</td><td>0.6624</td></tr><tr><th>公开 ESDNet</th><td>22.753</td><td>0.7774</td></tr></tbody></table><p>训练组先在每个场景内平均三个种子。外部 ESDNet 采用作者公布的 UHDM 权重。</p><p>交付模型的实拍局部误差从 29.54 变为 21.01，整图平均色差从 24.30 变为 25.29。两项都按 0 至 255 色阶计，数值越小越接近配对参考。</p><h2>换成文字界面时的表现</h2><p>24 张界面各提供一张合成受扰图和一张干净图，两次处理使用同一设置。新训练模型使用预定交付种子 511。</p><table><thead><tr><th>处理方法</th><th>受扰界面 PSNR（dB）</th><th>干净界面边缘误差</th><th>干净界面明显改动</th></tr></thead><tbody><tr><th>拍摄输入</th><td>29.687</td><td>0.00</td><td>0.0%</td></tr><tr><th>原界面保字分支</th><td>29.791</td><td>0.00</td><td>0.7%</td></tr><tr><th>合成 · 频谱 + CNN</th><td>30.114</td><td>7.60</td><td>29.0%</td></tr><tr><th>实拍 · 频谱 + CNN</th><td>25.407</td><td>29.25</td><td>53.7%</td></tr></tbody></table><p>边缘误差是相对干净参考的 RGB 绝对误差。明显改动指一个像素至少有一个通道变化达到 5 个色阶。</p></main></html>

@@ -1,0 +1,136 @@
+{
+  "protocol": "18 images x 2 noise seeds/levels x 3 conditions =108; longest side256; all methods see identical observations; RGB clipped PSNR/SSIM; oracle sigma is diagnostic only",
+  "config": {
+    "threshold": 6.0,
+    "max_pairs": 6,
+    "sample_limit": 20000,
+    "candidate_limit": 8,
+    "refine_limit": 80000
+  },
+  "images": [
+    {
+      "image": "0050.png",
+      "sha256": "de693f505aee0639b4b8897c13212c112632cfa6aa75ab7bf4fb0e91d038a0e7"
+    },
+    {
+      "image": "0051.png",
+      "sha256": "337bd3bc2a74666992df7992280f3d37ee50938435f8fd68b23fa64eb12436c4"
+    },
+    {
+      "image": "0052.png",
+      "sha256": "8a2bc352037f1fd53a2a2e65ca35a8c8693ead9d197aa62f4ddd53f60323da0b"
+    },
+    {
+      "image": "0053.png",
+      "sha256": "628b993862e30df5231dd1565f47a5b7d0c5913ed26a08c58181a06e89be5fa5"
+    },
+    {
+      "image": "0054.png",
+      "sha256": "20eb36a572ca313aa189fef7ad4558306363d4c5c6562d861118d6caa541a191"
+    },
+    {
+      "image": "0055.png",
+      "sha256": "5264993b77cd5abe882a174c1811a18f006e9c11f32aa86e66f743af5e90814f"
+    },
+    {
+      "image": "0056.png",
+      "sha256": "7a4c60e904a013a17d02c15190b3d01baaed653ca8732b49a73879e4b56a4ca6"
+    },
+    {
+      "image": "0057.png",
+      "sha256": "554a54d41d4e9a02d77857095c5b3a27f06401a8111e2a72d7d215af276c477c"
+    },
+    {
+      "image": "0058.png",
+      "sha256": "55bcc0861c49ef658b3c650591da2510d3f7eb045e100ef014d975a15ec32342"
+    },
+    {
+      "image": "0059.png",
+      "sha256": "c56b98d5adb786fa143f6c224a789264613936673d4b3d4a1b09319026d1d6de"
+    },
+    {
+      "image": "0060.png",
+      "sha256": "267bd44f67cd4250bac058b56f94982b1d8b2524fdd2c61b2e7fef198e2bdd48"
+    },
+    {
+      "image": "0061.png",
+      "sha256": "9d0ab2e7c0f394464a8d27a9c1cf9c0bb5634b619de8b3041ea0fe12cf673851"
+    },
+    {
+      "image": "0062.png",
+      "sha256": "7c0824ad255464e51b6967188f4b5d131cd4b736b95f5bd9e8105478505899f0"
+    },
+    {
+      "image": "0063.png",
+      "sha256": "c16908db779ec36e83d4eb9ba08b8b5cf0aa7f276777aa25f12c030dbe365def"
+    },
+    {
+      "image": "0064.png",
+      "sha256": "fd0ee655ddb4d694d6a089c77658fb96c73aeda599da71eb26708471b3388ba4"
+    },
+    {
+      "image": "0065.png",
+      "sha256": "a28bfe5c565acc9160fddc5e55fbf294b764bda65aca567376c1e300851f6abc"
+    },
+    {
+      "image": "0066.png",
+      "sha256": "3760f2c449ca0562748392c02fc072f2d16b4cb1022f72cc1e718a346c3f5704"
+    },
+    {
+      "image": "0067.png",
+      "sha256": "c0eed2bbb6819439509af8f489a98cbfb4488fb334277ec69f6f07a813f48bfb"
+    }
+  ],
+  "seeds": [
+    20261004,
+    20261005,
+    20261104,
+    20261105,
+    20261204,
+    20261205,
+    20261304,
+    20261305,
+    20261404,
+    20261405,
+    20261504,
+    20261505,
+    20261604,
+    20261605,
+    20261704,
+    20261705,
+    20261804,
+    20261805,
+    20261904,
+    20261905,
+    20262004,
+    20262005,
+    20262104,
+    20262105,
+    20262204,
+    20262205,
+    20262304,
+    20262305,
+    20262404,
+    20262405,
+    20262504,
+    20262505,
+    20262604,
+    20262605,
+    20262704,
+    20262705
+  ],
+  "code_sha256": {
+    "robust_spectral.py": "b71d90a74bb2be17bb80eda7f12b8baec30e24481b1b0ab84a8fa916ebe1c87d",
+    "benchmark_refined.py": "aeedb0aba56a20b7a1a90ae351f7f59949afd20ecce0dc274e350f8933d13767",
+    "restoration.py": "c40121d580715f0863bb567cdb45bf4f4230c4e9df0fc3817107da4d34f12d37"
+  },
+  "weights_sha256": "479abe3c5327dfd10ff54a80ec7d4098ca80752a5c9492cdff31cee430bec4b4",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.12.0+cpu",
+    "numpy": "2.1.3",
+    "device": "cpu",
+    "threads": 4
+  },
+  "limitation": "Engineering confirmation, not independently certified CNN training holdout"
+}

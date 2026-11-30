@@ -1,0 +1,560 @@
+{
+  "source_repo": "https://github.com/jbhuang0604/SelfExSR",
+  "dedup_rule": "Exact SHA-256 + 64-bit dHash Hamming<=6 against all prior test_clean, final_kodak, and root PNGs",
+  "counts": {
+    "dev": 8,
+    "confirm": 30,
+    "urban_negative_controls": 6
+  },
+  "splits": {
+    "dev": [
+      {
+        "dataset": "Urban100",
+        "name": "urban_001.png",
+        "path": "data/external_benchmarks/Urban100/urban_001.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_001_SRF_2_HR.png",
+        "width": 512,
+        "height": 322,
+        "sha256": "cc91dcafbc4b8e51139fcb08626aa7d88643a37deb4a405aff76ee2e1bd18bcb",
+        "dhash64": "0e73938b8a900888"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_005.png",
+        "path": "data/external_benchmarks/Urban100/urban_005.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_005_SRF_2_HR.png",
+        "width": 512,
+        "height": 384,
+        "sha256": "f60710359d87765e8ccd693d5df1017fb2375b8c6f12dd8b3b12f02df10cf695",
+        "dhash64": "f0f8fcfc7cf8f063"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_009.png",
+        "path": "data/external_benchmarks/Urban100/urban_009.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_009_SRF_2_HR.png",
+        "width": 512,
+        "height": 398,
+        "sha256": "17b504465cbf21f8b7b3680cddd8a78b594da605893b468f5d69ab0c340a569d",
+        "dhash64": "8e8ecc4c4c0f2b33"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_013.png",
+        "path": "data/external_benchmarks/Urban100/urban_013.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_013_SRF_2_HR.png",
+        "width": 512,
+        "height": 382,
+        "sha256": "5d02a79205d152c762e7aca7a33aad17e9b4ce3059bc4bceeab016dfd2207dbd",
+        "dhash64": "f859148cc7c379d0"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_023.png",
+        "path": "data/external_benchmarks/BSD100/bsd_023.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_023_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "66eef5d8f59320f4f385631f158a41493bd44aeeb9144df0b574dd1d10493e8d",
+        "dhash64": "ece8d8d8de9c9cd8"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_071.png",
+        "path": "data/external_benchmarks/BSD100/bsd_071.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_071_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "1fdae4597c3e44bca948ab27dd9c84d87929ac80553b165d1e419eb8e10c7b38",
+        "dhash64": "b4150f878f49c9b0"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_073.png",
+        "path": "data/external_benchmarks/BSD100/bsd_073.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_073_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "4f58d5e4ce64a9e9d40387bd401e4bcd8656284686540f00f413f399822f104e",
+        "dhash64": "c8c1e2e4ecd8c4e4"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_075.png",
+        "path": "data/external_benchmarks/BSD100/bsd_075.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_075_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "df4bd547e645fc6fd7b664a7ba2f350164f83f8067c6a9c988b1ef26561b2337",
+        "dhash64": "1a233139696b4606"
+      }
+    ],
+    "confirm": [
+      {
+        "dataset": "Urban100",
+        "name": "urban_017.png",
+        "path": "data/external_benchmarks/Urban100/urban_017.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_017_SRF_2_HR.png",
+        "width": 512,
+        "height": 346,
+        "sha256": "5b2b69e13b365adf047d6f3c66950c21558f8cbecfdfd86328ef2a780cff32d8",
+        "dhash64": "1585c511793d8602"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_021.png",
+        "path": "data/external_benchmarks/Urban100/urban_021.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_021_SRF_2_HR.png",
+        "width": 398,
+        "height": 600,
+        "sha256": "4028a8e3174d5ceee013eb9c8bd72fef4cf0d22f99f136f7d18b46465bef2e73",
+        "dhash64": "b0b0e0a8cadb9919"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_025.png",
+        "path": "data/external_benchmarks/Urban100/urban_025.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_025_SRF_2_HR.png",
+        "width": 512,
+        "height": 368,
+        "sha256": "03d9f286f8020ebc59db3c7552551cdaa4716a230a9efba612b41038322ae3a1",
+        "dhash64": "50c8e85454b2b2f9"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_029.png",
+        "path": "data/external_benchmarks/Urban100/urban_029.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_029_SRF_2_HR.png",
+        "width": 512,
+        "height": 338,
+        "sha256": "3eb8f1d71c2fc5b0901a0c6d0a9e7208bff0bad879ff897c814acca0467f3dc9",
+        "dhash64": "989c1c1c1c1f3c3c"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_033.png",
+        "path": "data/external_benchmarks/Urban100/urban_033.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_033_SRF_2_HR.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "86f610a16f4ce1d46da5d584c55f316a62a0f0ad63c89617d934c6418ba722fb",
+        "dhash64": "ff7bfbf9fecfcf8f"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_037.png",
+        "path": "data/external_benchmarks/Urban100/urban_037.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_037_SRF_2_HR.png",
+        "width": 370,
+        "height": 512,
+        "sha256": "7e3e7c408209adaa4d09eb9793ae94f52e82c822bda97e9732692c1349066800",
+        "dhash64": "a1a0bc940b0f1899"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_041.png",
+        "path": "data/external_benchmarks/Urban100/urban_041.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_041_SRF_2_HR.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "7d6f958505ae30d51b304ceb15608646d9f4aef495c891e0683263f596df1607",
+        "dhash64": "f0f0f0f8f0f0e868"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_049.png",
+        "path": "data/external_benchmarks/Urban100/urban_049.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_049_SRF_2_HR.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "733f4cbd2ff057e6ae037ea8a890cb44c3c1a18ca08b4bf5bca2aa5a2813a3ad",
+        "dhash64": "a9a5999f1e3c72c6"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_053.png",
+        "path": "data/external_benchmarks/Urban100/urban_053.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_053_SRF_2_HR.png",
+        "width": 512,
+        "height": 328,
+        "sha256": "58b4d144599980fd25fe7fe2e2a54c6cefb6846137aa9f7dc75d46f1db358c0c",
+        "dhash64": "178debf9ada8ada4"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_057.png",
+        "path": "data/external_benchmarks/Urban100/urban_057.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_057_SRF_2_HR.png",
+        "width": 512,
+        "height": 362,
+        "sha256": "0f547c1e68b24d4992fb586be083b3b2b9e71e38d09d62754587c3f0d0d98c3b",
+        "dhash64": "f3f1e4e4fab93b78"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_061.png",
+        "path": "data/external_benchmarks/Urban100/urban_061.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_061_SRF_2_HR.png",
+        "width": 512,
+        "height": 336,
+        "sha256": "8ea71f01ea4039574e9ea69f3a010c760d4847f71b9f2af8445e04ebe13ea66b",
+        "dhash64": "c4eccf929bbb29bc"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_065.png",
+        "path": "data/external_benchmarks/Urban100/urban_065.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_065_SRF_2_HR.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "4def1e157ccb4a2f159e37bf1cf5eb4f01577b617250a2ac8648df87dde69b47",
+        "dhash64": "d8e4e4e4c645c486"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_077.png",
+        "path": "data/external_benchmarks/BSD100/bsd_077.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_077_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "fc471eebb0065d4960a40bc79ae46970230a5fbde32b6b584d840d685fe5b8e8",
+        "dhash64": "3e8486e9e9ce7e7f"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_079.png",
+        "path": "data/external_benchmarks/BSD100/bsd_079.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_079_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "c93f4800ea5dd609d1db27bc694444ebeb9fafe00076ed7671e24820e4ebde04",
+        "dhash64": "70684c4c4e4ec6e4"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_081.png",
+        "path": "data/external_benchmarks/BSD100/bsd_081.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_081_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "45d57d3b1a122322a85da73ced83a3709d6edb43fa9e8f11a0a939001983f113",
+        "dhash64": "8080c0e4c4cc8492"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_083.png",
+        "path": "data/external_benchmarks/BSD100/bsd_083.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_083_SRF_2_HR.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "fde276e65676d7769ec3bcbcb050da9689359d0f4212790d8d1effea1cec323a",
+        "dhash64": "a22434713333b3f3"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_085.png",
+        "path": "data/external_benchmarks/BSD100/bsd_085.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_085_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "ff0a1300074bc6c29eca9b2a2eacb86a4344df8544c560c89d439198539bca7c",
+        "dhash64": "c0c0cc9ccec6c2d2"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_087.png",
+        "path": "data/external_benchmarks/BSD100/bsd_087.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_087_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "56b2b008ab5975baa273f9c74a7488b7f2758c78c112be7cf8c9726bbb53377f",
+        "dhash64": "fe80d8e2c8d9c5e8"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_089.png",
+        "path": "data/external_benchmarks/BSD100/bsd_089.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_089_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "3b3db2d49f0e54dd658d531fe772bdaba0f30a539e12b0ef643861170109c984",
+        "dhash64": "93e1e1c3a24a5cfc"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_091.png",
+        "path": "data/external_benchmarks/BSD100/bsd_091.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_091_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "cd585ad704918cd3d4446b9f271c61407db81ac5ec1c914b87dff237c008439e",
+        "dhash64": "f0f8b8d8fcfeeaec"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_093.png",
+        "path": "data/external_benchmarks/BSD100/bsd_093.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_093_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "c0a7bf311d40a1ffeb7609171b9aa4a913d2e50cbd953e32f45ced17b02ccb60",
+        "dhash64": "d052f0e8282aa8f0"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_095.png",
+        "path": "data/external_benchmarks/BSD100/bsd_095.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_095_SRF_2_HR.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "61340edb9e531b26da626aedb1372febd3234ee8b596dca4d144b9814a19ca46",
+        "dhash64": "f2b8380802328707"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_097.png",
+        "path": "data/external_benchmarks/BSD100/bsd_097.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_097_SRF_2_HR.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "3e1527957eec618934b9e7969015c5fd878f4dd7b503c5b08053702881183b81",
+        "dhash64": "07070d1a1311d1c0"
+      },
+      {
+        "dataset": "BSD100",
+        "name": "bsd_099.png",
+        "path": "data/external_benchmarks/BSD100/bsd_099.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/BSD100/image_SRF_2/img_099_SRF_2_HR.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "4171bec2fd4d50161db621d0fa4d95b94a9361f569b6d7ce3a058e354c4b58ba",
+        "dhash64": "00c0868313313d1d"
+      },
+      {
+        "dataset": "Set14",
+        "name": "set14_001.png",
+        "path": "data/external_benchmarks/Set14/set14_001.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Set14/image_SRF_2/img_001_SRF_2_HR.png",
+        "width": 500,
+        "height": 480,
+        "sha256": "d60c263b88e82f70dccb0112c8e1e5f66ca8be6581d88ceabb353fe4c88feada",
+        "dhash64": "0fabe86868304268"
+      },
+      {
+        "dataset": "Set14",
+        "name": "set14_002.png",
+        "path": "data/external_benchmarks/Set14/set14_002.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Set14/image_SRF_2/img_002_SRF_2_HR.png",
+        "width": 720,
+        "height": 576,
+        "sha256": "282a29a2d82defbda925c01875b765c4c5c33f85f2f5655400a771eb7241d247",
+        "dhash64": "a9baf39296121d3d"
+      },
+      {
+        "dataset": "Set14",
+        "name": "set14_004.png",
+        "path": "data/external_benchmarks/Set14/set14_004.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Set14/image_SRF_2/img_004_SRF_2_HR.png",
+        "width": 352,
+        "height": 288,
+        "sha256": "04ae5ef38fc38ec1db20df2842c07226d7684da312fd3bd4cd0bd0401d9f62b0",
+        "dhash64": "2fd2760e9ec2e0c0"
+      },
+      {
+        "dataset": "Set14",
+        "name": "set14_005.png",
+        "path": "data/external_benchmarks/Set14/set14_005.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Set14/image_SRF_2/img_005_SRF_2_HR.png",
+        "width": 250,
+        "height": 360,
+        "sha256": "ca96cdc294c81b1810dab4ba73c3675049cfd127d090a4719ff21f6a9d96b4bd",
+        "dhash64": "1f3930b03d397969"
+      },
+      {
+        "dataset": "Set14",
+        "name": "set14_006.png",
+        "path": "data/external_benchmarks/Set14/set14_006.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Set14/image_SRF_2/img_006_SRF_2_HR.png",
+        "width": 276,
+        "height": 276,
+        "sha256": "bd3710be9a2d9efdfa254ac2282dd7eaec0079d7bcd43fcb256517afebbfee58",
+        "dhash64": "437979f1e7e7f3f3"
+      },
+      {
+        "dataset": "Set14",
+        "name": "set14_007.png",
+        "path": "data/external_benchmarks/Set14/set14_007.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Set14/image_SRF_2/img_007_SRF_2_HR.png",
+        "width": 500,
+        "height": 362,
+        "sha256": "d72e12d6eb8144ad2420fe91af19bcb51256ac17b8221fa1c8f89f2a3d6b50c0",
+        "dhash64": "9c9c98d8dc7c39ac"
+      }
+    ],
+    "urban_negative_controls": [
+      {
+        "dataset": "Urban100",
+        "name": "urban_069.png",
+        "path": "data/external_benchmarks/Urban100/urban_069.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_069_SRF_2_HR.png",
+        "width": 600,
+        "height": 412,
+        "sha256": "729044918840cf39c7f090c2d8c838dc6d0f1ca580c1b73c61eee630497b23c7",
+        "dhash64": "8cccc4c4e3861e66"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_073.png",
+        "path": "data/external_benchmarks/Urban100/urban_073.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_073_SRF_2_HR.png",
+        "width": 512,
+        "height": 382,
+        "sha256": "130fb2d1dd56e9e6a5f377a1eddd3bed3b4f399adfd655efe8c1076d18b461b8",
+        "dhash64": "59484ccc5c8b9cd8"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_077.png",
+        "path": "data/external_benchmarks/Urban100/urban_077.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_077_SRF_2_HR.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "e6ed7cbc3a78de5070ab484fbfe6b3ae85634bec32a8a50d86243219d89e160a",
+        "dhash64": "350c48ced8200f9f"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_081.png",
+        "path": "data/external_benchmarks/Urban100/urban_081.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_081_SRF_2_HR.png",
+        "width": 512,
+        "height": 512,
+        "sha256": "0c6367851ea442576b04fc92b8c4ef434089e60f06c1e27cba97125ab3ba24cb",
+        "dhash64": "b8442399cc261b85"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_085.png",
+        "path": "data/external_benchmarks/Urban100/urban_085.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_085_SRF_2_HR.png",
+        "width": 512,
+        "height": 338,
+        "sha256": "898a26bfc692082c56088497c010868f4e672045471403ec0827c45a1549bb9d",
+        "dhash64": "3e3e3c7c6c486a6d"
+      },
+      {
+        "dataset": "Urban100",
+        "name": "urban_089.png",
+        "path": "data/external_benchmarks/Urban100/urban_089.png",
+        "url": "https://raw.githubusercontent.com/jbhuang0604/SelfExSR/master/data/Urban100/image_SRF_2/img_089_SRF_2_HR.png",
+        "width": 384,
+        "height": 512,
+        "sha256": "3d8446abf4226b23295385784aa6c9566a94b38c40fedebceb1e44c285cd045f",
+        "dhash64": "c1c38d3145150002"
+      }
+    ]
+  },
+  "rejected_count": 38,
+  "rejected_sample": [
+    {
+      "dataset": "BSD100",
+      "name": "bsd_001.png",
+      "reason": "perceptual_dhash_overlap:0008.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_003.png",
+      "reason": "perceptual_dhash_overlap:0010.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_005.png",
+      "reason": "perceptual_dhash_overlap:0012.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_007.png",
+      "reason": "perceptual_dhash_overlap:0014.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_009.png",
+      "reason": "perceptual_dhash_overlap:0016.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_011.png",
+      "reason": "perceptual_dhash_overlap:0018.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_013.png",
+      "reason": "perceptual_dhash_overlap:0019.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_015.png",
+      "reason": "perceptual_dhash_overlap:0021.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_017.png",
+      "reason": "perceptual_dhash_overlap:0002.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_019.png",
+      "reason": "perceptual_dhash_overlap:0024.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_021.png",
+      "reason": "perceptual_dhash_overlap:0026.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_025.png",
+      "reason": "perceptual_dhash_overlap:0029.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_027.png",
+      "reason": "perceptual_dhash_overlap:0003.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_029.png",
+      "reason": "perceptual_dhash_overlap:0032.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_031.png",
+      "reason": "perceptual_dhash_overlap:0034.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_033.png",
+      "reason": "perceptual_dhash_overlap:0036.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_035.png",
+      "reason": "perceptual_dhash_overlap:0038.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_037.png",
+      "reason": "perceptual_dhash_overlap:0039.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_039.png",
+      "reason": "perceptual_dhash_overlap:0041.png"
+    },
+    {
+      "dataset": "BSD100",
+      "name": "bsd_041.png",
+      "reason": "perceptual_dhash_overlap:0005.png"
+    }
+  ]
+}

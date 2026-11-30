@@ -1,0 +1,157 @@
+{
+  "image": "coffee.png",
+  "source_sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+  "seed": 20261223,
+  "sigma_before_clipping": 0.09803921568627451,
+  "shape": [
+    171,
+    256,
+    3
+  ],
+  "skimage": "0.25.0",
+  "rows": [
+    {
+      "condition": "lossless_stripes",
+      "input": {
+        "psnr": 16.063522338867188,
+        "ssim": 0.23889406025409698
+      },
+      "matching": {
+        "expected": 2,
+        "detected": 2,
+        "matched": 2,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.008831474215139908,
+            "curvature_mae": 0.04930567865637042
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 1,
+            "frequency_cycles": 0.008261598523014948,
+            "curvature_mae": 0.04515317703450301
+          }
+        ]
+      },
+      "backends": {
+        "course": {
+          "v2": {
+            "psnr": 26.625102996826172,
+            "ssim": 0.7253907322883606
+          },
+          "v3": {
+            "psnr": 28.631582260131836,
+            "ssim": 0.7882508635520935
+          },
+          "sigma": 0.10286066681146622,
+          "updates": 4
+        },
+        "drunet": {
+          "v2": {
+            "psnr": 27.91963768005371,
+            "ssim": 0.7757670879364014
+          },
+          "v3": {
+            "psnr": 32.09366226196289,
+            "ssim": 0.8843555450439453
+          },
+          "sigma": 0.10204517841339111,
+          "updates": 4
+        }
+      }
+    },
+    {
+      "condition": "jpeg75_stripes",
+      "input": {
+        "psnr": 16.686683654785156,
+        "ssim": 0.26237526535987854
+      },
+      "matching": {
+        "expected": 2,
+        "detected": 2,
+        "matched": 2,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.004367597416567251,
+            "curvature_mae": 0.05436448936039562
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 1,
+            "frequency_cycles": 0.010446426549949608,
+            "curvature_mae": 0.05070497028039616
+          }
+        ]
+      },
+      "backends": {
+        "course": {
+          "v2": {
+            "psnr": 24.94770050048828,
+            "ssim": 0.6282410025596619
+          },
+          "v3": {
+            "psnr": 25.67974853515625,
+            "ssim": 0.6465603709220886
+          },
+          "sigma": 0.07138281315565109,
+          "updates": 4
+        },
+        "drunet": {
+          "v2": {
+            "psnr": 23.217737197875977,
+            "ssim": 0.5189972519874573
+          },
+          "v3": {
+            "psnr": 23.768539428710938,
+            "ssim": 0.5317981839179993
+          },
+          "sigma": 0.06929361820220947,
+          "updates": 4
+        }
+      }
+    },
+    {
+      "condition": "lossless_gaussian",
+      "input": {
+        "psnr": 20.756080627441406,
+        "ssim": 0.3878234326839447
+      },
+      "matching": {
+        "expected": 0,
+        "detected": 0,
+        "matched": 0,
+        "errors": []
+      },
+      "backends": {
+        "course": {
+          "v2": {
+            "psnr": 28.273216247558594,
+            "ssim": 0.7642593383789062
+          },
+          "v3": {
+            "psnr": 28.75634002685547,
+            "ssim": 0.7909982204437256
+          },
+          "sigma": 0.10174721479415894,
+          "updates": 4
+        },
+        "drunet": {
+          "v2": {
+            "psnr": 31.280071258544922,
+            "ssim": 0.8583082556724548
+          },
+          "v3": {
+            "psnr": 32.27088165283203,
+            "ssim": 0.8873319625854492
+          },
+          "sigma": 0.10174720734357834,
+          "updates": 4
+        }
+      }
+    }
+  ]
+}

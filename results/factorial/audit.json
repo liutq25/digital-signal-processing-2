@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "training_check": {
+    "regenerated_pairs": 110,
+    "checked_all_raw_inputs_and_joint_jpeg": true,
+    "checked_validation_target_domain": true,
+    "reexecuted_joint_and_bins": [
+      "00_0",
+      "10_0",
+      "20_0",
+      "30_0",
+      "39_0"
+    ]
+  },
+  "scene_zero_model_replay": {
+    "scene": 0,
+    "input_sha256": "e11546454daab5366d369ff1975aeb075b4e95c9fd1f007c09337ca333d6e071",
+    "models": 15,
+    "max_psnr_difference_db": 2.0677335577090616e-06
+  },
+  "scenes": 30,
+  "observations": 990,
+  "models": 15,
+  "paired_network_scores": 14850,
+  "verified_input_hashes": 990,
+  "checked_display_images": 270,
+  "recomputed_primary_control_stress": true,
+  "best_validation_steps": {
+    "511": {
+      "A": 750,
+      "B": 900,
+      "C": 150,
+      "D": 900,
+      "E": 900
+    },
+    "733": {
+      "A": 600,
+      "B": 600,
+      "C": 900,
+      "D": 750,
+      "E": 750
+    },
+    "947": {
+      "A": 900,
+      "B": 900,
+      "C": 150,
+      "D": 900,
+      "E": 900
+    }
+  },
+  "summary_sha256": "e9f8b2aa471e18f32109800052b16c2a45fa6f88bc619b25c3ee10b03d14226f",
+  "weights_signature": "c4f3334485d412cc7f507ec513828bc5abefb65b22df90aa9b43c5a542c6dcae"
+}

@@ -1,0 +1,179 @@
+{
+  "complete": true,
+  "image": "kodim05_motorcycle.png",
+  "shape": [
+    512,
+    768,
+    3
+  ],
+  "seed": 761005,
+  "sigma_true": 0.19607843137254902,
+  "source": "exposed image and exposed miss parameters; supplementary regression",
+  "input_metrics": {
+    "psnr": 13.426226615905762,
+    "ssim": 0.26594439148902893
+  },
+  "outputs": {
+    "V1": {
+      "metrics": {
+        "psnr": 19.506757736206055,
+        "ssim": 0.5269871354103088
+      },
+      "dsp_seconds": 1.0894127000356093,
+      "total_seconds": 6.953431100060698,
+      "matching": {
+        "expected": 2,
+        "detected": 1,
+        "matched": 1,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.023950913152032474,
+            "curvature_mae": 0.13097087040618793
+          }
+        ]
+      },
+      "peaks": [
+        {
+          "ky": 21.502443411222185,
+          "kx": -26.61770056432493,
+          "fy": 0.04199695978754333,
+          "fx": -0.034658464276464754,
+          "qyy": -2.245416383377715,
+          "qxx": -0.7572139287484315,
+          "qxy": -1.0463249208468197,
+          "peak_ratio": 19.760998660741897,
+          "validation_mse_reduction": 0.011871863531837987,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9935781604137258,
+            0.9571176584787755,
+            0.9973152415728689,
+            0.9735274168008433
+          ],
+          "optimizer_success": true,
+          "optimizer_iterations": 20,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "amplitude_rgb": [
+            0.13957451857227116,
+            0.10494842843887768,
+            0.19053582007534214
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 10,
+          "joint_fit_samples": 80000
+        }
+      ]
+    },
+    "Joint": {
+      "metrics": {
+        "psnr": 27.464492797851562,
+        "ssim": 0.8290114998817444
+      },
+      "dsp_seconds": 1.9895242999773473,
+      "total_seconds": 7.820303599990439,
+      "matching": {
+        "expected": 2,
+        "detected": 2,
+        "matched": 2,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.006111207413845094,
+            "curvature_mae": 0.01591157367345068
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 1,
+            "frequency_cycles": 0.007498372290960903,
+            "curvature_mae": 0.022272974878705238
+          }
+        ]
+      },
+      "peaks": [
+        {
+          "peak_ratio": 19.760998660741897,
+          "conditional_validation_mse_reduction": 0.011964496245104345,
+          "joint_condition": 31.2435967249731,
+          "conditional_block_mse_reductions": [
+            0.013748632071513722,
+            0.010914653850457895,
+            0.01102436544902903,
+            0.012131715153594694
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 20,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9959071858124687,
+            0.9920154579468476,
+            0.9983691249048176,
+            0.9882196741449103
+          ],
+          "ky": 21.523236984961464,
+          "kx": -26.618040275646806,
+          "fy": 0.04203757223625286,
+          "fx": -0.03465890660891511,
+          "qyy": -2.528484713357533,
+          "qxx": -0.7663101287457434,
+          "qxy": -1.0993382810679013,
+          "amplitude_rgb": [
+            0.1423326595347335,
+            0.1064169997613212,
+            0.1932700066755683
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 23,
+          "joint_fit_samples": 80000
+        },
+        {
+          "peak_ratio": 22.70191018340538,
+          "conditional_validation_mse_reduction": 0.009471007537447729,
+          "joint_condition": 31.253102391415347,
+          "conditional_block_mse_reductions": [
+            0.008942227879632739,
+            0.009840639415669844,
+            0.008573579996513106,
+            0.010564919746731877
+          ],
+          "initialization": "single_peak",
+          "accepted_group_size": 1,
+          "optimizer_success": true,
+          "optimizer_iterations": 32,
+          "fit_samples": 20000,
+          "validation_samples": 8000,
+          "coherent_blocks": 4,
+          "block_cosines": [
+            0.9962156681634314,
+            0.9913451587737946,
+            0.9939756838616446,
+            0.9958732885208826
+          ],
+          "ky": 24.058306616046423,
+          "kx": -26.222274732742836,
+          "fy": 0.04698888010946567,
+          "fx": -0.034143586891592234,
+          "qyy": -1.7480639411843575,
+          "qxx": -2.1863483829160666,
+          "qxy": 1.0337605862592758,
+          "amplitude_rgb": [
+            0.14492683958869393,
+            0.08818292123552213,
+            0.16637325783432344
+          ],
+          "joint_optimizer_success": true,
+          "joint_iterations": 23,
+          "joint_fit_samples": 80000
+        }
+      ]
+    }
+  },
+  "artifacts": "native_resolution"
+}

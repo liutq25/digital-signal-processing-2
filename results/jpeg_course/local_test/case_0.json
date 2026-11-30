@@ -1,0 +1,144 @@
+[
+  {
+    "image": "china",
+    "seed": 271124,
+    "stripes": true,
+    "repeat": 0,
+    "matching": {
+      "expected": 3,
+      "detected": 3,
+      "matched": 3,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.04407598179448927,
+          "curvature_mae": 0.02617398944953712
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.031135761673166378,
+          "curvature_mae": 0.05032727526922113
+        },
+        {
+          "truth_index": 2,
+          "peak_index": 2,
+          "frequency_cycles": 0.016080869974552655,
+          "curvature_mae": 0.020733667310868713
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 25.308902740478516,
+        "ssim": 0.7644609808921814
+      },
+      "local": {
+        "psnr": 25.34836769104004,
+        "ssim": 0.77154541015625
+      },
+      "V3_Course": {
+        "psnr": 23.82318115234375,
+        "ssim": 0.7227590680122375
+      }
+    }
+  },
+  {
+    "image": "china",
+    "seed": 271124,
+    "stripes": false,
+    "repeat": 0,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 25.31141471862793,
+        "ssim": 0.8246882557868958
+      },
+      "local": {
+        "psnr": 25.31141471862793,
+        "ssim": 0.8246882557868958
+      },
+      "V3_Course": {
+        "psnr": 26.396617889404297,
+        "ssim": 0.8130502700805664
+      }
+    }
+  },
+  {
+    "image": "china",
+    "seed": 271125,
+    "stripes": true,
+    "repeat": 1,
+    "matching": {
+      "expected": 3,
+      "detected": 3,
+      "matched": 3,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.009437397089169623,
+          "curvature_mae": 0.015175054058154743
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 2,
+          "frequency_cycles": 0.013853404574455162,
+          "curvature_mae": 0.026683428215784216
+        },
+        {
+          "truth_index": 2,
+          "peak_index": 1,
+          "frequency_cycles": 0.03335440160497174,
+          "curvature_mae": 0.009549605232953118
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 23.132076263427734,
+        "ssim": 0.658054769039154
+      },
+      "local": {
+        "psnr": 23.173791885375977,
+        "ssim": 0.6691811084747314
+      },
+      "V3_Course": {
+        "psnr": 21.841096878051758,
+        "ssim": 0.6216865181922913
+      }
+    }
+  },
+  {
+    "image": "china",
+    "seed": 271125,
+    "stripes": false,
+    "repeat": 1,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 24.29642677307129,
+        "ssim": 0.7110634446144104
+      },
+      "local": {
+        "psnr": 24.29642677307129,
+        "ssim": 0.7110634446144104
+      },
+      "V3_Course": {
+        "psnr": 23.345516204833984,
+        "ssim": 0.6713710427284241
+      }
+    }
+  }
+]

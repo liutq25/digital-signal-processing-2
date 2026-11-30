@@ -1,0 +1,68 @@
+{
+  "image": "astronaut.png",
+  "seed": 20261123,
+  "quality": 75,
+  "selection": "First listed scene, exploratory follow-up",
+  "metrics": {
+    "444": {
+      "psnr": 25.20895004272461,
+      "ssim": 0.7288004755973816,
+      "sigma": 0.0984237864613533,
+      "matching": {
+        "expected": 3,
+        "detected": 3,
+        "matched": 3,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.001539521511068717,
+            "curvature_mae": 0.04461926035214626
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 1,
+            "frequency_cycles": 0.0036023085454332084,
+            "curvature_mae": 0.09397825164454325
+          },
+          {
+            "truth_index": 2,
+            "peak_index": 2,
+            "frequency_cycles": 0.0036746391270731545,
+            "curvature_mae": 0.03125003984955629
+          }
+        ]
+      }
+    },
+    "420": {
+      "psnr": 22.19620132446289,
+      "ssim": 0.5556328296661377,
+      "sigma": 0.0633421540260315,
+      "matching": {
+        "expected": 3,
+        "detected": 3,
+        "matched": 3,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 0,
+            "frequency_cycles": 0.0034409035852341193,
+            "curvature_mae": 0.039883507696055864
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 1,
+            "frequency_cycles": 0.005473062033407544,
+            "curvature_mae": 0.0926551194928545
+          },
+          {
+            "truth_index": 2,
+            "peak_index": 2,
+            "frequency_cycles": 0.004304867640905927,
+            "curvature_mae": 0.03903252446980543
+          }
+        ]
+      }
+    }
+  }
+}

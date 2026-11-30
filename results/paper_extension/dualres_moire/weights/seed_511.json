@@ -1,0 +1,43 @@
+{
+  "seed": 511,
+  "steps": 600,
+  "coarse_size": 192,
+  "patch": 128,
+  "batch": 6,
+  "parameters": 197578,
+  "seconds": 1486.9214465000005,
+  "trace": [
+    {
+      "step": 150,
+      "mean_loss": {
+        "real_raw": 0.17312,
+        "real_fft": 0.17237
+      }
+    },
+    {
+      "step": 300,
+      "mean_loss": {
+        "real_raw": 0.15983,
+        "real_fft": 0.16341
+      }
+    },
+    {
+      "step": 450,
+      "mean_loss": {
+        "real_raw": 0.14476,
+        "real_fft": 0.14852
+      }
+    },
+    {
+      "step": 600,
+      "mean_loss": {
+        "real_raw": 0.13517,
+        "real_fft": 0.13909
+      }
+    }
+  ],
+  "weights": {
+    "real_raw": "fc12721b63f250869aad6a09ef991c66439d768da51c8b300fa8df1313bfcbdc",
+    "real_fft": "2ec58da9b1dc818ce6987c3078991d5ae2d7b524e3eead5d6d05c20f1332a9d7"
+  }
+}

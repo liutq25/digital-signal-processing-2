@@ -1,0 +1,109 @@
+{
+  "complete": true,
+  "stage": "regression",
+  "observations": 3,
+  "groups": [
+    {
+      "mode": "random_quadratic",
+      "n": 3,
+      "images": 3,
+      "metrics": {
+        "Input": {
+          "psnr": 13.717411041259766,
+          "ssim": 0.15057621027032533
+        },
+        "V1_DRUNet": {
+          "psnr": 20.492041905721027,
+          "ssim": 0.3231654266516368
+        },
+        "Joint_DRUNet": {
+          "psnr": 30.35466957092285,
+          "ssim": 0.8386110266049703
+        },
+        "DSP": {
+          "psnr": 16.98735809326172,
+          "ssim": 0.24953360110521317
+        },
+        "Joint_CourseCNN": {
+          "psnr": 27.873706817626953,
+          "ssim": 0.7306703527768453
+        },
+        "CNN_only": {
+          "psnr": 16.104199409484863,
+          "ssim": 0.1943522517879804
+        },
+        "CourseCNN_only": {
+          "psnr": 20.71253712972005,
+          "ssim": 0.35916130244731903
+        }
+      },
+      "seconds": {
+        "V1_DSP": 0.4125172666584452,
+        "V1_DRUNet": 1.156378233320235,
+        "Joint_DSP": 0.9588750333253605,
+        "Joint_DRUNet": 1.776672166675174,
+        "Joint_CourseCNN": 0.9909607666389396,
+        "CNN_only": 0.7355713999907797,
+        "CourseCNN_only": 0.024405500036664307
+      },
+      "gains": {
+        "Joint_DRUNet_vs_V1_DRUNet": {
+          "mean": 9.862627665201822,
+          "image_bootstrap95": [
+            8.285526275634766,
+            10.954532623291016
+          ],
+          "min": 8.285526275634766,
+          "max": 10.954532623291016,
+          "wins_over_point1": 3,
+          "losses_below_minus_point1": 0
+        },
+        "Joint_DRUNet_vs_CNN_only": {
+          "mean": 14.250470161437988,
+          "image_bootstrap95": [
+            13.252554893493652,
+            15.934751510620117
+          ],
+          "min": 13.252554893493652,
+          "max": 15.934751510620117,
+          "wins_over_point1": 3,
+          "losses_below_minus_point1": 0
+        },
+        "Joint_CourseCNN_vs_CourseCNN_only": {
+          "mean": 7.161169687906901,
+          "image_bootstrap95": [
+            5.417842864990234,
+            9.218622207641602
+          ],
+          "min": 5.417842864990234,
+          "max": 9.218622207641602,
+          "wins_over_point1": 3,
+          "losses_below_minus_point1": 0
+        },
+        "Joint_DRUNet_vs_Joint_CourseCNN": {
+          "mean": 2.4809627532958984,
+          "image_bootstrap95": [
+            1.7628707885742188,
+            3.0738983154296875
+          ],
+          "min": 1.7628707885742188,
+          "max": 3.0738983154296875,
+          "wins_over_point1": 3,
+          "losses_below_minus_point1": 0
+        }
+      },
+      "detection": {
+        "V1": {
+          "expected": 8,
+          "detected": 5,
+          "matched": 5
+        },
+        "Joint": {
+          "expected": 8,
+          "detected": 8,
+          "matched": 8
+        }
+      }
+    }
+  ]
+}

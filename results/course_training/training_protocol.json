@@ -1,0 +1,226 @@
+{
+  "seed": 20261005,
+  "architecture": {
+    "channels": 32,
+    "blocks": 3
+  },
+  "parameters": 57539,
+  "steps": 2000,
+  "batch_size": 8,
+  "patch": 48,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 1.0
+  },
+  "schedule": "CosineAnnealingLR to2e-5",
+  "sigma": "50% choose25/255 or50/255; 50% uniform5..60/255",
+  "augmentation": "random image/crop/90-degree rotation/horizontal reflection",
+  "loss": "MSE between un-clipped predicted clean image and clean crop",
+  "training": [
+    {
+      "image": "0000.png",
+      "sha256": "a98f97dccd1afc8ebff11328ea4e69da0d8117fd392a6600dca2f8a1b9a1954e"
+    },
+    {
+      "image": "0001.png",
+      "sha256": "c8fc3c149c3d902c1c85f18e47a79c383b30dc85c3507ab3529ce23a024c1331"
+    },
+    {
+      "image": "0002.png",
+      "sha256": "f493a6bff90a346b7c76eb7ac0bfb78878c31c0e37e5fbbbe7b0be738945e927"
+    },
+    {
+      "image": "0003.png",
+      "sha256": "d0b52264017723058d1ddd51cbf6e49fdfb80f3a4d850b385f3da1cb5e784876"
+    },
+    {
+      "image": "0004.png",
+      "sha256": "e7fc0886a8ddd1c17b91e0f2054316937a8495e86c88f0bcfada3def8a648b59"
+    },
+    {
+      "image": "0005.png",
+      "sha256": "2eaf25f5d72eeb15fbec553c200c6ae1e1359b9aaff45b507854f47fb36d11e4"
+    },
+    {
+      "image": "0006.png",
+      "sha256": "5db29fd807dadf6ff0e05719d8acacdb29de7b6c337dc7daa63fa6f933ed864f"
+    },
+    {
+      "image": "0007.png",
+      "sha256": "054e3bccd8a8771b68c94f045d525579f0eae270ae6c9be67c92a06019f6b5ab"
+    },
+    {
+      "image": "0008.png",
+      "sha256": "b8ca7de4d046cf00935c9db8439af65d2a9dee9a3145531b9fe3caa9263c87ca"
+    },
+    {
+      "image": "0009.png",
+      "sha256": "c6a566da282fe003085a394616b7aeba8fa31de24dfcea6d87a007452655961b"
+    },
+    {
+      "image": "0010.png",
+      "sha256": "ec507fb1b36f79b36150a78daf39d5172b741d82576e7ae127395cd4c742d124"
+    },
+    {
+      "image": "0011.png",
+      "sha256": "19e26a239e7edf9148b5eaf91d3b4a414b48f515a9be77204e6ea641cb789538"
+    },
+    {
+      "image": "0012.png",
+      "sha256": "360116d2420307c4e0996e5a19210fece1993421731ff4cac9e4e5ef81c35655"
+    },
+    {
+      "image": "0013.png",
+      "sha256": "03d3e0c91ae1ccb8f9df104c90a7e8d8639f38fac4876ed61de4122ad9c00f4d"
+    },
+    {
+      "image": "0014.png",
+      "sha256": "782fa0df5f046ef522af4c5bee7da14c85e28b64643a85155d2c9a9a5547b310"
+    },
+    {
+      "image": "0015.png",
+      "sha256": "24ab93cebd8eba463db750915f6346680f4a5d0e03eddd8a66d96c5c438aacfc"
+    },
+    {
+      "image": "0016.png",
+      "sha256": "8a0b9214e02ed8ed3fd32810094a4fc8be5140e731e03286513e5e8771185f79"
+    },
+    {
+      "image": "0017.png",
+      "sha256": "c344222d010384274eb82181fecdd1d922b54ed9ad13a13490aacbd1c5191cbc"
+    },
+    {
+      "image": "0018.png",
+      "sha256": "0dd7f9e24e22549d1ea0fafce9fc10410f18af892c713c6d66ccd2887911d007"
+    },
+    {
+      "image": "0019.png",
+      "sha256": "bc795f19012146edc6c815aace9c6655f8adf59038b74728a7cbff8e6f5d05c6"
+    },
+    {
+      "image": "0020.png",
+      "sha256": "4f0a485d25061b8c6760ff368d7f61305af2e83902f6c4fd45c6dad201c27c95"
+    },
+    {
+      "image": "0021.png",
+      "sha256": "b97d50db6d2eb46d366f45235c2e42003963dcbc4b97648da1831f80b1c3192f"
+    },
+    {
+      "image": "0022.png",
+      "sha256": "45cdda265c31a2e955834f14b44f9f8fa4461cf703d57aaa130f0357b4faed4a"
+    },
+    {
+      "image": "0023.png",
+      "sha256": "179a0fd9c176aa985bf69fa2ca2b3a7d5153863f1d877caa61a45fcbeacb8d9d"
+    },
+    {
+      "image": "0024.png",
+      "sha256": "d50f0f8cb2b37501608ba5fe0566771b1ea037533ffc0eca09433ce4c05770e6"
+    },
+    {
+      "image": "0025.png",
+      "sha256": "3b69e3b0b187cb6c7e2e8766cd8d9286c11d6651c6b024e290fe8021542a99d5"
+    },
+    {
+      "image": "0026.png",
+      "sha256": "78b6d21988d4b93b87ae20134a9e795af02dae3226fd64f4a46f0abb8932078f"
+    },
+    {
+      "image": "0027.png",
+      "sha256": "fd6c78308df38f3ebf817259b7876247109ea69ab9f7ccabb0dc311b2ef0ac9e"
+    },
+    {
+      "image": "0028.png",
+      "sha256": "3dade2432cfc262f85248b2f04680f1084c33f8be767c828c0b707b3e0465d27"
+    },
+    {
+      "image": "0029.png",
+      "sha256": "ecc1b6072f4fb4725ab06cbfeb9620479db88c2957bea49ec71b9f1d8f43f20d"
+    }
+  ],
+  "validation": [
+    {
+      "image": "0030.png",
+      "sha256": "1005dbc60d804d205dd6c3d35a85fba77bffbb4262cd5621c7b642014ef3e1e0"
+    },
+    {
+      "image": "0031.png",
+      "sha256": "bb897e26cdc1af0bbe7c5f39c223c2decf47db02966fc9247e8d300ab6c48f3f"
+    },
+    {
+      "image": "0032.png",
+      "sha256": "8c8eea3a19cd1e7e85972a384610ebc076cf81c876ab5881caad016a27b1c9da"
+    },
+    {
+      "image": "0033.png",
+      "sha256": "2ca3c80c3fa6209a0d6fdf5149e511f610803498a7c483f792e0cb3b1ba7fa33"
+    },
+    {
+      "image": "0034.png",
+      "sha256": "c1c725bfb803e0ecd6f3af1a035fbe11edb11fb74d5f8f50cb7f9dc8526551f3"
+    },
+    {
+      "image": "0035.png",
+      "sha256": "d267bb066acc5b09d183561a62761aa508848d356340f5f637f532e4f9b06807"
+    },
+    {
+      "image": "0036.png",
+      "sha256": "7802508107f08d30b578d075683c723c886c6ea728a3cf4b0e8c5af5b2064d3f"
+    },
+    {
+      "image": "0037.png",
+      "sha256": "fea3d5f53fefbbf71c4de29225e186a1acb210d0b8e6645b86600907ea90a42d"
+    },
+    {
+      "image": "0038.png",
+      "sha256": "fbe5047782927181fcc40d0631180ac98f49b980298cf42a782e17c589ccb4d5"
+    },
+    {
+      "image": "0039.png",
+      "sha256": "d6ca2d2c761f723d4b91ea5b882aaca3d9943af64090ce62749f36ba3e5f5245"
+    }
+  ],
+  "test_excluded": [
+    "0040.png",
+    "0041.png",
+    "0042.png",
+    "0043.png",
+    "0044.png",
+    "0045.png",
+    "0046.png",
+    "0047.png",
+    "0048.png",
+    "0049.png",
+    "0050.png",
+    "0051.png",
+    "0052.png",
+    "0053.png",
+    "0054.png",
+    "0055.png",
+    "0056.png",
+    "0057.png",
+    "0058.png",
+    "0059.png",
+    "0060.png",
+    "0061.png",
+    "0062.png",
+    "0063.png",
+    "0064.png",
+    "0065.png",
+    "0066.png",
+    "0067.png"
+  ],
+  "source_sha256": {
+    "tiny_cnn.py": "fad0c2a58bbc2366ca6cad2bfdac4a7f4974f4feda90addbc92a51a3324c66fb",
+    "train_course_cnn.py": "7dfb5863b7c9ce5e8d0af206b0df9a54cd8d74216ba8f3bdcfc6d972272b8bba"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.12.0+cpu",
+    "device": "cpu",
+    "threads": 4
+  },
+  "limitation": "Local course split of existing test images; not standard dataset evaluation"
+}

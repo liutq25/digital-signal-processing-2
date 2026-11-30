@@ -1,0 +1,158 @@
+% Compile with XeLaTeX (Overleaf: Menu -> Compiler -> XeLaTeX) for seamless Chinese/English support
+\documentclass[journal]{IEEEtran}
+\usepackage{xeCJK}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{cite}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\title{Hybrid Physics-Informed Spectral Estimation and Lightweight Convolutional Networks for Non-Stationary Stripe, Sensor Artifact, and Screen Moir\'e Removal}
+
+\author{Course Research Team, Digital Signal Processing Project (2026)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Periodic and quasi-periodic interference in real photography, surveillance, and JPEG transmission---including spatially varying chromatic chirps, CMOS rolling-shutter AC flicker, interline CCD vertical smear, and screen-capture moir\'e---exhibits distinct physical formation models. Classical integer-grid FFT notch filters fail under curved frequency sweeps and multiplicative gain modulation, while pure CNNs degrade sharply under resolution scaling ($256 \to 512$ px). We present a modular physics-informed DSP + lightweight CNN framework introducing: (1) analytical-gradient Variable Projection (VarPro) for 2nd/3rd-order polynomial-phase chirps in normalized coordinates; (2) a Lambertian Rank-1 Collinearity Theorem yielding a dual chromatic-energy and singular-value-ratio (Rank-2) texture gate; (3) checkerboard cross-validated coherent lock-in envelope demodulation; and (4) a gated real-sensor DSP stage for dual-axis linear-light rolling-shutter debanding (via 3-strip coherent cross-spectral density) and midtone-linearized Tikhonov CCD smear suppression. Across 21 SHA-256-locked experimental archives ($>2{,}000$ observations across five deduplicated domains), our front-end provides backbone-agnostic gains across BM3D ($+6.53$~dB), 32.6M DRUNet ($+6.44$~dB), 57.5k CourseCNN ($+2.46$~dB), and 57.2k 2D-FFT SpectralResUNet ($+2.01$~dB), reaches $25.94$~dB on zero-retrain 512~px 3rd-order variable-amplitude stripes ($+5.46$~dB over pure CourseCNN), eliminates classic texture false positives ($4/16 \to 0/16$), achieves $+4.75$~dB and $+11.30$~dB on controlled rolling-shutter and CCD smear benchmarks ($0/36$ clean/Urban false positives), and provides an honest failure-mode taxonomy on five out-of-distribution real moir\'e captures.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Variable Projection, Rank-2 Phase Gating, Coherent Lock-in Demodulation, Rolling-Shutter Flicker, CCD Vertical Smear, Image Demoir\'eing, Lightweight CNN.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Real-world image restoration frequently confronts structured periodic and sensor-level interference compounded by broadband noise and JPEG 4:2:0 chroma subsampling. Fixed-frequency notch filters~\cite{gonzalez2018} suffer spectral leakage under non-stationary phase curvature and cannot invert multiplicative rolling-shutter exposure gain~\cite{sheinin2018} or localized non-periodic CCD vertical smear~\cite{theuwissen1995}. Conversely, pure CNN denoisers~\cite{zhang2017,zhang2022} and even 2D-FFT multi-scale networks~\cite{chi2020} suffer severe resolution sensitivity when trained at $256$~px and evaluated at $512$~px, while small-sample end-to-end demoir\'eing models over-smooth sharp text and fabric weaves.
+
+We unify physics-grounded DSP estimation with lightweight neural denoisers and validate every design choice via strict SHA-256 protocol locks, 64-bit dHash cross-dataset deduplication, and scene-clustered 95\% bootstrap confidence intervals~\cite{bouthillier2021}.
+
+\section{Observation Models and Methodology}
+\subsection{Analytical-Gradient Cubic Variable Projection}
+For a clean RGB image $X \in [0,1]^{H\times W\times 3}$, noisy JPEG-compressed chromatic chirp observations are modeled as
+\begin{equation}
+Y = \mathcal{Q}_{\text{JPEG}}\!\Big(\operatorname{clip}_{[0,1]}\big(X + N + \sum_{k=1}^{K} E_k(x,y)[\mathbf{a}_k\cos 2\pi\phi_k + \mathbf{b}_k\sin 2\pi\phi_k]\big)\Big).
+\end{equation}
+Using resolution-invariant normalized coordinates $(y,x)\in[-0.5,0.5]^2$ with an approximately orthogonal 9-D cubic basis $\mathbf{f}(y,x)$, the linear RGB amplitude matrix $C^*(\Theta)$ admits a closed-form ridge-weighted least-squares projection~\cite{golub2003}:
+\begin{equation}
+C^*(\Theta) = \big(\Phi(\Theta)^\top W \Phi(\Theta) + \lambda I\big)^{-1}\Phi(\Theta)^\top W R.
+\end{equation}
+By the envelope theorem ($\partial\mathcal{J}/\partial C|_{C=C^*}=0$), analytical gradients with respect to $\Theta$ require no matrix-inverse differentiation (verified to $<10^{-6}$ via finite differences) and converge rapidly via L-BFGS-B on 5,000 deterministic subsamples.
+
+\subsection{Lambertian Rank-1 Theorem and Dual Physical Gate}
+\begin{theorem}[Lambertian Rank-1 Collinearity]
+A periodic Lambertian surface $I(x,y)=\boldsymbol{\alpha}\cdot s(\phi(x,y))$ with constant local albedo $\boldsymbol{\alpha}\in\mathbb{R}_+^3$ yields a $2\times 3$ fundamental Fourier amplitude matrix $C_k = [c_1, c_2]^\top \boldsymbol{\alpha}^\top$ of rank at most $1$, i.e., $r_2(C_k) \triangleq \sigma_2(C_k)/\sigma_1(C_k) = 0$.
+\end{theorem}
+In contrast, cross-channel phase-shifted chromatic stripes span a 2-D subspace ($r_2(C_k)\in[0.26,0.82]$ vs.\ $0.0225$ on warm architectural facade \texttt{urban\_013.png}). Applying both chromatic-energy ($\ge \max(2.5\times 10^{-4}, 0.10\,\text{MSE}_{\text{total}})$) and Rank-2 ($\sigma_2/\sigma_1 \ge 0.06$) gates across quadratic and cubic branches eliminates classic texture false positives ($4/16 \to 0/16$).
+
+\subsection{Checkerboard Cross-Validated Lock-in Demodulation}
+Given constant-amplitude waveforms $u_k(y,x)$, we estimate smooth scalar envelope refinements $\widehat{\delta E}_k$ strictly on even checkerboard pixels $\mathcal{M}_{\text{even}}$:
+\begin{equation}
+\widehat{\delta E}_k = \frac{G_{\sigma} * (\langle R, u_k\rangle \cdot \mathcal{M}_{\text{even}})}{G_{\sigma} * (\|u_k\|_2^2 \cdot \mathcal{M}_{\text{even}}) + \epsilon}.
+\end{equation}
+\begin{proposition}[Unbiased Odd-Pixel Gating]
+Under zero-mean spatially independent noise across $\mathcal{M}_{\text{even}}$ and $\mathcal{M}_{\text{odd}}$, accepting $\widehat{\delta E}_k$ only when residual MSE drops by $\ge\max(1.5\times 10^{-4}, 0.8\%)$ on disjoint odd pixels prevents overfitting on clean and constant-amplitude images ($0/30$ clean triggers, $0.00$~dB delta).
+\end{proposition}
+
+\subsection{Real Camera Sensor Artifacts: Rolling Shutter and CCD Smear}
+For CMOS rolling-shutter flicker $Y_c^{\gamma}(y,x)\approx g_c(y)X_c^{\gamma}(y,x)$ ($\gamma=2.2$), we apply per-column vertical high-pass normalization before horizontal median profiling and select candidate frequencies via 3-strip coherent cross-spectral density:
+\begin{equation}
+P_{\text{coh}}(f) = \max\!\Big(0,\; \operatorname{Re}\big[F_1 F_2^* + F_2 F_3^* + F_1 F_3^*\big]\Big),
+\end{equation}
+gated by minimum pairwise phasor cosine $\ge 0.90$ and leave-one-strip-out $R^2 \ge 0.30$ across both horizontal and transposed vertical orientations. For nighttime CCD smear $Y_c^{\gamma_s}\approx X_c^{\gamma_s}+S_c(y,x)$ ($\gamma_s=1.5$), saturated column intervals gated by top-bottom dark correlation ($\ge 0.40$, median $\le 0.30$) are restored via column-wise Tikhonov-smoothed Huber-IRLS with saturated lamp-core protection.
+
+\section{Experimental Results}
+\subsection{Backbone-Agnostic Universality and Scale Invariance}
+Table~\ref{tab:v2} summarizes our 30-scene V2 confirmation (strictly disjoint Urban100/BSD100~\cite{huang2015,martin2001}). While pure CNNs degrade by $\sim 2$~dB from $256$ to $512$~px, our normalized VarPro + Rank-2 + lock-in front-end remains scale-invariant (Fig.~\ref{fig:scale}, Fig.~\ref{fig:v2}).
+
+\begin{table}[t]
+\centering
+\caption{V2 Unseen 30-Scene Backbone Universality \& 512~px Confirmation (PSNR dB / SSIM).}
+\label{tab:v2}
+\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Condition / Backbone & No DSP & Old Cubic & Ours (V2) & Gain vs.\ No DSP (95\% CI) \\
+\midrule
+256px All $\cdot$ BM3D~\cite{dabov2007} & 16.86 & --- & \textbf{23.40} & $+6.53$ $[+6.08,+6.97]$ \\
+256px All $\cdot$ DRUNet~\cite{zhang2022} & 17.00 & --- & \textbf{23.44} & $+6.44$ $[+6.03,+6.84]$ \\
+256px All $\cdot$ SpectralUNet (57.2k) & 22.89 & --- & \textbf{24.90} & $+2.01$ $[+1.60,+2.49]$ \\
+256px All $\cdot$ CourseCNN (57.5k) & 23.07 & 25.15 & \textbf{25.53} & $+2.46$ $[+2.02,+2.97]$ \\
+256px VarAmp $\cdot$ CourseCNN & 23.02 & 24.79 & \textbf{25.43} & Lock-in $+0.59$ $[+0.45,+0.74]$ \\
+512px CV (12 sc.) $\cdot$ CourseCNN & 20.48 & 25.02 & \textbf{25.94} & $+5.46$ $[+4.22,+6.46]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig1_generalization_scale.png}
+\caption{Cross-resolution ($256$ vs.\ $512$~px) and three-domain generalization on unseen Urban100/BSD100/Set14 scenes.}
+\label{fig:scale}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig5_v2_universality_demod.png}
+\caption{V2 backbone-agnostic universality across four denoiser families and checkerboard lock-in demodulation ablation.}
+\label{fig:v2}
+\end{figure}
+
+\subsection{Real Sensor Benchmarks, Sensitivity, and Runtime Profiling}
+Fig.~\ref{fig:sensor} and Fig.~\ref{fig:supp} present real-capture restoration, controlled $N=30$ V2 sensor benchmarks, $\tau_{\text{rank}}$ sensitivity, and 4-thread CPU profiling. On controlled dual-axis rolling-shutter flicker ($N=60$), blind restoration achieves $+4.75$~dB ($25.13 \to 29.88$~dB, SSIM $0.9392$ exceeding oracle-$f_0$ additive subtraction $0.9372$; real supermarket FFT peak $-84.4\%$ on both horizontal and $90^\circ$-rotated views). On nighttime CCD smear ($N=30$), full-image PSNR improves by $+11.30$~dB ($23.27 \to 34.57$~dB, $+15.71$~dB in smear columns, $60/60$ zone recall), while $\gamma_s=1.5$ linearization halves bright-bumper over-subtraction RMSE ($11.58 \to 5.85/255$); both modules incur $0/36$ false positives on clean/Urban controls. Across $\tau_{\text{rank}}\in[0.00,0.12]$, CV PSNR ($25.31$~dB) and classic FP ($0/8$) form a flat stability plateau before recall drops at $\tau \ge 0.16$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig7_real_sensor_artifacts.png}
+\caption{Real camera sensor extensions: nighttime headlight CCD smear ($-91\%$ to $-98\%$) and supermarket rolling-shutter flicker ($-84.4\%$).}
+\label{fig:sensor}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig9_paper_supplements.png}
+\caption{Supplementary ablations: (a) $\tau_{\text{rank}}$ stability plateau; (b) controlled $N=30$ sensor benchmarks; (c) CPU latency scaling.}
+\label{fig:supp}
+\end{figure}
+
+\subsection{Real Screen Moir\'e and Out-of-Distribution Failure Taxonomy}
+On UHDM~\cite{yu2022}, per-image strength matching ($\le 0.0477$~dB) isolates $+0.548$~dB of strength confounding, while three distinct architectures independently confirm that local DSP is PSNR-neutral on full-frame natural UHDM ($+0.005$ to $+0.041$~dB) yet decisive on flat-background classroom UI text ($-90.3\%$ SQL chroma ripple at $99.9\%$ stroke retention; Fig.~\ref{fig:uhdm}). Evaluating all unmodified trained models on five out-of-distribution real moir\'e photos (Fig.~\ref{fig:ood}) verifies Win10 UI effectiveness ($-35.8\%$ with sharp text via ScreenMoire DSP) while exposing three explicit failure modes: (i) high-curvature localized color waves (polar bear), (ii) broad curved monochromatic bands (shark), and (iii) high-density fabric weave aliasing (striped shirt), motivating future large-scale GPU teacher-student distillation and semantic-prior integration.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig6_dualres_uhdm_diagnosis.png}
+\caption{Three-architecture UHDM error decomposition (global color-cast vs.\ spatial error) and broadband classroom file-list comparison.}
+\label{fig:uhdm}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig8_moire_boundary_taxonomy.png}
+\caption{Out-of-distribution real moir\'e stress test: domain hit on Win10 UI vs.\ three physical failure modes.}
+\label{fig:ood}
+\end{figure}
+
+\section{Conclusion}
+We demonstrated a verified, reproducible DSP + lightweight CNN restoration framework spanning 2nd/3rd-order chromatic chirps, dual-axis rolling-shutter flicker, nighttime CCD vertical smear, and text-preserving UI demoir\'eing, backed by 21 locked archives, 60 passing unit tests, 12 zero-failure SHA-256 audits, and transparent OOD failure analysis.
+
+\begin{thebibliography}{15}
+\bibitem{gonzalez2018} R.~C. Gonzalez and R.~E. Woods, \emph{Digital Image Processing}, 4th~ed. Pearson, 2018.
+\bibitem{golub2003} G.~H. Golub and V.~Pereyra, ``Separable nonlinear least squares: The variable projection method and its applications,'' \emph{Inverse Problems}, vol.~19, no.~2, pp.~R1--R26, 2003.
+\bibitem{dabov2007} K.~Dabov, A.~Foi, V.~Katkovnik, and K.~Egiazarian, ``Image denoising by sparse 3-D transform-domain collaborative filtering,'' \emph{IEEE Trans. Image Process.}, vol.~16, no.~8, pp.~2080--2095, 2007.
+\bibitem{zhang2017} K.~Zhang \emph{et~al.}, ``Beyond a Gaussian denoiser: Residual learning of deep CNN for image denoising,'' \emph{IEEE Trans. Image Process.}, vol.~26, no.~7, pp.~3142--3155, 2017.
+\bibitem{zhang2022} K.~Zhang \emph{et~al.}, ``Plug-and-play image restoration with deep denoiser prior,'' \emph{IEEE Trans. Pattern Anal. Mach. Intell.}, vol.~44, no.~10, pp.~6360--6376, 2022.
+\bibitem{chi2020} L.~Chi, B.~Jiang, and Y.~Mu, ``Fast Fourier convolution,'' in \emph{Proc. NeurIPS}, 2020, pp.~4479--4488.
+\bibitem{sun2018} Y.~Sun, Y.~Yu, and W.~Wang, ``Moir\'e photo restoration using multiresolution convolutional neural networks,'' \emph{IEEE Trans. Image Process.}, vol.~27, no.~8, pp.~4160--4172, 2018.
+\bibitem{yu2022} X.~Yu \emph{et~al.}, ``Towards efficient and scale-robust ultra-high-definition image demoir\'eing,'' in \emph{Proc. ECCV}, 2022, pp.~646--662.
+\bibitem{zheng2020} B.~Zheng \emph{et~al.}, ``Image demoir\'eing with learnable bandpass filters,'' in \emph{Proc. CVPR}, 2020, pp.~3636--3645.
+\bibitem{sheinin2018} D.~Sheinin, Y.~Y. Schechner, and K.~N. Kutulakos, ``Rolling shutter imaging on the electric grid,'' in \emph{Proc. CVPR}, 2018, pp.~2216--2225.
+\bibitem{theuwissen1995} A.~J.~P. Theuwissen, \emph{Solid-State Imaging with Charge-Coupled Devices}. Springer, 1995.
+\bibitem{huang2015} J.-B. Huang, A.~Singh, and N.~Ahuja, ``Single image super-resolution from transformed self-exemplars,'' in \emph{Proc. CVPR}, 2015, pp.~5197--5206.
+\bibitem{martin2001} D.~Martin \emph{et~al.}, ``A database of human segmented natural images,'' in \emph{Proc. ICCV}, 2001, pp.~416--423.
+\bibitem{zeyde2010} R.~Zeyde, M.~Elad, and M.~Protter, ``On single image scale-up using sparse-representations,'' in \emph{Curves and Surfaces}, 2010, pp.~711--730.
+\bibitem{bouthillier2021} X.~Bouthillier \emph{et~al.}, ``Accounting for variance in machine learning benchmarks,'' in \emph{Proc. MLSys}, 2021.
+\end{thebibliography}
+\end{document}

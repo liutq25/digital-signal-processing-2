@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>论文级扩展实验：Rank-2 物理门控、多域高分辨率泛化与多尺度频谱 UNet</title>
+<style>
+body{font-family:"Microsoft YaHei",system-ui,sans-serif;max-width:1180px;margin:28px auto;padding:0 20px;color:#1b2430;background:#f7f9fb;line-height:1.65}
+h1,h2{color:#0f2a3d}
+.card{background:#fff;border-radius:12px;padding:20px 24px;margin:18px 0;box-shadow:0 2px 10px rgba(0,0,0,0.06)}
+img{max-width:100%;border-radius:6px;border:1px solid #e2e8f0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border-bottom:1px solid #e2e8f0;padding:8px 10px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:#f1f5f9}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;background:#e6f4ef;color:#135d49;font-weight:600}
+</style>
+</head>
+<body>
+<h1>数字信号处理 + CNN 论文级扩展实验总览</h1>
+<p><span class="badge">零数据泄漏 · SHA-256 + dHash 去重</span> <span class="badge">57,227 对等参数多尺度 FFT UNet</span> <span class="badge">Urban100 / BSD100 / Set14 × 256px & 512px</span></p>
+
+<div class="card">
+<h2>1. 跨分辨率尺度不变性与多域泛化（Urban100 + BSD100 + Set14）</h2>
+<p>在 30 张严格去重的未见多域场景（256px）及 15 张高分辨率场景（512px，零重训）上，纯 CNN（包括 57.5k 平铺 CourseCNN 与 57.2k 参数对等的多尺度 2D-FFT SpectralResUNet）在分辨率翻倍时均下降约 <b>2 dB</b>（22.8→21.0 dB），而尺度不变的 Rank-2 色度门控三阶 DSP + CNN 稳定在 <b>25.38 dB</b>（相对纯 CourseCNN <b>+4.42 dB</b>，95% CI [+3.60, +5.19]；相对纯 SpectralResUNet <b>+3.85 dB</b>，CI [+2.98, +4.68]），频率匹配率达 <b>70/70 (100%)</b>。</p>
+<img src="fig1_generalization_scale.png" alt="跨分辨率与跨三域泛化">
+<table>
+<thead><tr><th>评测集合</th><th>纯 CourseCNN (57.5k)</th><th>纯 SpectralUNet (57.2k)</th><th>旧三阶 DSP+Course</th><th>Rank-2 DSP+Course</th><th>Rank-2 DSP+UNet</th><th>DSP 相对 UNet 增益 (95% CI)</th></tr></thead>
+<tbody>
+<tr><td>256px 全条纹（30 图 × 4）</td><td>22.89</td><td>22.77</td><td>25.12</td><td><b>24.43</b></td><td>23.90</td><td>+1.13 [+0.55, +1.63]</td></tr>
+<tr><td>512px 全条纹（15 图 × 2）</td><td>20.95</td><td>20.99</td><td>25.07</td><td><b>25.38</b></td><td>24.84</td><td><b>+3.85</b> [+2.98, +4.68]</td></tr>
+<tr><td>28 组纹理负对照均值</td><td>24.44</td><td>23.71</td><td>25.06</td><td><b>26.15</b></td><td>25.18</td><td>经典误检 4/16 → <b>0/16</b></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="card">
+<h2>2. 自然周期纹理保护：Rank-1 表面与 Rank-2 彩色干扰分离</h2>
+<p>自然朗伯周期表面满足 <i>I(x,y) = albedo · s(x,y)</i>，其 2×3 傅里叶系数矩阵理论秩为 1（σ₂/σ₁ ≈ 0），而跨通道异相彩色条纹秩为 2（σ₂/σ₁ ≫ 0）。将色度能量与 Rank-2 奇异值比统一施加到二阶与三阶分支后，经典 8 图（16 观测）误检从 <b>4/16 降至 0/16</b>（砖墙 +11.15 dB，印刷页 +3.67 dB），并在 512px 城市立面混合条纹场景上反超旧版 +0.31 dB。</p>
+<img src="fig2_texture_pareto.png" alt="纹理负对照保护">
+</div>
+
+<div class="card">
+<h2>3. 512px 多域三阶变幅条纹（CV）视觉恢复对照</h2>
+<img src="fig3_multidomain_visuals.png" alt="512px 多域视觉恢复">
+</div>
+
+<div class="card">
+<h2>4. 真实 UHDM 拍屏莫尔纹与课堂界面小字保真（跨架构复现）</h2>
+<p>在相同 84/28/36 UHDM 划分上，将模型升级为 3 尺度 2D-FFT <b>SpectralResUNet-Moire（150.9k 参数，128×128 裁剪，L1 + 0.25 SobelEdge 损失）</b>后：在 36 个新 UHDM 场景上复现了“局部频谱在整图 PSNR 上跨零”的结论（<code>+0.005 dB</code>，CI [-0.044, +0.060]；相对输入 <b>+1.270 dB</b>）；而在课堂 SQL 实拍图上，局部频谱前端使背景彩纹起伏由 <b>10.18 骤降至 1.17（-89.7%）</b>，L1+SobelEdge 损失将笔画保留率从 CourseCNN 的 26.4% 提升至 <b>38.3%</b> 且色偏减半；若以极致保字为目标，零训练局部频谱保字分支仍以 <b>99.9%</b> 笔画保留与 <b>1.10</b> 彩纹起伏占据帕累托最优。</p>
+<img src="fig4_uhdm_text_pareto.png" alt="UHDM 与课堂小字帕累托">
+</div>
+
+
+<div class="card">
+<h2>5. V2 终极确认：棋盘锁相包络解调与四类去噪器跨家族普适性</h2>
+<p>在 30 张严格全新未见 V2 场景（15 Urban100 + 15 BSD100）上，将 Rank-2 校准至 <b>0.06</b>（经典纹理误检仍 <b>0/16</b>）并加入棋盘格交叉验证锁相包络解调后，256px 全条纹反超旧版三阶 <b>+0.38 dB</b>（95% CI [+0.26, +0.52]，匹配 276/280），512px <code>CV</code> 达 <b>25.94 dB</b>（相对纯 CourseCNN <b>+5.46 dB</b>，相对旧版 <b>+0.92 dB</b>，锁相解调净增 <b>+1.19 dB</b>）。且该前端对 <b>BM3D (+6.53 dB)</b>、<b>32.6M DRUNet (+6.44 dB)</b>、<b>57.5k CourseCNN (+2.46 dB)</b>、<b>57.2k SpectralUNet (+2.01 dB)</b> 四大家族全部普适有效。</p>
+<img src="fig5_v2_universality_demod.png" alt="V2 普适性与锁相解调">
+</div>
+
+<div class="card">
+<h2>6. 双分辨率全局-局部网络（DualResSpectralNet, 197.6k）UHDM 诊断</h2>
+<p>引入整图全局仿射色偏校准与 2D-FFT 粗分支后，28 验证场景达 <b>19.988 dB</b>（较 CourseCNN +0.97 dB），36 全新测试场景整图全局色差 RMSE 由 <b>22.41 降至 19.34</b>（CourseCNN 仅 21.22），课堂文件列表宽带彩纹由 <b>15.65 骤降至 1.02 (-93.5%)</b> 且笔画保留提升至 <b>47.0%</b>；同时第三次跨架构独立复现了 UHDM 整图局部频谱中性（<code>+0.011 dB</code>，CI [-0.097, +0.115]）。</p>
+<img src="fig6_dualres_uhdm_diagnosis.png" alt="DualRes UHDM 诊断">
+</div>
+
+<div class="card">
+<h2>7. 真实相机传感器实拍扩展：双轴卷帘快门 AC 频闪与夜间 CCD 垂直拖影</h2>
+<p>新增独立物理 DSP 模块 <code>real_sensor_artifacts.py</code>（集成于 <code>restore_rank2.py --sensor-artifacts</code>）：在线性光域完成水平/垂直双轴自动卷帘去频闪（超市实拍主频 <code>f0=5.73 cyc/H</code> 峰值 <b>-84.1%</b>，横拍与 <code>rot90</code> 竖拍一致），并在中灰线性化域完成夜间 CCD 车灯垂直拖影抑制（双灯柱暗区过量亮度 <b>-90.7%～-97.9%</b>）。36 张干净/Urban 负对照误触发率均为 <b>0/36</b>。</p>
+<img src="fig7_real_sensor_artifacts.png" alt="真实相机传感器实拍扩展">
+</div>
+
+<div class="card">
+<h2>8. 分布外实拍莫尔纹压力测试：能力边界与三类失效模式剖析</h2>
+<p>在 5 张分布外实拍莫尔纹图上原样评测现有已训练模型：<code>ScreenMoire DSP</code> 在 Win10 白底界面有效压制彩带 <b>-35.8%</b> 且保持小字锐利；同时如实暴露三类典型失效边界——① 高饱和强弯曲局部彩纹（北极熊）、② 大尺度单色弯曲波纹（鲨鱼）、③ 布料高频物理混叠（条纹衬衫，DSP 正确旁路而 84 图端到端网络过平滑），明确界定后续大规模蒸馏与语义先验改进方向。</p>
+<img src="fig8_moire_boundary_taxonomy.png" alt="分布外实拍莫尔纹边界剖析">
+</div>
+
+<p><a href="generalization/summary.json">泛化汇总 JSON</a> · <a href="unet_moire/summary.json">UHDM UNet 汇总 JSON</a> · <a href="audit.json">扩展审计记录</a> · <a href="../moire_strength/index.html">强度匹配拍屏图页</a> · <a href="../cubic/index.html">三阶确认图页</a></p>
+</body>
+</html>

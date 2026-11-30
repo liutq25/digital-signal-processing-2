@@ -1,0 +1,49 @@
+{
+  "image": "kodim19.png",
+  "seed": 20262514,
+  "mode": "clipped_close",
+  "scope": "Offline diagnosis of exposed verification case; no retuning",
+  "metrics": {
+    "Input": {
+      "psnr": 14.018978118896484,
+      "ssim": 0.1891455501317978
+    },
+    "V2_DRUNet": {
+      "psnr": 24.108640670776367,
+      "ssim": 0.6578616499900818
+    },
+    "Optimized_DRUNet": {
+      "psnr": 24.181135177612305,
+      "ssim": 0.6813240051269531
+    },
+    "Optimized_CourseCNN": {
+      "psnr": 26.680307388305664,
+      "ssim": 0.7325493693351746
+    },
+    "V2_CourseCNN": {
+      "psnr": 26.235363006591797,
+      "ssim": 0.7226874232292175
+    }
+  },
+  "components": [
+    {
+      "truth_index": 0,
+      "estimate_index": 0,
+      "frequency_distance_cycles": 0.296057667190248,
+      "quadratic_coefficient_mae_cycles": 0.5527950882464817
+    },
+    {
+      "truth_index": 1,
+      "estimate_index": 2,
+      "frequency_distance_cycles": 0.31718655276771784,
+      "quadratic_coefficient_mae_cycles": 0.5864227870505238
+    },
+    {
+      "truth_index": 2,
+      "estimate_index": 1,
+      "frequency_distance_cycles": 0.0053154358387075325,
+      "quadratic_coefficient_mae_cycles": 0.0040535711903990634
+    }
+  ],
+  "interpretation": "Frequency matching within 0.5 cycles does not ensure accurate quadratic phase; V3 freezes phase and therefore cannot directly correct its error."
+}

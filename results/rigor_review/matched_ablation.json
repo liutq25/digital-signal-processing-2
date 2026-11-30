@@ -1,0 +1,192 @@
+{
+  "scope": "Retrospective, fixed weights and six exposed scenes",
+  "source": "8f173244a66cce2418dbeadee0229490dbcd8aea0e743529384213c61c740c4c",
+  "groups": {
+    "all": {
+      "n": 48,
+      "unique_images": 6,
+      "psnr": {
+        "adapted_rgb": 25.40324079990387,
+        "adapted_yc": 25.4375634988149,
+        "adapted_yc_stripe": 25.437493085861206,
+        "selected_without_DSP": 22.6738866964976,
+        "V3_Course": 24.268733501434326,
+        "V3_DRUNet": 22.919351816177368,
+        "input": 16.775321781635284,
+        "single_original_rgb": 23.217743396759033,
+        "single_adapted_rgb": 25.40324079990387,
+        "DSP_only": 18.900442600250244
+      },
+      "paired": {
+        "iteration_to_single_with_original_weights": {
+          "mean": -1.050990104675293,
+          "image_bootstrap95": [
+            -1.272027810414632,
+            -0.7655632098515829
+          ],
+          "min": -2.7091293334960938,
+          "max": -0.01532745361328125,
+          "wins_over_point1": 0,
+          "losses_below_minus_point1": 47
+        },
+        "weight_update_same_single_pass": {
+          "mean": 2.1854974031448364,
+          "image_bootstrap95": [
+            1.4334121147791545,
+            2.7894634008407593
+          ],
+          "min": -1.176553726196289,
+          "max": 4.135345458984375,
+          "wins_over_point1": 43,
+          "losses_below_minus_point1": 4
+        },
+        "change_rgb_to_yc": {
+          "mean": 0.03432269891103109,
+          "image_bootstrap95": [
+            0.010041475296020508,
+            0.07097280025482178
+          ],
+          "min": -0.3047943115234375,
+          "max": 0.4230804443359375,
+          "wins_over_point1": 16,
+          "losses_below_minus_point1": 7
+        },
+        "whole_pipeline": {
+          "mean": 1.1688299973805745,
+          "image_bootstrap95": [
+            0.691185474395752,
+            1.5716708898544312
+          ],
+          "min": -1.922119140625,
+          "max": 3.0512523651123047,
+          "wins_over_point1": 42,
+          "losses_below_minus_point1": 6
+        }
+      }
+    },
+    "stripes": {
+      "n": 36,
+      "unique_images": 6,
+      "psnr": {
+        "adapted_rgb": 25.231088214450413,
+        "adapted_yc": 25.275169054667156,
+        "adapted_yc_stripe": 25.275727219051785,
+        "selected_without_DSP": 21.59026665157742,
+        "V3_Course": 23.874239285786945,
+        "V3_DRUNet": 22.745181931389702,
+        "input": 15.586161904864841,
+        "single_original_rgb": 22.652904404534233,
+        "single_adapted_rgb": 25.231088214450413,
+        "DSP_only": 18.419656329684788
+      },
+      "paired": {
+        "iteration_to_single_with_original_weights": {
+          "mean": -1.2213348812527127,
+          "image_bootstrap95": [
+            -1.4579537087016634,
+            -0.9087679651048447
+          ],
+          "min": -2.7091293334960938,
+          "max": -0.17058563232421875,
+          "wins_over_point1": 0,
+          "losses_below_minus_point1": 36
+        },
+        "weight_update_same_single_pass": {
+          "mean": 2.5781838099161782,
+          "image_bootstrap95": [
+            1.7787623405456543,
+            3.1991465356614857
+          ],
+          "min": -0.049724578857421875,
+          "max": 3.901958465576172,
+          "wins_over_point1": 35,
+          "losses_below_minus_point1": 0
+        },
+        "change_rgb_to_yc": {
+          "mean": 0.04408084021674262,
+          "image_bootstrap95": [
+            0.01158359315660265,
+            0.07392801708645287
+          ],
+          "min": -0.3047943115234375,
+          "max": 0.4230804443359375,
+          "wins_over_point1": 13,
+          "losses_below_minus_point1": 5
+        },
+        "whole_pipeline": {
+          "mean": 1.4009297688802083,
+          "image_bootstrap95": [
+            0.9191625912984213,
+            1.8107306162516272
+          ],
+          "min": -0.3217658996582031,
+          "max": 3.0512523651123047,
+          "wins_over_point1": 34,
+          "losses_below_minus_point1": 2
+        }
+      }
+    },
+    "control": {
+      "n": 12,
+      "unique_images": 6,
+      "psnr": {
+        "adapted_rgb": 25.91969855626424,
+        "adapted_yc": 25.924746831258137,
+        "adapted_yc_stripe": 25.92279068628947,
+        "selected_without_DSP": 25.924746831258137,
+        "V3_Course": 25.452216148376465,
+        "V3_DRUNet": 23.441861470540363,
+        "input": 20.342801411946613,
+        "single_original_rgb": 24.91226037343343,
+        "single_adapted_rgb": 25.91969855626424,
+        "DSP_only": 20.342801411946613
+      },
+      "paired": {
+        "iteration_to_single_with_original_weights": {
+          "mean": -0.5399557749430338,
+          "image_bootstrap95": [
+            -0.7375598231951395,
+            -0.3134600321451823
+          ],
+          "min": -1.082183837890625,
+          "max": -0.01532745361328125,
+          "wins_over_point1": 0,
+          "losses_below_minus_point1": 11
+        },
+        "weight_update_same_single_pass": {
+          "mean": 1.0074381828308105,
+          "image_bootstrap95": [
+            0.3308013280232747,
+            1.6445581118265789
+          ],
+          "min": -1.176553726196289,
+          "max": 4.135345458984375,
+          "wins_over_point1": 8,
+          "losses_below_minus_point1": 4
+        },
+        "change_rgb_to_yc": {
+          "mean": 0.005048274993896484,
+          "image_bootstrap95": [
+            -0.07820921341578164,
+            0.10113938649495442
+          ],
+          "min": -0.15917396545410156,
+          "max": 0.21523284912109375,
+          "wins_over_point1": 3,
+          "losses_below_minus_point1": 2
+        },
+        "whole_pipeline": {
+          "mean": 0.47253068288167316,
+          "image_bootstrap95": [
+            -0.09810463587443034,
+            1.0584778785705566
+          ],
+          "min": -1.922119140625,
+          "max": 3.0235862731933594,
+          "wins_over_point1": 8,
+          "losses_below_minus_point1": 4
+        }
+      }
+    }
+  }
+}

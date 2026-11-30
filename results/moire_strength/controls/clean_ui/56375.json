@@ -1,0 +1,56 @@
+{
+  "id": "56375",
+  "domain": "clean_ui",
+  "stamp": "9eac5ba68f4d15e4195a396b63377939b220242dcc6dbdb308cf89f1f6728157",
+  "old_sha256": "9d40d0b6a2a5049ffa21036d3e00cb2fb02a2e3125c3e2f34169069f13a6e684",
+  "scores": {
+    "input": {
+      "pixel_sha256": "c103e6805a28922f3ed12e4128695377f12825395bb15da6ec6c5c4a28b718d5",
+      "rgb_mae": 0.0,
+      "edge_mae": 0.0,
+      "fraction_ge5": 0.0,
+      "exact": true,
+      "ssim": 1.0
+    },
+    "bounded_ui": {
+      "pixel_sha256": "2558c2e37c48c5ab7d45da9754530b6405a7d728f97717f4cdd1fb5d3ade4abc",
+      "rgb_mae": 0.017456918724279836,
+      "edge_mae": 0.006012633721637737,
+      "fraction_ge5": 0.0017554012345679013,
+      "exact": false,
+      "ssim": 0.9996946454048157
+    },
+    "real_high_fft": {
+      "pixel_sha256": "7efac173c59e90dabc708fe89dbc18a1cde8accedc77561fda4bbf0107450790",
+      "rgb_mae": 8.2279095936214,
+      "edge_mae": 30.855104930691535,
+      "fraction_ge5": 0.9006963734567901,
+      "exact": false,
+      "ssim": 0.8209274411201477
+    },
+    "synthetic_high_fft": {
+      "pixel_sha256": "4b81468a20b168bb327a8eee746360b85710bf1d0c6ece74148bce2eabb71a58",
+      "rgb_mae": 10.10255401234568,
+      "edge_mae": 30.183880388968173,
+      "fraction_ge5": 0.9928780864197531,
+      "exact": false,
+      "ssim": 0.8031394481658936
+    },
+    "real_low_fft": {
+      "pixel_sha256": "e7321c2f28ac132bfb48f757d8b49844195dbf42f6c5ea7979c3e8dc6b41ef6d",
+      "rgb_mae": 3.1989364711934156,
+      "edge_mae": 9.390290177336741,
+      "fraction_ge5": 0.19235146604938272,
+      "exact": false,
+      "ssim": 0.9666152000427246
+    },
+    "synthetic_low_fft": {
+      "pixel_sha256": "4d6b842a2029f2fff19131edcd91a94bd5da44fcf418796a21cb46bd6120c8d9",
+      "rgb_mae": 2.85524112654321,
+      "edge_mae": 8.775734846724857,
+      "fraction_ge5": 0.18962962962962962,
+      "exact": false,
+      "ssim": 0.9661347270011902
+    }
+  }
+}

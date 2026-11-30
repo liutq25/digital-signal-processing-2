@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>拍屏去纹与文字保真 · 数字信号处理课程实验</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #fafaf9; color: #192b38; font: 16px/1.65 "Microsoft YaHei", sans-serif }
+    main { max-width: 1180px; margin: auto; padding: 30px clamp(16px,4vw,48px) 64px }
+    nav, .links { display: flex; flex-wrap: wrap; gap: 5px 22px }
+    a { color: #0b655d; text-underline-offset: 3px }
+    a:focus-visible { outline: 2px solid #794428; outline-offset: 3px }
+    h1 { margin: .55em 0 .25em; font-size: clamp(30px,4.4vw,52px); line-height: 1.25 }
+    h2 { margin: 1.7em 0 .4em; font-size: clamp(22px,3vw,30px); line-height: 1.35 }
+    p { margin: .55em 0 1em; max-width: 66em }
+    figure { margin: 18px 0 }
+    img { display: block; width: 100%; height: auto; border: 1px solid #d5dddc; border-radius: 5px }
+    figcaption { margin-top: 7px; color: #425560 }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums }
+    th, td { padding: 10px 12px 10px 0; text-align: left; border-bottom: 1px solid #ced8d6 }
+    thead { color: #355750 }
+    .scroll { overflow-x: auto }
+    details { margin: 15px 0 }
+    summary { color: #0b655d; cursor: pointer; width: fit-content }
+    @media(max-width: 580px) { th, td { padding-right: 10px; font-size: 14px } }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="实验导航">
+    <a href="../final/index.html">课程实验主页</a>
+    <a href="README.md">详细实验报告</a>
+    <a href="summary.json">逐图分数</a>
+    <a href="../moire_training_ablation/index.html">合成与实拍训练数据消融</a>
+  </nav>
+  <h1>拍屏去纹与文字保真</h1>
+  <p>同样是屏幕彩纹，小字界面和自然画面给出了不同的结果。两张课堂照片展示背景与笔画的变化，60 组配对图像检验算法在更多内容上的表现。</p>
+
+  <h2>去掉文字背后的彩纹</h2>
+  <p>在 SQL 和文件列表的预选区域，课程方法分别降低了 90.3% 和 60.2% 的背景色度起伏。SQL 小字的边缘梯度保留了 99.9%，外部 ESDNet 保留了 30.5%。两张照片均缺少同机位的干净参考。</p>
+  <figure>
+    <a href="user_captures/comparison.png"><img src="user_captures/comparison.png" width="1066" height="603" alt="两张课堂拍屏在原图、课程方法和 ESDNet 下的同位置原尺寸细节"></a>
+    <figcaption>SQL 界面的彩色网纹明显减弱。文件列表仍可见局部残纹。</figcaption>
+  </figure>
+  <div class="links"><a href="user_captures/sql/screen.png">查看 SQL 完整细节框</a><a href="user_captures/explorer/screen.png">查看文件列表完整细节框</a></div>
+
+  <h2>复杂实拍网纹的恢复差距</h2>
+  <p>从 UHDM 测试集抽取 30 对此前未测的实拍图。下图展示按课程分支增益排序居中的样本。球面上密集的网纹在课程输出中仍然明显，作者的同域预训练模型能够去除其中大部分。</p>
+  <figure>
+    <a href="esdnet_reference/median_case.png"><img loading="lazy" src="esdnet_reference/median_case.png" width="1164" height="387" alt="UHDM 球面细节的输入、课程输出、外部 ESDNet 与参考图"></a>
+    <figcaption>同一批实拍裁块上，独立课程 CNN 相对输入平均增加 0.637 dB，课程界面分支增加 0.041 dB，外部 ESDNet 增加 6.149 dB。</figcaption>
+  </figure>
+
+  <h2>全部样本的增益与回退</h2>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">配对数据</th><th scope="col">课程界面分支平均增益</th><th scope="col">95% 配对区间</th><th scope="col">上升 / 持平 / 下降</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">UHDM 实拍 30 对</th><td>+0.041 dB</td><td>+0.006 至 +0.080</td><td>21 / 0 / 9</td></tr>
+      <tr><th scope="row">界面合成 30 对</th><td>+0.138 dB</td><td>−0.159 至 +0.471</td><td>10 / 10 / 10</td></tr>
+    </tbody>
+  </table></div>
+  <p>界面合成组使用 Enrico 截图与独立抽取的公开莫尔纹图层。另将 30 张干净界面直接输入算法，其中 23 张输出逐像素一致。最差的干净登录页中，33.79% 的像素至少一个通道变化达到 5 个色阶。</p>
+  <figure><a href="paired_gains.png"><img loading="lazy" src="paired_gains.png" width="1517" height="973" alt="两组各 30 对样本的逐图 PSNR 增益，按从低到高排序"></a></figure>
+  <details><summary>查看实拍组的中位样本与最大回退</summary><a href="uhdm_examples.png"><img loading="lazy" src="uhdm_examples.png" width="1040" height="877" alt="UHDM 中位样本与最大回退样本的原图、输出和参考"></a></details>
+  <details><summary>查看合成组的中位样本与最大回退</summary><a href="enrico_patterns_examples.png"><img loading="lazy" src="enrico_patterns_examples.png" width="1040" height="877" alt="界面合成中位样本与最大回退样本的原图、输出和参考"></a></details>
+  <div class="links"><a href="../../data/paired_moire/uhdm/manifest.json">UHDM 下载清单</a><a href="../../data/paired_moire/enrico_patterns/sources.json">界面与纹理来源</a><a href="esdnet_reference/summary.json">外部模型逐图结果</a></div>
+</main>
+</body>
+</html>

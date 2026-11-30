@@ -1,0 +1,32 @@
+{
+  "architecture": "SpectralResUNet-Matched",
+  "cfg": {
+    "in_channels": 4,
+    "base": 14,
+    "mid": 16,
+    "bot": 22
+  },
+  "parameters": 57227,
+  "course_cnn_parameters": 57539,
+  "seeds": [
+    511,
+    733,
+    947
+  ],
+  "steps": 1200,
+  "patch": 64,
+  "batch": 8,
+  "training_cache_source": "results/factorial/training_cache (scenes 0..29 train, 30..39 val)",
+  "code_sha256": {
+    "spectral_unet.py": "abaae6e94393413d42f3bd75f53e77f85b8580526299271efb903430c79e18c6",
+    "train_spectral_unet_jpeg.py": "daa596095af4ee5e7833466ca7ceac5c08c9a26109cd2561f8d1c83a873fb445"
+  },
+  "weights": {
+    "B_unet_511.pt": "6fa668faa7e020f5c0d052664a1be78fe9300188f452b27a6b2f664844f0e858",
+    "D_unet_511.pt": "e80e4a941c4fc6badd38cee979275e244380de64504a67b87709c012f3b15b6c",
+    "B_unet_733.pt": "c37947fea6df7ffea7971497e256806b604a7f00779966432cac3ed047710e88",
+    "D_unet_733.pt": "0ff5a589f83436c64a9f5ab0c0377b34269393b83123400365d833e60240c479",
+    "B_unet_947.pt": "4f6ec52155f5fc20fc15bd275ce67b76072c0d484e60be1788c354189fcf90c8",
+    "D_unet_947.pt": "6ffdb3ae2e5e5e19652df6d4e90ccefdf9af044b1fceeae008f0deaf476b9214"
+  }
+}

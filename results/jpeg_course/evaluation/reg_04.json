@@ -1,0 +1,62 @@
+{
+  "image": "kodim03.png",
+  "seed": 20261214,
+  "decision": {
+    "accepted": false,
+    "validation_mse_gain": 2.499289966764255e-05,
+    "quadrant_gains": [
+      8.090602018726833e-05,
+      -3.8427434325239285e-06,
+      1.1653818444018882e-05,
+      8.44931946946203e-06
+    ]
+  },
+  "metrics": {
+    "baseline": {
+      "psnr": 33.89805221557617,
+      "ssim": 0.9104445576667786
+    },
+    "candidate": {
+      "psnr": 33.89805221557617,
+      "ssim": 0.9104445576667786
+    }
+  },
+  "before": {
+    "expected": 2,
+    "detected": 2,
+    "matched": 2,
+    "errors": [
+      {
+        "truth_index": 0,
+        "peak_index": 0,
+        "frequency_cycles": 0.014694237022811949,
+        "curvature_mae": 0.03386006681550661
+      },
+      {
+        "truth_index": 1,
+        "peak_index": 1,
+        "frequency_cycles": 0.02502272099532183,
+        "curvature_mae": 0.08363777873925982
+      }
+    ]
+  },
+  "after": {
+    "expected": 2,
+    "detected": 2,
+    "matched": 2,
+    "errors": [
+      {
+        "truth_index": 0,
+        "peak_index": 0,
+        "frequency_cycles": 0.014694237022811949,
+        "curvature_mae": 0.03386006681550661
+      },
+      {
+        "truth_index": 1,
+        "peak_index": 1,
+        "frequency_cycles": 0.02502272099532183,
+        "curvature_mae": 0.08363777873925982
+      }
+    ]
+  }
+}

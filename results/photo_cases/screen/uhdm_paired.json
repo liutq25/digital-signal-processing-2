@@ -1,0 +1,129 @@
+{
+  "dataset": "UHDM, test/test (camera photographs and corresponding digital references)",
+  "authors_project": "https://xinyu-andy.github.io/uhdm-page/",
+  "archive": "https://huggingface.co/datasets/leegwang/uhdm/tree/9b06328be55fbc609c6bb1d60ddc3fdab179c4b2",
+  "selection": "0000, 0001, 0002 in filename order. One unscaled 1024x1024 center crop per pair; no scene filtering, crop tuning, color matching or additional registration.",
+  "implementation_sha256": {
+    "screen_banding.py": "161c0f22c3c8843f2df2e8ed11f06f4d7b3045bda91f838c38d287f7fca18e7e",
+    "restore_photo.py": "a85b1e802d6dea0bb710f00c8d77fb79cb1a179acd957d238a0a1bc10cfea045"
+  },
+  "rows": [
+    {
+      "id": "0000",
+      "source_size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        1408,
+        568,
+        2432,
+        1592
+      ],
+      "input_sha256": "93f64bf80f4b413ebde917e745619687d053ee8b6456cd2f1bbbb3e140bf3a1c",
+      "reference_sha256": "a37e7942b9595a1b606489288285363443a24a116a2fa35c68f1a0872118d1e8",
+      "source_profile": "untagged (assumed sRGB)",
+      "reference_profile": "untagged (assumed sRGB)",
+      "accepted": false,
+      "reason": "insufficient flat background",
+      "fit_cells": 596,
+      "scores": {
+        "input": {
+          "psnr": 24.348791122436523,
+          "ssim": 0.7286214232444763
+        },
+        "previous": {
+          "psnr": 24.468162536621094,
+          "ssim": 0.7933201789855957
+        },
+        "dsp": {
+          "psnr": 24.348791122436523,
+          "ssim": 0.7286214232444763
+        },
+        "screen": {
+          "psnr": 24.348791122436523,
+          "ssim": 0.7286214232444763
+        }
+      },
+      "screen_changed_pixels": 0
+    },
+    {
+      "id": "0001",
+      "source_size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        1408,
+        568,
+        2432,
+        1592
+      ],
+      "input_sha256": "b3185cdc7c1c59364b824ea1fc4aecad8b86d31c95a45bf6d1d37b59e7fd2a61",
+      "reference_sha256": "6f51852faee4df431a2237ee5de8da423baf2b09c22f8d75a36cbacec51816f3",
+      "source_profile": "untagged (assumed sRGB)",
+      "reference_profile": "untagged (assumed sRGB)",
+      "accepted": false,
+      "reason": "insufficient flat background",
+      "fit_cells": 144,
+      "scores": {
+        "input": {
+          "psnr": 17.75336456298828,
+          "ssim": 0.5360273122787476
+        },
+        "previous": {
+          "psnr": 17.76557731628418,
+          "ssim": 0.6362336277961731
+        },
+        "dsp": {
+          "psnr": 17.75336456298828,
+          "ssim": 0.5360273122787476
+        },
+        "screen": {
+          "psnr": 17.75336456298828,
+          "ssim": 0.5360273122787476
+        }
+      },
+      "screen_changed_pixels": 0
+    },
+    {
+      "id": "0002",
+      "source_size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        1408,
+        568,
+        2432,
+        1592
+      ],
+      "input_sha256": "f3a1c538c1ceb356b00737de694495bcae8ee140ad88033e177bd2a5e9271a11",
+      "reference_sha256": "4d2a37b0626ceb92d0998ea89830687d578bed4cb500038238d134a4e731838c",
+      "source_profile": "untagged (assumed sRGB)",
+      "reference_profile": "untagged (assumed sRGB)",
+      "accepted": false,
+      "reason": "insufficient flat background",
+      "fit_cells": 129,
+      "scores": {
+        "input": {
+          "psnr": 16.622692108154297,
+          "ssim": 0.5053209662437439
+        },
+        "previous": {
+          "psnr": 17.376890182495117,
+          "ssim": 0.7732457518577576
+        },
+        "dsp": {
+          "psnr": 16.622692108154297,
+          "ssim": 0.5053209662437439
+        },
+        "screen": {
+          "psnr": 16.622692108154297,
+          "ssim": 0.5053209662437439
+        }
+      },
+      "screen_changed_pixels": 0
+    }
+  ]
+}

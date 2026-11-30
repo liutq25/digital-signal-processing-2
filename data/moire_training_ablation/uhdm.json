@@ -1,0 +1,4306 @@
+{
+  "design_sha256": "c82934641b4d52c70325aab398aaa4fae34bcfc879df3e106703f376751cbcf8",
+  "candidate_order_sha256": "518d09b3f3793bd925267fd67f203f478678b12456cd5234d4dc85fdb5502dbc",
+  "archive": "https://huggingface.co/datasets/leegwang/uhdm/resolve/9b06328be55fbc609c6bb1d60ddc3fdab179c4b2/uhdm.zip",
+  "excluded": [],
+  "splits": {
+    "train": {
+      "pair_00/0106": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0106_gt.jpg",
+          "size": 5386852,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "97cc2e76fbdbf543eab69d563007f624bad061f6f2991ae3815fcf2935f6fbfc",
+          "member": "train/train/pair_00/0106_gt.jpg",
+          "crc32": "72fd9385"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0106_moire.jpg",
+          "size": 6681401,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b588d52c88cceca0c069bfee18d5c2c59afb4b492b8811d4d8137904356c0478",
+          "member": "train/train/pair_00/0106_moire.jpg",
+          "crc32": "06fae2c8"
+        },
+        "reference_identity": {
+          "sha256": "97cc2e76fbdbf543eab69d563007f624bad061f6f2991ae3815fcf2935f6fbfc",
+          "full": "017efffe00017c94",
+          "center": "0a61c0d912ef4bbe"
+        }
+      },
+      "pair_00/0095": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0095_gt.jpg",
+          "size": 5870888,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "6e15ffb91b24c4a6ce6d51f8358a9a2bbe8520bd20ea9e13bd07761bbaed0a7f",
+          "member": "train/train/pair_00/0095_gt.jpg",
+          "crc32": "e5230e20"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0095_moire.jpg",
+          "size": 5944041,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a0d9317f5242b649854bf7fc45723f962e7764fdce61d1e6dfb62fbf96197d11",
+          "member": "train/train/pair_00/0095_moire.jpg",
+          "crc32": "00481af6"
+        },
+        "reference_identity": {
+          "sha256": "6e15ffb91b24c4a6ce6d51f8358a9a2bbe8520bd20ea9e13bd07761bbaed0a7f",
+          "full": "e42ab43be14b04de",
+          "center": "fa9e8a2d8e6c410e"
+        }
+      },
+      "pair_00/0091": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0091_gt.jpg",
+          "size": 2394918,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "4aa79211d4dc58831b6a631de2d301badc1c4facca5ae1c913f0b8ba3df7778b",
+          "member": "train/train/pair_00/0091_gt.jpg",
+          "crc32": "d1cfe25d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0091_moire.jpg",
+          "size": 3788606,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "7022909df5c45efcb60de0d3e65e674d858f5a390abcb2673e721d3f3c64cc19",
+          "member": "train/train/pair_00/0091_moire.jpg",
+          "crc32": "db42c3e8"
+        },
+        "reference_identity": {
+          "sha256": "4aa79211d4dc58831b6a631de2d301badc1c4facca5ae1c913f0b8ba3df7778b",
+          "full": "33a777386311487a",
+          "center": "8dc9da30664cc9d6"
+        }
+      },
+      "pair_01/0060": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0060_gt.jpg",
+          "size": 1849263,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "deb47a116336344e1b93bf3faf60057afb90b802a66ec906ab6e19cf00e0293f",
+          "member": "train/train/pair_01/0060_gt.jpg",
+          "crc32": "267c38bd"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0060_moire.jpg",
+          "size": 3592616,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "48deaec1a2e42ac53087da3c8f8c13acaeaa1b477a545a9712236d7fcd13c95b",
+          "member": "train/train/pair_01/0060_moire.jpg",
+          "crc32": "bb2440ea"
+        },
+        "reference_identity": {
+          "sha256": "deb47a116336344e1b93bf3faf60057afb90b802a66ec906ab6e19cf00e0293f",
+          "full": "8ad6797ae52245a4",
+          "center": "bab873ccc526c518"
+        }
+      },
+      "pair_01/0016": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0016_gt.jpg",
+          "size": 2352840,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "afd5ced1e106bd28ab6f2c148c8579dbda09a38ccb3a974fd6df44b3a5a4d394",
+          "member": "train/train/pair_01/0016_gt.jpg",
+          "crc32": "d914d556"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0016_moire.jpg",
+          "size": 3443462,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "0b80fd6f47a4803b623e2aa496debb83a67b8e9a9ead975d4361da78ae60db70",
+          "member": "train/train/pair_01/0016_moire.jpg",
+          "crc32": "8a030323"
+        },
+        "reference_identity": {
+          "sha256": "afd5ced1e106bd28ab6f2c148c8579dbda09a38ccb3a974fd6df44b3a5a4d394",
+          "full": "3aab2c6465f4c2d8",
+          "center": "4f693d29c37b2620"
+        }
+      },
+      "pair_01/0161": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0161_gt.jpg",
+          "size": 5798891,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3249c814027ffd6cc28ce5fefd0d0d0103a5a1bdfa62b99cb85273a4f5fc8356",
+          "member": "train/train/pair_01/0161_gt.jpg",
+          "crc32": "c66cff40"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0161_moire.jpg",
+          "size": 7253055,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "f969ec0e678608a66dbeae823c1ace0bbad1d5e63ae540626ac3c3b4d78c4344",
+          "member": "train/train/pair_01/0161_moire.jpg",
+          "crc32": "ce9340b0"
+        },
+        "reference_identity": {
+          "sha256": "3249c814027ffd6cc28ce5fefd0d0d0103a5a1bdfa62b99cb85273a4f5fc8356",
+          "full": "2eee91809757a274",
+          "center": "6e3f5b78b642ac00"
+        }
+      },
+      "pair_02/0063": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0063_gt.jpg",
+          "size": 2262423,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "16048409fa17d2fcd21533e9cb11f2ed20331bcc383b0392d5991de04d455bcf",
+          "member": "train/train/pair_02/0063_gt.jpg",
+          "crc32": "d1ff0b47"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0063_moire.jpg",
+          "size": 3270233,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "491b63cc9d3e5c9b28b5976e989ac5537eaf2a137b42d85505097f5924b59ebd",
+          "member": "train/train/pair_02/0063_moire.jpg",
+          "crc32": "fd2a811c"
+        },
+        "reference_identity": {
+          "sha256": "16048409fa17d2fcd21533e9cb11f2ed20331bcc383b0392d5991de04d455bcf",
+          "full": "1a1569e65663fe80",
+          "center": "e20b81bf80cbc1fa"
+        }
+      },
+      "pair_02/0081": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0081_gt.jpg",
+          "size": 2306602,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "11244e07a1d4609080c0a7893deae37862bba80dea967bd9d619a7d386d24f77",
+          "member": "train/train/pair_02/0081_gt.jpg",
+          "crc32": "1c28188d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0081_moire.jpg",
+          "size": 3843205,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "2585cfa76348aa44e67190ce71a812c7ad19c956566e981cd8d37d545c55d69f",
+          "member": "train/train/pair_02/0081_moire.jpg",
+          "crc32": "2db03c30"
+        },
+        "reference_identity": {
+          "sha256": "11244e07a1d4609080c0a7893deae37862bba80dea967bd9d619a7d386d24f77",
+          "full": "b0960ef67a2d190e",
+          "center": "0b81c1eae051ddfc"
+        }
+      },
+      "pair_02/0137": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0137_gt.jpg",
+          "size": 2117665,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "8949ba9fac8a7612131515ea52d73c890ea7715c232ee6338551b53939d3a50d",
+          "member": "train/train/pair_02/0137_gt.jpg",
+          "crc32": "93844a19"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0137_moire.jpg",
+          "size": 6408416,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "ab38ab0f3e3ef3eac9176deccc352339093533f23eadf8c51ee9d5aa953df438",
+          "member": "train/train/pair_02/0137_moire.jpg",
+          "crc32": "ba9598c4"
+        },
+        "reference_identity": {
+          "sha256": "8949ba9fac8a7612131515ea52d73c890ea7715c232ee6338551b53939d3a50d",
+          "full": "f0832a8d0f8efb06",
+          "center": "c1e86a06068bebfc"
+        }
+      },
+      "pair_03/0094": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0094_gt.jpg",
+          "size": 2344592,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "f05531d9385e52119240085c0643e2057a80e50e35350672175f800603ddb790",
+          "member": "train/train/pair_03/0094_gt.jpg",
+          "crc32": "183fcb8a"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0094_moire.jpg",
+          "size": 3978461,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "d54f1c28375e7fc3521a9730fd9eba75e572efb34366ddde428b17adfcca5ffe",
+          "member": "train/train/pair_03/0094_moire.jpg",
+          "crc32": "2c539ba4"
+        },
+        "reference_identity": {
+          "sha256": "f05531d9385e52119240085c0643e2057a80e50e35350672175f800603ddb790",
+          "full": "0d3d2af958c1652e",
+          "center": "bfe1571524b46a44"
+        }
+      },
+      "pair_03/0029": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0029_gt.jpg",
+          "size": 3120560,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "91f9ee71374e3a3347137e047c07e646e86834e7b5452c83d87900f3d80071ab",
+          "member": "train/train/pair_03/0029_gt.jpg",
+          "crc32": "3587219d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0029_moire.jpg",
+          "size": 4789792,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "09583606cadef0d876f6ff7bebc0a1d4711769cc82379ab00130230c1869a4a2",
+          "member": "train/train/pair_03/0029_moire.jpg",
+          "crc32": "f59e306e"
+        },
+        "reference_identity": {
+          "sha256": "91f9ee71374e3a3347137e047c07e646e86834e7b5452c83d87900f3d80071ab",
+          "full": "752dc89124db233e",
+          "center": "0ed192ef52753146"
+        }
+      },
+      "pair_03/0065": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0065_gt.jpg",
+          "size": 3787909,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "7dacbba31bb90d297ff9ecdd758567d7bbfedfa6d196d567fb1aa1a9ab268fbe",
+          "member": "train/train/pair_03/0065_gt.jpg",
+          "crc32": "58000452"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0065_moire.jpg",
+          "size": 5459065,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "00191eb5fce27a72e21d863acf2db8e5f784f6eea199eebbd05df0615504eca1",
+          "member": "train/train/pair_03/0065_moire.jpg",
+          "crc32": "3acf3b0d"
+        },
+        "reference_identity": {
+          "sha256": "7dacbba31bb90d297ff9ecdd758567d7bbfedfa6d196d567fb1aa1a9ab268fbe",
+          "full": "b41c683bc0b37e86",
+          "center": "045e56e54bd295cc"
+        }
+      },
+      "pair_04/0173": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0173_gt.jpg",
+          "size": 2961676,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "1971305b0fd0b113397e5f426bd302668f0934528c40be0a828af510d8de59e6",
+          "member": "train/train/pair_04/0173_gt.jpg",
+          "crc32": "16ce4a34"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0173_moire.jpg",
+          "size": 4511777,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "31c6280f2620a16ea557f2293035584b470b9d9b9209be5a1878f1b1b23a6f64",
+          "member": "train/train/pair_04/0173_moire.jpg",
+          "crc32": "27667332"
+        },
+        "reference_identity": {
+          "sha256": "1971305b0fd0b113397e5f426bd302668f0934528c40be0a828af510d8de59e6",
+          "full": "25686e6edc1e74a0",
+          "center": "eb387165c28bce06"
+        }
+      },
+      "pair_04/0040": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0040_gt.jpg",
+          "size": 2767145,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "fdbcae0789688f17d1d2a5507d6af7c278e2d6ee64f89d95404dea9328c34b18",
+          "member": "train/train/pair_04/0040_gt.jpg",
+          "crc32": "bfc9f054"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0040_moire.jpg",
+          "size": 3394743,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "40831a081c82b617db60ffa160ec47c9888b7b8ae22f3d5dcce5ed931fe03d9a",
+          "member": "train/train/pair_04/0040_moire.jpg",
+          "crc32": "6fac5fc3"
+        },
+        "reference_identity": {
+          "sha256": "fdbcae0789688f17d1d2a5507d6af7c278e2d6ee64f89d95404dea9328c34b18",
+          "full": "752719305539b3b2",
+          "center": "4a8db46b72d4ad22"
+        }
+      },
+      "pair_04/0100": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0100_gt.jpg",
+          "size": 2325337,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3d218082f3ce0e9816043be74a4fdd81abf836f4a60fb36a2eb7a5e27b125d99",
+          "member": "train/train/pair_04/0100_gt.jpg",
+          "crc32": "9b375dec"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0100_moire.jpg",
+          "size": 4185537,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "9f231430077d610d0883fc3df662e77d33b1f85f26e59025928c92e4b6563fb5",
+          "member": "train/train/pair_04/0100_moire.jpg",
+          "crc32": "f70907c1"
+        },
+        "reference_identity": {
+          "sha256": "3d218082f3ce0e9816043be74a4fdd81abf836f4a60fb36a2eb7a5e27b125d99",
+          "full": "0f33c34cc4bab9c4",
+          "center": "ed3300f38c3cd03e"
+        }
+      },
+      "pair_15/0147": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0147_gt.jpg",
+          "size": 1498297,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "351a805aa8cb4cfb2cee18c82c86d64cdf199b9aa375c55c3641bb655480bb9b",
+          "member": "train/train/pair_15/0147_gt.jpg",
+          "crc32": "feb80fc4"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0147_moire.jpg",
+          "size": 5519926,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "e5ac26b126c3862fc7fdde8805e3d16a74dab681dac775e6ecb6ee8bd53a41af",
+          "member": "train/train/pair_15/0147_moire.jpg",
+          "crc32": "2de4eeb2"
+        },
+        "reference_identity": {
+          "sha256": "351a805aa8cb4cfb2cee18c82c86d64cdf199b9aa375c55c3641bb655480bb9b",
+          "full": "fefef6c674404100",
+          "center": "201ef0ec8cc9fcd8"
+        }
+      },
+      "pair_15/0064": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0064_gt.jpg",
+          "size": 1717759,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "ff228bd2bdf6d28d0626ab78392da37536f9342ebce94f477813e63b34deb181",
+          "member": "train/train/pair_15/0064_gt.jpg",
+          "crc32": "19fcf527"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0064_moire.jpg",
+          "size": 3814830,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "019ea399aa34312aa27987d6d7279edd11db1ba5925e65d333a0ef3f7c25c731",
+          "member": "train/train/pair_15/0064_moire.jpg",
+          "crc32": "aed190f9"
+        },
+        "reference_identity": {
+          "sha256": "ff228bd2bdf6d28d0626ab78392da37536f9342ebce94f477813e63b34deb181",
+          "full": "999f46e44c50e956",
+          "center": "c1bfa5d57208139c"
+        }
+      },
+      "pair_15/0056": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0056_gt.jpg",
+          "size": 3336402,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c843a816271a9835da6acb19e4bb0128087591faff8117efe1d0d3d2e5ceb0e4",
+          "member": "train/train/pair_15/0056_gt.jpg",
+          "crc32": "caeafb5b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0056_moire.jpg",
+          "size": 5247942,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "089cb2233fd2fd1c340a9a61570b8599f1207ec487dfccce64b646f3d25b50de",
+          "member": "train/train/pair_15/0056_moire.jpg",
+          "crc32": "2bd161b7"
+        },
+        "reference_identity": {
+          "sha256": "c843a816271a9835da6acb19e4bb0128087591faff8117efe1d0d3d2e5ceb0e4",
+          "full": "11a18ba6edb30f4c",
+          "center": "3799e8771b28145a"
+        }
+      },
+      "pair_16/0128": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0128_gt.jpg",
+          "size": 2386503,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "6466e5fa2083192e509e002bafe445307f5a92e3a64390e29a9dc296848f5928",
+          "member": "train/train/pair_16/0128_gt.jpg",
+          "crc32": "3dccf06b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0128_moire.jpg",
+          "size": 6091743,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "ab6e905fd5c448f822205d5c3f61a8ba722fb14943fc5951d9422d1e2bf5bc49",
+          "member": "train/train/pair_16/0128_moire.jpg",
+          "crc32": "713af1f2"
+        },
+        "reference_identity": {
+          "sha256": "6466e5fa2083192e509e002bafe445307f5a92e3a64390e29a9dc296848f5928",
+          "full": "56a54ab56835583e",
+          "center": "6c7bc805e8b75c28"
+        }
+      },
+      "pair_16/0094": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0094_gt.jpg",
+          "size": 2307738,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c6e8b09b2e708c96dbf68d4ad975b2955d4951dc34948d03025b4d8cab2d8493",
+          "member": "train/train/pair_16/0094_gt.jpg",
+          "crc32": "3aec4b11"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0094_moire.jpg",
+          "size": 4433443,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b2d3341557929480350dccb0db93cea7833536457d4b8857a6ff0da69c26418d",
+          "member": "train/train/pair_16/0094_moire.jpg",
+          "crc32": "23807b77"
+        },
+        "reference_identity": {
+          "sha256": "c6e8b09b2e708c96dbf68d4ad975b2955d4951dc34948d03025b4d8cab2d8493",
+          "full": "02ae8b945d8de8f4",
+          "center": "16dc582ba68fc5e0"
+        }
+      },
+      "pair_16/0126": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0126_gt.jpg",
+          "size": 866215,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "134938cbda8d3117b2498600ce7a9518394d958490166957b18db690a197e5a3",
+          "member": "train/train/pair_16/0126_gt.jpg",
+          "crc32": "69804884"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0126_moire.jpg",
+          "size": 5365414,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "fad0bdf86ebe359b326031f303db31d3eb8018326a899514e78ed4a00b4ab862",
+          "member": "train/train/pair_16/0126_moire.jpg",
+          "crc32": "560d1bd9"
+        },
+        "reference_identity": {
+          "sha256": "134938cbda8d3117b2498600ce7a9518394d958490166957b18db690a197e5a3",
+          "full": "7e4081e07f78ed60",
+          "center": "6cbcd87332d03c64"
+        }
+      },
+      "pair_17/0115": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0115_gt.jpg",
+          "size": 1922201,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "8ad064982f01246305d8fa62296d1f863d97dba4a0b59cb95afc8db1fec12995",
+          "member": "train/train/pair_17/0115_gt.jpg",
+          "crc32": "639e550c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0115_moire.jpg",
+          "size": 5481328,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a26f7999adc69d84ba7934e8d5a6d72fc33bf688c26c9aa1e21673b68f08644f",
+          "member": "train/train/pair_17/0115_moire.jpg",
+          "crc32": "fad685e7"
+        },
+        "reference_identity": {
+          "sha256": "8ad064982f01246305d8fa62296d1f863d97dba4a0b59cb95afc8db1fec12995",
+          "full": "12759b2ea5847726",
+          "center": "26af696590b86e32"
+        }
+      },
+      "pair_17/0040": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0040_gt.jpg",
+          "size": 3273556,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "6368ee39297988ccf39a28eabe36195a497fa3cf939160b996c00914bf418121",
+          "member": "train/train/pair_17/0040_gt.jpg",
+          "crc32": "ab24b07f"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0040_moire.jpg",
+          "size": 4323748,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "f9b3f22e44fc837e06e62bb4f3d1a3d28ec1ae8e098153fdf52af68400f12d9b",
+          "member": "train/train/pair_17/0040_moire.jpg",
+          "crc32": "07d62d0b"
+        },
+        "reference_identity": {
+          "sha256": "6368ee39297988ccf39a28eabe36195a497fa3cf939160b996c00914bf418121",
+          "full": "c03ffea017c42d16",
+          "center": "2aced5d26f6c3210"
+        }
+      },
+      "pair_17/0108": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0108_gt.jpg",
+          "size": 2606593,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "683545339f2bbcf3d9654ddb198f42337012c4144cc0e09b77bb6727e36177bb",
+          "member": "train/train/pair_17/0108_gt.jpg",
+          "crc32": "9d685761"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0108_moire.jpg",
+          "size": 2609868,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "671427b47e17533476a6345cf2a304506f8bb53b07dc7d5fecbee24a4014702f",
+          "member": "train/train/pair_17/0108_moire.jpg",
+          "crc32": "b8ec8242"
+        },
+        "reference_identity": {
+          "sha256": "683545339f2bbcf3d9654ddb198f42337012c4144cc0e09b77bb6727e36177bb",
+          "full": "3722d66b62ad84d4",
+          "center": "6394ae1348bd532e"
+        }
+      },
+      "pair_18/0069": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0069_gt.jpg",
+          "size": 3186772,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c2e9601dc92fa11a47c8ce93c66c850db8bf1106265c398fa5760d544860f4d7",
+          "member": "train/train/pair_18/0069_gt.jpg",
+          "crc32": "e97d8b6a"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0069_moire.jpg",
+          "size": 4680067,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "16472a91e79a2033647bc9794c50055f7a0fa2ad7dde846d720a47be19733803",
+          "member": "train/train/pair_18/0069_moire.jpg",
+          "crc32": "58282fa6"
+        },
+        "reference_identity": {
+          "sha256": "c2e9601dc92fa11a47c8ce93c66c850db8bf1106265c398fa5760d544860f4d7",
+          "full": "c83736cd3332651a",
+          "center": "9b66c8b36d5852a4"
+        }
+      },
+      "pair_18/0008": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0008_gt.jpg",
+          "size": 3024180,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "f7afc8f782f438a9533e3137c467d7ec87574075552da9abbca11beab6454679",
+          "member": "train/train/pair_18/0008_gt.jpg",
+          "crc32": "455ab355"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0008_moire.jpg",
+          "size": 4941900,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "d18266c44a8586ccf54b061608b88ebc6124d4fb8d56f0e5baf9c6b1e2ee2253",
+          "member": "train/train/pair_18/0008_moire.jpg",
+          "crc32": "597fb6ea"
+        },
+        "reference_identity": {
+          "sha256": "f7afc8f782f438a9533e3137c467d7ec87574075552da9abbca11beab6454679",
+          "full": "afa43e1f91e07814",
+          "center": "b5141392d3f33a1a"
+        }
+      },
+      "pair_18/0077": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0077_gt.jpg",
+          "size": 3582071,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a16221e5cc7db86a8c460c8ed255c71517494f97cac85c6f20148d37e84e5984",
+          "member": "train/train/pair_18/0077_gt.jpg",
+          "crc32": "1caf1b3d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0077_moire.jpg",
+          "size": 4398881,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "641aaefd7bb8f761ec47638ca4f16863505713925d35e28bf8bcf655301adae5",
+          "member": "train/train/pair_18/0077_moire.jpg",
+          "crc32": "99de3f19"
+        },
+        "reference_identity": {
+          "sha256": "a16221e5cc7db86a8c460c8ed255c71517494f97cac85c6f20148d37e84e5984",
+          "full": "81ec272e993cdb30",
+          "center": "b1986534da6dc6c4"
+        }
+      },
+      "pair_19/0068": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0068_gt.jpg",
+          "size": 2921204,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "54060766b6456b35e1d71bc4fb6cae4a399ff4587f5ab09b0bfae17f2d5c4789",
+          "member": "train/train/pair_19/0068_gt.jpg",
+          "crc32": "0b273c8c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0068_moire.jpg",
+          "size": 3814469,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "bb8adce13d6f2a606639d79297e27a66e09c64d320c1984fc221bac678da22f6",
+          "member": "train/train/pair_19/0068_moire.jpg",
+          "crc32": "abb3b2b9"
+        },
+        "reference_identity": {
+          "sha256": "54060766b6456b35e1d71bc4fb6cae4a399ff4587f5ab09b0bfae17f2d5c4789",
+          "full": "a766608adbfa2e40",
+          "center": "f966489da07253d2"
+        }
+      },
+      "pair_19/0004": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0004_gt.jpg",
+          "size": 2630029,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "dabcda0ea4a29ab9c7e85005e4e2341bed290a5734664ec14f4dc06ea120fef8",
+          "member": "train/train/pair_19/0004_gt.jpg",
+          "crc32": "3f0b16aa"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0004_moire.jpg",
+          "size": 3722057,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "6d267ba65e70472f1db5610da64079d7deff72e29ca90005b8a897359716effa",
+          "member": "train/train/pair_19/0004_moire.jpg",
+          "crc32": "6f359096"
+        },
+        "reference_identity": {
+          "sha256": "dabcda0ea4a29ab9c7e85005e4e2341bed290a5734664ec14f4dc06ea120fef8",
+          "full": "8dd9486dc74831d6",
+          "center": "97a524af8181f19e"
+        }
+      },
+      "pair_19/0160": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0160_gt.jpg",
+          "size": 6429087,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c218dd5adddd12c15a638f3b6762f7663aa2d02b93a495688dc87fedc976a8ab",
+          "member": "train/train/pair_19/0160_gt.jpg",
+          "crc32": "8a596eb5"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0160_moire.jpg",
+          "size": 5803729,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "aba175cadf5d7c31b2de8475a8bbd1fc35352a1d409f24af485e7efcce55dfa5",
+          "member": "train/train/pair_19/0160_moire.jpg",
+          "crc32": "c5e05bd0"
+        },
+        "reference_identity": {
+          "sha256": "c218dd5adddd12c15a638f3b6762f7663aa2d02b93a495688dc87fedc976a8ab",
+          "full": "292af286ce53d1d4",
+          "center": "b90b1166952ccf78"
+        }
+      },
+      "pair_20/0028": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0028_gt.jpg",
+          "size": 3563331,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "0ff02ceb7ba3924ed6d6e817a9b9283bd5013388396c251f198f5c4d9f13aaec",
+          "member": "train/train/pair_20/0028_gt.jpg",
+          "crc32": "238cfaf6"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0028_moire.jpg",
+          "size": 5536253,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "0a3874ee55d75b91977fbbf57e4db47be4d36fbd0af2dbc7b86b1414cc181b7a",
+          "member": "train/train/pair_20/0028_moire.jpg",
+          "crc32": "08175a2f"
+        },
+        "reference_identity": {
+          "sha256": "0ff02ceb7ba3924ed6d6e817a9b9283bd5013388396c251f198f5c4d9f13aaec",
+          "full": "1e1619c9fd686a34",
+          "center": "de0e831c3e2f0e0e"
+        }
+      },
+      "pair_20/0093": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0093_gt.jpg",
+          "size": 3160098,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "68550bf191c47d9f51d2f40f95e9fa6110d910b47d1859d2561d9166b3c979c7",
+          "member": "train/train/pair_20/0093_gt.jpg",
+          "crc32": "dbe86727"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0093_moire.jpg",
+          "size": 4944756,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b8a3118d9d8abf38a82e0f30df6abf779c70c6929e6352bb2521e13cea58f92f",
+          "member": "train/train/pair_20/0093_moire.jpg",
+          "crc32": "9507434c"
+        },
+        "reference_identity": {
+          "sha256": "68550bf191c47d9f51d2f40f95e9fa6110d910b47d1859d2561d9166b3c979c7",
+          "full": "da7b2d8cd6c24930",
+          "center": "e62382a4d56b2baa"
+        }
+      },
+      "pair_20/0078": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0078_gt.jpg",
+          "size": 2859779,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "9728ffaabc415c2fca9d04362a563a78d0790f5f9bbcce25cfae696d960a4566",
+          "member": "train/train/pair_20/0078_gt.jpg",
+          "crc32": "7ce164cf"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0078_moire.jpg",
+          "size": 3316573,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "027d9c7b9f55a17b770b09b7112ece0a989186db23e7ae985aaff5aa375e8764",
+          "member": "train/train/pair_20/0078_moire.jpg",
+          "crc32": "e809d054"
+        },
+        "reference_identity": {
+          "sha256": "9728ffaabc415c2fca9d04362a563a78d0790f5f9bbcce25cfae696d960a4566",
+          "full": "1b643b9cccd3902e",
+          "center": "936b12cba64da2e8"
+        }
+      },
+      "pair_21/0115": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0115_gt.jpg",
+          "size": 5928493,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "9810b62a5308d933042f08eb16ec9dcf132f4d9dfd8220ac96fb276bb2890b96",
+          "member": "train/train/pair_21/0115_gt.jpg",
+          "crc32": "1751218b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0115_moire.jpg",
+          "size": 6895559,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "65a96e5195a2dd101a100204119c5e1b03d5c8a271e55a0afc03fc8f96738c00",
+          "member": "train/train/pair_21/0115_moire.jpg",
+          "crc32": "371cba1a"
+        },
+        "reference_identity": {
+          "sha256": "9810b62a5308d933042f08eb16ec9dcf132f4d9dfd8220ac96fb276bb2890b96",
+          "full": "37c530c721738d36",
+          "center": "4d48839605ff03fc"
+        }
+      },
+      "pair_21/0013": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0013_gt.jpg",
+          "size": 5150304,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "65c0a88d0ac601e80d68bf0322b22818a534cd848a61fc4601d983a151b0fbeb",
+          "member": "train/train/pair_21/0013_gt.jpg",
+          "crc32": "0b2bec46"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0013_moire.jpg",
+          "size": 6018927,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "5984b00a5f60b701f1fe500514de23b7350e4e6736011da49bc7d8621d6dbe46",
+          "member": "train/train/pair_21/0013_moire.jpg",
+          "crc32": "d03993b3"
+        },
+        "reference_identity": {
+          "sha256": "65c0a88d0ac601e80d68bf0322b22818a534cd848a61fc4601d983a151b0fbeb",
+          "full": "245ad5b4f9a96a82",
+          "center": "54aa2b970ab54bc6"
+        }
+      },
+      "pair_21/0075": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0075_gt.jpg",
+          "size": 4842019,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "03f73cf2ed7bdce46919cde21ada08fe1d95e5fb3384546143ef0832780f3d55",
+          "member": "train/train/pair_21/0075_gt.jpg",
+          "crc32": "0d651b0f"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0075_moire.jpg",
+          "size": 5448014,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "e68223ee1e0e103bf3e2f981aded5856d8271c0c3cf97ff9a387fd26f38af4f9",
+          "member": "train/train/pair_21/0075_moire.jpg",
+          "crc32": "ab7a2320"
+        },
+        "reference_identity": {
+          "sha256": "03f73cf2ed7bdce46919cde21ada08fe1d95e5fb3384546143ef0832780f3d55",
+          "full": "34ca52e6daa3352c",
+          "center": "22b01dcf0dcb32da"
+        }
+      },
+      "pair_22/0153": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0153_gt.jpg",
+          "size": 6025303,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "2fee7ba3579766d9087fc10e7aa4e88631d537b19a86e0062289dad3e4f676ce",
+          "member": "train/train/pair_22/0153_gt.jpg",
+          "crc32": "b6210886"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0153_moire.jpg",
+          "size": 6584022,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "18af2e351086f73ab66bf426f627b49b51dc73017a9d688572c49143224397ca",
+          "member": "train/train/pair_22/0153_moire.jpg",
+          "crc32": "790708d2"
+        },
+        "reference_identity": {
+          "sha256": "2fee7ba3579766d9087fc10e7aa4e88631d537b19a86e0062289dad3e4f676ce",
+          "full": "f292784cdc7d0c92",
+          "center": "2d2d3515dd15cc8c"
+        }
+      },
+      "pair_22/0241": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0241_gt.jpg",
+          "size": 599001,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "8fc1576ef815aca1b8693528ecce64d28dd414f54b96455cfd0ac436adb5ad2b",
+          "member": "train/train/pair_22/0241_gt.jpg",
+          "crc32": "b117e24e"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0241_moire.jpg",
+          "size": 9933098,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "730ec43072454a4f398e40afed8db6dd28c65891c9c5d592beee3dfe71bb0433",
+          "member": "train/train/pair_22/0241_moire.jpg",
+          "crc32": "09ae0c87"
+        },
+        "reference_identity": {
+          "sha256": "8fc1576ef815aca1b8693528ecce64d28dd414f54b96455cfd0ac436adb5ad2b",
+          "full": "5e8a3c82e81eb25e",
+          "center": "79830fc186f0e1da"
+        }
+      },
+      "pair_22/0124": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0124_gt.jpg",
+          "size": 2922466,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "fbca0029f4fe139537d69c8ecb564899e97b466f230e6121230a93b65cffbf31",
+          "member": "train/train/pair_22/0124_gt.jpg",
+          "crc32": "834e0829"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0124_moire.jpg",
+          "size": 6277811,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "31bacd4d329c231132c74959034f025688fcf117edcf8e5ac6b5acbf0a5b8079",
+          "member": "train/train/pair_22/0124_moire.jpg",
+          "crc32": "76676fd5"
+        },
+        "reference_identity": {
+          "sha256": "fbca0029f4fe139537d69c8ecb564899e97b466f230e6121230a93b65cffbf31",
+          "full": "e70e21e778011f3c",
+          "center": "f999628f51269998"
+        }
+      },
+      "pair_24/0130": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0130_gt.jpg",
+          "size": 3825302,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3f863d48cafc183f654c6ed3c15954b84e3b810e1c6c66a4e251ef8b3caf789d",
+          "member": "train/train/pair_24/0130_gt.jpg",
+          "crc32": "4a1f9882"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0130_moire.jpg",
+          "size": 5902080,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a527acc2ce02d043f1e79ed1c983391691608a38b2c93a14676d3d7c9004d757",
+          "member": "train/train/pair_24/0130_moire.jpg",
+          "crc32": "f3fa8f01"
+        },
+        "reference_identity": {
+          "sha256": "3f863d48cafc183f654c6ed3c15954b84e3b810e1c6c66a4e251ef8b3caf789d",
+          "full": "356de216510dabcc",
+          "center": "c94d589ad3672626"
+        }
+      },
+      "pair_24/0120": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0120_gt.jpg",
+          "size": 2405024,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a7576463d452f8ba739ee546c23ad52fee0f59af5b8f67f0405a3e58d092a245",
+          "member": "train/train/pair_24/0120_gt.jpg",
+          "crc32": "a66c0e7f"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0120_moire.jpg",
+          "size": 4886770,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c517caa08b184f2fc91c6a1d0de8dcefa3ab25a8ead40b987a1254223930e8a1",
+          "member": "train/train/pair_24/0120_moire.jpg",
+          "crc32": "ba4fdc57"
+        },
+        "reference_identity": {
+          "sha256": "a7576463d452f8ba739ee546c23ad52fee0f59af5b8f67f0405a3e58d092a245",
+          "full": "2836767cc8e6e506",
+          "center": "b56c1b0ccac675b0"
+        }
+      },
+      "pair_24/0047": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0047_gt.jpg",
+          "size": 2123767,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "086b92e16d5c37ad24546f615ca4309bc128cc0a7e0b55637b5547f7785b7a57",
+          "member": "train/train/pair_24/0047_gt.jpg",
+          "crc32": "190d5479"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0047_moire.jpg",
+          "size": 4825459,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "54fd5a584db15412a0631d32914e1286e29297a7cc58dcc42dfb3d2e5ce24f66",
+          "member": "train/train/pair_24/0047_moire.jpg",
+          "crc32": "67de314e"
+        },
+        "reference_identity": {
+          "sha256": "086b92e16d5c37ad24546f615ca4309bc128cc0a7e0b55637b5547f7785b7a57",
+          "full": "8932334eccbb3698",
+          "center": "d31d279692db2862"
+        }
+      },
+      "pair_25/0262": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0262_gt.jpg",
+          "size": 553137,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "8acc5ec85f159aa7f394567bdc0a9397a5a950639f4b2ca7af51de15759c883a",
+          "member": "train/train/pair_25/0262_gt.jpg",
+          "crc32": "93072e78"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0262_moire.jpg",
+          "size": 5972822,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b66a401f5bea2118e6f2802ef905bc15094d1b6e2000ed619c15dfe6214f5379",
+          "member": "train/train/pair_25/0262_moire.jpg",
+          "crc32": "8792c9d4"
+        },
+        "reference_identity": {
+          "sha256": "8acc5ec85f159aa7f394567bdc0a9397a5a950639f4b2ca7af51de15759c883a",
+          "full": "ce304b2c9a8c3b5e",
+          "center": "cc32726c72714d6c"
+        }
+      },
+      "pair_25/0113": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0113_gt.jpg",
+          "size": 1979435,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "8812de6409701b2b4ec584179063ebb792fabd9fcd1336244891740515b4cb13",
+          "member": "train/train/pair_25/0113_gt.jpg",
+          "crc32": "166f325b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0113_moire.jpg",
+          "size": 5291236,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "23252600779642f9d793a34e28afd64f22204f8b08685ffc9f790ee58a61ad46",
+          "member": "train/train/pair_25/0113_moire.jpg",
+          "crc32": "bfc7a563"
+        },
+        "reference_identity": {
+          "sha256": "8812de6409701b2b4ec584179063ebb792fabd9fcd1336244891740515b4cb13",
+          "full": "1c3d3a90f662c5ac",
+          "center": "9252d2d29ad9d472"
+        }
+      },
+      "pair_25/0032": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0032_gt.jpg",
+          "size": 3058804,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c990b954be340580b53cd7f035650ad87e9f7a67fd455c6e83321e453f589269",
+          "member": "train/train/pair_25/0032_gt.jpg",
+          "crc32": "8a2c1797"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0032_moire.jpg",
+          "size": 5513395,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "484db36eb6f421f9182a03df6bf82fb53a315bf8664965d882257e5c1e309fb9",
+          "member": "train/train/pair_25/0032_moire.jpg",
+          "crc32": "c602a085"
+        },
+        "reference_identity": {
+          "sha256": "c990b954be340580b53cd7f035650ad87e9f7a67fd455c6e83321e453f589269",
+          "full": "1d2a239ed39d51c2",
+          "center": "8137489b6f315af0"
+        }
+      },
+      "pair_26/0287": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0287_gt.jpg",
+          "size": 5059333,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a2ff5242c9ecf90af42d2685399b64322fc1eb1616d3f7df9a4d2c137c7427b4",
+          "member": "train/train/pair_26/0287_gt.jpg",
+          "crc32": "727f4558"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0287_moire.jpg",
+          "size": 8260960,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "ded1030cff8b1d2ddf5ff79871f589b482c1834d666f5dc6515f21e6f5fd2147",
+          "member": "train/train/pair_26/0287_moire.jpg",
+          "crc32": "e721d0d7"
+        },
+        "reference_identity": {
+          "sha256": "a2ff5242c9ecf90af42d2685399b64322fc1eb1616d3f7df9a4d2c137c7427b4",
+          "full": "fd6d4c23bf869010",
+          "center": "9de06a00019f8ffe"
+        }
+      },
+      "pair_26/0088": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0088_gt.jpg",
+          "size": 1416991,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "e4c10b11744250fe82179f8b908b1b6661ffdc23c8ce463bf20be8c505863c7c",
+          "member": "train/train/pair_26/0088_gt.jpg",
+          "crc32": "8755a28c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0088_moire.jpg",
+          "size": 7307196,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "54dd83e0b48cdf965a1d6a6ccd18f0d962899ca1badb630ea96c0eaaa14a324c",
+          "member": "train/train/pair_26/0088_moire.jpg",
+          "crc32": "002b062b"
+        },
+        "reference_identity": {
+          "sha256": "e4c10b11744250fe82179f8b908b1b6661ffdc23c8ce463bf20be8c505863c7c",
+          "full": "cb9c3ca4b5615346",
+          "center": "97fb28ba2c1c2c1c"
+        }
+      },
+      "pair_26/0248": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0248_gt.jpg",
+          "size": 546440,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c76955dcffa8a1674d59e6de6b0547357e1f652dd77b3754e268dc29c47b6f19",
+          "member": "train/train/pair_26/0248_gt.jpg",
+          "crc32": "11863adf"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0248_moire.jpg",
+          "size": 10063673,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "ad0219ab7668e5322338bd1a8bf913390bee27f95bec819a8496ff9909d58aac",
+          "member": "train/train/pair_26/0248_moire.jpg",
+          "crc32": "51a994b9"
+        },
+        "reference_identity": {
+          "sha256": "c76955dcffa8a1674d59e6de6b0547357e1f652dd77b3754e268dc29c47b6f19",
+          "full": "7c9d27234a4bb2e0",
+          "center": "f4a36b88759b190a"
+        }
+      },
+      "pair_27/0043": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0043_gt.jpg",
+          "size": 2766095,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "4545e53b064580209dd37456baf7e5f4fa8e00d276b31797fd70c50b12d66752",
+          "member": "train/train/pair_27/0043_gt.jpg",
+          "crc32": "94d63e2f"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0043_moire.jpg",
+          "size": 5328891,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3bb682764348c911952d6ada6e6af7868ca7237ab7372b8a9ae30a82c823ad5a",
+          "member": "train/train/pair_27/0043_moire.jpg",
+          "crc32": "81c29be6"
+        },
+        "reference_identity": {
+          "sha256": "4545e53b064580209dd37456baf7e5f4fa8e00d276b31797fd70c50b12d66752",
+          "full": "59acc03b27b0ea96",
+          "center": "2594b017fb5a4e2a"
+        }
+      },
+      "pair_27/0054": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0054_gt.jpg",
+          "size": 2124921,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "4cd58ab4d0110f44d8d703556b2f1fefd6b1c3adcf2c7cbf64504f0bbefd7fa4",
+          "member": "train/train/pair_27/0054_gt.jpg",
+          "crc32": "9a7ef87e"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0054_moire.jpg",
+          "size": 4464757,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b98175f6cf8d877b811fec6acd6026ca714a30fa6302509027cf3f4f5104baf7",
+          "member": "train/train/pair_27/0054_moire.jpg",
+          "crc32": "0eb726b0"
+        },
+        "reference_identity": {
+          "sha256": "4cd58ab4d0110f44d8d703556b2f1fefd6b1c3adcf2c7cbf64504f0bbefd7fa4",
+          "full": "6d87b659126c81bc",
+          "center": "e5f059d971198526"
+        }
+      },
+      "pair_27/0015": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0015_gt.jpg",
+          "size": 2561904,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "19af8497c72151052693c591701ae7d40231604f951a4c7c7c6fa49b37004c7b",
+          "member": "train/train/pair_27/0015_gt.jpg",
+          "crc32": "81fd4c71"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0015_moire.jpg",
+          "size": 4676638,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "9e0e85a7508039b6b2e5c0174cc9c3d437eb493b6ff21dbd8c78ddfdcdeb0f1b",
+          "member": "train/train/pair_27/0015_moire.jpg",
+          "crc32": "30d49f3e"
+        },
+        "reference_identity": {
+          "sha256": "19af8497c72151052693c591701ae7d40231604f951a4c7c7c6fa49b37004c7b",
+          "full": "063ac8e4c6dcdd58",
+          "center": "6dc38199067e3d38"
+        }
+      },
+      "pair_mi_05/0165": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0165_gt.jpg",
+          "size": 4595548,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "20ee2ee9a723044db6fa80a0361d12454a53624c5b84730a9fea07154cf42201",
+          "member": "train/train/pair_mi_05/0165_gt.jpg",
+          "crc32": "a73acba0"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0165_moire.jpg",
+          "size": 4672910,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "354a9ca18efed3e3023b0c6626743285e063937077257caf45f5576aa72250a6",
+          "member": "train/train/pair_mi_05/0165_moire.jpg",
+          "crc32": "7bd0a685"
+        },
+        "reference_identity": {
+          "sha256": "20ee2ee9a723044db6fa80a0361d12454a53624c5b84730a9fea07154cf42201",
+          "full": "0717390c8f86c7ce",
+          "center": "6b0bf454b55615c4"
+        }
+      },
+      "pair_mi_05/0134": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0134_gt.jpg",
+          "size": 1938772,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "1aafe33e44b7bcd3860118418220a8235ca74d3f18c590f3f23e7746932c0da6",
+          "member": "train/train/pair_mi_05/0134_gt.jpg",
+          "crc32": "175339a2"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0134_moire.jpg",
+          "size": 6065245,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "98c206fc6f0d54a658ccb90bf934b94230cf8f02c252f4b2058684c0e454bba6",
+          "member": "train/train/pair_mi_05/0134_moire.jpg",
+          "crc32": "c98c9dcc"
+        },
+        "reference_identity": {
+          "sha256": "1aafe33e44b7bcd3860118418220a8235ca74d3f18c590f3f23e7746932c0da6",
+          "full": "f100ec2cfcd0d2f4",
+          "center": "3db51c7170a8a63c"
+        }
+      },
+      "pair_mi_05/0078": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0078_gt.jpg",
+          "size": 6254290,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "3dcc121c7139da08088315abadabad367c07bb5ecc502450dbfa2925f864c11f",
+          "member": "train/train/pair_mi_05/0078_gt.jpg",
+          "crc32": "03c11acf"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0078_moire.jpg",
+          "size": 6630118,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "36456ffa40586ae98956f03fc9fcf60a4c05f2284630ed71308d258322c2aea8",
+          "member": "train/train/pair_mi_05/0078_moire.jpg",
+          "crc32": "f19d477d"
+        },
+        "reference_identity": {
+          "sha256": "3dcc121c7139da08088315abadabad367c07bb5ecc502450dbfa2925f864c11f",
+          "full": "b14743f47a4c3196",
+          "center": "ee9581c6b71204be"
+        }
+      },
+      "pair_mi_06/0013": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0013_gt.jpg",
+          "size": 2981197,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "63a2c7f933de1f266f4ab70fc5ee6c69c0c1295440d2f0a313f291f9e89c2d9b",
+          "member": "train/train/pair_mi_06/0013_gt.jpg",
+          "crc32": "e060796b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0013_moire.jpg",
+          "size": 5470721,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "f94d0cdb00189d09add937113eea5b11ccfc795c65794a3ece190aaba4c7b5a7",
+          "member": "train/train/pair_mi_06/0013_moire.jpg",
+          "crc32": "a0472f74"
+        },
+        "reference_identity": {
+          "sha256": "63a2c7f933de1f266f4ab70fc5ee6c69c0c1295440d2f0a313f291f9e89c2d9b",
+          "full": "b8f981121ee6f268",
+          "center": "c0771e98e3509d2e"
+        }
+      },
+      "pair_mi_06/0076": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0076_gt.jpg",
+          "size": 4702187,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "3b48c5d7ff8790e4acebf50d674e03d046b0ca3b19644fce3d0b862cba09cff2",
+          "member": "train/train/pair_mi_06/0076_gt.jpg",
+          "crc32": "8940f3f0"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0076_moire.jpg",
+          "size": 4010305,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "1081da23962a312c7471f5f342ff36b71b7ce7b29454acf2537452812d7fb4e3",
+          "member": "train/train/pair_mi_06/0076_moire.jpg",
+          "crc32": "ddea3c8b"
+        },
+        "reference_identity": {
+          "sha256": "3b48c5d7ff8790e4acebf50d674e03d046b0ca3b19644fce3d0b862cba09cff2",
+          "full": "156a6b9d551b5426",
+          "center": "a7d01b373a74b230"
+        }
+      },
+      "pair_mi_06/0167": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0167_gt.jpg",
+          "size": 3005792,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "e423ae5778bc94a37b125309b515691d5a9c47eebda9631b9de15dd94b465105",
+          "member": "train/train/pair_mi_06/0167_gt.jpg",
+          "crc32": "8542aa8b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0167_moire.jpg",
+          "size": 6023083,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "3df9f88137824860a71edf7f45e946e2b3c6f8130b58f81fef947803263049e5",
+          "member": "train/train/pair_mi_06/0167_moire.jpg",
+          "crc32": "2c292e4e"
+        },
+        "reference_identity": {
+          "sha256": "e423ae5778bc94a37b125309b515691d5a9c47eebda9631b9de15dd94b465105",
+          "full": "c9a8d14e1ed9a05e",
+          "center": "c9904ba8e3bccf42"
+        }
+      },
+      "pair_mi_07/0035": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0035_gt.jpg",
+          "size": 2493071,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "36821ef5e9679e8937e4d6deccb8ac15b7a3a2268bdeab706da54995a5023df7",
+          "member": "train/train/pair_mi_07/0035_gt.jpg",
+          "crc32": "95663364"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0035_moire.jpg",
+          "size": 6040551,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "c91dc2933f4e458d2e573b0d31b9147d6504a6e7a1d9fe8183d58e1058141c01",
+          "member": "train/train/pair_mi_07/0035_moire.jpg",
+          "crc32": "a61fa4ef"
+        },
+        "reference_identity": {
+          "sha256": "36821ef5e9679e8937e4d6deccb8ac15b7a3a2268bdeab706da54995a5023df7",
+          "full": "c33ce51ae1331cd2",
+          "center": "d56b844f71f88690"
+        }
+      },
+      "pair_mi_07/0005": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0005_gt.jpg",
+          "size": 2661536,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "7dae95b4a172d47bda82e139020721338056bce0a01cd8d8dc77877e162e89c4",
+          "member": "train/train/pair_mi_07/0005_gt.jpg",
+          "crc32": "268f3d87"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0005_moire.jpg",
+          "size": 3629634,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "45963746e75001feefbbdc6485a426ed61f22e6c04c058630df2901973d30dd0",
+          "member": "train/train/pair_mi_07/0005_moire.jpg",
+          "crc32": "fa79fd2c"
+        },
+        "reference_identity": {
+          "sha256": "7dae95b4a172d47bda82e139020721338056bce0a01cd8d8dc77877e162e89c4",
+          "full": "83c4663b99cda646",
+          "center": "bad078647472bb50"
+        }
+      },
+      "pair_mi_07/0009": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0009_gt.jpg",
+          "size": 6939113,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "c7728f4b66599c1c45d417482378d1edc52faf6ce55e8542ea78c382a500fa88",
+          "member": "train/train/pair_mi_07/0009_gt.jpg",
+          "crc32": "d3cf8ea9"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0009_moire.jpg",
+          "size": 4615072,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "1ef129476dfb4f9b86602c82f856883cc6fedd112f3f06ef5a561470813eeee5",
+          "member": "train/train/pair_mi_07/0009_moire.jpg",
+          "crc32": "facc3652"
+        },
+        "reference_identity": {
+          "sha256": "c7728f4b66599c1c45d417482378d1edc52faf6ce55e8542ea78c382a500fa88",
+          "full": "cde4249ea1396a74",
+          "center": "bd65227a6a465e84"
+        }
+      },
+      "pair_mi_08/0142": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0142_gt.jpg",
+          "size": 1753976,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "0fab35d8985c4eab51841cb38ceb66e864d56bb4fec896606ff946309331c529",
+          "member": "train/train/pair_mi_08/0142_gt.jpg",
+          "crc32": "f96630ea"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0142_moire.jpg",
+          "size": 5914177,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "01b8dc7d4534071845fac87044e1c3e64332a664a5d77820d175b9cc5a4f8c84",
+          "member": "train/train/pair_mi_08/0142_moire.jpg",
+          "crc32": "9b9e5f5e"
+        },
+        "reference_identity": {
+          "sha256": "0fab35d8985c4eab51841cb38ceb66e864d56bb4fec896606ff946309331c529",
+          "full": "f0f4c4f0d0f0e16c",
+          "center": "50f6a64a0be7b12c"
+        }
+      },
+      "pair_mi_08/0090": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0090_gt.jpg",
+          "size": 3541349,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "a3b19f2fce005a471399d06d13d10230055b6ca88a25e6eed1ba7d2ff2cf247e",
+          "member": "train/train/pair_mi_08/0090_gt.jpg",
+          "crc32": "664f3df2"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0090_moire.jpg",
+          "size": 5499113,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "28af0afed4ebceaf3f73039632b9465200ec0c002c5539cb1df2dc1df0594bf1",
+          "member": "train/train/pair_mi_08/0090_moire.jpg",
+          "crc32": "193d6617"
+        },
+        "reference_identity": {
+          "sha256": "a3b19f2fce005a471399d06d13d10230055b6ca88a25e6eed1ba7d2ff2cf247e",
+          "full": "65da9824d7b22b4c",
+          "center": "672b2a8bc4a7aa98"
+        }
+      },
+      "pair_mi_08/0016": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0016_gt.jpg",
+          "size": 3322751,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "6bfc1055ad015257200c34cfd35f017fdbe35364048941e425a145061f111ade",
+          "member": "train/train/pair_mi_08/0016_gt.jpg",
+          "crc32": "26ac3183"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0016_moire.jpg",
+          "size": 5485067,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "4806eb22176e3a7568a3c7913e7507ad1002cc1c7dd390c64e854e0ef3115f88",
+          "member": "train/train/pair_mi_08/0016_moire.jpg",
+          "crc32": "807387c4"
+        },
+        "reference_identity": {
+          "sha256": "6bfc1055ad015257200c34cfd35f017fdbe35364048941e425a145061f111ade",
+          "full": "b63667244897574c",
+          "center": "a46742d4ad2bf294"
+        }
+      },
+      "pair_mi_09/0178": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0178_gt.jpg",
+          "size": 2928337,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "688bceee5e58a1af910f04ddefc82519ab0fef628d3454b647b5e09cac9170f6",
+          "member": "train/train/pair_mi_09/0178_gt.jpg",
+          "crc32": "2e4cdd6d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0178_moire.jpg",
+          "size": 3680466,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "7a80893a0ecad181ac76eb0ffd4017201febf1d9a1c1c5d957083bfedcbf95f1",
+          "member": "train/train/pair_mi_09/0178_moire.jpg",
+          "crc32": "178294cc"
+        },
+        "reference_identity": {
+          "sha256": "688bceee5e58a1af910f04ddefc82519ab0fef628d3454b647b5e09cac9170f6",
+          "full": "b1370ff03e78c190",
+          "center": "01a8434ae618fffa"
+        }
+      },
+      "pair_mi_09/0167": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0167_gt.jpg",
+          "size": 2307850,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "b44accf1ab101606a5ee3d51766e1623f8fcdff41a64a49addb1275d0daf45a7",
+          "member": "train/train/pair_mi_09/0167_gt.jpg",
+          "crc32": "6e7c7160"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0167_moire.jpg",
+          "size": 4057706,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "273c16e1b2b8ba9115dff1f2baf93e3074dfe4235fb760f3f4d23fa81fc49834",
+          "member": "train/train/pair_mi_09/0167_moire.jpg",
+          "crc32": "d5b86da8"
+        },
+        "reference_identity": {
+          "sha256": "b44accf1ab101606a5ee3d51766e1623f8fcdff41a64a49addb1275d0daf45a7",
+          "full": "e7a859a8176e8472",
+          "center": "50d63235ba246fa6"
+        }
+      },
+      "pair_mi_09/0161": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0161_gt.jpg",
+          "size": 2637613,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "491564aa7fd123bcb4b4967bdb63c4db258df0ad4be2622a6f163cb234c0c113",
+          "member": "train/train/pair_mi_09/0161_gt.jpg",
+          "crc32": "4da0fe3f"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0161_moire.jpg",
+          "size": 4281569,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "f043fd607b3d8aabbe442d490520e21d0fef259dd3cf7fc3ec06a16a79e187f6",
+          "member": "train/train/pair_mi_09/0161_moire.jpg",
+          "crc32": "6194a3e0"
+        },
+        "reference_identity": {
+          "sha256": "491564aa7fd123bcb4b4967bdb63c4db258df0ad4be2622a6f163cb234c0c113",
+          "full": "829e4a9fa1b58f30",
+          "center": "0bf8f41be520cce2"
+        }
+      },
+      "pair_mi_10/0122": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0122_gt.jpg",
+          "size": 3586166,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "4da2d9f931b69790d662282bd8bc9a2e5f7052538b4c94a3a8ddb508ba31060e",
+          "member": "train/train/pair_mi_10/0122_gt.jpg",
+          "crc32": "ccbd4d6c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0122_moire.jpg",
+          "size": 5565240,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "1d04f36942aaa02685372b06ce3ee191a39f668b0dd45d926d4d3f6113dc9bd0",
+          "member": "train/train/pair_mi_10/0122_moire.jpg",
+          "crc32": "ce4f2e38"
+        },
+        "reference_identity": {
+          "sha256": "4da2d9f931b69790d662282bd8bc9a2e5f7052538b4c94a3a8ddb508ba31060e",
+          "full": "01687e8166fe639c",
+          "center": "dc432344b12e8fe6"
+        }
+      },
+      "pair_mi_10/0094": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0094_gt.jpg",
+          "size": 4187545,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "a2bd5db20e5e38db5f96de732a52688109831a3e86a64fc67bc227e53fb679ff",
+          "member": "train/train/pair_mi_10/0094_gt.jpg",
+          "crc32": "8f92ea65"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0094_moire.jpg",
+          "size": 5113987,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "787cc84a71b3426b96af44fc8163c30255a2fce84bee3fa6c83b4a53fcc76683",
+          "member": "train/train/pair_mi_10/0094_moire.jpg",
+          "crc32": "622af14b"
+        },
+        "reference_identity": {
+          "sha256": "a2bd5db20e5e38db5f96de732a52688109831a3e86a64fc67bc227e53fb679ff",
+          "full": "534d8e3afed0050e",
+          "center": "28b3b549b4d74968"
+        }
+      },
+      "pair_mi_10/0142": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0142_gt.jpg",
+          "size": 2003791,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "065e7b9c9f29b119918d29a14020258838dc7d7d5768bd16f4fe8f351b5b5a5d",
+          "member": "train/train/pair_mi_10/0142_gt.jpg",
+          "crc32": "164b4957"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0142_moire.jpg",
+          "size": 4964143,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "36422d5cd54683ce71119b34fdb7ca31dc5a3364f34449209714560036df2ca1",
+          "member": "train/train/pair_mi_10/0142_moire.jpg",
+          "crc32": "c736ba5c"
+        },
+        "reference_identity": {
+          "sha256": "065e7b9c9f29b119918d29a14020258838dc7d7d5768bd16f4fe8f351b5b5a5d",
+          "full": "54ff00fe81f891c4",
+          "center": "af2f692d9a41a1a2"
+        }
+      },
+      "pair_mi_11/0001": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0001_gt.jpg",
+          "size": 2135062,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "cad424880fb3a8a0e9d3c5a5709dd6fec8ba13abe9432e32b8d74dc4aaeb96cc",
+          "member": "train/train/pair_mi_11/0001_gt.jpg",
+          "crc32": "fcac9b22"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0001_moire.jpg",
+          "size": 3637903,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "4f54d5a3990b47dcfaf79115a391b90f26e178426d468fa67a84e7c8a6659fcc",
+          "member": "train/train/pair_mi_11/0001_moire.jpg",
+          "crc32": "e26574a9"
+        },
+        "reference_identity": {
+          "sha256": "cad424880fb3a8a0e9d3c5a5709dd6fec8ba13abe9432e32b8d74dc4aaeb96cc",
+          "full": "b8916a6666e605f8",
+          "center": "8999999b9b9a9292"
+        }
+      },
+      "pair_mi_11/0105": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0105_gt.jpg",
+          "size": 2752538,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "fb05aec734eec388aaae1bc668c6fda3bd39e8c373ee2e9b6c26b12779f043ad",
+          "member": "train/train/pair_mi_11/0105_gt.jpg",
+          "crc32": "6b392033"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0105_moire.jpg",
+          "size": 4435580,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "ea9f04a3de1449510bdaefa7f2a7b9ae5946f7307e677c1f0edf749e866aad3b",
+          "member": "train/train/pair_mi_11/0105_moire.jpg",
+          "crc32": "f7cee2c7"
+        },
+        "reference_identity": {
+          "sha256": "fb05aec734eec388aaae1bc668c6fda3bd39e8c373ee2e9b6c26b12779f043ad",
+          "full": "2beaf5b502424d36",
+          "center": "8e6e1d158353f11c"
+        }
+      },
+      "pair_mi_11/0143": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0143_gt.jpg",
+          "size": 2041217,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "877f4373aa109c92165943ac758e66409fe6a0afc57e17c966cd72ec6d21c042",
+          "member": "train/train/pair_mi_11/0143_gt.jpg",
+          "crc32": "4825a3a4"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0143_moire.jpg",
+          "size": 6162038,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "ece250063cc2f1aae02cb050a9052f7d783f231d0e18677f66f7a9f8cb0d6884",
+          "member": "train/train/pair_mi_11/0143_moire.jpg",
+          "crc32": "2a402a1d"
+        },
+        "reference_identity": {
+          "sha256": "877f4373aa109c92165943ac758e66409fe6a0afc57e17c966cd72ec6d21c042",
+          "full": "fcab30611ad8f458",
+          "center": "0bec388d078376ce"
+        }
+      },
+      "pair_mi_12/0041": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0041_gt.jpg",
+          "size": 4450900,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "0e42d70c652750f9eecffc13c5450dfb8ab608e22c659cf52b50ddb358b9832d",
+          "member": "train/train/pair_mi_12/0041_gt.jpg",
+          "crc32": "97a1b93a"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0041_moire.jpg",
+          "size": 5681328,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "aaaf5f9766e9100ec69bd64eaba7170e6d5684a77be2d1c1b65c4d958a53edac",
+          "member": "train/train/pair_mi_12/0041_moire.jpg",
+          "crc32": "0cfcc4fc"
+        },
+        "reference_identity": {
+          "sha256": "0e42d70c652750f9eecffc13c5450dfb8ab608e22c659cf52b50ddb358b9832d",
+          "full": "69ce3318db93162c",
+          "center": "92d55aea517560a6"
+        }
+      },
+      "pair_mi_12/0143": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0143_gt.jpg",
+          "size": 3392785,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "b9b5dabbb3add1e03530c5096c9049624f6b3bda65d8fb7b2994e3379be84830",
+          "member": "train/train/pair_mi_12/0143_gt.jpg",
+          "crc32": "cb4ed518"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0143_moire.jpg",
+          "size": 6770486,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "b8f08966b8828705d4484a031fd27a866fa2f89239ca5d67efa6a4dfa23fa6be",
+          "member": "train/train/pair_mi_12/0143_moire.jpg",
+          "crc32": "f3f6b208"
+        },
+        "reference_identity": {
+          "sha256": "b9b5dabbb3add1e03530c5096c9049624f6b3bda65d8fb7b2994e3379be84830",
+          "full": "515505ae51c7d7b0",
+          "center": "fe3f826f61498094"
+        }
+      },
+      "pair_mi_12/0110": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0110_gt.jpg",
+          "size": 4136401,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "498cf29ae13a7871870c3b749845d35cb0140efe9ea22b218d86f8eef3ac22c2",
+          "member": "train/train/pair_mi_12/0110_gt.jpg",
+          "crc32": "ca3a0c94"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0110_moire.jpg",
+          "size": 7219266,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "46e165764043d3cd222b90f51ea7f8e2921d934f4ce94183a2a39e9705f1f169",
+          "member": "train/train/pair_mi_12/0110_moire.jpg",
+          "crc32": "81d10e26"
+        },
+        "reference_identity": {
+          "sha256": "498cf29ae13a7871870c3b749845d35cb0140efe9ea22b218d86f8eef3ac22c2",
+          "full": "89de5b24c198f4cc",
+          "center": "cba9abaaa02de88a"
+        }
+      },
+      "pair_mi_13/0027": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0027_gt.jpg",
+          "size": 2955099,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "410120f69180201fe235cadfd2032ff126b8c935e2e0133cd44b8e87fcff3a7a",
+          "member": "train/train/pair_mi_13/0027_gt.jpg",
+          "crc32": "8c1a8039"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0027_moire.jpg",
+          "size": 5445087,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "2ef8f31ae3e77517e4c6a5f45e5dd206371f6f3f9676495ee86893b8f84f5795",
+          "member": "train/train/pair_mi_13/0027_moire.jpg",
+          "crc32": "0414b53c"
+        },
+        "reference_identity": {
+          "sha256": "410120f69180201fe235cadfd2032ff126b8c935e2e0133cd44b8e87fcff3a7a",
+          "full": "991b734155cb4e94",
+          "center": "9fe1c1c87a1a3534"
+        }
+      },
+      "pair_mi_13/0007": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0007_gt.jpg",
+          "size": 2489362,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "13ec7c63081b0cfe79e40f24402815512faa713c97e67418942ddfe91394c4fd",
+          "member": "train/train/pair_mi_13/0007_gt.jpg",
+          "crc32": "b9a9d1d7"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0007_moire.jpg",
+          "size": 4681332,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "8aa66499d6e6ff634bd79b63479303cc92f152a6860efcbf54ac259185c4cdf2",
+          "member": "train/train/pair_mi_13/0007_moire.jpg",
+          "crc32": "baa5b206"
+        },
+        "reference_identity": {
+          "sha256": "13ec7c63081b0cfe79e40f24402815512faa713c97e67418942ddfe91394c4fd",
+          "full": "66cd1936665b9498",
+          "center": "748b93a954e2ab54"
+        }
+      },
+      "pair_mi_13/0138": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0138_gt.jpg",
+          "size": 1988584,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "73aea749d3f5106ffabb6a8eb9c84d105ecf4918db9de5e96e635f09b898eda9",
+          "member": "train/train/pair_mi_13/0138_gt.jpg",
+          "crc32": "22fb8ff8"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0138_moire.jpg",
+          "size": 4935149,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "9cfb89223dd02fc1f44215128ab589ec3433b3f458b1c0807b3292433133f689",
+          "member": "train/train/pair_mi_13/0138_moire.jpg",
+          "crc32": "213eafda"
+        },
+        "reference_identity": {
+          "sha256": "73aea749d3f5106ffabb6a8eb9c84d105ecf4918db9de5e96e635f09b898eda9",
+          "full": "f992872d6c6d4348",
+          "center": "a545130ea3d0fe4e"
+        }
+      },
+      "pair_mi_14/0033": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0033_gt.jpg",
+          "size": 1924858,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "81dfb4f967bb4ca3c64e92b9ce0432e3236ac0cb386fc1bc29b32de999541977",
+          "member": "train/train/pair_mi_14/0033_gt.jpg",
+          "crc32": "715651be"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0033_moire.jpg",
+          "size": 3419545,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "34c910180e91d1eaeb4350bebdca072aaa3298c650579fe051291c8917aafcb3",
+          "member": "train/train/pair_mi_14/0033_moire.jpg",
+          "crc32": "bbcf0753"
+        },
+        "reference_identity": {
+          "sha256": "81dfb4f967bb4ca3c64e92b9ce0432e3236ac0cb386fc1bc29b32de999541977",
+          "full": "909e6c37d0cbc42e",
+          "center": "a8a4d74ec866539a"
+        }
+      },
+      "pair_mi_14/0143": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0143_gt.jpg",
+          "size": 2855874,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "921af3e4904a8aeb67739fc8f965d9c3a6da84fb0c906d78f89ca0d3d28e2795",
+          "member": "train/train/pair_mi_14/0143_gt.jpg",
+          "crc32": "6f48e94f"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0143_moire.jpg",
+          "size": 6168873,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "08eb8f49abed1356face82d7a4600ce6f2b64cdf680cf688e8fd9aa56c2b0130",
+          "member": "train/train/pair_mi_14/0143_moire.jpg",
+          "crc32": "f59c83f7"
+        },
+        "reference_identity": {
+          "sha256": "921af3e4904a8aeb67739fc8f965d9c3a6da84fb0c906d78f89ca0d3d28e2795",
+          "full": "b201445dce5fc876",
+          "center": "2755d7d7500694b8"
+        }
+      },
+      "pair_mi_14/0142": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0142_gt.jpg",
+          "size": 2450485,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "74ada266a7386573e475fd392ad71b034358248642ae873adcde0d461d07407f",
+          "member": "train/train/pair_mi_14/0142_gt.jpg",
+          "crc32": "983dfc0a"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0142_moire.jpg",
+          "size": 5978998,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "3b3a114ec922e8c69d4516f23b7063191c27f15e7b9c0e5c306103c8a4b93ac8",
+          "member": "train/train/pair_mi_14/0142_moire.jpg",
+          "crc32": "11e4009e"
+        },
+        "reference_identity": {
+          "sha256": "74ada266a7386573e475fd392ad71b034358248642ae873adcde0d461d07407f",
+          "full": "fcfd2340d4dc4322",
+          "center": "9088496db5b1fb64"
+        }
+      },
+      "pair_mi_23/0251": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0251_gt.jpg",
+          "size": 1472961,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "82f752f206e0d2a1d62e038520efdf94e7c7a36694f6868c0fc4883f313adea4",
+          "member": "train/train/pair_mi_23/0251_gt.jpg",
+          "crc32": "20a15078"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0251_moire.jpg",
+          "size": 6905021,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "121d79e41edaff923763911c65430550458aaa34bdb8714828d4dafadaa08ee9",
+          "member": "train/train/pair_mi_23/0251_moire.jpg",
+          "crc32": "7555585a"
+        },
+        "reference_identity": {
+          "sha256": "82f752f206e0d2a1d62e038520efdf94e7c7a36694f6868c0fc4883f313adea4",
+          "full": "7ebee1c0b3099066",
+          "center": "7fa98855b44aab14"
+        }
+      },
+      "pair_mi_23/0058": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0058_gt.jpg",
+          "size": 3692641,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "d5494efcdb9b8c84c68b1b453ec5b6437a3a1663dc34bacdaf16b0cda37842ec",
+          "member": "train/train/pair_mi_23/0058_gt.jpg",
+          "crc32": "4259a40e"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0058_moire.jpg",
+          "size": 5437356,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "f6e76b10da3db1e85ab4d1615085e7759789fc842075660b3dd633eaf5199caa",
+          "member": "train/train/pair_mi_23/0058_moire.jpg",
+          "crc32": "9ba25bbf"
+        },
+        "reference_identity": {
+          "sha256": "d5494efcdb9b8c84c68b1b453ec5b6437a3a1663dc34bacdaf16b0cda37842ec",
+          "full": "89c217fa5e5e7220",
+          "center": "e0d539dd824937a8"
+        }
+      },
+      "pair_mi_23/0140": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0140_gt.jpg",
+          "size": 2141918,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "d3dc9c8cfdd0e863c413e417b6bf97c6b3e64c2e6e4304659e3e500c2cc866fd",
+          "member": "train/train/pair_mi_23/0140_gt.jpg",
+          "crc32": "4a15695e"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0140_moire.jpg",
+          "size": 8563862,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "182f9148abea7506395f042a74afe9b035ecfc14a1f1f2c8796d9f05cedf1ec7",
+          "member": "train/train/pair_mi_23/0140_moire.jpg",
+          "crc32": "554af597"
+        },
+        "reference_identity": {
+          "sha256": "d3dc9c8cfdd0e863c413e417b6bf97c6b3e64c2e6e4304659e3e500c2cc866fd",
+          "full": "b178f70e83c54aa8",
+          "center": "8f56af48ab54c154"
+        }
+      }
+    },
+    "val": {
+      "pair_00/0087": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0087_gt.jpg",
+          "size": 3338759,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b16c40b426bd08e56a6bf27a30b50bacb6dbb9b3df929363ebde17f19099a815",
+          "member": "train/train/pair_00/0087_gt.jpg",
+          "crc32": "2d5adc1d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_00-0087_moire.jpg",
+          "size": 5647770,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a7ec984b3c3ba43c0ab41a1c96cbb6f4d5fc309ebb7591f58abe52e37c297883",
+          "member": "train/train/pair_00/0087_moire.jpg",
+          "crc32": "8cbe9379"
+        },
+        "reference_identity": {
+          "sha256": "b16c40b426bd08e56a6bf27a30b50bacb6dbb9b3df929363ebde17f19099a815",
+          "full": "a99b2c79e5253426",
+          "center": "e9db0b092c4efcc0"
+        }
+      },
+      "pair_01/0006": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0006_gt.jpg",
+          "size": 1912811,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "7ed0a17906473de05faff304341ace82c6e53bca8e2903fe2d2640ff531df630",
+          "member": "train/train/pair_01/0006_gt.jpg",
+          "crc32": "f9569cdf"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_01-0006_moire.jpg",
+          "size": 3768526,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3dec7ab08e6da3ec66bcea7b3bf48abfc5c195989226f79a48db642482a5df17",
+          "member": "train/train/pair_01/0006_moire.jpg",
+          "crc32": "078b4852"
+        },
+        "reference_identity": {
+          "sha256": "7ed0a17906473de05faff304341ace82c6e53bca8e2903fe2d2640ff531df630",
+          "full": "dd2ae524d553a24a",
+          "center": "8d9113a3941fb9d4"
+        }
+      },
+      "pair_02/0071": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0071_gt.jpg",
+          "size": 1789638,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3cafb53f8aae90d3aff4375fc3e5ec3dd57f5766e0808f1672dadd509db029b4",
+          "member": "train/train/pair_02/0071_gt.jpg",
+          "crc32": "84b40d3c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_02-0071_moire.jpg",
+          "size": 3286984,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "fc37c20494586368869048327710ad58e22aa1566b5eddabedce8f9f818e0711",
+          "member": "train/train/pair_02/0071_moire.jpg",
+          "crc32": "6dfccae8"
+        },
+        "reference_identity": {
+          "sha256": "3cafb53f8aae90d3aff4375fc3e5ec3dd57f5766e0808f1672dadd509db029b4",
+          "full": "1bd8d6a4c8ab2a96",
+          "center": "8f8f70a764e1688c"
+        }
+      },
+      "pair_03/0054": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0054_gt.jpg",
+          "size": 2851747,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "c675e417cc400f59ad41579b2ab2accf8aff1401f034d575bfdfac30ff431c90",
+          "member": "train/train/pair_03/0054_gt.jpg",
+          "crc32": "08127d9b"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_03-0054_moire.jpg",
+          "size": 4000397,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "915cfd42c01707827996013097d2f01e71ca811185debfe97aee82a5ac41e63b",
+          "member": "train/train/pair_03/0054_moire.jpg",
+          "crc32": "db1d609b"
+        },
+        "reference_identity": {
+          "sha256": "c675e417cc400f59ad41579b2ab2accf8aff1401f034d575bfdfac30ff431c90",
+          "full": "a45a49b87669938e",
+          "center": "5aa9b8c6915b4b4c"
+        }
+      },
+      "pair_04/0071": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0071_gt.jpg",
+          "size": 3124760,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "b05c62235eaaa6c6fde07f5fe5380adec1299e80801f9635aeabaea82cdf5f02",
+          "member": "train/train/pair_04/0071_gt.jpg",
+          "crc32": "dfb3b2b0"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_04-0071_moire.jpg",
+          "size": 4216567,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "94ac82b3a194f3739952006491738f270017b64794ec725aa4eef85c99e5b48a",
+          "member": "train/train/pair_04/0071_moire.jpg",
+          "crc32": "2685cdb0"
+        },
+        "reference_identity": {
+          "sha256": "b05c62235eaaa6c6fde07f5fe5380adec1299e80801f9635aeabaea82cdf5f02",
+          "full": "b05fc3b50b34c1a6",
+          "center": "807c25fb2cc447b6"
+        }
+      },
+      "pair_15/0009": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0009_gt.jpg",
+          "size": 2788660,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "3f8934a73d965d1fe43ad4687b5bc3cab06155c488c27de812b92fb005083bbb",
+          "member": "train/train/pair_15/0009_gt.jpg",
+          "crc32": "df5dd0db"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_15-0009_moire.jpg",
+          "size": 5421542,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "9581dbb488cf514f1ee3bddbaf1fbc1d68832929be7b679c0463d25210c2c6d6",
+          "member": "train/train/pair_15/0009_moire.jpg",
+          "crc32": "68dd4391"
+        },
+        "reference_identity": {
+          "sha256": "3f8934a73d965d1fe43ad4687b5bc3cab06155c488c27de812b92fb005083bbb",
+          "full": "1570649dfa269d92",
+          "center": "ad52ed2a59a44b94"
+        }
+      },
+      "pair_16/0071": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0071_gt.jpg",
+          "size": 2928210,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "7d67f6c73b9b7f235bf5809ef197ed1e61ce8b521f354ebaadad31f48045484c",
+          "member": "train/train/pair_16/0071_gt.jpg",
+          "crc32": "747abcd0"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_16-0071_moire.jpg",
+          "size": 4696683,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "2c0d5ff0afd46a66acdcdc32120ee606e616b402f821513b4aed35fd1f056575",
+          "member": "train/train/pair_16/0071_moire.jpg",
+          "crc32": "2b676355"
+        },
+        "reference_identity": {
+          "sha256": "7d67f6c73b9b7f235bf5809ef197ed1e61ce8b521f354ebaadad31f48045484c",
+          "full": "b07c0f3789e69c48",
+          "center": "3eeec49952932d88"
+        }
+      },
+      "pair_17/0001": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0001_gt.jpg",
+          "size": 2002992,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "e6ef7dc53c1f01f9d54321e9b050020acca1dbfff2a67fe7827ec9e1690b8aaf",
+          "member": "train/train/pair_17/0001_gt.jpg",
+          "crc32": "9adc3e4d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_17-0001_moire.jpg",
+          "size": 3986749,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "4c74ade9680eba22006482477ad9acf8eb602f662a0ef106945b4dce74bd48a7",
+          "member": "train/train/pair_17/0001_moire.jpg",
+          "crc32": "f0cd4e8b"
+        },
+        "reference_identity": {
+          "sha256": "e6ef7dc53c1f01f9d54321e9b050020acca1dbfff2a67fe7827ec9e1690b8aaf",
+          "full": "cb4a1991e7ad9a18",
+          "center": "9e75a39d66126c0a"
+        }
+      },
+      "pair_18/0089": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0089_gt.jpg",
+          "size": 2332748,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "5bc5c2ad3f17415539a50544748454e06b0dbe7e992c0e4a69c4ebc008346fbe",
+          "member": "train/train/pair_18/0089_gt.jpg",
+          "crc32": "245951eb"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_18-0089_moire.jpg",
+          "size": 4486696,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "f5875dd6bb8f1d2635d7e87497fdcdb466b5e907fdb6d1be3ea4b6301e9f8836",
+          "member": "train/train/pair_18/0089_moire.jpg",
+          "crc32": "32cdccce"
+        },
+        "reference_identity": {
+          "sha256": "5bc5c2ad3f17415539a50544748454e06b0dbe7e992c0e4a69c4ebc008346fbe",
+          "full": "2966669ad2652f2a",
+          "center": "a45261a593ce6d66"
+        }
+      },
+      "pair_19/0040": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0040_gt.jpg",
+          "size": 873360,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "ccf6cbe40f7e9a17b4d4cc19c5bf60f24d3e41e8a8ac971a58b6411c0e0ab3a5",
+          "member": "train/train/pair_19/0040_gt.jpg",
+          "crc32": "61d2698a"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_19-0040_moire.jpg",
+          "size": 3772693,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "d4b4c6da0f562bbe54106a619be5471cc817144bd70b4ea4e61ca8a86275bbfc",
+          "member": "train/train/pair_19/0040_moire.jpg",
+          "crc32": "7f46fe6f"
+        },
+        "reference_identity": {
+          "sha256": "ccf6cbe40f7e9a17b4d4cc19c5bf60f24d3e41e8a8ac971a58b6411c0e0ab3a5",
+          "full": "27237358d8d4b5a4",
+          "center": "4b4b4b49492dadac"
+        }
+      },
+      "pair_20/0056": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0056_gt.jpg",
+          "size": 2697523,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "dfe153a0aa048faeab465319acdda4384ff7aca970f3171c50f8170da885de0c",
+          "member": "train/train/pair_20/0056_gt.jpg",
+          "crc32": "12642ea7"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_20-0056_moire.jpg",
+          "size": 4051366,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "99a612a5c3a7bc723a38fe47e62afea1902a6a76d6f6de13000f12e07c1dc862",
+          "member": "train/train/pair_20/0056_moire.jpg",
+          "crc32": "c6908f37"
+        },
+        "reference_identity": {
+          "sha256": "dfe153a0aa048faeab465319acdda4384ff7aca970f3171c50f8170da885de0c",
+          "full": "21ae96ad715468ea",
+          "center": "4f9c8adb54dcc414"
+        }
+      },
+      "pair_21/0044": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0044_gt.jpg",
+          "size": 1841827,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "24a07db065eb76c0c20c6f443e134981a72a8d80e7f9613eaad2f42816402fc0",
+          "member": "train/train/pair_21/0044_gt.jpg",
+          "crc32": "a73d7efd"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_21-0044_moire.jpg",
+          "size": 4881080,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "60b35f62801760c8aea204ff8092e02b4118ea465c36a7d9c7fbf91d32e1d189",
+          "member": "train/train/pair_21/0044_moire.jpg",
+          "crc32": "0cb20ced"
+        },
+        "reference_identity": {
+          "sha256": "24a07db065eb76c0c20c6f443e134981a72a8d80e7f9613eaad2f42816402fc0",
+          "full": "0106dee58f476c6c",
+          "center": "bd30e24dc1a63e4c"
+        }
+      },
+      "pair_22/0106": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0106_gt.jpg",
+          "size": 2145505,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "71c40a20a04edd2b505f00324ae452a112bf9ae42be2cb3d3daa504f9b30ee80",
+          "member": "train/train/pair_22/0106_gt.jpg",
+          "crc32": "c607b2c9"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_22-0106_moire.jpg",
+          "size": 7483576,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "09dcf96cc70e2d68c3f1a5be1564d8573f603b697127994f3a18c078f81a2ea2",
+          "member": "train/train/pair_22/0106_moire.jpg",
+          "crc32": "57f70a8a"
+        },
+        "reference_identity": {
+          "sha256": "71c40a20a04edd2b505f00324ae452a112bf9ae42be2cb3d3daa504f9b30ee80",
+          "full": "3087e77892d8696c",
+          "center": "a0a0869c9cdede6a"
+        }
+      },
+      "pair_24/0270": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0270_gt.jpg",
+          "size": 1069950,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "a65047c64a22858d1b7ff1d504c1710a1ed04511c8d55aa4f8dbe753c7396ee2",
+          "member": "train/train/pair_24/0270_gt.jpg",
+          "crc32": "02ab3b50"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_24-0270_moire.jpg",
+          "size": 5274834,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "af9eeb7b4424aade8ab157d833b8a2628677d67b95f864392770a116fd0db3c2",
+          "member": "train/train/pair_24/0270_moire.jpg",
+          "crc32": "9f023858"
+        },
+        "reference_identity": {
+          "sha256": "a65047c64a22858d1b7ff1d504c1710a1ed04511c8d55aa4f8dbe753c7396ee2",
+          "full": "9bc8c91b3971066e",
+          "center": "020202061e7ffffe"
+        }
+      },
+      "pair_25/0221": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0221_gt.jpg",
+          "size": 2898441,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "4474d94ef510890d689aa16eff80cedd972dc27e9bc6a78e71aac98a652f486e",
+          "member": "train/train/pair_25/0221_gt.jpg",
+          "crc32": "b323ef7c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_25-0221_moire.jpg",
+          "size": 7268174,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "616b5d35ed67f60f34b597094950f2153ec66cfee97cd0e5bf5452a19357a674",
+          "member": "train/train/pair_25/0221_moire.jpg",
+          "crc32": "2d05ad37"
+        },
+        "reference_identity": {
+          "sha256": "4474d94ef510890d689aa16eff80cedd972dc27e9bc6a78e71aac98a652f486e",
+          "full": "196727c58da5c472",
+          "center": "93c63831ffce4114"
+        }
+      },
+      "pair_26/0109": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0109_gt.jpg",
+          "size": 6681486,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "553abc7ae7de49a28480cf2ed4668a97c4b06151f0deb2252811397cbedce3b5",
+          "member": "train/train/pair_26/0109_gt.jpg",
+          "crc32": "a012a856"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_26-0109_moire.jpg",
+          "size": 8767556,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "eac5a193b17493322a64db08f7ed847d571dec65a0048cdae8c3c6536b2a6a3e",
+          "member": "train/train/pair_26/0109_moire.jpg",
+          "crc32": "9ea10509"
+        },
+        "reference_identity": {
+          "sha256": "553abc7ae7de49a28480cf2ed4668a97c4b06151f0deb2252811397cbedce3b5",
+          "full": "71130eeac1d39ba4",
+          "center": "23bdab43cc52dc44"
+        }
+      },
+      "pair_27/0081": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0081_gt.jpg",
+          "size": 2035725,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "85fbaddee9dbb6e4185d091f9f9898c9f216141a35e0c5f87c8fca8a78a2e12e",
+          "member": "train/train/pair_27/0081_gt.jpg",
+          "crc32": "acd4ef86"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_27-0081_moire.jpg",
+          "size": 6632772,
+          "dimensions": [
+            4032,
+            3024
+          ],
+          "sha256": "8d388b0e361447b754c1498c539378bd08feda5673de53ac56d3dff33189a01f",
+          "member": "train/train/pair_27/0081_moire.jpg",
+          "crc32": "472a35a5"
+        },
+        "reference_identity": {
+          "sha256": "85fbaddee9dbb6e4185d091f9f9898c9f216141a35e0c5f87c8fca8a78a2e12e",
+          "full": "374c72d394ac64ca",
+          "center": "69944ca954339fa6"
+        }
+      },
+      "pair_mi_05/0105": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0105_gt.jpg",
+          "size": 2938409,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "3b8d8ebbc32f92734035fac567c4b65191d436851cc29a041767fb0f18e9c12e",
+          "member": "train/train/pair_mi_05/0105_gt.jpg",
+          "crc32": "c1b4b8ba"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_05-0105_moire.jpg",
+          "size": 5612816,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "8e55859c9fe7dea0934bd6c6b648cdf3478aa9ade918d65f8c4f083a54c163f2",
+          "member": "train/train/pair_mi_05/0105_moire.jpg",
+          "crc32": "81305281"
+        },
+        "reference_identity": {
+          "sha256": "3b8d8ebbc32f92734035fac567c4b65191d436851cc29a041767fb0f18e9c12e",
+          "full": "846a9dd9c24237f4",
+          "center": "227ed7c484b9f902"
+        }
+      },
+      "pair_mi_06/0009": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0009_gt.jpg",
+          "size": 1024336,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "c5924e9ff416db89b90f3812bcc74c9bcfcb26c181ea7c5f12f3660ec7ef2dba",
+          "member": "train/train/pair_mi_06/0009_gt.jpg",
+          "crc32": "5577eef4"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_06-0009_moire.jpg",
+          "size": 4624797,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "7da2219fc03a43e40cf76388dea38cc4c20dc0cd74d28dbaa51170bbe4b74e64",
+          "member": "train/train/pair_mi_06/0009_moire.jpg",
+          "crc32": "0ffeec9b"
+        },
+        "reference_identity": {
+          "sha256": "c5924e9ff416db89b90f3812bcc74c9bcfcb26c181ea7c5f12f3660ec7ef2dba",
+          "full": "3dc3867869f7c600",
+          "center": "413f86c13fe03f82"
+        }
+      },
+      "pair_mi_07/0122": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0122_gt.jpg",
+          "size": 2004635,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "663b1b57be377b99594760dd14052ba666bcba2eccadaf6ba16f07cc57ebcd3f",
+          "member": "train/train/pair_mi_07/0122_gt.jpg",
+          "crc32": "3865d1a3"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_07-0122_moire.jpg",
+          "size": 6070420,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "64f0a60a0addb5e2ea82d180d5950916f24f2dec5fc3793e5f85758689abea54",
+          "member": "train/train/pair_mi_07/0122_moire.jpg",
+          "crc32": "e359372a"
+        },
+        "reference_identity": {
+          "sha256": "663b1b57be377b99594760dd14052ba666bcba2eccadaf6ba16f07cc57ebcd3f",
+          "full": "ff6888ac915b5468",
+          "center": "453ab0478af4df14"
+        }
+      },
+      "pair_mi_08/0019": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0019_gt.jpg",
+          "size": 3111122,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "facb0f914fe0191292c9bef752b77415b2f04a459cf9b7a117cbd77553c183ba",
+          "member": "train/train/pair_mi_08/0019_gt.jpg",
+          "crc32": "c4f5e7ec"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_08-0019_moire.jpg",
+          "size": 4254870,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "47e6a352e5d7b0ed8a57c7267565048bf465596b665aaedb8ccdb22cbcb91c19",
+          "member": "train/train/pair_mi_08/0019_moire.jpg",
+          "crc32": "848934ad"
+        },
+        "reference_identity": {
+          "sha256": "facb0f914fe0191292c9bef752b77415b2f04a459cf9b7a117cbd77553c183ba",
+          "full": "ac86ee8811f1363e",
+          "center": "925b53cb792995c0"
+        }
+      },
+      "pair_mi_09/0135": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0135_gt.jpg",
+          "size": 907900,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "b91614dbe63b9d290364f9097f0e9c8748a7230e1475765e857bb7c5032c317d",
+          "member": "train/train/pair_mi_09/0135_gt.jpg",
+          "crc32": "81010df5"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_09-0135_moire.jpg",
+          "size": 5758720,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "aad056ea1f36977175162fc4cd583807736c35024e503316d47fc336f70018d6",
+          "member": "train/train/pair_mi_09/0135_moire.jpg",
+          "crc32": "e0420702"
+        },
+        "reference_identity": {
+          "sha256": "b91614dbe63b9d290364f9097f0e9c8748a7230e1475765e857bb7c5032c317d",
+          "full": "70cf9d87930e6168",
+          "center": "6c91a57d3383986c"
+        }
+      },
+      "pair_mi_10/0153": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0153_gt.jpg",
+          "size": 2019518,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "94aaa43b552a755ce588911ce70d8a8be37adccc740af9fa163504c037bc432f",
+          "member": "train/train/pair_mi_10/0153_gt.jpg",
+          "crc32": "e000d001"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_10-0153_moire.jpg",
+          "size": 5667972,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "e2b2ed426f505c1e22fc1201435dabc35cbf97c01d67b6264878513068a682a9",
+          "member": "train/train/pair_mi_10/0153_moire.jpg",
+          "crc32": "eb4ecbdd"
+        },
+        "reference_identity": {
+          "sha256": "94aaa43b552a755ce588911ce70d8a8be37adccc740af9fa163504c037bc432f",
+          "full": "f4c12d2ad7290ad6",
+          "center": "03224facbf90ff04"
+        }
+      },
+      "pair_mi_11/0064": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0064_gt.jpg",
+          "size": 5404590,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "0e043c06d11d5071aa215b2c35f75f7452731c1b23fca7005fd971481ea9cbf7",
+          "member": "train/train/pair_mi_11/0064_gt.jpg",
+          "crc32": "45ef4c7d"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_11-0064_moire.jpg",
+          "size": 5753754,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "5211a23298f64bc3ddf441951126c1467040c8c0ecc55b1da2a1d219116614eb",
+          "member": "train/train/pair_mi_11/0064_moire.jpg",
+          "crc32": "246a70b1"
+        },
+        "reference_identity": {
+          "sha256": "0e043c06d11d5071aa215b2c35f75f7452731c1b23fca7005fd971481ea9cbf7",
+          "full": "90b8bb1f2ee0c16a",
+          "center": "6ada0a27bc215cd6"
+        }
+      },
+      "pair_mi_12/0042": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0042_gt.jpg",
+          "size": 3085942,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "4329c99a6c79baa966cc8485884a9d6d73641dff33906c6cd6b07549d7c8d2ba",
+          "member": "train/train/pair_mi_12/0042_gt.jpg",
+          "crc32": "a723d712"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_12-0042_moire.jpg",
+          "size": 6531981,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "ea082d2268cd2ad1aec512f6a3ccb019a579987741e783d1c6042422fa8d5990",
+          "member": "train/train/pair_mi_12/0042_moire.jpg",
+          "crc32": "b0b1ddf9"
+        },
+        "reference_identity": {
+          "sha256": "4329c99a6c79baa966cc8485884a9d6d73641dff33906c6cd6b07549d7c8d2ba",
+          "full": "991a6ecd1932333a",
+          "center": "89003f7e7e7101e6"
+        }
+      },
+      "pair_mi_13/0013": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0013_gt.jpg",
+          "size": 3174211,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "731c92f5b0e2503f1aea6d2bb0ca24427d567f0df3fa0f60e5bf0838e26ab9ad",
+          "member": "train/train/pair_mi_13/0013_gt.jpg",
+          "crc32": "1ea78373"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_13-0013_moire.jpg",
+          "size": 3553340,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "a64b036ec2a75a0d3cc277b8a6f123e4a002304b0ae324aee08131cf3c82cd11",
+          "member": "train/train/pair_mi_13/0013_moire.jpg",
+          "crc32": "ee657e11"
+        },
+        "reference_identity": {
+          "sha256": "731c92f5b0e2503f1aea6d2bb0ca24427d567f0df3fa0f60e5bf0838e26ab9ad",
+          "full": "00c66e9f993a6d32",
+          "center": "8698796f82319f94"
+        }
+      },
+      "pair_mi_14/0106": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0106_gt.jpg",
+          "size": 3012977,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "3d7a99827481fce6bac73f71d5e6d2815dc500fad006e958560c176709adbfce",
+          "member": "train/train/pair_mi_14/0106_gt.jpg",
+          "crc32": "6368e7b1"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_14-0106_moire.jpg",
+          "size": 3629514,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "0b4777a8ab2b52f351c6473d6dbaa0d56a9664d4a8d0eccab342a66887d80d1b",
+          "member": "train/train/pair_mi_14/0106_moire.jpg",
+          "crc32": "3a58c703"
+        },
+        "reference_identity": {
+          "sha256": "3d7a99827481fce6bac73f71d5e6d2815dc500fad006e958560c176709adbfce",
+          "full": "0b7cf0c14b4b0f3c",
+          "center": "ad3ed39333c89830"
+        }
+      },
+      "pair_mi_23/0200": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0200_gt.jpg",
+          "size": 2524169,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "e6eb7021f4b837eb76edce4de36a9ad17fcd4f30716a547b7fe108f7a8165029",
+          "member": "train/train/pair_mi_23/0200_gt.jpg",
+          "crc32": "98380d8c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_train/pair_mi_23-0200_moire.jpg",
+          "size": 9792343,
+          "dimensions": [
+            4624,
+            3472
+          ],
+          "sha256": "450eee3332f5b61ff06a909257d68fc059e07ae7b67ed3ce4248f12c6223bef0",
+          "member": "train/train/pair_mi_23/0200_moire.jpg",
+          "crc32": "0e7dde4b"
+        },
+        "reference_identity": {
+          "sha256": "e6eb7021f4b837eb76edce4de36a9ad17fcd4f30716a547b7fe108f7a8165029",
+          "full": "7745c8c45676d458",
+          "center": "3328bc9568b2d56a"
+        }
+      }
+    },
+    "test": {
+      "0159": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0159_gt.jpg",
+          "size": 5539897,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "6f9942bacd6d0c57eb49142ca0faaa2e7c5421dd6c01e48ca9dabd3fca354b72",
+          "member": "test/test/0159_gt.jpg",
+          "crc32": "0e924c80"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0159_moire.jpg",
+          "size": 6806956,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "28c5e6ec49b387f50220ea62c52061c5ea558ac98c9c5f0d129fd17dd463b81a",
+          "member": "test/test/0159_moire.jpg",
+          "crc32": "fa63edb7"
+        },
+        "reference_identity": {
+          "sha256": "6f9942bacd6d0c57eb49142ca0faaa2e7c5421dd6c01e48ca9dabd3fca354b72",
+          "full": "a9fc56c306c20dda",
+          "center": "888a7fd017e530ce"
+        }
+      },
+      "0200": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0200_gt.jpg",
+          "size": 5330581,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "c878097ff0fd04b73419dc567247dc3d21190d01f5c6495045f207abfc7bdc70",
+          "member": "test/test/0200_gt.jpg",
+          "crc32": "1df1f174"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0200_moire.jpg",
+          "size": 6434912,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "269ae067398d9ed6cc2074f373adc86291023a82c06a1fe83cfbba993955162f",
+          "member": "test/test/0200_moire.jpg",
+          "crc32": "a2026b5b"
+        },
+        "reference_identity": {
+          "sha256": "c878097ff0fd04b73419dc567247dc3d21190d01f5c6495045f207abfc7bdc70",
+          "full": "a5d1da14423d79f0",
+          "center": "674dd8cd12c732c4"
+        }
+      },
+      "0133": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0133_gt.jpg",
+          "size": 5961023,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "0831ed542d6a559db6bf875a77c057efaa85ffa06cf40f9d5c62976dcca114c7",
+          "member": "test/test/0133_gt.jpg",
+          "crc32": "982cfbf4"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0133_moire.jpg",
+          "size": 7470403,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "57afa00538dab29697570455034083fd130970a373ade59d381ca6f2867020dc",
+          "member": "test/test/0133_moire.jpg",
+          "crc32": "86431ed8"
+        },
+        "reference_identity": {
+          "sha256": "0831ed542d6a559db6bf875a77c057efaa85ffa06cf40f9d5c62976dcca114c7",
+          "full": "887e7ae0e3a5228e",
+          "center": "e33c3e8ec4c2e4d0"
+        }
+      },
+      "0116": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0116_gt.jpg",
+          "size": 3761237,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "514368f189d4f73b4eea91a6318cc9649365d47c73bbe642a9ea3393b50a87b8",
+          "member": "test/test/0116_gt.jpg",
+          "crc32": "48d1d475"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0116_moire.jpg",
+          "size": 7337312,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "572f248232174572eb728b2a4b4f3d02b11ffae14faa9211a0619634fee5a49e",
+          "member": "test/test/0116_moire.jpg",
+          "crc32": "daf79fdf"
+        },
+        "reference_identity": {
+          "sha256": "514368f189d4f73b4eea91a6318cc9649365d47c73bbe642a9ea3393b50a87b8",
+          "full": "ffd03618710af432",
+          "center": "f0180c134dfc73f8"
+        }
+      },
+      "0157": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0157_gt.jpg",
+          "size": 2716392,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "608d024a586cce59bb9e39d85922b02a82b3c0c5550d4638ed69ad4465da8d17",
+          "member": "test/test/0157_gt.jpg",
+          "crc32": "b0fc11fd"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0157_moire.jpg",
+          "size": 8673445,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "bc4c56cd46acbaa138d2443163a61b6e07d669885f97d3a662a493f626757dd8",
+          "member": "test/test/0157_moire.jpg",
+          "crc32": "95ea8f1c"
+        },
+        "reference_identity": {
+          "sha256": "608d024a586cce59bb9e39d85922b02a82b3c0c5550d4638ed69ad4465da8d17",
+          "full": "cd33f84d324891ba",
+          "center": "ed0ef102587b92f0"
+        }
+      },
+      "0083": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0083_gt.jpg",
+          "size": 3893676,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "33831f1aed9d7fc91d9212f02edae39973db422ab08c02a5b224780e0cb1e210",
+          "member": "test/test/0083_gt.jpg",
+          "crc32": "e1d156d5"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0083_moire.jpg",
+          "size": 7598653,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "436c13302ab93ac3da5e161099a0db6f5785b8b2627ab69f7673131221715e52",
+          "member": "test/test/0083_moire.jpg",
+          "crc32": "767b6d14"
+        },
+        "reference_identity": {
+          "sha256": "33831f1aed9d7fc91d9212f02edae39973db422ab08c02a5b224780e0cb1e210",
+          "full": "879371f751443352",
+          "center": "87f80c0f93f4cc16"
+        }
+      },
+      "0344": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0344_gt.jpg",
+          "size": 3167549,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "7956023033611237c11a21acd2a0a58de16714268c54877ee371e22f6f35868a",
+          "member": "test/test/0344_gt.jpg",
+          "crc32": "b7c2dc52"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0344_moire.jpg",
+          "size": 7159762,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "28135257b347d128976a8090ac0082efbbc32a5d8d71c7502b3f5bdf139d3ac5",
+          "member": "test/test/0344_moire.jpg",
+          "crc32": "bda7184d"
+        },
+        "reference_identity": {
+          "sha256": "7956023033611237c11a21acd2a0a58de16714268c54877ee371e22f6f35868a",
+          "full": "6621fc6623987d98",
+          "center": "49bfc00e6c59c5b2"
+        }
+      },
+      "0315": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0315_gt.jpg",
+          "size": 3087293,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "66405e6ec453f8d782123910e0c373277b177f0111439aa0d7e8d586ff4b76db",
+          "member": "test/test/0315_gt.jpg",
+          "crc32": "72b205e9"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0315_moire.jpg",
+          "size": 8996878,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "ac36d797843e1f93f2e55da6fefce71d29aefd6a1da63e26c8a55a8e8679a689",
+          "member": "test/test/0315_moire.jpg",
+          "crc32": "6cc5b43e"
+        },
+        "reference_identity": {
+          "sha256": "66405e6ec453f8d782123910e0c373277b177f0111439aa0d7e8d586ff4b76db",
+          "full": "673219cc6732d866",
+          "center": "1f1f88e3338970c6"
+        }
+      },
+      "0121": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0121_gt.jpg",
+          "size": 4657129,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "c7a8c969cd4e8688eb5d4eb8a788a789d753ddedcd183cc81b4dccd28873eaab",
+          "member": "test/test/0121_gt.jpg",
+          "crc32": "80366d79"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0121_moire.jpg",
+          "size": 6787955,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "661f48699506c2fc83a4972475a45a5cb2cf2b7108bc7b405500d8ed14dc3d53",
+          "member": "test/test/0121_moire.jpg",
+          "crc32": "06f9b855"
+        },
+        "reference_identity": {
+          "sha256": "c7a8c969cd4e8688eb5d4eb8a788a789d753ddedcd183cc81b4dccd28873eaab",
+          "full": "69fe90974870761a",
+          "center": "77131cf1c61019de"
+        }
+      },
+      "0407": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0407_gt.jpg",
+          "size": 5775038,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "f3473c3664f658e749b6d867a88cbe5c21c0b5ed0da8cbcad1d2874c9364a6f6",
+          "member": "test/test/0407_gt.jpg",
+          "crc32": "596208db"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0407_moire.jpg",
+          "size": 8456459,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "9e2e01bf928ba527832f1b8cefb9c82fc03ab2fb18ed3c16f1ebba263de74353",
+          "member": "test/test/0407_moire.jpg",
+          "crc32": "d9cd62e3"
+        },
+        "reference_identity": {
+          "sha256": "f3473c3664f658e749b6d867a88cbe5c21c0b5ed0da8cbcad1d2874c9364a6f6",
+          "full": "dbc90a356c4c94f4",
+          "center": "d2c5874c9d1db12c"
+        }
+      },
+      "0182": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0182_gt.jpg",
+          "size": 2353410,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "b41f8edb08cae2f84d9d19bb373ebb7da1562034a62ffdc9cc789ef8637ee42d",
+          "member": "test/test/0182_gt.jpg",
+          "crc32": "d9a4b78c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0182_moire.jpg",
+          "size": 7712134,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "4c2faa6a37713abef8bf2b18cd00f43a0d955ee6fa17d34509c8476c35f28a25",
+          "member": "test/test/0182_moire.jpg",
+          "crc32": "3443405d"
+        },
+        "reference_identity": {
+          "sha256": "b41f8edb08cae2f84d9d19bb373ebb7da1562034a62ffdc9cc789ef8637ee42d",
+          "full": "9277987515f801ba",
+          "center": "695eac53c4e2a856"
+        }
+      },
+      "0362": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0362_gt.jpg",
+          "size": 5253964,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "cd444458cf877e7ad4fd71c209210f406e68a7117513f9f3094d3ccbbd3c25d7",
+          "member": "test/test/0362_gt.jpg",
+          "crc32": "af305ca7"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0362_moire.jpg",
+          "size": 6882803,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "c2f4d7f732aeea6d9ef6e2acb451d7d5d2cd9a72e9a0bf1c1dbe586253537656",
+          "member": "test/test/0362_moire.jpg",
+          "crc32": "1115bf7d"
+        },
+        "reference_identity": {
+          "sha256": "cd444458cf877e7ad4fd71c209210f406e68a7117513f9f3094d3ccbbd3c25d7",
+          "full": "71858d3b3a689da2",
+          "center": "20ebbb321a2fb192"
+        }
+      },
+      "0080": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0080_gt.jpg",
+          "size": 2907578,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "8bd56ad1c411e221395742c1bae8d9b6add3076cb4af244c5d126ae25f2ba096",
+          "member": "test/test/0080_gt.jpg",
+          "crc32": "4b83b597"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0080_moire.jpg",
+          "size": 12536005,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "9162a0dceec7726c9686ba61fcfeec72735a61a0ae50805047b62744a51b24c6",
+          "member": "test/test/0080_moire.jpg",
+          "crc32": "77b1fd88"
+        },
+        "reference_identity": {
+          "sha256": "8bd56ad1c411e221395742c1bae8d9b6add3076cb4af244c5d126ae25f2ba096",
+          "full": "22aaab2bcb8a8e36",
+          "center": "40464464657d7dfc"
+        }
+      },
+      "0355": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0355_gt.jpg",
+          "size": 3828948,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "cb5f71e89890f4f46bde41cd84b61bb220810563418d11ae2eb5b7100b4f1fd5",
+          "member": "test/test/0355_gt.jpg",
+          "crc32": "41370630"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0355_moire.jpg",
+          "size": 6879310,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "c87d4e46fcdb8f1166c27e4a45826e0e9e983bc6f554468ecbb94c71ab35333b",
+          "member": "test/test/0355_moire.jpg",
+          "crc32": "133d692b"
+        },
+        "reference_identity": {
+          "sha256": "cb5f71e89890f4f46bde41cd84b61bb220810563418d11ae2eb5b7100b4f1fd5",
+          "full": "a3b7782d158cc694",
+          "center": "6d2c09dd886db6c2"
+        }
+      },
+      "0310": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0310_gt.jpg",
+          "size": 5749369,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "d697447e811f1fdd4dcbb1c304a070a1f5ac41efe77d88c8af00599af7414a11",
+          "member": "test/test/0310_gt.jpg",
+          "crc32": "207c783c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0310_moire.jpg",
+          "size": 8736235,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "3d760e1613e26dbb4386ebdc9595d4517c807231c88d71c3bb985b18ed130f81",
+          "member": "test/test/0310_moire.jpg",
+          "crc32": "4050f1b5"
+        },
+        "reference_identity": {
+          "sha256": "d697447e811f1fdd4dcbb1c304a070a1f5ac41efe77d88c8af00599af7414a11",
+          "full": "9963e7c4149ee90a",
+          "center": "a10ef9e143479696"
+        }
+      },
+      "0439": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0439_gt.jpg",
+          "size": 2000586,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "d4c1ef1eda69494fd26ee55b2ee454f2084050f8be4f5e20ff6c681dadeb0fe1",
+          "member": "test/test/0439_gt.jpg",
+          "crc32": "3a616536"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0439_moire.jpg",
+          "size": 9415577,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "e067a64f08ac9def9e17217068526100371040a1e823445f42e394d27616762d",
+          "member": "test/test/0439_moire.jpg",
+          "crc32": "6e8b258f"
+        },
+        "reference_identity": {
+          "sha256": "d4c1ef1eda69494fd26ee55b2ee454f2084050f8be4f5e20ff6c681dadeb0fe1",
+          "full": "18b678c9c9b63b30",
+          "center": "8d761e2cc09b6770"
+        }
+      },
+      "0372": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0372_gt.jpg",
+          "size": 4845273,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "98c27a328ca3ace2405ac881b90825e66e88ad571014e6b15e02f57e715764f7",
+          "member": "test/test/0372_gt.jpg",
+          "crc32": "afd2d0fe"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0372_moire.jpg",
+          "size": 13508738,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "7745a4657b62e29d3b7aa9c61d06b6a25b7301d7d163fa6faa0beecdcd22adb7",
+          "member": "test/test/0372_moire.jpg",
+          "crc32": "a9ed8dfe"
+        },
+        "reference_identity": {
+          "sha256": "98c27a328ca3ace2405ac881b90825e66e88ad571014e6b15e02f57e715764f7",
+          "full": "f9b80ccdc434d5d0",
+          "center": "0f0ee2e0393b7938"
+        }
+      },
+      "0293": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0293_gt.jpg",
+          "size": 4499788,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "3ee1dbb9849a5b38ed4e5202ee260e69bb7a9d88c988e432deab414a2ca9c6c9",
+          "member": "test/test/0293_gt.jpg",
+          "crc32": "f28d8dbc"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0293_moire.jpg",
+          "size": 8419611,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "0b9432b8d3c3c17646eb019d04e7e819a1d3346d082b4fbf0cfd7d46f3b4d3e2",
+          "member": "test/test/0293_moire.jpg",
+          "crc32": "2601328d"
+        },
+        "reference_identity": {
+          "sha256": "3ee1dbb9849a5b38ed4e5202ee260e69bb7a9d88c988e432deab414a2ca9c6c9",
+          "full": "e5ab95912f12b434",
+          "center": "00000f3ffebe05be"
+        }
+      },
+      "0361": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0361_gt.jpg",
+          "size": 4384928,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "20aeaff765711a843b8bac27eaf270750f2babb8824066593160c4e62757f390",
+          "member": "test/test/0361_gt.jpg",
+          "crc32": "020fc1f8"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0361_moire.jpg",
+          "size": 8344672,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "87eb6b3fba54f10347f90fc3b2e0fe1175a6503a9118363a174aa10ddab3f0ed",
+          "member": "test/test/0361_moire.jpg",
+          "crc32": "22b88847"
+        },
+        "reference_identity": {
+          "sha256": "20aeaff765711a843b8bac27eaf270750f2babb8824066593160c4e62757f390",
+          "full": "d1aed32b268b1a4c",
+          "center": "b5d7883e451cd246"
+        }
+      },
+      "0092": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0092_gt.jpg",
+          "size": 2146015,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "f16d07fe9486c0fef5a79b01240bfcf2d7f454927f6560d836169f24a88b9514",
+          "member": "test/test/0092_gt.jpg",
+          "crc32": "e1317f61"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0092_moire.jpg",
+          "size": 5995353,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "34ee95d16607f8a71e24e0fa225076cee3cf937a6af30c084365671dc9affaf9",
+          "member": "test/test/0092_moire.jpg",
+          "crc32": "b13563ee"
+        },
+        "reference_identity": {
+          "sha256": "f16d07fe9486c0fef5a79b01240bfcf2d7f454927f6560d836169f24a88b9514",
+          "full": "cb738db5b5852380",
+          "center": "c52bd439ea54aa54"
+        }
+      },
+      "0270": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0270_gt.jpg",
+          "size": 6816107,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "c8f53225311f96de14864b964bbbd9fa052400b74c2e4166bf3f64124c17ef63",
+          "member": "test/test/0270_gt.jpg",
+          "crc32": "7b5bc238"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0270_moire.jpg",
+          "size": 5120197,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "e69e5cf0250708fa57641ee68eac055db6f926db781dd36632e4ed73ebba4080",
+          "member": "test/test/0270_moire.jpg",
+          "crc32": "b72f9011"
+        },
+        "reference_identity": {
+          "sha256": "c8f53225311f96de14864b964bbbd9fa052400b74c2e4166bf3f64124c17ef63",
+          "full": "6139f3293c97a90a",
+          "center": "69692bb5139ba918"
+        }
+      },
+      "0307": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0307_gt.jpg",
+          "size": 4986655,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "52c40c69630ecc34037fa23655869dd26dc7c1c96a73b03ece268fee67a05330",
+          "member": "test/test/0307_gt.jpg",
+          "crc32": "b2927ee7"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0307_moire.jpg",
+          "size": 7161500,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "31bc355d2794c2662dc4118d3b2bd8aeaa5cfc5e62ddf0bdae047ff8f888080a",
+          "member": "test/test/0307_moire.jpg",
+          "crc32": "d000e4ee"
+        },
+        "reference_identity": {
+          "sha256": "52c40c69630ecc34037fa23655869dd26dc7c1c96a73b03ece268fee67a05330",
+          "full": "036118e7b6fd185a",
+          "center": "33b9cd213b79b140"
+        }
+      },
+      "0053": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0053_gt.jpg",
+          "size": 5853071,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "302b4b789545e7858b99c4632b3196b12d77eda1502ad0b2b171da7f4621ebb1",
+          "member": "test/test/0053_gt.jpg",
+          "crc32": "6527ae19"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0053_moire.jpg",
+          "size": 10077169,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "62a38d80cdf74fbaa4081bcb3f02e7967eb0ebe4b466b8ef581dd14c962c94c3",
+          "member": "test/test/0053_moire.jpg",
+          "crc32": "228525e4"
+        },
+        "reference_identity": {
+          "sha256": "302b4b789545e7858b99c4632b3196b12d77eda1502ad0b2b171da7f4621ebb1",
+          "full": "292747c6c6c6cccc",
+          "center": "b796d0dcc8c86926"
+        }
+      },
+      "0394": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0394_gt.jpg",
+          "size": 4860287,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "282e699c612149cc3f166d776b1a48042b28be15b9bfe218c5fdf02718a640e3",
+          "member": "test/test/0394_gt.jpg",
+          "crc32": "bb9217b1"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0394_moire.jpg",
+          "size": 7527501,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "b46f7563b3d2e897d9092c371a3be81a21ab4e42aabffc36911183c174e79924",
+          "member": "test/test/0394_moire.jpg",
+          "crc32": "83ed639a"
+        },
+        "reference_identity": {
+          "sha256": "282e699c612149cc3f166d776b1a48042b28be15b9bfe218c5fdf02718a640e3",
+          "full": "477728c91295ca7c",
+          "center": "7f61c4858cbb0672"
+        }
+      },
+      "0465": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0465_gt.jpg",
+          "size": 4300190,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "9d506e1dc6e821db7a6bc6cf850f75e6389d322e55184b9b099fbd4da3c0d077",
+          "member": "test/test/0465_gt.jpg",
+          "crc32": "484aa1ee"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0465_moire.jpg",
+          "size": 7406876,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "a0c8243beea2fd6ffd58a0bfb9e5a23d89e5ffaf633c9d0617506232b80c65cf",
+          "member": "test/test/0465_moire.jpg",
+          "crc32": "b1d41ce6"
+        },
+        "reference_identity": {
+          "sha256": "9d506e1dc6e821db7a6bc6cf850f75e6389d322e55184b9b099fbd4da3c0d077",
+          "full": "84d23b0a9ce5d55a",
+          "center": "c68e6b9c544722da"
+        }
+      },
+      "0126": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0126_gt.jpg",
+          "size": 1593306,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "364346168cbc099824e97e2bcd0df94fb887e81ff4c8d17953b36495603c3d0f",
+          "member": "test/test/0126_gt.jpg",
+          "crc32": "65dd37ae"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0126_moire.jpg",
+          "size": 9084515,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "342406d0517c68a525af536fa4ad1a278eae3a7df1c4a5dcb35bd4bf25db6209",
+          "member": "test/test/0126_moire.jpg",
+          "crc32": "a6e7bc4e"
+        },
+        "reference_identity": {
+          "sha256": "364346168cbc099824e97e2bcd0df94fb887e81ff4c8d17953b36495603c3d0f",
+          "full": "7fbc41b671710390",
+          "center": "0100ff6c1b7cfd84"
+        }
+      },
+      "0233": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0233_gt.jpg",
+          "size": 2893318,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "b2f53ee639f7e8bbdff3dfb32feee810915db82f65381b7092cb505784a43959",
+          "member": "test/test/0233_gt.jpg",
+          "crc32": "ed008aa4"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0233_moire.jpg",
+          "size": 6022668,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "441d62f766781572811ca3e19cfd5df23fe41faedf75350a915337cc13c61997",
+          "member": "test/test/0233_moire.jpg",
+          "crc32": "00dcda18"
+        },
+        "reference_identity": {
+          "sha256": "b2f53ee639f7e8bbdff3dfb32feee810915db82f65381b7092cb505784a43959",
+          "full": "65823fe94681993e",
+          "center": "712f99346b85ea44"
+        }
+      },
+      "0426": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0426_gt.jpg",
+          "size": 6721630,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "060487a65163e7ac4dac73baa6e1ad52179a7df12e0baf7e9e1a7da8e5ae525f",
+          "member": "test/test/0426_gt.jpg",
+          "crc32": "cb594ca5"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0426_moire.jpg",
+          "size": 11490644,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "d9f8dd3ef32738d59634c1267bee2e5e4eb2cb592fb918557420d99e4971ec24",
+          "member": "test/test/0426_moire.jpg",
+          "crc32": "4ac60923"
+        },
+        "reference_identity": {
+          "sha256": "060487a65163e7ac4dac73baa6e1ad52179a7df12e0baf7e9e1a7da8e5ae525f",
+          "full": "83c4d1186afd6c4e",
+          "center": "66b1c6c89b5106fa"
+        }
+      },
+      "0437": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0437_gt.jpg",
+          "size": 5233955,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "9c5e445112e91dd1cf0a943c0091310b2a0fbe17b91b2bcab421f6a4559a338c",
+          "member": "test/test/0437_gt.jpg",
+          "crc32": "8222ea6c"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0437_moire.jpg",
+          "size": 7973287,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "c96260d788aa5f2cc7ae60b1bd3d0379d7b897f20d667927e40ac77af0cda750",
+          "member": "test/test/0437_moire.jpg",
+          "crc32": "176a183b"
+        },
+        "reference_identity": {
+          "sha256": "9c5e445112e91dd1cf0a943c0091310b2a0fbe17b91b2bcab421f6a4559a338c",
+          "full": "c7020279fc7dc11e",
+          "center": "7fb381330fbf0c00"
+        }
+      },
+      "0388": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0388_gt.jpg",
+          "size": 4001694,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "cce1eb55c43ac9134421f40ae5a52620ce32892af704199ec237837cb6e80269",
+          "member": "test/test/0388_gt.jpg",
+          "crc32": "b2f647bb"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0388_moire.jpg",
+          "size": 5413895,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "8b98d64ea0d1c45024748acd8dd8ba442125bd2137a9e77bf5f019a15c021493",
+          "member": "test/test/0388_moire.jpg",
+          "crc32": "538d0120"
+        },
+        "reference_identity": {
+          "sha256": "cce1eb55c43ac9134421f40ae5a52620ce32892af704199ec237837cb6e80269",
+          "full": "aa946aecc603bc66",
+          "center": "3526c6f24c8666ea"
+        }
+      },
+      "0059": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0059_gt.jpg",
+          "size": 4649046,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "a8a93b9816e5d124230b3b07f16b3a6b47ee4a4d43bb3abe35dcc40074e30874",
+          "member": "test/test/0059_gt.jpg",
+          "crc32": "d7dfcedd"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0059_moire.jpg",
+          "size": 7501196,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "782719e689a2691e2e709820c85ffaef05d376e0a1c9781b87e44772caf1a184",
+          "member": "test/test/0059_moire.jpg",
+          "crc32": "d05ff874"
+        },
+        "reference_identity": {
+          "sha256": "a8a93b9816e5d124230b3b07f16b3a6b47ee4a4d43bb3abe35dcc40074e30874",
+          "full": "0b0332f6b4bfb302",
+          "center": "fb2f010060e0fefc"
+        }
+      },
+      "0422": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0422_gt.jpg",
+          "size": 1435481,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "42cc1556a0136c6c3106a1d2392c5ce678d1d226fa368d5c4a8f52316a754908",
+          "member": "test/test/0422_gt.jpg",
+          "crc32": "47005da2"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0422_moire.jpg",
+          "size": 10164140,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "ffce9076f08075dd1b92eb1323e934bed77dae6c351ebc7441106ec2b8c4da62",
+          "member": "test/test/0422_moire.jpg",
+          "crc32": "9c828d4c"
+        },
+        "reference_identity": {
+          "sha256": "42cc1556a0136c6c3106a1d2392c5ce678d1d226fa368d5c4a8f52316a754908",
+          "full": "2d2d6d656525370a",
+          "center": "0101a1eefcd4773a"
+        }
+      },
+      "0360": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0360_gt.jpg",
+          "size": 6380452,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "8f68105b054fc994dbef587390178ea624c23dd08430a566aa12a07d40f0ba7f",
+          "member": "test/test/0360_gt.jpg",
+          "crc32": "485d3072"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0360_moire.jpg",
+          "size": 8331489,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "ad386ea2f89d62b38e6f04d0f41e9da6822a10ed4f89d87046d5f13e405f91ee",
+          "member": "test/test/0360_moire.jpg",
+          "crc32": "78b7266d"
+        },
+        "reference_identity": {
+          "sha256": "8f68105b054fc994dbef587390178ea624c23dd08430a566aa12a07d40f0ba7f",
+          "full": "2a309a46e475776c",
+          "center": "1f4b3d93c960e11c"
+        }
+      },
+      "0110": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0110_gt.jpg",
+          "size": 3494510,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "2b7dab273df4e1a7525152e8bac6e01f0b62dd1b0a058d62438ac03eb5e86fa1",
+          "member": "test/test/0110_gt.jpg",
+          "crc32": "010f5c61"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0110_moire.jpg",
+          "size": 11991295,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "18212773b5dd6e09c95d124aa8259c007da82732f0df6c813a8d0c4a0bd55ea1",
+          "member": "test/test/0110_moire.jpg",
+          "crc32": "243905ea"
+        },
+        "reference_identity": {
+          "sha256": "2b7dab273df4e1a7525152e8bac6e01f0b62dd1b0a058d62438ac03eb5e86fa1",
+          "full": "6aeae36494f28b48",
+          "center": "cc922ed8a54f5364"
+        }
+      },
+      "0040": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0040_gt.jpg",
+          "size": 4775679,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "3814ff624a71029dda81596a82cf59a8a2494785bc7971b3d35b88d646819a31",
+          "member": "test/test/0040_gt.jpg",
+          "crc32": "872274ab"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0040_moire.jpg",
+          "size": 6300031,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "4011c4cdb1f8d6660b9370c2a09a8df9b733bfddfb9a6ccacbe3f173ef0b9fe4",
+          "member": "test/test/0040_moire.jpg",
+          "crc32": "56eb43e5"
+        },
+        "reference_identity": {
+          "sha256": "3814ff624a71029dda81596a82cf59a8a2494785bc7971b3d35b88d646819a31",
+          "full": "d0b80b5ef08dcce8",
+          "center": "8206f231d3d03bfa"
+        }
+      },
+      "0176": {
+        "gt": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0176_gt.jpg",
+          "size": 4242466,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "d4df048bc56cd5a3364655b7d5dc693e67713cdca1717582903c687a3cca571b",
+          "member": "test/test/0176_gt.jpg",
+          "crc32": "c7852240"
+        },
+        "moire": {
+          "path": "data/moire_training_ablation/originals/uhdm_test/0176_moire.jpg",
+          "size": 5918389,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "sha256": "9823aaf54470324f21131df3e59c3ee13172f595171f682a5d43ce85c41a49f0",
+          "member": "test/test/0176_moire.jpg",
+          "crc32": "6b381908"
+        },
+        "reference_identity": {
+          "sha256": "d4df048bc56cd5a3364655b7d5dc693e67713cdca1717582903c687a3cca571b",
+          "full": "d8a4f70a742f8ac2",
+          "center": "dc0919b950bef066"
+        }
+      }
+    }
+  }
+}

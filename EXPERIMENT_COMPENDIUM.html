@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数字信号处理 + CNN 图像复原全量实验成果展厅</title>
+<style>
+  :root { --navy:#0f2a3d; --teal:#1b6b56; --accent:#2a528a; --bg:#f5f7fa; --card:#ffffff; --muted:#475569; --border:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; background:var(--bg); color:#1e293b; line-height:1.65; }
+  header { background:linear-gradient(135deg, var(--navy), #164e63); color:#fff; padding:36px 24px 28px; }
+  header .wrap, main { max-width:1240px; margin:0 auto; padding:0 20px; }
+  h1 { margin:0 0 10px; font-size:26px; }
+  header p { margin:0; color:#cbd5e1; font-size:14.5px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin:22px 0 6px; }
+  .kpi { background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:10px; padding:14px 16px; }
+  .kpi b { display:block; font-size:24px; color:#a7f3d0; }
+  .kpi span { font-size:12.5px; color:#e2e8f0; }
+  .nav { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0; }
+  .nav a { text-decoration:none; background:#fff; color:var(--navy); border:1px solid var(--border); padding:6px 12px; border-radius:20px; font-size:13px; font-weight:600; }
+  .nav a:hover { background:var(--teal); color:#fff; border-color:var(--teal); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 24px; margin:18px 0; box-shadow:0 2px 8px rgba(15,42,61,0.04); }
+  h2 { margin:0 0 12px; color:var(--navy); font-size:19px; border-left:4px solid var(--teal); padding-left:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; margin:10px 0 14px; }
+  th, td { border-bottom:1px solid var(--border); padding:8px 10px; text-align:left; }
+  th { background:#f1f5f9; color:var(--navy); font-weight:700; }
+  tr:hover td { background:#f8fafc; }
+  img { width:100%; height:auto; border-radius:8px; border:1px solid var(--border); margin:10px 0; display:block; }
+  .cap { font-size:12.5px; color:var(--muted); text-align:center; margin:-4px 0 14px; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:12px; font-size:11.5px; font-weight:700; background:#e6f4ef; color:var(--teal); }
+  .badge-warn { background:#fdecea; color:#922b21; }
+  code { background:#f1f5f9; padding:2px 6px; border-radius:4px; font-size:12.5px; }
+  pre { background:#0f172a; color:#e2e8f0; padding:14px 16px; border-radius:8px; overflow-x:auto; font-size:12.5px; }
+  footer { text-align:center; color:var(--muted); font-size:12.5px; padding:24px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>数字信号处理 + CNN 图像复原全量实验成果展厅（21 组锁定归档 · 9 图全览）</h1>
+    <p>覆盖：二/三阶连续变频条纹 · 朗伯 Rank-2 门控 · 棋盘锁相解调 · 四家族普适性 · 双轴卷帘去频闪 · 夜间 CCD 垂直拖影 · 真实 UHDM 拍屏与 5 图 OOD 失效剖析</p>
+    <div class="kpis">
+      <div class="kpi"><b>+5.46 dB</b><span>512px 未见多域 CV 零重训增益（25.94 vs 20.48 dB）</span></div>
+      <div class="kpi"><b>+6.53 / +6.44 dB</b><span>跨四家族普适赋能（BM3D / 32.6M DRUNet）</span></div>
+      <div class="kpi"><b>0 / 16 · 0 / 36</b><span>经典纹理负对照 &amp; 传感器 36 图双零误触发</span></div>
+      <div class="kpi"><b>+11.30 / -84.4%</b><span>CCD 拖影受控增益 &amp; 超市卷帘主频峰值降幅</span></div>
+      <div class="kpi"><b>60/60 · 12/12</b><span>单元测试 &amp; SHA-256 协议审计全量通过</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="nav">
+    <a href="#deliverables">终稿交付入口</a>
+    <a href="#causal">1. 因果消融链</a>
+    <a href="#v1v2">2. V1/V2 泛化与四家族普适性</a>
+    <a href="#uhdm">3. 真实 UHDM 拍屏与保字</a>
+    <a href="#sensor">4. 真实相机传感器实拍扩展</a>
+    <a href="#supplements">5. 敏感性/受控基准/耗时剖析</a>
+    <a href="#badcases">6. 分布外莫尔纹失效边界</a>
+  </div>
+
+  <div class="card" id="deliverables">
+    <h2>终稿学术论文与交付文档总入口</h2>
+    <table>
+      <thead><tr><th>交付类别</th><th>文件路径</th><th>规模与验收状态</th></tr></thead>
+      <tbody>
+        <tr><td>完整双语摘要学术论文（Markdown）</td><td><a href="ACADEMIC_PAPER_FULL.md">ACADEMIC_PAPER_FULL.md</a></td><td>含中英文摘要、相关工作、定理 1、9 公式、9 图、15 篇文献</td></tr>
+        <tr><td>IEEEtran LaTeX 论文源码</td><td><a href="paper_manuscript.tex">paper_manuscript.tex</a></td><td>Overleaf XeLaTeX 可直接编译，含全部公式/表格/图像/引用</td></tr>
+        <tr><td>课程结题 Word 论文</td><td><a href="课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx">课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx</a></td><td>9 原生 OMML 公式 · 11 图 · 7 表 · XML 校验通过</td></tr>
+        <tr><td>答辩汇报 PPTX</td><td><a href="答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx">答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx</a></td><td>16 页 16:9 宽屏答辩演示文稿</td></tr>
+        <tr><td>子汇报展页合集</td><td><a href="results/paper_extension/index.html">V1/V2 扩展页</a> · <a href="results/moire_strength/index.html">强度匹配消融</a> · <a href="results/cubic/index.html">三阶盲估计</a> · <a href="results/paired_moire/index.html">公开拍屏对照</a></td><td>全部 21 份 <code>summary.json</code> 可追溯</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card" id="causal">
+    <h2>1. 历史主线递进因果消融（五组因子 → 失效追因 → 三阶盲估计）</h2>
+    <table>
+      <thead><tr><th>实验阶段</th><th>样本规模</th><th>关键实测 PSNR (dB)</th><th>95% 场景聚类 Bootstrap CI / 核心结论</th></tr></thead>
+      <tbody>
+        <tr><td>五组 JPEG 因子实验</td><td>30 未见场景 × 990 观测</td><td>输入 14.91 → 纯 CNN 22.95 → 整数陷波 22.99 → <b>联合 DSP+CNN 24.88</b></td><td>D − B = <b>+1.93 dB</b> [+1.61, +2.27]；无条纹 0/480 误检</td></tr>
+        <tr><td>相位阶数 × 幅值追因</td><td>30 新场景 × 240 观测</td><td>升至三阶损 <b>-4.87 dB</b> vs 改为变幅损 -0.95 dB</td><td>差值 <b>3.92 dB</b> [+3.48, +4.38]，锁定主因在相位阶数</td></tr>
+        <tr><td>三阶彩色条纹确认</td><td>30 新场景 × 300 观测</td><td>纯 CNN 22.90 → 旧二阶 21.54 → <b>新三阶 25.38</b></td><td>同权重 <b>+3.84 dB</b> [+3.20, +4.50]，匹配 22 → 273/280</td></tr>
+      </tbody>
+    </table>
+    <img src="results/factorial/paired_summary.png" alt="五组因子实验逐场景配对增益">
+    <div class="cap">图 A：五组等预算 JPEG 因子实验逐场景配对增益分布（30 独立场景 × 990 观测）</div>
+  </div>
+
+  <div class="card" id="v1v2">
+    <h2>2. V1/V2 跨多域高分辨率泛化、Rank-2 门控与四家族去噪器普适性</h2>
+    <p><span class="badge">60 张严格去重 Urban100 / BSD100 / Set14</span> <span class="badge">BM3D / DRUNet / CourseCNN / SpectralResUNet 全胜</span></p>
+    <img src="results/paper_extension/fig1_generalization_scale.png" alt="跨分辨率与三域泛化">
+    <div class="cap">图 1：256px vs 512px 尺度不变性（纯 CNN 暴跌 ~2 dB，DSP+CNN 稳定在 25.38 dB）</div>
+    <img src="results/paper_extension/fig2_texture_pareto.png" alt="Rank-2 纹理保护">
+    <div class="cap">图 2：朗伯 Rank-1 共线性定理与双物理门控将经典纹理误检从 4/16 清零至 0/16</div>
+    <img src="results/paper_extension/fig5_v2_universality_demod.png" alt="V2 四家族普适性与锁相解调">
+    <div class="cap">图 3：V2 30 场景四家族去噪器普适性增益与棋盘格交叉验证锁相包络解调消融</div>
+    <img src="results/paper_extension/fig3_multidomain_visuals.png" alt="512px 三阶变幅视觉恢复">
+    <div class="cap">图 4：512px 高分辨率未见多域三阶变幅条纹（CV）视觉恢复效果对比</div>
+  </div>
+
+  <div class="card" id="uhdm">
+    <h2>3. 真实 UHDM 拍屏莫尔纹：强度匹配解耦、三架构诊断与课堂小字保真</h2>
+    <img src="results/moire_strength/paired_effects.png" alt="逐图强度匹配解耦">
+    <div class="cap">图 5：逐图误差对齐（≤0.0477 dB）解耦出 +0.548 dB 退化强度混杂</div>
+    <img src="results/paper_extension/fig4_uhdm_text_pareto.png" alt="SQL 课堂去彩纹保字帕累托">
+    <div class="cap">图 6：课堂实拍 SQL 去彩纹与保小字帕累托前沿（保字 DSP 彩纹 -90.3% 且笔画保留 99.9%）</div>
+    <img src="results/paper_extension/fig6_dualres_uhdm_diagnosis.png" alt="DualResSpectralNet 误差分解">
+    <div class="cap">图 7：三架构 UHDM 误差分解（全局色差 22.41 → 19.34）与文件列表宽带彩纹压制（-93.5%）</div>
+  </div>
+
+  <div class="card" id="sensor">
+    <h2>4. 真实相机传感器实拍扩展：双轴卷帘快门 AC 频闪与夜间 CCD 垂直拖影</h2>
+    <p><span class="badge">实拍超市卷帘 -84.4%（横/竖一致）</span> <span class="badge">实拍车灯 CCD 拖影 -90.7%~-97.9%</span> <span class="badge">36 负对照 0/36 FP</span></p>
+    <img src="results/paper_extension/fig7_real_sensor_artifacts.png" alt="真实相机传感器实拍验证">
+    <div class="cap">图 8：夜间车灯 CCD 垂直拖影抑制与超市双轴卷帘快门去频闪实拍对比及剖面/频谱证据</div>
+  </div>
+
+  <div class="card" id="supplements">
+    <h2>5. 论文级补充实验：Rank-2 敏感性平台（S1）、传感器定量基准（S2）与 CPU 耗时剖析（S3）</h2>
+    <img src="results/paper_extension/fig9_paper_supplements.png" alt="S1/S2/S3 补充实验图">
+    <div class="cap">图 9：(a) τ_rank∈[0, 0.12] 宽阔稳定平台；(b) N=30 未见 V2 图受控卷帘（+4.75 dB）与 CCD 拖影（+11.30 / +15.71 dB，亮部过扣 -49.5%）；(c) 4 核 CPU 全模块耗时缩放</div>
+  </div>
+
+  <div class="card" id="badcases">
+    <h2>6. 分布外（OOD）实拍莫尔纹 5 图压力测试与失效模式剖析</h2>
+    <p><span class="badge">Win10 白底 UI 命中（-35.8% 锐利）</span> <span class="badge badge-warn">强弯曲彩纹 / 大尺度单色弧纹 / 布料混叠明确归档</span></p>
+    <img src="results/paper_extension/fig8_moire_boundary_taxonomy.png" alt="5 图 OOD 莫尔纹失效边界">
+    <div class="cap">图 10：现有已训练模型在分布外实拍莫尔纹上的能力命中区与三类典型失效边界</div>
+  </div>
+
+  <div class="card">
+    <h2>一键复现与全量审计命令（Windows PowerShell）</h2>
+<pre>$env:MKL_THREADING_LAYER='SEQUENTIAL'
+# 1. 全量 60 项单元测试
+python -m unittest discover -p "test_*.py" -v
+# 2. 全量 12 项 SHA-256 协议与交付审计
+foreach ($s in Get-ChildItem audit_*.py, verify_*.py | Sort-Object Name) { python $s.Name }
+# 3. 统一推理入口（支持高频条纹 + 双轴卷帘频闪 + 夜间 CCD 拖影）
+python restore_rank2.py --noisy &lt;input.jpg&gt; --sensor-artifacts --backbone course --out results/demo_out</pre>
+  </div>
+</main>
+<footer>数字信号处理 + CNN 图像复原课程大作业 · 全量可复现实验归档（2026-11）</footer>
+</body>
+</html>

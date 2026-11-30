@@ -1,0 +1,49 @@
+{
+  "seed": 733,
+  "steps": 600,
+  "patch": 128,
+  "batch": 6,
+  "edge_weight": 0.25,
+  "cfg": {
+    "in_channels": 4,
+    "base": 20,
+    "mid": 28,
+    "bot": 36
+  },
+  "parameters": 150915,
+  "seconds": 424.02470019999964,
+  "trace": [
+    {
+      "step": 150,
+      "mean_loss": {
+        "real_raw": 0.12978,
+        "real_fft": 0.13
+      }
+    },
+    {
+      "step": 300,
+      "mean_loss": {
+        "real_raw": 0.12321,
+        "real_fft": 0.12332
+      }
+    },
+    {
+      "step": 450,
+      "mean_loss": {
+        "real_raw": 0.11633,
+        "real_fft": 0.11666
+      }
+    },
+    {
+      "step": 600,
+      "mean_loss": {
+        "real_raw": 0.11909,
+        "real_fft": 0.11965
+      }
+    }
+  ],
+  "weights": {
+    "real_raw": "8fb7da5bd0699c91a91d4a91659bf92cccbb35adc7d4102ed159bf4de26a120a",
+    "real_fft": "ea5ab2a00c7b3ad4832b31751152cc0fa71476639b10902ddd11679cf6e4bbbd"
+  }
+}

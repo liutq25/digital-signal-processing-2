@@ -1,0 +1,47 @@
+[
+  {
+    "name": "coherent_natural_texture",
+    "peaks": [
+      {
+        "ky": 9.310000020764653,
+        "kx": 13.269999969973872,
+        "fy": 0.07273437516222385,
+        "fx": 0.0829374998123367,
+        "qyy": 4.5791799855935007e-07,
+        "qxx": -7.939077169714015e-07,
+        "qxy": 1.7176412820432562e-07,
+        "peak_ratio": 401.653615903043,
+        "validation_mse_reduction": 0.019818942727508216,
+        "coherent_blocks": 4,
+        "block_cosines": [
+          0.9999999999916663,
+          0.9999999999916392,
+          0.9999999999916613,
+          0.9999999999916639
+        ],
+        "optimizer_success": true,
+        "optimizer_iterations": 14,
+        "fit_samples": 14336,
+        "validation_samples": 6144,
+        "amplitude_rgb": [
+          0.20000000032410828,
+          0.20000000032410828,
+          0.20000000032410828
+        ],
+        "joint_optimizer_success": true,
+        "joint_iterations": 0,
+        "joint_fit_samples": 20480
+      }
+    ],
+    "removed_rms": 0.14140847325325012,
+    "psnr_against_input": 16.99049186706543,
+    "caveat": "No injected noise; any removed component is unwanted signal loss"
+  },
+  {
+    "name": "localized_natural_texture",
+    "peaks": [],
+    "removed_rms": 0.0,
+    "psnr_against_input": null,
+    "caveat": "No injected noise; any removed component is unwanted signal loss"
+  }
+]

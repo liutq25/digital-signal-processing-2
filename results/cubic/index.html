@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三阶变频条纹的盲恢复</title><style>*{box-sizing:border-box}body{margin:0;background:#101b28;color:#edf4f7;font:17px/1.65 "Microsoft YaHei",sans-serif}main{max-width:1220px;margin:auto;padding:36px clamp(16px,4vw,54px)}h1{font-size:clamp(29px,4.4vw,54px);margin:.15em 0}h2{margin:1.5em 0 .3em}p{max-width:900px;color:#c2d1d9}strong,a{color:#80ddc8}img{width:100%;height:auto;display:block;background:white}figure{margin:15px 0}a:focus-visible{outline:3px solid white}footer{margin-top:30px}</style></head>
+<body><main><h1>三阶变频条纹的盲恢复</h1><p>在 30 张新照片的 120 个三阶观测上，冻结同一套 CNN，自动选阶相对二阶前端的平均增益为 <strong>+3.84 dB</strong>，95% 场景区间为 +3.20 至 +4.50 dB。全部观测均使用合成干扰。</p>
+<h2>同一张图上的恢复</h2><figure><img src="recovery.png" alt="固定场景上，输入、纯 CNN、二阶、自动选阶与参考图的对照"></figure>
+<h2>频率如何随位置改变</h2><p>固定测试实例的第一个分量。横轴沿图像中心行或中心列，虚线为只从观测中估得的瞬时频率。</p><figure><img src="frequency_fit.png" alt="沿两个中心方向比较真实与估计瞬时频率"></figure>
+<h2>条纹也可能是图案本身</h2><p>8 张纹理或结构图各测两档噪声，4/16 个观测的 DSP 扣除 RMS 超过 1 个灰度级。下排彩色弯纹属于目标内容，演示的是单幅图像的可辨识边界。</p><figure><img src="textures.png" alt="砖墙与应当保留的彩色弯纹对照"></figure>
+<footer><a href="README.md">实验报告与复现命令</a> · <a href="summary.json">逐组统计</a> · <a href="audit.json">复验记录</a> · <a href="../final/index.html">课程总图库</a></footer></main></body></html>

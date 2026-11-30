@@ -1,0 +1,539 @@
+{
+  "base_protocol_sha256": "1d9a0dac83a1534dfdd5d12a04eb29aed2ca41234bce6ebf1b3d22d4252d0c88",
+  "panel_code_sha256": "12e1cc3b31bf5b675335836849d05f1aba049741ea099fb1684f468a7e0769d7",
+  "design": "Exploratory after observing remaining broad color on Explorer. No independent paired capture of this pane.",
+  "explorer": {
+    "record": {
+      "region": [
+        760,
+        248,
+        3336,
+        1948
+      ],
+      "accepted": true,
+      "probe_size": [
+        960,
+        561
+      ],
+      "probe_accepted": true,
+      "background_cell_fraction": 0.9874227714033539,
+      "reason": "periodic color on the stated single-color panel",
+      "mean_strength": 0.84746915102005
+    },
+    "scores": {
+      "flat_chroma_rms": 5.731453752789481,
+      "flat_luma_rms": 8.603506128554685,
+      "flat_chroma_by_box": [
+        2.4259845446563943,
+        9.209031060579557,
+        6.262129976014436,
+        1.2216065484963499
+      ],
+      "text_edge_gradient_ratio": 1.000005234112497,
+      "edge_pixels": 34289,
+      "text_edge_rgb_mae": 0.04203486054808636,
+      "palette_mean_shifts": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.693772893772902,
+          -0.36849816849817785,
+          -0.09853479853478575
+        ],
+        [
+          -0.21031746031746934,
+          -1.4246031746031633,
+          -1.0652777777777658
+        ]
+      ],
+      "palette_max_abs_shift": 1.4246031746031633
+    },
+    "outside_changed_pixels": 0,
+    "max_encoded_luma_change": 0.4986000061035156
+  },
+  "controls": [
+    {
+      "page": "light",
+      "condition": "lossless_clean",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": false,
+      "input_raster_sha256": "845627e55bd54b48b7fb66586a0c64a21bd701b7576280861d371c3dc3e18403",
+      "scores": {
+        "psnr": null,
+        "ssim": 1.0,
+        "palette_mae": 0.0,
+        "edge_mae": 0.0
+      },
+      "changed_from_auto": 0,
+      "roi": {
+        "input": {
+          "psnr": null,
+          "ssim": 1.0,
+          "palette_mae": 0.0,
+          "edge_mae": 0.0
+        },
+        "auto": {
+          "psnr": null,
+          "ssim": 1.0,
+          "palette_mae": 0.0,
+          "edge_mae": 0.0
+        },
+        "panel": {
+          "psnr": null,
+          "ssim": 1.0,
+          "palette_mae": 0.0,
+          "edge_mae": 0.0
+        }
+      }
+    },
+    {
+      "page": "light",
+      "condition": "jpeg_only",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": false,
+      "input_raster_sha256": "0d3bc0ea7653d4bba45d2b749495631098e2b6ef7306e1f021c541f874f88d32",
+      "scores": {
+        "psnr": 37.359825134277344,
+        "ssim": 0.972917377948761,
+        "palette_mae": 3.129504408114354,
+        "edge_mae": 7.549738100139528
+      },
+      "changed_from_auto": 0,
+      "roi": {
+        "input": {
+          "psnr": 37.4075813293457,
+          "ssim": 0.9749290347099304,
+          "palette_mae": 17.700165425971875,
+          "edge_mae": 6.936073984069123
+        },
+        "auto": {
+          "psnr": 37.4075813293457,
+          "ssim": 0.9749290347099304,
+          "palette_mae": 17.700165425971875,
+          "edge_mae": 6.936073984069123
+        },
+        "panel": {
+          "psnr": 37.4075813293457,
+          "ssim": 0.9749290347099304,
+          "palette_mae": 17.700165425971875,
+          "edge_mae": 6.936073984069123
+        }
+      }
+    },
+    {
+      "page": "light",
+      "condition": "fine_crossing",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": true,
+      "input_raster_sha256": "3cba22da51f39039e0342c391ba46b1579585db5870628a2c5998a47f3647b18",
+      "scores": {
+        "psnr": 31.695158004760742,
+        "ssim": 0.8745860457420349,
+        "palette_mae": 8.837256412451138,
+        "edge_mae": 10.934810951760104
+      },
+      "changed_from_auto": 25693,
+      "roi": {
+        "input": {
+          "psnr": 28.439577102661133,
+          "ssim": 0.4899543523788452,
+          "palette_mae": 19.074441687344912,
+          "edge_mae": 10.682597542864857
+        },
+        "auto": {
+          "psnr": 31.977703094482422,
+          "ssim": 0.9182912707328796,
+          "palette_mae": 19.074441687344912,
+          "edge_mae": 10.682597542864857
+        },
+        "panel": {
+          "psnr": 32.068851470947266,
+          "ssim": 0.9206871390342712,
+          "palette_mae": 19.074441687344912,
+          "edge_mae": 10.682597542864857
+        }
+      }
+    },
+    {
+      "page": "light",
+      "condition": "broad_curved",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": true,
+      "input_raster_sha256": "dcac1ca54e4e6fe1040efba0edb0df95224995e3b1b135d9abc7ce10067c3d1f",
+      "scores": {
+        "psnr": 30.10145378112793,
+        "ssim": 0.8826128840446472,
+        "palette_mae": 10.686153670575479,
+        "edge_mae": 12.414510853404698
+      },
+      "changed_from_auto": 143783,
+      "roi": {
+        "input": {
+          "psnr": 27.043651580810547,
+          "ssim": 0.7947733998298645,
+          "palette_mae": 18.99379652605459,
+          "edge_mae": 12.289017145943028
+        },
+        "auto": {
+          "psnr": 29.713329315185547,
+          "ssim": 0.8554269671440125,
+          "palette_mae": 18.99379652605459,
+          "edge_mae": 12.289017145943028
+        },
+        "panel": {
+          "psnr": 31.214584350585938,
+          "ssim": 0.8923973441123962,
+          "palette_mae": 18.99379652605459,
+          "edge_mae": 12.289017145943028
+        }
+      },
+      "intentional_pattern": {
+        "psnr": 28.82413673400879,
+        "ssim": 0.8360404968261719,
+        "palette_mae": 3.3653101608878946,
+        "edge_mae": 7.448657296308993
+      }
+    },
+    {
+      "page": "light",
+      "condition": "transfer_sql",
+      "region": [
+        106,
+        0,
+        146,
+        124
+      ],
+      "accepted": true,
+      "input_raster_sha256": "3a319d70f81fcae23423170332a7d97e86bec2ddf3f4b48039ee66184ea9891d",
+      "scores": {
+        "psnr": 28.86171531677246,
+        "ssim": 0.7521569132804871,
+        "palette_mae": 11.333333333333334,
+        "edge_mae": 10.63960285050845
+      },
+      "changed_from_auto": 7679,
+      "roi": {
+        "input": {
+          "psnr": 25.879955291748047,
+          "ssim": 0.5896740555763245,
+          "palette_mae": 12.229166666666666,
+          "edge_mae": 11.048167848699764
+        },
+        "auto": {
+          "psnr": 28.083538055419922,
+          "ssim": 0.7328832745552063,
+          "palette_mae": 12.229166666666666,
+          "edge_mae": 11.048167848699764
+        },
+        "panel": {
+          "psnr": 28.533288955688477,
+          "ssim": 0.744365930557251,
+          "palette_mae": 12.229166666666666,
+          "edge_mae": 11.048167848699764
+        }
+      }
+    },
+    {
+      "page": "light",
+      "condition": "transfer_explorer",
+      "region": [
+        106,
+        0,
+        398,
+        408
+      ],
+      "accepted": true,
+      "input_raster_sha256": "fbe68c31f028ae426b7fca922bb5ad8f50b17f9da276ed1957c454170fa8eea3",
+      "scores": {
+        "psnr": 26.213905334472656,
+        "ssim": 0.6221387982368469,
+        "palette_mae": 16.3241341991342,
+        "edge_mae": 12.624662941650682
+      },
+      "changed_from_auto": 119101,
+      "roi": {
+        "input": {
+          "psnr": 24.19841766357422,
+          "ssim": 0.56740802526474,
+          "palette_mae": 19.651778329197686,
+          "edge_mae": 13.45658978022726
+        },
+        "auto": {
+          "psnr": 24.830528259277344,
+          "ssim": 0.5781714916229248,
+          "palette_mae": 19.651778329197686,
+          "edge_mae": 13.45658978022726
+        },
+        "panel": {
+          "psnr": 25.731212615966797,
+          "ssim": 0.5865153670310974,
+          "palette_mae": 19.651778329197686,
+          "edge_mae": 13.45658978022726
+        }
+      }
+    },
+    {
+      "page": "dark",
+      "condition": "lossless_clean",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": false,
+      "input_raster_sha256": "db71afe79d0262901f8e390eca67ece7d7a954ac4368cf2ec71c22f872cbc408",
+      "scores": {
+        "psnr": null,
+        "ssim": 1.0,
+        "palette_mae": 0.0,
+        "edge_mae": 0.0
+      },
+      "changed_from_auto": 0,
+      "roi": {
+        "input": {
+          "psnr": null,
+          "ssim": 1.0,
+          "palette_mae": 0.0,
+          "edge_mae": 0.0
+        },
+        "auto": {
+          "psnr": null,
+          "ssim": 1.0,
+          "palette_mae": 0.0,
+          "edge_mae": 0.0
+        },
+        "panel": {
+          "psnr": null,
+          "ssim": 1.0,
+          "palette_mae": 0.0,
+          "edge_mae": 0.0
+        }
+      }
+    },
+    {
+      "page": "dark",
+      "condition": "jpeg_only",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": false,
+      "input_raster_sha256": "8f25a20a75b753858ec7957a6ccf4546bb4f5b108a613b23d56305da7cc28f0f",
+      "scores": {
+        "psnr": 37.2458381652832,
+        "ssim": 0.9681233763694763,
+        "palette_mae": 3.094867185939684,
+        "edge_mae": 7.530769770542418
+      },
+      "changed_from_auto": 0,
+      "roi": {
+        "input": {
+          "psnr": 37.202232360839844,
+          "ssim": 0.9714414477348328,
+          "palette_mae": 17.63358147229115,
+          "edge_mae": 6.981849731042859
+        },
+        "auto": {
+          "psnr": 37.202232360839844,
+          "ssim": 0.9714414477348328,
+          "palette_mae": 17.63358147229115,
+          "edge_mae": 6.981849731042859
+        },
+        "panel": {
+          "psnr": 37.202232360839844,
+          "ssim": 0.9714414477348328,
+          "palette_mae": 17.63358147229115,
+          "edge_mae": 6.981849731042859
+        }
+      }
+    },
+    {
+      "page": "dark",
+      "condition": "fine_crossing",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": true,
+      "input_raster_sha256": "c8a6d9b0bf97de1198864fd2d02ad675ac6adcfb11bf7b88f5232b55715eee0a",
+      "scores": {
+        "psnr": 32.27399444580078,
+        "ssim": 0.8755576610565186,
+        "palette_mae": 8.82776969385717,
+        "edge_mae": 11.07550347344046
+      },
+      "changed_from_auto": 30864,
+      "roi": {
+        "input": {
+          "psnr": 28.415172576904297,
+          "ssim": 0.4846118986606598,
+          "palette_mae": 19.251861042183624,
+          "edge_mae": 10.838139857712996
+        },
+        "auto": {
+          "psnr": 32.728336334228516,
+          "ssim": 0.9210305213928223,
+          "palette_mae": 19.251861042183624,
+          "edge_mae": 10.838139857712996
+        },
+        "panel": {
+          "psnr": 32.954036712646484,
+          "ssim": 0.9234350323677063,
+          "palette_mae": 19.251861042183624,
+          "edge_mae": 10.838139857712996
+        }
+      }
+    },
+    {
+      "page": "dark",
+      "condition": "broad_curved",
+      "region": [
+        114,
+        40,
+        454,
+        432
+      ],
+      "accepted": true,
+      "input_raster_sha256": "d9dbaadf818461fa2ad27a3d95ce28ebc0521f0f2098a5f28eb28324a1be72ca",
+      "scores": {
+        "psnr": 29.97916030883789,
+        "ssim": 0.8763682842254639,
+        "palette_mae": 10.67472681103598,
+        "edge_mae": 12.68079433022244
+      },
+      "changed_from_auto": 147820,
+      "roi": {
+        "input": {
+          "psnr": 27.017610549926758,
+          "ssim": 0.7779061198234558,
+          "palette_mae": 19.117245657568237,
+          "edge_mae": 12.640673260454625
+        },
+        "auto": {
+          "psnr": 29.55691146850586,
+          "ssim": 0.8482649326324463,
+          "palette_mae": 19.117245657568237,
+          "edge_mae": 12.640673260454625
+        },
+        "panel": {
+          "psnr": 31.154586791992188,
+          "ssim": 0.8883087635040283,
+          "palette_mae": 19.117245657568237,
+          "edge_mae": 12.640673260454625
+        }
+      },
+      "intentional_pattern": {
+        "psnr": 28.780620574951172,
+        "ssim": 0.8250815868377686,
+        "palette_mae": 3.3322578794918116,
+        "edge_mae": 7.618230625583567
+      }
+    },
+    {
+      "page": "dark",
+      "condition": "transfer_sql",
+      "region": [
+        106,
+        0,
+        146,
+        124
+      ],
+      "accepted": true,
+      "input_raster_sha256": "766b724c919d96d482f431c72eabaf49063c7a03e378add02265253eb07fee9b",
+      "scores": {
+        "psnr": 28.908660888671875,
+        "ssim": 0.759438693523407,
+        "palette_mae": 11.2583255524432,
+        "edge_mae": 10.714933592484615
+      },
+      "changed_from_auto": 7357,
+      "roi": {
+        "input": {
+          "psnr": 25.63970184326172,
+          "ssim": 0.5780285000801086,
+          "palette_mae": 12.11496913580247,
+          "edge_mae": 11.18632707774799
+        },
+        "auto": {
+          "psnr": 28.109981536865234,
+          "ssim": 0.7423332333564758,
+          "palette_mae": 12.127314814814815,
+          "edge_mae": 11.18632707774799
+        },
+        "panel": {
+          "psnr": 28.521045684814453,
+          "ssim": 0.7529532313346863,
+          "palette_mae": 12.127314814814815,
+          "edge_mae": 11.18632707774799
+        }
+      }
+    },
+    {
+      "page": "dark",
+      "condition": "transfer_explorer",
+      "region": [
+        106,
+        0,
+        398,
+        408
+      ],
+      "accepted": true,
+      "input_raster_sha256": "87e49db8879890883afdadcbfab37e2b0eb92729e232113b4087fe9cdca61cca",
+      "scores": {
+        "psnr": 26.167104721069336,
+        "ssim": 0.6040728688240051,
+        "palette_mae": 16.24445346320346,
+        "edge_mae": 12.97551918187791
+      },
+      "changed_from_auto": 122201,
+      "roi": {
+        "input": {
+          "psnr": 23.985733032226562,
+          "ssim": 0.5398103594779968,
+          "palette_mae": 19.547559966914804,
+          "edge_mae": 13.862671005213253
+        },
+        "auto": {
+          "psnr": 24.657133102416992,
+          "ssim": 0.5532621741294861,
+          "palette_mae": 19.547559966914804,
+          "edge_mae": 13.862671005213253
+        },
+        "panel": {
+          "psnr": 25.700855255126953,
+          "ssim": 0.5651895403862,
+          "palette_mae": 19.547559966914804,
+          "edge_mae": 13.862671005213253
+        }
+      }
+    }
+  ]
+}

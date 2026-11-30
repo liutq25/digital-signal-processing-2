@@ -1,0 +1,154 @@
+{
+  "previous_4": [
+    {
+      "image": "astronaut.png",
+      "new": {
+        "psnr": 24.922569274902344,
+        "ssim": 0.718095600605011
+      },
+      "old_course": {
+        "psnr": 23.95427894592285,
+        "ssim": 0.6719374060630798
+      },
+      "old_drunet": {
+        "psnr": 22.19620132446289,
+        "ssim": 0.5556328296661377
+      }
+    },
+    {
+      "image": "coffee.png",
+      "new": {
+        "psnr": 27.050289154052734,
+        "ssim": 0.7499427199363708
+      },
+      "old_course": {
+        "psnr": 25.67974853515625,
+        "ssim": 0.6465603709220886
+      },
+      "old_drunet": {
+        "psnr": 23.768539428710938,
+        "ssim": 0.5317981839179993
+      }
+    },
+    {
+      "image": "chelsea.png",
+      "new": {
+        "psnr": 29.122753143310547,
+        "ssim": 0.8207859396934509
+      },
+      "old_course": {
+        "psnr": 27.788240432739258,
+        "ssim": 0.7286815643310547
+      },
+      "old_drunet": {
+        "psnr": 24.777400970458984,
+        "ssim": 0.5743489265441895
+      }
+    },
+    {
+      "image": "rocket.jpg",
+      "new": {
+        "psnr": 28.416271209716797,
+        "ssim": 0.7546297907829285
+      },
+      "old_course": {
+        "psnr": 27.286996841430664,
+        "ssim": 0.6517398953437805
+      },
+      "old_drunet": {
+        "psnr": 23.27660369873047,
+        "ssim": 0.3352932035923004
+      }
+    }
+  ],
+  "previous_means": {
+    "new": 27.377970695495605,
+    "old_course": 26.177316188812256,
+    "old_drunet": 23.50468635559082
+  },
+  "passed": true,
+  "checked_float_outputs": 6,
+  "max_png_level_error": 0,
+  "model_parameters": 57827,
+  "color_fixed_six_q55_sigma25": {
+    "quantized_display_255": true,
+    "rows": [
+      {
+        "image": "china",
+        "original_course": {
+          "y_rmse": 16.60831974598452,
+          "cbcr_rmse": 6.490885851900888
+        },
+        "adapted": {
+          "y_rmse": 12.92714868436872,
+          "cbcr_rmse": 6.627198989608553
+        }
+      },
+      {
+        "image": "flower",
+        "original_course": {
+          "y_rmse": 12.600459403064068,
+          "cbcr_rmse": 6.955577671879463
+        },
+        "adapted": {
+          "y_rmse": 8.231391783954573,
+          "cbcr_rmse": 6.586437252179899
+        }
+      },
+      {
+        "image": "grace_hopper",
+        "original_course": {
+          "y_rmse": 13.700277050555858,
+          "cbcr_rmse": 5.890080190322675
+        },
+        "adapted": {
+          "y_rmse": 9.645775549998838,
+          "cbcr_rmse": 6.030584132680952
+        }
+      },
+      {
+        "image": "motorcycle_left",
+        "original_course": {
+          "y_rmse": 13.632372995631737,
+          "cbcr_rmse": 6.522508113131399
+        },
+        "adapted": {
+          "y_rmse": 12.05836034554616,
+          "cbcr_rmse": 6.286419947280772
+        }
+      },
+      {
+        "image": "hubble_deep_field",
+        "original_course": {
+          "y_rmse": 14.690154571468105,
+          "cbcr_rmse": 4.124433606893166
+        },
+        "adapted": {
+          "y_rmse": 9.558105026662329,
+          "cbcr_rmse": 4.063522915400216
+        }
+      },
+      {
+        "image": "retina",
+        "original_course": {
+          "y_rmse": 13.928803160175484,
+          "cbcr_rmse": 5.177862691050537
+        },
+        "adapted": {
+          "y_rmse": 10.08492538564198,
+          "cbcr_rmse": 5.701794713146392
+        }
+      }
+    ],
+    "means": {
+      "original_course": {
+        "y_rmse": 14.193397821146627,
+        "cbcr_rmse": 5.860224687529688
+      },
+      "adapted": {
+        "y_rmse": 10.417617796028766,
+        "cbcr_rmse": 5.882659658382798
+      }
+    }
+  }
+}

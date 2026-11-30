@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同强度拍屏莫尔纹消融</title><style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1100px;padding:clamp(16px,3vw,42px);font:17px/1.75 "Microsoft YaHei",sans-serif;background:#fbfbf8;color:#193440}
+nav,.options{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}a{color:#066c60}h1{font-size:clamp(30px,4vw,46px);line-height:1.24}h2{font-size:26px;margin-top:2em}
+img{max-width:100%;height:auto}figure{margin:1em 0}p{max-width:950px}figcaption{color:#405863;font-size:15px}
+.compare{position:relative;width:min(100%,700px);aspect-ratio:1;--split:50%}.compare img{position:absolute;inset:0;width:100%}.compare .over{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.compare:after{position:absolute;content:"";top:0;bottom:0;left:var(--split);border-left:2px solid white;box-shadow:0 0 2px #333}
+select{font:inherit;padding:.25em .4em}input[type=range]{width:min(100%,700px);accent-color:#066c60}.table{overflow:auto}
+table{border-collapse:collapse;min-width:500px;font-variant-numeric:tabular-nums}td,th{padding:.3em .7em;text-align:right;border-bottom:1px solid #cddad8}th:first-child{text-align:left}
+</style><main><nav><a href="../final/index.html">课程主页</a><a href="../moire_training_ablation/index.html">上轮消融</a><a href="README.md">完整实验报告</a><a href="summary.json">统计明细</a></nav>
+<h1>相同训练误差下，实拍来源有多少优势</h1>
+<p>在 36 个此前未评估的 UHDM 实拍场景上，同样开启局部频谱、逐张匹配强退化输入的误差后，实拍微调减合成微调的平均 PSNR 差为 +0.346 dB（95% 区间 -0.349 至 +1.003），25 张上升、0 张持平、11 张下降。区间跨过零，这批数据仍允许两种来源分别占优，也不足以判定两者等效。</p>
+<p>在同一批新图上重测上一轮的训练配方，原始“强实拍 − 弱合成”差值为 +0.894 dB（95% 区间 +0.343 至 +1.493）。固定训练来源只把合成退化由弱增强到强，测试分数变化为 +0.548 dB（95% 区间 -0.016 至 +1.112）。这一项也是原始差值减去强度匹配后差值的场景内配对估计。相同的合成强弱比较在 28 个验证场景上为 -0.792 dB。验证与新测试的平均方向相反，这一强度效应对场景选择敏感。</p>
+<h2>训练误差怎样匹配</h2><figure><a href="training_pairs.png"><img loading="lazy" src="training_pairs.png" alt="同一张训练底图的四种观测。强度按完整的 1,024 × 1,024 裁块计算。336 项检查的最大 PSNR 差为 0.0477 dB。"></a><figcaption>同一张训练底图的四种观测。强度按完整的 1,024 × 1,024 裁块计算。336 项检查的最大 PSNR 差为 0.0477 dB。</figcaption></figure>
+<h2>36 个新场景的配对结果</h2><figure><a href="paired_effects.png"><img loading="lazy" src="paired_effects.png" alt="三个配对训练种子先在每张图内取均值，再按场景计算区间。"></a><figcaption>三个配对训练种子先在每张图内取均值，再按场景计算区间。</figcaption></figure>
+<p>同样使用强退化训练时，这 36 张图的实拍来源差值中位数为 +0.404 dB，范围 -6.534 至 +5.449 dB。</p>
+<h2>按预定名次展示原尺寸细节</h2><figure><a href="paired_cases.png"><img loading="lazy" src="paired_cases.png" alt="主差值排名第 18 和最低的两个场景，四列均来自原生像素。"></a><figcaption>主差值排名第 18 和最低的两个场景，四列均来自原生像素。</figcaption></figure>
+<div class="options"><label>实拍样本 <select id="scene"><option value="median">下中位 0317</option>
+<option value="worst">最低差值 0237</option></select></label>
+<label>左侧图像 <select id="method"><option value="real_high_fft">强实拍微调</option><option value="synthetic_high_fft">强合成微调</option><option value="reference">配对参考</option></select></label></div><p>右侧为拍摄输入，移动滑块比较同一位置。</p>
+<div class="compare" id="frame"><img id="before" src="examples/median/input.png" alt="拍摄原图">
+<img class="over" id="after" src="examples/median/real_high_fft.png" alt="选中的比较图像"></div>
+<input type="range" id="slider" min="0" max="100" value="50" aria-label="调整处理前后分界"><p><a id="full" href="examples/median/real_high_fft.png">打开左侧完整裁块</a></p>
+<script>
+const el=id=>document.getElementById(id),frame=el("frame"),slider=el("slider");
+slider.addEventListener("input",()=>frame.style.setProperty("--split",slider.value+"%"));
+function choose(){const folder="examples/"+el("scene").value+"/";el("before").src=folder+"input.png";
+const src=folder+el("method").value+".png";el("after").src=src;el("full").href=src;}
+el("scene").addEventListener("change",choose);el("method").addEventListener("change",choose);
+</script>
+<h2>课堂照片中的小字</h2><figure><a href="capture_details.png"><img loading="lazy" src="capture_details.png" alt="同一位置的输入、保字分支和四种微调。百分比衡量文字边缘强度，两张照片均无配对参考。"></a><figcaption>同一位置的输入、保字分支和四种微调。百分比衡量文字边缘强度，两张照片均无配对参考。</figcaption></figure>
+<p>弱实拍残差微调在 SQL 和文件列表上分别保留了输入边缘强度的 98.6% 和 106.9%，对应背景色度起伏为 0.95 和 5.56。超过 100% 表示测得的边缘对比度被增强。这组在 24 张干净界面上平均明显改动 32.5% 的像素，原界面分支为 0.7%。以保留干净笔画和颜色为目标时，优先使用原界面分支。</p>
+<h2>有干净参考的界面</h2><p>以下复用 24 张既往界面。受扰图用合成纹理生成，干净图直接走相同入口。明显改动为任一通道相差至少 5 个色阶。边缘误差按 0 至 255 色阶计。</p><div class='table'><table><thead><tr><th>种子 511</th><th>受扰界面 PSNR</th><th>干净边缘误差</th><th>明显改动比例</th></tr></thead><tbody>
+<tr><th>未处理输入</th><td>29.687</td><td>0.00</td><td>0.0%</td></tr>
+<tr><th>原界面保字分支</th><td>29.791</td><td>0.00</td><td>0.7%</td></tr>
+<tr><th>强实拍 + 局部频谱</th><td>25.407</td><td>29.25</td><td>53.7%</td></tr>
+<tr><th>强合成 + 局部频谱</th><td>24.889</td><td>28.20</td><td>65.9%</td></tr>
+<tr><th>弱实拍残差 + 局部频谱</th><td>30.002</td><td>7.84</td><td>32.5%</td></tr>
+<tr><th>弱合成 + 局部频谱</th><td>30.114</td><td>7.60</td><td>29.0%</td></tr>
+</tbody></table></div><p>强合成训练借用了实拍训练对的误差水平。每图 RGB 总误差已经匹配，局部误差分布、相机色调与空间纹理仍有差异。对其他拍摄设备的泛化需要独立验证。</p></main></html>

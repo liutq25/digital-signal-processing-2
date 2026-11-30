@@ -1,0 +1,118 @@
+{
+  "car_smear": {
+    "sensor_info": {
+      "rolling_shutter": {
+        "accepted": false,
+        "reason": "failed_phase_lock_gate",
+        "f0_cycles": 3.1383,
+        "period_pixels": 66.91,
+        "min_strip_phasor_cos": 0.8823,
+        "strip_cv_r2": -0.1644,
+        "fundamental_log_amp": 0.517,
+        "borders": {
+          "left": 40,
+          "right": 0,
+          "top": 0,
+          "bottom": 0
+        }
+      },
+      "ccd_smear": {
+        "accepted": true,
+        "reason": "accepted",
+        "gamma": 1.5,
+        "zones": [
+          {
+            "x0": 52,
+            "x1": 100,
+            "top_bot_corr": 0.5595,
+            "top_excess_before": 0.3288,
+            "bot_excess_before": 0.3989,
+            "top_excess_after": 0.0172,
+            "bot_excess_after": 0.0083
+          },
+          {
+            "x0": 175,
+            "x1": 228,
+            "top_bot_corr": 0.8832,
+            "top_excess_before": 0.24,
+            "bot_excess_before": 0.2468,
+            "top_excess_after": 0.0224,
+            "bot_excess_after": 0.0056
+          }
+        ]
+      },
+      "any_applied": true
+    },
+    "post_rank2": {
+      "selected": "bypass",
+      "validation_mse_gain": 0.0,
+      "quadratic_gate": {
+        "kept": 0,
+        "rejected_achromatic": 0,
+        "rejected_rank1": 0
+      },
+      "envelope_demod": {
+        "applied": false,
+        "components_refined": 0,
+        "odd_mse_gain": 0.0
+      }
+    },
+    "dsp_sec": 0.513,
+    "cnn_sec": 0.158
+  },
+  "supermarket_banding": {
+    "sensor_info": {
+      "rolling_shutter": {
+        "accepted": true,
+        "reason": "accepted",
+        "gamma": 2.2,
+        "harmonics": 4,
+        "env_deg": 2,
+        "fft_peak_before": 155.753,
+        "fft_peak_after": 24.787,
+        "fft_peak_reduction_pct": 84.09,
+        "f0_cycles": 5.7348,
+        "period_pixels": 145.08,
+        "min_strip_phasor_cos": 0.9544,
+        "strip_cv_r2": 0.6104,
+        "fundamental_log_amp": 0.734,
+        "borders": {
+          "left": 17,
+          "right": 17,
+          "top": 0,
+          "bottom": 0
+        }
+      },
+      "ccd_smear": {
+        "accepted": false,
+        "reason": "no_persistent_smear_zone",
+        "zones": []
+      },
+      "any_applied": true
+    },
+    "post_rank2": {
+      "selected": "bypass",
+      "validation_mse_gain": 0.0,
+      "quadratic_gate": {
+        "kept": 0,
+        "rejected_achromatic": 0,
+        "rejected_rank1": 0
+      },
+      "envelope_demod": {
+        "applied": false,
+        "components_refined": 0,
+        "odd_mse_gain": 0.0
+      }
+    },
+    "dsp_sec": 0.615,
+    "cnn_sec": 2.346
+  },
+  "fp_audit": {
+    "v2_clean_n": 30,
+    "v2_rolling_shutter_fp": 1,
+    "v2_ccd_smear_fp": 1,
+    "urban_neg_n": 6,
+    "urban_rolling_shutter_fp": 0,
+    "urban_ccd_smear_fp": 0
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "8555",
+  "domain": "clean_ui",
+  "crop": [
+    28,
+    448,
+    1052,
+    1472
+  ],
+  "evaluation_sha256": "91912eb2825ddd80f48764fe98a7e56db20e6047eb9ba95aef27b3051d226da7",
+  "target_pixel_sha256": "d7cca3bd88c59779cc618fe9ea1e361d0b8e9e9da5e1173eedb475221c45ff8c",
+  "edge_pixels": 34872,
+  "baselines": {
+    "input": {
+      "pixel_sha256": "d7cca3bd88c59779cc618fe9ea1e361d0b8e9e9da5e1173eedb475221c45ff8c",
+      "rgb_mae": 0.0,
+      "edge_mae": 0.0,
+      "fraction_ge5": 0.0,
+      "exact": true,
+      "ssim": 1.0
+    },
+    "B_511": {
+      "pixel_sha256": "cf07c8b55c41974c688cd080079c90f77224e4c18d199601e6a8c6cfff5a179f",
+      "rgb_mae": 0.8074162801106771,
+      "edge_mae": 13.747581631872754,
+      "fraction_ge5": 0.04865264892578125,
+      "exact": false,
+      "ssim": 0.9891390800476074
+    },
+    "bounded_ui": {
+      "pixel_sha256": "d7cca3bd88c59779cc618fe9ea1e361d0b8e9e9da5e1173eedb475221c45ff8c",
+      "rgb_mae": 0.0,
+      "edge_mae": 0.0,
+      "fraction_ge5": 0.0,
+      "exact": true,
+      "ssim": 1.0
+    }
+  },
+  "arms": {
+    "synthetic_raw": {
+      "511": {
+        "pixel_sha256": "949c56bcd47326b5a2ff7aa21e3c0c81321732d16d6a2bdf44acb1cfbd1da072",
+        "rgb_mae": 0.4057594935099284,
+        "edge_mae": 5.426751166169611,
+        "fraction_ge5": 0.03563690185546875,
+        "exact": false,
+        "ssim": 0.9956862330436707
+      },
+      "733": {
+        "pixel_sha256": "143f50eca262e3d328a49644d93e8192ae357b9f8c87776c102a4a98d66a150b",
+        "rgb_mae": 0.3819888432820638,
+        "edge_mae": 5.45593408274069,
+        "fraction_ge5": 0.034850120544433594,
+        "exact": false,
+        "ssim": 0.9956086277961731
+      },
+      "947": {
+        "pixel_sha256": "33a6dc8d6043094326937f7ea6e3d3b2303c4ccd37f76485fc1472e6cca09653",
+        "rgb_mae": 0.4547707239786784,
+        "edge_mae": 5.885973464861971,
+        "fraction_ge5": 0.03711986541748047,
+        "exact": false,
+        "ssim": 0.995482861995697
+      }
+    },
+    "synthetic_fft": {
+      "511": {
+        "pixel_sha256": "8db284eeb1e78ff8b016674db939e591348e1d6904ee00b5af1bfe66d74a9ec7",
+        "rgb_mae": 0.35961564381917316,
+        "edge_mae": 5.647635160969641,
+        "fraction_ge5": 0.03350543975830078,
+        "exact": false,
+        "ssim": 0.9957451224327087
+      },
+      "733": {
+        "pixel_sha256": "2e71dd82732ab83e9fa5fe3f34c84ad253b67c83365d6eef219d3952c459d06d",
+        "rgb_mae": 0.3585440317789714,
+        "edge_mae": 5.642119752236751,
+        "fraction_ge5": 0.03458404541015625,
+        "exact": false,
+        "ssim": 0.9956852793693542
+      },
+      "947": {
+        "pixel_sha256": "50ef85552dc2efe120849cead39d62a8ae7bd6013c64000a44d05b69dda7a41a",
+        "rgb_mae": 0.4750324885050456,
+        "edge_mae": 6.499244857383192,
+        "fraction_ge5": 0.038161277770996094,
+        "exact": false,
+        "ssim": 0.9954395294189453
+      }
+    },
+    "real_raw": {
+      "511": {
+        "pixel_sha256": "c84c9a541e7ceed9b9a6de666336b0759705ed6ad32691d08eb1531d8db58d28",
+        "rgb_mae": 2.2000767389933267,
+        "edge_mae": 30.785090234763324,
+        "fraction_ge5": 0.155364990234375,
+        "exact": false,
+        "ssim": 0.9606800675392151
+      },
+      "733": {
+        "pixel_sha256": "4a08d55122c612f64c2a72ec2d092bef373864136d2e9264157ab109ed1ec61d",
+        "rgb_mae": 2.332108815511068,
+        "edge_mae": 32.41327330427468,
+        "fraction_ge5": 0.16003036499023438,
+        "exact": false,
+        "ssim": 0.9577526450157166
+      },
+      "947": {
+        "pixel_sha256": "672ebc586ce26235e6320f2509e13a615b76c66dfd3563c27ad3e6430bdbe921",
+        "rgb_mae": 3.3764073053995767,
+        "edge_mae": 31.298348245010324,
+        "fraction_ge5": 0.16240787506103516,
+        "exact": false,
+        "ssim": 0.9575229287147522
+      }
+    },
+    "real_fft": {
+      "511": {
+        "pixel_sha256": "05b182fb7846da2f6127d777b6305188f4ad11cd6ad8dd8a9fe08127c210a001",
+        "rgb_mae": 2.1454331080118814,
+        "edge_mae": 29.03128584537738,
+        "fraction_ge5": 0.15320587158203125,
+        "exact": false,
+        "ssim": 0.9654346108436584
+      },
+      "733": {
+        "pixel_sha256": "60daa09394caa33085feb8edafb467531260597923c2ce3e4dfcec16b695b263",
+        "rgb_mae": 2.3383073806762695,
+        "edge_mae": 32.589909765236676,
+        "fraction_ge5": 0.15674304962158203,
+        "exact": false,
+        "ssim": 0.9581389427185059
+      },
+      "947": {
+        "pixel_sha256": "b2f652aab21ab218c022884039b20d68ff66f47180fb793b9caf36ff4c2e2a2e",
+        "rgb_mae": 2.504754384358724,
+        "edge_mae": 31.362372868394893,
+        "fraction_ge5": 0.15960979461669922,
+        "exact": false,
+        "ssim": 0.9578731656074524
+      }
+    },
+    "mixed_raw": {
+      "511": {
+        "pixel_sha256": "527c5535f8cd91cabae3d061a7e83c19aa8ac986a7980cb6d5988522d8e340a6",
+        "rgb_mae": 1.1673638025919597,
+        "edge_mae": 21.624684560679054,
+        "fraction_ge5": 0.05617332458496094,
+        "exact": false,
+        "ssim": 0.9820507168769836
+      },
+      "733": {
+        "pixel_sha256": "339cff01b577e1d8d55493b376edfbed4faf73f2f924f744036490a87658f6c9",
+        "rgb_mae": 1.132875124613444,
+        "edge_mae": 21.92290854171446,
+        "fraction_ge5": 0.05924510955810547,
+        "exact": false,
+        "ssim": 0.981966495513916
+      },
+      "947": {
+        "pixel_sha256": "2995bc413cd686a2d4b69432d406e8fe1853d0ae9c56b001df58b543aeea2bdd",
+        "rgb_mae": 1.4146830240885417,
+        "edge_mae": 21.86829930412174,
+        "fraction_ge5": 0.14271163940429688,
+        "exact": false,
+        "ssim": 0.9802104830741882
+      }
+    },
+    "mixed_fft": {
+      "511": {
+        "pixel_sha256": "632e5e477efac66c8026c733cb5de86130c3d8ad68b8d3a4d055b25e2fd05154",
+        "rgb_mae": 1.1752678553263347,
+        "edge_mae": 21.925508526420433,
+        "fraction_ge5": 0.05517101287841797,
+        "exact": false,
+        "ssim": 0.9819356799125671
+      },
+      "733": {
+        "pixel_sha256": "a8226f7bbb51f12aec123a701088b6b7bec8189d100cdc8d173e272f9729d1ac",
+        "rgb_mae": 1.135738690694173,
+        "edge_mae": 22.168215186969487,
+        "fraction_ge5": 0.05834197998046875,
+        "exact": false,
+        "ssim": 0.9818973541259766
+      },
+      "947": {
+        "pixel_sha256": "ce3a73ffd5f682b576ccb0f76cae10395efce7c4b9847cbb5d88f926b5dd53cc",
+        "rgb_mae": 1.3226451873779297,
+        "edge_mae": 22.08835168616655,
+        "fraction_ge5": 0.06493759155273438,
+        "exact": false,
+        "ssim": 0.980653703212738
+      }
+    }
+  }
+}

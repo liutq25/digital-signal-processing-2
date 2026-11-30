@@ -1,0 +1,55 @@
+{
+  "images": {
+    "sklearn/datasets/images/china.jpg": "8378025ad2519d649d02e32bd98990db4ab572357d9f09841c2fbfbb4fefad29",
+    "sklearn/datasets/images/flower.jpg": "a77f6ec41e353afdf8bdff2ea981b2955535d8d83294f8cfa49cf4e423dd5638",
+    "matplotlib/mpl-data/sample_data/grace_hopper.jpg": "a8ca6d734765703b09728ab47fe59f473d93ae3967fc24c7c0288c3c7adb7130",
+    "skimage/data/motorcycle_left.png": "db18e9c4157617403c3537a6ba355dfeafe9a7eabb6b9b94cb33f6525dd49179",
+    "skimage/data/hubble_deep_field.jpg": "3a19c5dd8a927a9334bb1229a6d63711b1c0c767fb27e2286e7c84a3e2c2f5f4",
+    "skimage/data/retina.jpg": "38a07f36f27f095e818aea7b96d34202c05176d30253c66733f2e00379e9e0e6"
+  },
+  "seed_base": 261124,
+  "seed_formula": "base + 101*index + repeat",
+  "sigma_before_clip": [
+    25,
+    50
+  ],
+  "jpeg": [
+    [
+      55,
+      2,
+      true
+    ],
+    [
+      85,
+      2,
+      true
+    ],
+    [
+      75,
+      0,
+      true
+    ],
+    [
+      75,
+      2,
+      false
+    ]
+  ],
+  "count": 48,
+  "cnn": "adapted_yc",
+  "models": {
+    "adapted_rgb": "e705e76a1f0df67a5a24d10e2c52cc56f91afa7149b0ef270f2d031fc33a8fa7",
+    "adapted_yc": "73fdb63ec50726fba28791157dca4acd7f0f076b65638a4a1715209e3929c6e0",
+    "adapted_yc_stripe": "828d8a36ded12b0359a220463640e56934fbbe60af884f1f0ab0237942fe33cd"
+  },
+  "old_protocol": "47b64b292c2fc5b3153bb6ac0518aab3f41b754440d76d2c0c0801bd5955e88d",
+  "scripts": {
+    "jpeg_restoration.py": "bc8475ba58a7bfe2749d48f1af6aa10580ac081310ae04bc5bb7ce5c2b207bfa",
+    "train_jpeg_course.py": "bf3b3e10474a578eab9a4926595164131522d624251dbce99b85d31bdbfa5e7b",
+    "phase_candidate.py": "4ec6212d3115c3543e824ee9114a6d06f9bf758d4e0213edcb96a7ea05c7915b",
+    "evaluate_jpeg_course.py": "e3918bc2d97a86705f0516b2c289186be7b2fe75e3caaa6cf011b995511af403",
+    "review_scene_transfer.py": "2f0b3436fb29cd758c0fde28814d81629e66f9767580a0e4fedccc8ffd6ed76c"
+  },
+  "phase_cases": "38 exposed and 12 new uncompressed",
+  "validation": "30 training scenes, 10 validation scenes, 3 matched variants; select by mean RGB PSNR"
+}

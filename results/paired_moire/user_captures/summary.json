@@ -1,0 +1,162 @@
+{
+  "purpose": "Exploratory unpaired comparison on earlier visible user captures. Matched native context expanded to multiples of 32, scored only on the prior UI protocol detail. Background and text metrics use intersections with the original prespecified boxes in displayed sRGB.",
+  "original_protocol_sha256": "1d9a0dac83a1534dfdd5d12a04eb29aed2ca41234bce6ebf1b3d22d4252d0c88",
+  "esdnet_protocol_sha256": "b3b8bbe6e7792dee7d27524087b58ff225087ac8b76bd8c4017443777d9b2284",
+  "code_sha256": "4932acccdc9f2b663b6b4bd84aa4acf2c545a1c2dfa76b46203746db25f99c81",
+  "rows": {
+    "sql": {
+      "input_sha256": "08c8551bb43e0e4ec562d08175618116be16e66f0d879aaae668d08b78c129b5",
+      "context": [
+        403,
+        169,
+        1107,
+        521
+      ],
+      "detail": [
+        410,
+        175,
+        1100,
+        514
+      ],
+      "flat_boxes_local": [
+        [
+          242,
+          17,
+          502,
+          149
+        ],
+        [
+          510,
+          235,
+          690,
+          339
+        ]
+      ],
+      "text_boxes_local": [
+        [
+          0,
+          19,
+          140,
+          236
+        ]
+      ],
+      "figure_box_local": [
+        0,
+        26,
+        330,
+        228
+      ],
+      "measurements": {
+        "input": {
+          "flat_opponent_rms": 11.325699080298959,
+          "input_edge_gradient_ratio": 1.0,
+          "mean_rgb_shift": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "screen": {
+          "flat_opponent_rms": 1.0994447747188922,
+          "input_edge_gradient_ratio": 0.9988713877245867,
+          "mean_rgb_shift": [
+            -0.26514471377880383,
+            -0.2719336496943269,
+            -0.5071266726518746
+          ]
+        },
+        "esdnet": {
+          "flat_opponent_rms": 0.8663677899811784,
+          "input_edge_gradient_ratio": 0.3053865269841588,
+          "mean_rgb_shift": [
+            28.73111453122996,
+            15.700085502971229,
+            11.740088068060365
+          ]
+        }
+      },
+      "outputs_sha256": {
+        "input": "3fc9998a3ac1e59de6522cf9a238988963595585fa803e43cc5f127ccf8a4d7b",
+        "screen": "0b2bb9d2948529b569612cdd442d3bb7af0dbee3c7c5bd6d0067b968f7e013f2",
+        "esdnet": "59c40523d4fe86db84856421063f464ebd4a6d24016f43744bfdb9106853f342"
+      }
+    },
+    "explorer": {
+      "input_sha256": "91cd0c22a05797407a77ed6a9d6e689f1ce01cd21967bb2204b1e1748365c345",
+      "context": [
+        946,
+        187,
+        2354,
+        891
+      ],
+      "detail": [
+        960,
+        200,
+        2340,
+        878
+      ],
+      "flat_boxes_local": [
+        [
+          0,
+          420,
+          472,
+          678
+        ]
+      ],
+      "text_boxes_local": [
+        [
+          0,
+          68,
+          190,
+          254
+        ],
+        [
+          380,
+          65,
+          1089,
+          254
+        ]
+      ],
+      "figure_box_local": [
+        0,
+        60,
+        330,
+        262
+      ],
+      "measurements": {
+        "input": {
+          "flat_opponent_rms": 15.649688111754774,
+          "input_edge_gradient_ratio": 1.0,
+          "mean_rgb_shift": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "screen": {
+          "flat_opponent_rms": 6.223290616697066,
+          "input_edge_gradient_ratio": 1.0000519752390495,
+          "mean_rgb_shift": [
+            -0.5422512932324398,
+            0.1957975289641315,
+            -1.1232097815399085
+          ]
+        },
+        "esdnet": {
+          "flat_opponent_rms": 0.78802084868991,
+          "input_edge_gradient_ratio": 0.6421845729094451,
+          "mean_rgb_shift": [
+            22.988130050019237,
+            14.470394596212218,
+            16.578196742336797
+          ]
+        }
+      },
+      "outputs_sha256": {
+        "input": "6f30f812ca279fbc4002d09adf05b86932901939296f41b65adfe770988915f8",
+        "screen": "2e5b3388e944dfc909f0e59808bb3a8f5abc0d3e0b276616e5ebb1176ed5367d",
+        "esdnet": "8333b4047819fdee2c09278f66a0d9fcd9538b3878e7e634e6b30cb2b6034f4d"
+      }
+    }
+  }
+}

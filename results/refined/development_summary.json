@@ -1,0 +1,379 @@
+{
+  "stage": "development",
+  "complete": true,
+  "observations": 70,
+  "config": {
+    "threshold": 6.0,
+    "max_pairs": 6,
+    "sample_limit": 20000,
+    "candidate_limit": 8,
+    "refine_limit": 80000
+  },
+  "groups": [
+    {
+      "source": "development50",
+      "mode": "chirp",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 13.640602588653564,
+          "ssim": 0.22581711858510972
+        },
+        "CNN": {
+          "psnr": 15.26931447982788,
+          "ssim": 0.23965918123722077
+        },
+        "Quadratic": {
+          "psnr": 27.67710647583008,
+          "ssim": 0.8008686453104019
+        },
+        "DSP": {
+          "psnr": 17.552273082733155,
+          "ssim": 0.3723595321178436
+        },
+        "Refined": {
+          "psnr": 29.14261817932129,
+          "ssim": 0.8677080273628235
+        }
+      },
+      "mean_gain": 1.4655117034912108,
+      "min_gain": -5.7220458984375e-06,
+      "max_gain": 8.585298538208008,
+      "wins": 2,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        9.5367431640625e-07,
+        4.396527099609375
+      ],
+      "refined_peak_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": {
+        "refined_dsp": 0.516061850002734,
+        "refined_total": 1.032293139991816,
+        "quadratic_dsp": 1.06611217999598
+      }
+    },
+    {
+      "source": "development50",
+      "mode": "clipped",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 13.649590969085693,
+          "ssim": 0.23019769191741943
+        },
+        "CNN": {
+          "psnr": 15.802865600585937,
+          "ssim": 0.2644552797079086
+        },
+        "Quadratic": {
+          "psnr": 26.576465797424316,
+          "ssim": 0.7902938395738601
+        },
+        "DSP": {
+          "psnr": 17.746027374267577,
+          "ssim": 0.3713555082678795
+        },
+        "Refined": {
+          "psnr": 26.96935863494873,
+          "ssim": 0.8144515693187714
+        }
+      },
+      "mean_gain": 0.39289283752441406,
+      "min_gain": -2.288818359375e-05,
+      "max_gain": 3.9289722442626953,
+      "wins": 1,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        -8.20159912109375e-06,
+        1.1786882400512695
+      ],
+      "refined_peak_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": {
+        "refined_dsp": 0.5215608799946494,
+        "refined_total": 1.024798129987903
+      }
+    },
+    {
+      "source": "development50",
+      "mode": "gaussian",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 17.564257907867432,
+          "ssim": 0.37292110323905947
+        },
+        "CNN": {
+          "psnr": 29.18809394836426,
+          "ssim": 0.8685832321643829
+        },
+        "Quadratic": {
+          "psnr": 29.18809394836426,
+          "ssim": 0.8685832321643829
+        },
+        "DSP": {
+          "psnr": 17.564257907867432,
+          "ssim": 0.37292110323905947
+        },
+        "Refined": {
+          "psnr": 29.18809394836426,
+          "ssim": 0.8685832321643829
+        }
+      },
+      "mean_gain": 0.0,
+      "min_gain": 0.0,
+      "max_gain": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "refined_peak_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seconds": {
+        "refined_dsp": 0.04161327998735942,
+        "refined_total": 0.5546392499876674
+      }
+    },
+    {
+      "source": "development50",
+      "mode": "grid",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 13.639009952545166,
+          "ssim": 0.23055366352200507
+        },
+        "CNN": {
+          "psnr": 15.289451789855956,
+          "ssim": 0.2479543551802635
+        },
+        "Quadratic": {
+          "psnr": 29.07687931060791,
+          "ssim": 0.8655704200267792
+        },
+        "DSP": {
+          "psnr": 17.54315776824951,
+          "ssim": 0.3719527304172516
+        },
+        "Refined": {
+          "psnr": 29.076878929138182,
+          "ssim": 0.8655702173709869
+        }
+      },
+      "mean_gain": -3.814697265625e-07,
+      "min_gain": -3.4332275390625e-05,
+      "max_gain": 2.6702880859375e-05,
+      "wins": 0,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        -1.544952392578125e-05,
+        1.125335693359375e-05
+      ],
+      "refined_peak_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": {
+        "refined_dsp": 0.5191437200061045,
+        "refined_total": 1.0387250699917785
+      }
+    },
+    {
+      "source": "development50",
+      "mode": "offgrid",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 13.649782371520995,
+          "ssim": 0.23020092993974686
+        },
+        "CNN": {
+          "psnr": 15.30897274017334,
+          "ssim": 0.24735316932201384
+        },
+        "Quadratic": {
+          "psnr": 29.12959384918213,
+          "ssim": 0.867718905210495
+        },
+        "DSP": {
+          "psnr": 17.548196411132814,
+          "ssim": 0.3721329554915428
+        },
+        "Refined": {
+          "psnr": 29.129590606689455,
+          "ssim": 0.8677188515663147
+        }
+      },
+      "mean_gain": -3.24249267578125e-06,
+      "min_gain": -1.9073486328125e-05,
+      "max_gain": 3.814697265625e-06,
+      "wins": 0,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        -8.392333984375e-06,
+        1.71661376953125e-06
+      ],
+      "refined_peak_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seconds": {
+        "refined_dsp": 0.51512372000725,
+        "refined_total": 1.0224380400090012
+      }
+    },
+    {
+      "source": "former_holdout_now_development",
+      "mode": "gaussian",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 18.82131633758545,
+          "ssim": 0.3836445428431034
+        },
+        "CNN": {
+          "psnr": 30.34979305267334,
+          "ssim": 0.8638408422470093
+        },
+        "Quadratic": {
+          "psnr": 30.34979305267334,
+          "ssim": 0.8638408422470093
+        },
+        "DSP": {
+          "psnr": 18.82131633758545,
+          "ssim": 0.3836445428431034
+        },
+        "Refined": {
+          "psnr": 30.34979305267334,
+          "ssim": 0.8638408422470093
+        }
+      },
+      "mean_gain": 0.0,
+      "min_gain": 0.0,
+      "max_gain": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "refined_peak_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seconds": {
+        "refined_dsp": 0.04225797999533824,
+        "refined_total": 0.5744251500058454
+      }
+    },
+    {
+      "source": "former_holdout_now_development",
+      "mode": "random_quadratic",
+      "n": 10,
+      "metrics": {
+        "Input": {
+          "psnr": 14.668422222137451,
+          "ssim": 0.22843781299889088
+        },
+        "CNN": {
+          "psnr": 17.238992500305176,
+          "ssim": 0.27368131205439566
+        },
+        "Quadratic": {
+          "psnr": 29.495984649658205,
+          "ssim": 0.8237887442111969
+        },
+        "DSP": {
+          "psnr": 18.813021850585937,
+          "ssim": 0.3832910381257534
+        },
+        "Refined": {
+          "psnr": 30.330089569091797,
+          "ssim": 0.8636502325534821
+        }
+      },
+      "mean_gain": 0.8341049194335938,
+      "min_gain": 0.0,
+      "max_gain": 8.340970993041992,
+      "wins": 1,
+      "losses": 0,
+      "paired_image_bootstrap95": [
+        3.0517578125e-06,
+        2.5023012256622312
+      ],
+      "refined_peak_counts": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      "seconds": {
+        "refined_dsp": 0.4769608600065112,
+        "refined_total": 0.9966916500066872
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "backbone": "course",
+  "weight_file": "D_511.pt",
+  "weights_sha256": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+  "periodic": true,
+  "protect_achromatic": true,
+  "min_rank2_ratio": 0.06,
+  "enable_demod": true,
+  "peaks": [],
+  "decision": {
+    "selected": "bypass",
+    "validation_mse_gain": 0.0,
+    "quadratic_gate": {
+      "kept": 0,
+      "rejected_achromatic": 0,
+      "rejected_rank1": 0
+    },
+    "envelope_demod": {
+      "applied": false,
+      "components_refined": 0,
+      "odd_mse_gain": 0.0
+    }
+  },
+  "input_format": "JPEG",
+  "input_shape": [
+    832,
+    1024,
+    3
+  ],
+  "input_sha256": "fa3c83c61d4a9a702686ffafd9ae6e1ce0f7185b460019feb9138594af30b206",
+  "preserved_icc": true
+}

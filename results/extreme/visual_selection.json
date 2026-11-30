@@ -1,0 +1,13 @@
+{
+  "rule": "Median paired PSNR gain among all19 high-noise exposed clipping regressions; fixed scene indices0,2,6,10,14,18 for more examples",
+  "hero": {
+    "image": "kodim11.png",
+    "seed": 20261707,
+    "gain": 1.993133544921875
+  },
+  "failure_example": {
+    "rule": "Lowest V2 PSNR among all38 exposed clipped regressions, not selected by V3 gain",
+    "image": "kodim20.png",
+    "seed": 20262607
+  }
+}

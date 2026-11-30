@@ -1,0 +1,127 @@
+{
+  "method": "conditional_joint",
+  "cnn": "drunet",
+  "sigma": 0.1753797084093094,
+  "strength": 1.0,
+  "peaks": [
+    {
+      "peak_ratio": 23.642561869312892,
+      "conditional_validation_mse_reduction": 0.011347173815979501,
+      "joint_condition": 31.081389764655754,
+      "conditional_block_mse_reductions": [
+        0.01109325218217607,
+        0.011795329353599997,
+        0.011408560514735176,
+        0.011097717817679077
+      ],
+      "initialization": "single_peak",
+      "accepted_group_size": 1,
+      "optimizer_success": true,
+      "optimizer_iterations": 21,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.9989488498853589,
+        0.998970928170545,
+        0.997057545082579,
+        0.9975563949087144
+      ],
+      "ky": 10.494531428471262,
+      "kx": -8.601774123494371,
+      "fy": 0.06137152882146937,
+      "fx": -0.03360068016989989,
+      "qyy": -0.617474627980902,
+      "qxx": 2.1745848732437465,
+      "qxy": 0.3610123299128348,
+      "amplitude_rgb": [
+        0.14026603494415313,
+        0.17660933742298374,
+        0.13733959219705644
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 26,
+      "joint_fit_samples": 43776
+    },
+    {
+      "peak_ratio": 22.61436254231373,
+      "conditional_validation_mse_reduction": 0.008191246191298573,
+      "joint_condition": 31.08356829160628,
+      "conditional_block_mse_reductions": [
+        0.00852304994483117,
+        0.007809179131733207,
+        0.008243258861920656,
+        0.008181579624246385
+      ],
+      "initialization": "single_peak",
+      "accepted_group_size": 1,
+      "optimizer_success": true,
+      "optimizer_iterations": 28,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.9952974076008761,
+        0.9954231432196506,
+        0.998256140358079,
+        0.9958427865141328
+      ],
+      "ky": 22.521490939659497,
+      "kx": -18.591223183582418,
+      "fy": 0.13170462537812572,
+      "fx": -0.07262196556086882,
+      "qyy": -1.8017125068341677,
+      "qxx": -0.3656529801512568,
+      "qxy": -0.4318102873802811,
+      "amplitude_rgb": [
+        0.13890780543796863,
+        0.10763850942482496,
+        0.140833373547723
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 26,
+      "joint_fit_samples": 43776
+    },
+    {
+      "peak_ratio": 18.97079112412651,
+      "conditional_validation_mse_reduction": 0.0067921629494468935,
+      "joint_condition": 31.087588878348004,
+      "conditional_block_mse_reductions": [
+        0.0077365519029165206,
+        0.007684611902474298,
+        0.007325028842590696,
+        0.004401722362026621
+      ],
+      "initialization": "single_peak",
+      "accepted_group_size": 1,
+      "optimizer_success": true,
+      "optimizer_iterations": 35,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.9926411776825098,
+        0.9934281867228433,
+        0.996579171646573,
+        0.9942220127550255
+      ],
+      "ky": 20.967678860711498,
+      "kx": -17.91750617815647,
+      "fy": 0.12261800503340058,
+      "fx": -0.0699902585084237,
+      "qyy": 2.569815487414267,
+      "qxx": -1.781645562109248,
+      "qxy": 0.7379639317890114,
+      "amplitude_rgb": [
+        0.17803202995548773,
+        0.07081933844447552,
+        0.07271121251153854
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 26,
+      "joint_fit_samples": 43776
+    }
+  ],
+  "tile_size": 0,
+  "cnn_provenance": "public pretrained DRUNet"
+}

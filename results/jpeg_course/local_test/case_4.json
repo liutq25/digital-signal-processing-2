@@ -1,0 +1,132 @@
+[
+  {
+    "image": "hubble_deep_field",
+    "seed": 271528,
+    "stripes": true,
+    "repeat": 0,
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.014913488666390882,
+          "curvature_mae": 0.02999752292973512
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.01032553360326463,
+          "curvature_mae": 0.017700089876894625
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 26.174802780151367,
+        "ssim": 0.6626092195510864
+      },
+      "local": {
+        "psnr": 26.16224479675293,
+        "ssim": 0.6614201664924622
+      },
+      "V3_Course": {
+        "psnr": 23.21464729309082,
+        "ssim": 0.55018550157547
+      }
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 271528,
+    "stripes": false,
+    "repeat": 0,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 26.96776580810547,
+        "ssim": 0.6345826983451843
+      },
+      "local": {
+        "psnr": 26.96776580810547,
+        "ssim": 0.6345826983451843
+      },
+      "V3_Course": {
+        "psnr": 27.921524047851562,
+        "ssim": 0.7226170897483826
+      }
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 271529,
+    "stripes": true,
+    "repeat": 1,
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.0005519727463481767,
+          "curvature_mae": 0.05898908837605051
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.026410536898617776,
+          "curvature_mae": 0.09271716777758965
+        }
+      ]
+    },
+    "metrics": {
+      "base": {
+        "psnr": 24.751375198364258,
+        "ssim": 0.585148811340332
+      },
+      "local": {
+        "psnr": 24.742509841918945,
+        "ssim": 0.5842730402946472
+      },
+      "V3_Course": {
+        "psnr": 21.967792510986328,
+        "ssim": 0.5006215572357178
+      }
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 271529,
+    "stripes": false,
+    "repeat": 1,
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    },
+    "metrics": {
+      "base": {
+        "psnr": 26.492464065551758,
+        "ssim": 0.6401792168617249
+      },
+      "local": {
+        "psnr": 26.492464065551758,
+        "ssim": 0.6401792168617249
+      },
+      "V3_Course": {
+        "psnr": 23.356338500976562,
+        "ssim": 0.5530923008918762
+      }
+    }
+  }
+]

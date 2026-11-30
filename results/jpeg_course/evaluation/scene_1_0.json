@@ -1,0 +1,281 @@
+{
+  "jpeg": [
+    {
+      "image": "flower",
+      "seed": 261225,
+      "repeat": 0,
+      "quality": 55,
+      "subsampling": 2,
+      "stripes": true,
+      "metrics": {
+        "adapted_rgb": {
+          "psnr": 26.980083465576172,
+          "ssim": 0.704613983631134
+        },
+        "adapted_yc": {
+          "psnr": 26.80436897277832,
+          "ssim": 0.6794689297676086
+        },
+        "adapted_yc_stripe": {
+          "psnr": 26.80555534362793,
+          "ssim": 0.6793997287750244
+        },
+        "selected_without_DSP": {
+          "psnr": 23.698894500732422,
+          "ssim": 0.4647422730922699
+        },
+        "V3_Course": {
+          "psnr": 24.073171615600586,
+          "ssim": 0.49488410353660583
+        },
+        "V3_DRUNet": {
+          "psnr": 21.586387634277344,
+          "ssim": 0.34834524989128113
+        },
+        "input": {
+          "psnr": 17.5535888671875,
+          "ssim": 0.19922547042369843
+        }
+      },
+      "matching": {
+        "expected": 2,
+        "detected": 2,
+        "matched": 2,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 1,
+            "frequency_cycles": 0.013993991841424113,
+            "curvature_mae": 0.08816649452722208
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 0,
+            "frequency_cycles": 0.019477536254355388,
+            "curvature_mae": 0.05340327387647004
+          }
+        ]
+      }
+    },
+    {
+      "image": "flower",
+      "seed": 261225,
+      "repeat": 0,
+      "quality": 85,
+      "subsampling": 2,
+      "stripes": true,
+      "metrics": {
+        "adapted_rgb": {
+          "psnr": 27.576541900634766,
+          "ssim": 0.7470563054084778
+        },
+        "adapted_yc": {
+          "psnr": 27.528186798095703,
+          "ssim": 0.7445914149284363
+        },
+        "adapted_yc_stripe": {
+          "psnr": 27.541240692138672,
+          "ssim": 0.7454917430877686
+        },
+        "selected_without_DSP": {
+          "psnr": 24.855361938476562,
+          "ssim": 0.5518618226051331
+        },
+        "V3_Course": {
+          "psnr": 25.718584060668945,
+          "ssim": 0.6218686103820801
+        },
+        "V3_DRUNet": {
+          "psnr": 24.30051040649414,
+          "ssim": 0.4485766589641571
+        },
+        "input": {
+          "psnr": 17.288089752197266,
+          "ssim": 0.1914321780204773
+        }
+      },
+      "matching": {
+        "expected": 2,
+        "detected": 2,
+        "matched": 2,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 1,
+            "frequency_cycles": 0.00569881569426141,
+            "curvature_mae": 0.0638986431118224
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 0,
+            "frequency_cycles": 0.019372013538861296,
+            "curvature_mae": 0.030939880959291417
+          }
+        ]
+      }
+    },
+    {
+      "image": "flower",
+      "seed": 261225,
+      "repeat": 0,
+      "quality": 75,
+      "subsampling": 0,
+      "stripes": true,
+      "metrics": {
+        "adapted_rgb": {
+          "psnr": 27.570419311523438,
+          "ssim": 0.7501640915870667
+        },
+        "adapted_yc": {
+          "psnr": 27.58775520324707,
+          "ssim": 0.7364468574523926
+        },
+        "adapted_yc_stripe": {
+          "psnr": 27.601055145263672,
+          "ssim": 0.7372641563415527
+        },
+        "selected_without_DSP": {
+          "psnr": 24.688861846923828,
+          "ssim": 0.5320303440093994
+        },
+        "V3_Course": {
+          "psnr": 26.293746948242188,
+          "ssim": 0.6864337921142578
+        },
+        "V3_DRUNet": {
+          "psnr": 27.179100036621094,
+          "ssim": 0.6848495006561279
+        },
+        "input": {
+          "psnr": 16.628408432006836,
+          "ssim": 0.1708683967590332
+        }
+      },
+      "matching": {
+        "expected": 2,
+        "detected": 2,
+        "matched": 2,
+        "errors": [
+          {
+            "truth_index": 0,
+            "peak_index": 1,
+            "frequency_cycles": 0.0062167155239851645,
+            "curvature_mae": 0.059261874635844015
+          },
+          {
+            "truth_index": 1,
+            "peak_index": 0,
+            "frequency_cycles": 0.02137148893068006,
+            "curvature_mae": 0.02687786586252579
+          }
+        ]
+      }
+    },
+    {
+      "image": "flower",
+      "seed": 261225,
+      "repeat": 0,
+      "quality": 75,
+      "subsampling": 2,
+      "stripes": false,
+      "metrics": {
+        "adapted_rgb": {
+          "psnr": 27.62181282043457,
+          "ssim": 0.791496753692627
+        },
+        "adapted_yc": {
+          "psnr": 27.670490264892578,
+          "ssim": 0.7873489856719971
+        },
+        "adapted_yc_stripe": {
+          "psnr": 27.68164825439453,
+          "ssim": 0.7870838046073914
+        },
+        "selected_without_DSP": {
+          "psnr": 27.670490264892578,
+          "ssim": 0.7873489856719971
+        },
+        "V3_Course": {
+          "psnr": 27.38787841796875,
+          "ssim": 0.6450387835502625
+        },
+        "V3_DRUNet": {
+          "psnr": 25.788095474243164,
+          "ssim": 0.499755859375
+        },
+        "input": {
+          "psnr": 23.099334716796875,
+          "ssim": 0.36792147159576416
+        }
+      },
+      "matching": {
+        "expected": 0,
+        "detected": 0,
+        "matched": 0,
+        "errors": []
+      }
+    }
+  ],
+  "phase": {
+    "image": "flower",
+    "seed": 261225,
+    "decision": {
+      "accepted": false,
+      "validation_mse_gain": 8.076928298153804e-06,
+      "quadrant_gains": [
+        3.170839079164198e-05,
+        1.0566591433496966e-06,
+        -7.1257250600457585e-06,
+        6.354566443115495e-06
+      ]
+    },
+    "metrics": {
+      "baseline": {
+        "psnr": 33.61995315551758,
+        "ssim": 0.9309337735176086
+      },
+      "candidate": {
+        "psnr": 33.61995315551758,
+        "ssim": 0.9309337735176086
+      }
+    },
+    "before": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 1,
+          "frequency_cycles": 0.0036922362307398823,
+          "curvature_mae": 0.05181383722290552
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 0,
+          "frequency_cycles": 0.015325363793687968,
+          "curvature_mae": 0.023819931799965593
+        }
+      ]
+    },
+    "after": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 1,
+          "frequency_cycles": 0.0036922362307398823,
+          "curvature_mae": 0.05181383722290552
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 0,
+          "frequency_cycles": 0.015325363793687968,
+          "curvature_mae": 0.023819931799965593
+        }
+      ]
+    }
+  }
+}

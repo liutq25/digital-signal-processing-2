@@ -1,0 +1,82 @@
+{
+  "seed": 511,
+  "lock": "dc540e481425b7dad340ea0248a783d378ad1dcf7c880752ad465b16cd882a23",
+  "steps": 480,
+  "trace": [
+    {
+      "step": 80,
+      "mean_mse": {
+        "synthetic_raw": 0.0014925875075277872,
+        "synthetic_fft": 0.0016298062895657496,
+        "real_raw": 0.022949243197217584,
+        "real_fft": 0.022790967545006424,
+        "mixed_raw": 0.01211375922721345,
+        "mixed_fft": 0.012176044861553237
+      }
+    },
+    {
+      "step": 160,
+      "mean_mse": {
+        "synthetic_raw": 0.0013729729296755977,
+        "synthetic_fft": 0.00145415437000338,
+        "real_raw": 0.021314464783063158,
+        "real_fft": 0.021196687855990604,
+        "mixed_raw": 0.011178948477027006,
+        "mixed_fft": 0.011147986966534518
+      }
+    },
+    {
+      "step": 240,
+      "mean_mse": {
+        "synthetic_raw": 0.0012762615544488654,
+        "synthetic_fft": 0.0013955936879938235,
+        "real_raw": 0.020216927787987515,
+        "real_fft": 0.02027103304862976,
+        "mixed_raw": 0.011507140417234041,
+        "mixed_fft": 0.01154818974318914
+      }
+    },
+    {
+      "step": 320,
+      "mean_mse": {
+        "synthetic_raw": 0.0012962610548129306,
+        "synthetic_fft": 0.0013662157871294767,
+        "real_raw": 0.019896804762538522,
+        "real_fft": 0.019776197930332272,
+        "mixed_raw": 0.011786492960527539,
+        "mixed_fft": 0.011749757500365377
+      }
+    },
+    {
+      "step": 400,
+      "mean_mse": {
+        "synthetic_raw": 0.00117204012167349,
+        "synthetic_fft": 0.0012917739572003485,
+        "real_raw": 0.018278037052368745,
+        "real_fft": 0.018283442500978707,
+        "mixed_raw": 0.009872576201451011,
+        "mixed_fft": 0.009928453070460818
+      }
+    },
+    {
+      "step": 480,
+      "mean_mse": {
+        "synthetic_raw": 0.0011907278174476232,
+        "synthetic_fft": 0.0014031930746568832,
+        "real_raw": 0.01819259613403119,
+        "real_fft": 0.018212646868778392,
+        "mixed_raw": 0.011249223098275252,
+        "mixed_fft": 0.011404301860602572
+      }
+    }
+  ],
+  "seconds_this_session": 306.45123280000007,
+  "weights": {
+    "synthetic_raw": "b595c68bf063c6f21fae9e30f8a9303f8aa15f719ed3ae7e77549231a86f83c3",
+    "synthetic_fft": "0f67139bf94d616235cc264c1af2031650f85680e5cd5bce6e19234cec91d037",
+    "real_raw": "9c10099b4a85b902e7df605a5bd39b859bea06ebd170bc1be65393f11e58600d",
+    "real_fft": "33cb84bfad07438920ae9a0e3c14212f1e9a1a0916cfa6ed86b75024eca9893c",
+    "mixed_raw": "9a66d64ec5bcde38656d4d64c33b45bb1a6a92c0b70328b738682c3d7750504a",
+    "mixed_fft": "794c0cbbbb7682ddf311b8502e815659da6751e910668faab3ace1b04f885bd9"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "purpose": "Estimate the effect of captured versus synthetic degradation after matching the RGB error energy on each identical training target.",
+  "rank_salt": "moire-strength-20261125-v1",
+  "test_count": 36,
+  "split": "Use the original 84 UHDM training scenes and their 84 fixed external layers. Keep the original 28 validation scenes. Draw fresh official UHDM test IDs by ascending sha256(salt|id), excluding all previous test IDs and source spot checks. Reject repeated reference SHA or near-duplicates by the previous whole-image plus center pHash rule, repeated raw files or unequal paired dimensions. Replace structural exclusions in rank order only. Retry download failures.",
+  "strength": "Four observations per clean center crop. Real-high is the original capture, synthetic-low is the original generator at gain 0.15. Synthetic-high uses the identical layer with only the gain of the original linear-light multiplication changed until its 8-bit RGB PSNR equals real-high. Real-low attenuates the captured residual in displayed RGB to match synthetic-low. Quantize to 8 bits. Calibrate using training targets only; each high/low label is relative to that scene.",
+  "fft": "Use the original frozen local Fourier preprocessing. Keep the historical real-high and synthetic-low CNN inputs. For the two new arms, also match the post-FFT CNN input PSNR by a scalar on its filtered residual relative to its training target, followed by 8-bit rounding and clipping. Raw-CNN comparisons omit this second calibration and independently check the finding. Record pre/post corrections and patch severity mismatch.",
+  "match_tolerance_db": 0.05,
+  "budget": "Same B_511 starting weights, 480 steps, exact eight 64x64 patch coordinates/augmentations per step, AdamW, loss and cosine schedule as the previous ablation. Seeds [511,733,947]. Reuse verified historical high-real and low-synthetic weights in each preprocessing mode; train high-synthetic and low-real in each mode. No tuning or early stopping.",
+  "arms": ["real_high","synthetic_high","real_low","synthetic_low"],
+  "modes": ["raw","fft"],
+  "seeds": [511,733,947],
+  "primary": "New UHDM test mean paired RGB PSNR difference: real_high minus synthetic_high with FFT, first averaged over the three schedules within each scene. 95% percentile interval over 10000 scene bootstraps, seed 511. Report signs and seed means. An interval crossing zero is inconclusive about superiority, not evidence of equivalence.",
+  "secondary": "On the same new test scenes compare the original unmatched gap, both sources at low severity, within-source severity effects, source-by-strength interaction and the corresponding raw-input contrasts. Compare input and original B_511. Compute SSIM, mean-color and centered spatial errors. Validate all eight recipes on the old 28 validation scenes; no test-based choice. Deployment uses the validation PSNR winner and seed 511. The 24 previously examined Enrico noisy/clean screens and two registered user photo details are reuse-based diagnostic controls: score the four FFT recipes at seed 511 and the selected recipe if different. No new device claim.",
+  "figures": "Plot all primary differences, show the lower median and worst new scene ordered by difference then ID; render all images at seed 511. Show identical-location text crops on the two user photographs."
+}

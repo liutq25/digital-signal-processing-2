@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "ranking": "Sort complete public pairs by SHA256 of UTF-8 course-screen-v1|<dataset>|<id>, then take the first 30. IDs retain the archive's zero padding.",
+  "target_per_domain": 30,
+  "uhdm": {"split": "test/test", "excluded": ["0000", "0001", "0002"], "source": "https://xinyu-andy.github.io/uhdm-page/", "revision": "9b06328be55fbc609c6bb1d60ddc3fdab179c4b2"},
+  "lcdmoire": {"split": "validation", "source": "https://arxiv.org/abs/1911.02498"},
+  "region": "Infer on the central 1024 x 1024 native pixels of both paired images. If smaller, use the common native area up to 1024 per axis. No scale, registration, colour fitting or annotated ROI.",
+  "primary": "Per domain, arithmetic mean of within-pair RGB PSNR differences: frozen automatic screen DSP + bounded D_511 CNN minus input.",
+  "secondary": "RGB SSIM, image-level gains/losses/ties; same-pair comparisons against chroma blur, native DSP alone, matched bounded CNN alone, standalone B_511 CNN and previous global cubic DSP + D_511.",
+  "uncertainty": "Percentile 95% paired image bootstrap, 10000 draws with seed 511. Intervals are per contrast, conditional on sampled pairs, not device-level uncertainty.",
+  "figures": "For each domain show the lower-median and smallest hybrid-minus-input PSNR differences. Also show the distribution of all differences.",
+  "integrity": "Pin archive members and hashes before inference. Record all missing IDs; no substitution based on outputs. Never use a digital reference as network input or for parameter selection.",
+  "unavailable_source": "If the original synthetic split cannot be retrieved publicly, record the failure. Label any other corpus or simulation separately."
+}

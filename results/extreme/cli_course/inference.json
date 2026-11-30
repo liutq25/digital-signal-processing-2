@@ -1,0 +1,229 @@
+{
+  "method": "censored_joint",
+  "cnn": "course",
+  "peaks": [
+    {
+      "peak_ratio": 23.642561869312892,
+      "conditional_validation_mse_reduction": 0.011347173815979501,
+      "joint_condition": 31.081389764655754,
+      "conditional_block_mse_reductions": [
+        0.01109325218217607,
+        0.011795329353599997,
+        0.011408560514735176,
+        0.011097717817679077
+      ],
+      "initialization": "single_peak",
+      "accepted_group_size": 1,
+      "optimizer_success": true,
+      "optimizer_iterations": 21,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.9989488498853589,
+        0.998970928170545,
+        0.997057545082579,
+        0.9975563949087144
+      ],
+      "ky": 10.494531428471262,
+      "kx": -8.601774123494371,
+      "fy": 0.06137152882146937,
+      "fx": -0.03360068016989989,
+      "qyy": -0.617474627980902,
+      "qxx": 2.1745848732437465,
+      "qxy": 0.3610123299128348,
+      "amplitude_rgb": [
+        0.14026603494415313,
+        0.17660933742298374,
+        0.13733959219705644
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 26,
+      "joint_fit_samples": 43776
+    },
+    {
+      "peak_ratio": 22.61436254231373,
+      "conditional_validation_mse_reduction": 0.008191246191298573,
+      "joint_condition": 31.08356829160628,
+      "conditional_block_mse_reductions": [
+        0.00852304994483117,
+        0.007809179131733207,
+        0.008243258861920656,
+        0.008181579624246385
+      ],
+      "initialization": "single_peak",
+      "accepted_group_size": 1,
+      "optimizer_success": true,
+      "optimizer_iterations": 28,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.9952974076008761,
+        0.9954231432196506,
+        0.998256140358079,
+        0.9958427865141328
+      ],
+      "ky": 22.521490939659497,
+      "kx": -18.591223183582418,
+      "fy": 0.13170462537812572,
+      "fx": -0.07262196556086882,
+      "qyy": -1.8017125068341677,
+      "qxx": -0.3656529801512568,
+      "qxy": -0.4318102873802811,
+      "amplitude_rgb": [
+        0.13890780543796863,
+        0.10763850942482496,
+        0.140833373547723
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 26,
+      "joint_fit_samples": 43776
+    },
+    {
+      "peak_ratio": 18.97079112412651,
+      "conditional_validation_mse_reduction": 0.0067921629494468935,
+      "joint_condition": 31.087588878348004,
+      "conditional_block_mse_reductions": [
+        0.0077365519029165206,
+        0.007684611902474298,
+        0.007325028842590696,
+        0.004401722362026621
+      ],
+      "initialization": "single_peak",
+      "accepted_group_size": 1,
+      "optimizer_success": true,
+      "optimizer_iterations": 35,
+      "fit_samples": 20000,
+      "validation_samples": 8000,
+      "coherent_blocks": 4,
+      "block_cosines": [
+        0.9926411776825098,
+        0.9934281867228433,
+        0.996579171646573,
+        0.9942220127550255
+      ],
+      "ky": 20.967678860711498,
+      "kx": -17.91750617815647,
+      "fy": 0.12261800503340058,
+      "fx": -0.0699902585084237,
+      "qyy": 2.569815487414267,
+      "qxx": -1.781645562109248,
+      "qxy": 0.7379639317890114,
+      "amplitude_rgb": [
+        0.17803202995548773,
+        0.07081933844447552,
+        0.07271121251153854
+      ],
+      "joint_optimizer_success": true,
+      "joint_iterations": 26,
+      "joint_fit_samples": 43776
+    }
+  ],
+  "strength": 1.0,
+  "tile_size": 64,
+  "cnn_provenance": "locally trained course CNN",
+  "sigma": 0.1910782754421234,
+  "refinement": {
+    "initial_sigma": 0.1753797084093094,
+    "sigma": 0.1910782754421234,
+    "iterations": 4,
+    "noise_estimator": {
+      "method": "predicted_middle_Haar_MAD",
+      "samples": 18708,
+      "margin": 0.25
+    },
+    "endpoint_fraction": 0.11790326510721248,
+    "history": [
+      {
+        "iteration": 1,
+        "change_rms": 0.018232936039566994,
+        "amplitude_rgb": [
+          [
+            0.1490831770449867,
+            0.19279780486345852,
+            0.15296532639874566
+          ],
+          [
+            0.14881888327797455,
+            0.11848062918256344,
+            0.15643673804738145
+          ],
+          [
+            0.1905156646224616,
+            0.07649501947300083,
+            0.0840183355456805
+          ]
+        ],
+        "conditional_variance_mean": 0.001005039134081422
+      },
+      {
+        "iteration": 2,
+        "change_rms": 0.0031946718227118254,
+        "amplitude_rgb": [
+          [
+            0.1493032452105416,
+            0.1948610596403748,
+            0.1561206834140284
+          ],
+          [
+            0.1494775001240868,
+            0.11982364807914342,
+            0.1598674331839469
+          ],
+          [
+            0.1916229357192173,
+            0.07736158355546283,
+            0.08713167428565982
+          ]
+        ],
+        "conditional_variance_mean": 0.0011705467801263656
+      },
+      {
+        "iteration": 3,
+        "change_rms": 0.0008002452086657286,
+        "amplitude_rgb": [
+          [
+            0.14896801253081887,
+            0.1951409155640179,
+            0.15700337435093617
+          ],
+          [
+            0.14961044142758648,
+            0.12000350040084891,
+            0.16079191390015363
+          ],
+          [
+            0.1914769355161673,
+            0.07772098426291482,
+            0.08812659513247863
+          ]
+        ],
+        "conditional_variance_mean": 0.0011997981472593804
+      },
+      {
+        "iteration": 4,
+        "change_rms": 0.00027995850541628897,
+        "amplitude_rgb": [
+          [
+            0.14864691211513256,
+            0.19511504529680884,
+            0.15721735667903905
+          ],
+          [
+            0.14965431951058003,
+            0.120020612890162,
+            0.1611045585336785
+          ],
+          [
+            0.19126526387885875,
+            0.07792645479293359,
+            0.08851941511331757
+          ]
+        ],
+        "conditional_variance_mean": 0.0012061689133977117
+      }
+    ],
+    "iterations_run": 4
+  }
+}

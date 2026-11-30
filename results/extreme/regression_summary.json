@@ -1,0 +1,83 @@
+{
+  "complete": true,
+  "n": 38,
+  "groups": [
+    {
+      "mode": "clipped_close",
+      "n": 38,
+      "images": 19,
+      "metrics": {
+        "Input": {
+          "psnr": 14.176754675413433,
+          "ssim": 0.18260012606256887
+        },
+        "V2_DRUNet": {
+          "psnr": 27.518274457831133,
+          "ssim": 0.7769733087012642
+        },
+        "Sigma_only": {
+          "psnr": 27.675107253225224,
+          "ssim": 0.7965539835001293
+        },
+        "Censored_old_sigma": {
+          "psnr": 28.384390931380423,
+          "ssim": 0.7499309040998158
+        },
+        "Optimized_DRUNet": {
+          "psnr": 29.916609964872663,
+          "ssim": 0.8376960205404382
+        },
+        "Optimized_CourseCNN": {
+          "psnr": 27.409789336355107,
+          "ssim": 0.7369325176665658
+        },
+        "V2_CourseCNN": {
+          "psnr": 26.065219327023154,
+          "ssim": 0.7193827676145654
+        }
+      },
+      "seconds": {
+        "V2_DRUNet": 2.014433805264018,
+        "Sigma_only": 1.971116028949741,
+        "Censored_old_sigma": 5.573289660533192,
+        "Optimized_DRUNet": 6.36660245000109,
+        "Optimized_CourseCNN": 1.2211745368396423,
+        "V2_CourseCNN": 1.0091177657948145
+      },
+      "gains": {
+        "Optimized_DRUNet_vs_V2_DRUNet": {
+          "mean": 2.3983355070415295,
+          "image_bootstrap95": [
+            1.615422981663754,
+            3.312287354469299
+          ],
+          "min": 0.26998138427734375,
+          "max": 8.780372619628906,
+          "wins_over_point1": 38,
+          "losses_below_minus_point1": 0
+        },
+        "Optimized_CourseCNN_vs_V2_CourseCNN": {
+          "mean": 1.3445700093319541,
+          "image_bootstrap95": [
+            0.8934541150143271,
+            1.94172581873442
+          ],
+          "min": 0.21683502197265625,
+          "max": 5.613943099975586,
+          "wins_over_point1": 38,
+          "losses_below_minus_point1": 0
+        }
+      },
+      "detection": {
+        "expected": 90,
+        "detected": 90,
+        "matched": 90
+      },
+      "noise_mae": {
+        "sigma_estimate": 0.015568083922990946,
+        "middle_sigma": 0.0028474857863442444
+      }
+    }
+  ],
+  "scope": "Exposed scene identities; regression or new-noise verification, not new-image confirmation"
+}

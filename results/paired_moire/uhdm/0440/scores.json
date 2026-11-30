@@ -1,0 +1,96 @@
+{
+  "run": {
+    "lock_sha256": "30690cd021cb5a1b1ee425a21591b2ba7c6b9b934fff47e74961bb740d575f38",
+    "manifest_sha256": "c550f23df3cfcb93cdce82fff3556030aab665ae1a112f05f299f055dd76a65f",
+    "dataset": "uhdm"
+  },
+  "id": "0440",
+  "crop": [
+    1408,
+    568,
+    2432,
+    1592
+  ],
+  "input_sha256": "03cb1327b37c25940cc4b47c78646fe6101a1c69fb17bd2a509a7fcb0e2fdb5b",
+  "reference_sha256": "f6909dd57e106eeb216ec9bee1066546ca6dfcb0e6ad1ecf4ecd5efbded3e08c",
+  "restored_sha256": "92a94666660da4142293bc8cb1f55ebb9bfb563689046de896e5c3e11bfb366e",
+  "scores": {
+    "input": {
+      "psnr": 18.991863250732422,
+      "ssim": 0.4067293405532837,
+      "palette_mae": 28.083004228659245,
+      "edge_mae": 32.14769907111962
+    },
+    "chroma_blur": {
+      "psnr": 19.016845703125,
+      "ssim": 0.41210106015205383,
+      "palette_mae": 31.857348571551384,
+      "edge_mae": 33.96020097041157
+    },
+    "cnn": {
+      "psnr": 19.048980712890625,
+      "ssim": 0.44727596640586853,
+      "palette_mae": 28.083466318487357,
+      "edge_mae": 32.146777281429486
+    },
+    "dsp": {
+      "psnr": 19.193933486938477,
+      "ssim": 0.41953060030937195,
+      "palette_mae": 28.06514391948891,
+      "edge_mae": 32.1404361787259
+    },
+    "screen": {
+      "psnr": 19.251415252685547,
+      "ssim": 0.46311697363853455,
+      "palette_mae": 28.065595263041946,
+      "edge_mae": 32.13872428358708
+    },
+    "standalone": {
+      "psnr": 23.392898559570312,
+      "ssim": 0.8132181763648987,
+      "palette_mae": 23.124592313189442,
+      "edge_mae": 25.29320002836276
+    },
+    "previous_global": {
+      "psnr": 20.51559066772461,
+      "ssim": 0.800771176815033,
+      "palette_mae": 26.55260570304818,
+      "edge_mae": 30.01738231987115
+    }
+  },
+  "screen_record": {
+    "accepted": true,
+    "octaves": [
+      {
+        "scale": 1,
+        "windows": 1089,
+        "accepted_windows": 7
+      },
+      {
+        "scale": 2,
+        "windows": 289,
+        "accepted_windows": 166
+      },
+      {
+        "scale": 4,
+        "windows": 81,
+        "accepted_windows": 61
+      },
+      {
+        "scale": 8,
+        "windows": 25,
+        "accepted_windows": 0
+      },
+      {
+        "scale": 16,
+        "windows": 9,
+        "accepted_windows": 0
+      }
+    ],
+    "window_pixels": 64,
+    "hop_pixels": 32,
+    "reason": "local chromatic peaks",
+    "cnn_support_mean": 0.5657783150672913
+  },
+  "previous_global_peaks": 0
+}

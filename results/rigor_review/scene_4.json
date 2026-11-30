@@ -1,0 +1,528 @@
+[
+  {
+    "image": "hubble_deep_field",
+    "seed": 261528,
+    "repeat": 0,
+    "quality": 55,
+    "subsampling": 2,
+    "stripes": true,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 27.193681716918945,
+        "ssim": 0.6775427460670471
+      },
+      "adapted_yc": {
+        "psnr": 27.162139892578125,
+        "ssim": 0.6758853793144226
+      },
+      "adapted_yc_stripe": {
+        "psnr": 27.158451080322266,
+        "ssim": 0.675567626953125
+      },
+      "selected_without_DSP": {
+        "psnr": 24.601512908935547,
+        "ssim": 0.5187961459159851
+      },
+      "V3_Course": {
+        "psnr": 24.11088752746582,
+        "ssim": 0.5622009634971619
+      },
+      "V3_DRUNet": {
+        "psnr": 22.929018020629883,
+        "ssim": 0.4717933237552643
+      },
+      "input": {
+        "psnr": 19.750459671020508,
+        "ssim": 0.3449418842792511
+      },
+      "single_original_rgb": {
+        "psnr": 23.596351623535156,
+        "ssim": 0.544387698173523
+      },
+      "single_adapted_rgb": {
+        "psnr": 27.193681716918945,
+        "ssim": 0.6775427460670471
+      },
+      "DSP_only": {
+        "psnr": 22.35407257080078,
+        "ssim": 0.45006394386291504
+      }
+    },
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.005808010472058421,
+          "curvature_mae": 0.06130611594168587
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.03170245743726501,
+          "curvature_mae": 0.07069292178625093
+        }
+      ]
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261528,
+    "repeat": 0,
+    "quality": 85,
+    "subsampling": 2,
+    "stripes": true,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 27.681503295898438,
+        "ssim": 0.6997658610343933
+      },
+      "adapted_yc": {
+        "psnr": 27.72747230529785,
+        "ssim": 0.7018453478813171
+      },
+      "adapted_yc_stripe": {
+        "psnr": 27.71715545654297,
+        "ssim": 0.7004079222679138
+      },
+      "selected_without_DSP": {
+        "psnr": 25.211566925048828,
+        "ssim": 0.5384699702262878
+      },
+      "V3_Course": {
+        "psnr": 25.701576232910156,
+        "ssim": 0.6655300259590149
+      },
+      "V3_DRUNet": {
+        "psnr": 24.516399383544922,
+        "ssim": 0.561732828617096
+      },
+      "input": {
+        "psnr": 19.35247230529785,
+        "ssim": 0.34001049399375916
+      },
+      "single_original_rgb": {
+        "psnr": 24.244247436523438,
+        "ssim": 0.6145310997962952
+      },
+      "single_adapted_rgb": {
+        "psnr": 27.681503295898438,
+        "ssim": 0.6997658610343933
+      },
+      "DSP_only": {
+        "psnr": 22.157711029052734,
+        "ssim": 0.4453810155391693
+      }
+    },
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.01702218439493178,
+          "curvature_mae": 0.0744278914859091
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.015985815454454842,
+          "curvature_mae": 0.05588204145054535
+        }
+      ]
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261528,
+    "repeat": 0,
+    "quality": 75,
+    "subsampling": 0,
+    "stripes": true,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 27.729711532592773,
+        "ssim": 0.7013671398162842
+      },
+      "adapted_yc": {
+        "psnr": 27.93067741394043,
+        "ssim": 0.7159998416900635
+      },
+      "adapted_yc_stripe": {
+        "psnr": 27.922176361083984,
+        "ssim": 0.714776337146759
+      },
+      "selected_without_DSP": {
+        "psnr": 25.104034423828125,
+        "ssim": 0.5415861010551453
+      },
+      "V3_Course": {
+        "psnr": 26.200366973876953,
+        "ssim": 0.694871723651886
+      },
+      "V3_DRUNet": {
+        "psnr": 26.378246307373047,
+        "ssim": 0.6999176144599915
+      },
+      "input": {
+        "psnr": 18.76104736328125,
+        "ssim": 0.30897974967956543
+      },
+      "single_original_rgb": {
+        "psnr": 24.230653762817383,
+        "ssim": 0.6252978444099426
+      },
+      "single_adapted_rgb": {
+        "psnr": 27.729711532592773,
+        "ssim": 0.7013671398162842
+      },
+      "DSP_only": {
+        "psnr": 21.198192596435547,
+        "ssim": 0.3924516439437866
+      }
+    },
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.01676777167377681,
+          "curvature_mae": 0.06775559639608178
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.015650264584105556,
+          "curvature_mae": 0.0472719148813725
+        }
+      ]
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261528,
+    "repeat": 0,
+    "quality": 75,
+    "subsampling": 2,
+    "stripes": false,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 26.500946044921875,
+        "ssim": 0.5923707485198975
+      },
+      "adapted_yc": {
+        "psnr": 26.482364654541016,
+        "ssim": 0.5890569686889648
+      },
+      "adapted_yc_stripe": {
+        "psnr": 26.46898651123047,
+        "ssim": 0.5874180793762207
+      },
+      "selected_without_DSP": {
+        "psnr": 26.482364654541016,
+        "ssim": 0.5890569686889648
+      },
+      "V3_Course": {
+        "psnr": 28.404483795166016,
+        "ssim": 0.7507303357124329
+      },
+      "V3_DRUNet": {
+        "psnr": 29.147594451904297,
+        "ssim": 0.774071455001831
+      },
+      "input": {
+        "psnr": 24.412038803100586,
+        "ssim": 0.518974781036377
+      },
+      "single_original_rgb": {
+        "psnr": 27.677499771118164,
+        "ssim": 0.7091891169548035
+      },
+      "single_adapted_rgb": {
+        "psnr": 26.500946044921875,
+        "ssim": 0.5923707485198975
+      },
+      "DSP_only": {
+        "psnr": 24.412038803100586,
+        "ssim": 0.518974781036377
+      }
+    },
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261529,
+    "repeat": 1,
+    "quality": 55,
+    "subsampling": 2,
+    "stripes": true,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 23.025819778442383,
+        "ssim": 0.5259363055229187
+      },
+      "adapted_yc": {
+        "psnr": 23.126644134521484,
+        "ssim": 0.5320707559585571
+      },
+      "adapted_yc_stripe": {
+        "psnr": 23.150556564331055,
+        "ssim": 0.5351950526237488
+      },
+      "selected_without_DSP": {
+        "psnr": 21.37701416015625,
+        "ssim": 0.3623344898223877
+      },
+      "V3_Course": {
+        "psnr": 20.510452270507812,
+        "ssim": 0.4231174886226654
+      },
+      "V3_DRUNet": {
+        "psnr": 18.638973236083984,
+        "ssim": 0.2811310887336731
+      },
+      "input": {
+        "psnr": 15.781083106994629,
+        "ssim": 0.18785081803798676
+      },
+      "single_original_rgb": {
+        "psnr": 19.44902801513672,
+        "ssim": 0.3806104362010956
+      },
+      "single_adapted_rgb": {
+        "psnr": 23.025819778442383,
+        "ssim": 0.5259363055229187
+      },
+      "DSP_only": {
+        "psnr": 17.292510986328125,
+        "ssim": 0.23621974885463715
+      }
+    },
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.032654751642028315,
+          "curvature_mae": 0.04479238451084688
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.020280445859097388,
+          "curvature_mae": 0.05481989077598363
+        }
+      ]
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261529,
+    "repeat": 1,
+    "quality": 85,
+    "subsampling": 2,
+    "stripes": true,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 23.685596466064453,
+        "ssim": 0.5623507499694824
+      },
+      "adapted_yc": {
+        "psnr": 23.81742286682129,
+        "ssim": 0.5658941864967346
+      },
+      "adapted_yc_stripe": {
+        "psnr": 23.830625534057617,
+        "ssim": 0.5672723650932312
+      },
+      "selected_without_DSP": {
+        "psnr": 21.890962600708008,
+        "ssim": 0.37729740142822266
+      },
+      "V3_Course": {
+        "psnr": 21.49593162536621,
+        "ssim": 0.4991961419582367
+      },
+      "V3_DRUNet": {
+        "psnr": 19.85348892211914,
+        "ssim": 0.33578798174858093
+      },
+      "input": {
+        "psnr": 15.446512222290039,
+        "ssim": 0.18093383312225342
+      },
+      "single_original_rgb": {
+        "psnr": 19.94229507446289,
+        "ssim": 0.43325135111808777
+      },
+      "single_adapted_rgb": {
+        "psnr": 23.685596466064453,
+        "ssim": 0.5623507499694824
+      },
+      "DSP_only": {
+        "psnr": 17.08098030090332,
+        "ssim": 0.22970736026763916
+      }
+    },
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.01588769451512444,
+          "curvature_mae": 0.02928596232995867
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.005736219165142699,
+          "curvature_mae": 0.032594534593052504
+        }
+      ]
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261529,
+    "repeat": 1,
+    "quality": 75,
+    "subsampling": 0,
+    "stripes": true,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 23.67112159729004,
+        "ssim": 0.5611047148704529
+      },
+      "adapted_yc": {
+        "psnr": 23.3663272857666,
+        "ssim": 0.5576815009117126
+      },
+      "adapted_yc_stripe": {
+        "psnr": 23.375492095947266,
+        "ssim": 0.5586689710617065
+      },
+      "selected_without_DSP": {
+        "psnr": 21.610944747924805,
+        "ssim": 0.37348511815071106
+      },
+      "V3_Course": {
+        "psnr": 22.287940979003906,
+        "ssim": 0.5116194486618042
+      },
+      "V3_DRUNet": {
+        "psnr": 22.517499923706055,
+        "ssim": 0.5314149260520935
+      },
+      "input": {
+        "psnr": 14.123222351074219,
+        "ssim": 0.142151340842247
+      },
+      "single_original_rgb": {
+        "psnr": 19.769163131713867,
+        "ssim": 0.4675939083099365
+      },
+      "single_adapted_rgb": {
+        "psnr": 23.67112159729004,
+        "ssim": 0.5611047148704529
+      },
+      "DSP_only": {
+        "psnr": 15.368169784545898,
+        "ssim": 0.17112326622009277
+      }
+    },
+    "matching": {
+      "expected": 2,
+      "detected": 2,
+      "matched": 2,
+      "errors": [
+        {
+          "truth_index": 0,
+          "peak_index": 0,
+          "frequency_cycles": 0.018116781198763934,
+          "curvature_mae": 0.016975052572681948
+        },
+        {
+          "truth_index": 1,
+          "peak_index": 1,
+          "frequency_cycles": 0.0007970143150059736,
+          "curvature_mae": 0.03021437286915703
+        }
+      ]
+    }
+  },
+  {
+    "image": "hubble_deep_field",
+    "seed": 261529,
+    "repeat": 1,
+    "quality": 75,
+    "subsampling": 2,
+    "stripes": false,
+    "metrics": {
+      "adapted_rgb": {
+        "psnr": 26.571796417236328,
+        "ssim": 0.6384821534156799
+      },
+      "adapted_yc": {
+        "psnr": 26.542221069335938,
+        "ssim": 0.6377736926078796
+      },
+      "adapted_yc_stripe": {
+        "psnr": 26.54160499572754,
+        "ssim": 0.6381056904792786
+      },
+      "selected_without_DSP": {
+        "psnr": 26.542221069335938,
+        "ssim": 0.6377736926078796
+      },
+      "V3_Course": {
+        "psnr": 23.518634796142578,
+        "ssim": 0.5558697581291199
+      },
+      "V3_DRUNet": {
+        "psnr": 21.918441772460938,
+        "ssim": 0.4041297137737274
+      },
+      "input": {
+        "psnr": 18.582012176513672,
+        "ssim": 0.26785269379615784
+      },
+      "single_original_rgb": {
+        "psnr": 22.436450958251953,
+        "ssim": 0.5000395178794861
+      },
+      "single_adapted_rgb": {
+        "psnr": 26.571796417236328,
+        "ssim": 0.6384821534156799
+      },
+      "DSP_only": {
+        "psnr": 18.582012176513672,
+        "ssim": 0.26785269379615784
+      }
+    },
+    "matching": {
+      "expected": 0,
+      "detected": 0,
+      "matched": 0,
+      "errors": []
+    }
+  }
+]

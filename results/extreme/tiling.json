@@ -1,0 +1,84 @@
+{
+  "complete": true,
+  "cases": [
+    {
+      "shape": [
+        401,
+        473,
+        3
+      ],
+      "seed": 345,
+      "tile_size": 128,
+      "halo": 192,
+      "full_seconds": 2.2279748000437394,
+      "v2_tiled_seconds": 22.079762500012293,
+      "optimized_tiled_seconds": 2.250196099979803,
+      "speedup": 9.812372575088222,
+      "max_error": 0.0,
+      "v2_cnn_calls": 16,
+      "optimized_info": {
+        "cnn_calls": 1,
+        "input_limit": 512,
+        "max_input_shape": [
+          401,
+          473
+        ],
+        "context_boxes": [
+          [
+            0,
+            401,
+            0,
+            473
+          ]
+        ],
+        "note": "Interior core width is tile_size; boundary cores reuse unused halo budget. CNN context bound is unchanged."
+      }
+    },
+    {
+      "shape": [
+        512,
+        768,
+        3
+      ],
+      "seed": 7621,
+      "tile_size": 128,
+      "halo": 192,
+      "full_seconds": 4.535729700000957,
+      "v2_tiled_seconds": 45.02954850002425,
+      "optimized_tiled_seconds": 9.01948789996095,
+      "speedup": 4.992472854275818,
+      "max_error": 0.0,
+      "v2_cnn_calls": 24,
+      "optimized_info": {
+        "cnn_calls": 3,
+        "input_limit": 512,
+        "max_input_shape": [
+          512,
+          512
+        ],
+        "context_boxes": [
+          [
+            0,
+            512,
+            0,
+            512
+          ],
+          [
+            0,
+            512,
+            128,
+            640
+          ],
+          [
+            0,
+            512,
+            256,
+            768
+          ]
+        ],
+        "note": "Interior core width is tile_size; boundary cores reuse unused halo budget. CNN context bound is unchanged."
+      }
+    }
+  ],
+  "scope": "Two CPU single-run diagnostics after warm-up; not a hardware-independent speed claim"
+}

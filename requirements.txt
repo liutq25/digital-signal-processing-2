@@ -1,0 +1,16 @@
+# Tested on Python 3.13.5 (Windows 11 x64 CPU)
+torch>=2.6
+numpy>=2.1
+opencv-python>=4.10
+scipy>=1.15
+scikit-image>=0.25
+matplotlib>=3.10
+pillow>=11.0
+# Traditional denoiser baseline (benchmark_extensions.py):
+bm3d>=4.0
+# Profiling, thread control, dataset download, and Word thesis generation:
+psutil>=5.9
+threadpoolctl>=3.5
+requests>=2.32
+python-docx>=1.2
+python-pptx>=1.0
