@@ -14,7 +14,14 @@ $env:MKL_THREADING_LAYER='SEQUENTIAL'
 python restore_rank2.py --noisy results/cubic/examples/CV/input.jpg --out results/my_rank2
 ```
 
-运行完整单元测试前，执行 `python download_drunet.py` 下载并核对历史 DRUNet 基线权重。源码、课程权重、数据清单、逐场景 JSON、论文和答辩稿均随 Git 提交。完整离线图库、训练缓存、外部样本与浮点观测可从本版本的实验附件恢复；将 ZIP 解压到项目根目录即可保留原有相对路径。仓库外的昆虫原图库仍需通过下文的 `DSP_INSECT_DATA` 指定。
+运行完整单元测试前，执行 `python download_drunet.py` 下载并核对历史 DRUNet 基线权重。源码、课程权重、数据清单、逐场景 JSON、论文和答辩稿均随 Git 提交。仓库外的昆虫原图库需通过下文的 `DSP_INSECT_DATA` 指定。
+
+完整离线图库、浮点观测、训练缓存、外部样本和 ESDNet 基线权重随[实验附件](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-project-v1)提供。每个 ZIP 均可独立解压，`asset-manifest.json` 记录各包的 SHA-256、字节数和文件数。使用已登录的 GitHub CLI 可在项目根目录恢复附件。
+
+```powershell
+gh release download course-project-v1 --pattern '*.zip' --dir ../dsp-course-assets
+Get-ChildItem ../dsp-course-assets -Filter '*.zip' | ForEach-Object { Expand-Archive -LiteralPath $_.FullName -DestinationPath . -Force }
+```
 
 ## 结题汇报总览（按验收主线）
 
