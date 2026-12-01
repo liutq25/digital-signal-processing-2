@@ -47,6 +47,26 @@ P9 仍有 5 图退步。两组均为已检查过的测试样本，结果属于�
 
 ## 复现
 
+### 冻结阈值后的外部复核
+
+沿用部署权重、种子 511 和 8 灰阶上限，对 Sun 等人补充材料第 7–16 页的所有 40 行进行复核。每行直接提取输入图、参考图的嵌入像素，均为 142×142，全部符合两图同尺寸规则。它们与先前 P9 样本没有相同的输入或参考像素摘要。论文列出采集设备，展示页未标注每张图的机型，以下只汇总展示样本。[论文表 III](https://yujingsun.github.io/publications/imageDemoire.pdf) · [原始展示页](https://yujingsun.github.io/suppMaterials/imageDemoire.pdf)
+
+始终采用网络输出时，平均 PSNR 比输入低 1.63 dB；启用颜色保护后低 1.54 dB。保护开关放行 39 对，其中 2 对改善，37 对退步，最差下降 4.86 dB。单独运行同一管线的局部频谱前端时，25 张图的像素完全不变，40 对的平均差为 −0.027 dB。显示尺寸下的结果将主要退步定位到前端之后的网络处理。判断新设备上是否应当采用网络输出，仍需原生图像和逐设备验证。[逐图决策及误差](tip2018_panels.json)
+
+### 原生 UHDM 文件进出耗时
+
+使用本地 `data/uhdm_screen_test/sources.json` 中编号 0000–0002 的全部 3 对照片，分别取 1920×1080 的原生中央裁剪和完整的 3840×2160 像素。两档都用相同方式准备无损 RGB PNG，每图每档启动一次全新拍屏 CLI 进程。计时从启动 Python 到进程完成，包括载入模型、局部频谱处理、分块 CNN、颜色决策和 PNG 读写。裁剪、准备输入和对照参考图评分在计时之外。机器为 i9-13900H，PyTorch 4 线程，系统文件缓存未清空。
+
+| 场景 | 1080p 耗时 | 4K 耗时 | 1080p / 4K 相对输入的 PSNR |
+|---|---:|---:|---:|
+| [0000](native_resolution/0000.json) | 11.44 秒 | 29.55 秒 | 0.00 / 0.00 dB，两档均旁路 |
+| [0001](native_resolution/0001.json) | 11.49 秒 | 31.15 秒 | +1.72 / +1.85 dB |
+| [0002](native_resolution/0002.json) | 10.82 秒 | 27.64 秒 | +0.93 / +0.35 dB |
+
+每个尺寸仅有三次测量，报告中位数与逐图耗时。中央裁剪与整图的可见内容不同。旁路决策也要先计算候选图，仍会产生推理开销。
+
+### 命令
+
 在项目根目录运行。仅执行第一条 Python 命令即可从归档数据重算 UHDM；增加 PDF 参数将同时运行独立设备评估。脚本会核对论文附件和模型的 SHA-256。
 
 ```powershell
@@ -54,4 +74,6 @@ python analyze_moire_regressions.py
 $pdf = Join-Path $env:TEMP 'dsp-p9-supplement.pdf'
 Invoke-WebRequest 'https://yujingsun.github.io/suppMaterials/imageDemoire.pdf' -OutFile $pdf
 python analyze_moire_regressions.py --p9-pdf $pdf
+python evaluate_tip_panels.py $pdf
+foreach ($id in '0000','0001','0002') { python evaluate_native_moire.py --scene $id --out-dir results/my_native_profile }
 ```

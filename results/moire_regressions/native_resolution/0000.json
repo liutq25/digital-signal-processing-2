@@ -1,0 +1,55 @@
+{
+  "scene": "0000",
+  "source_sha256": {
+    "moire": "93f64bf80f4b413ebde917e745619687d053ee8b6456cd2f1bbbb3e140bf3a1c",
+    "gt": "a37e7942b9595a1b606489288285363443a24a116a2fa35c68f1a0872118d1e8"
+  },
+  "evaluator_sha256": "7bbc6b10f447adcfed02056ed607da757d3950eaad5898ea4e8fb11f20b67e0d",
+  "cli_sha256": "3900d43c79ccbe8167227b2cac9a060e9c220613d6c384f4a5fd425d6c8e71e5",
+  "weights_sha256": "33cb84bfad07438920ae9a0e3c14212f1e9a1a0916cfa6ed86b75024eca9893c",
+  "seed": 511,
+  "limit_8bit": 8.0,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.13.5",
+  "torch_threads": 4,
+  "scope": "Fresh CLI process to process exit, with input/output PNG and weight loading. Source JPEG conversion, crop preparation and scoring excluded. Filesystem cache uncontrolled.",
+  "rows": [
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        960,
+        540,
+        2880,
+        1620
+      ],
+      "seconds": 11.437296799995238,
+      "applied": false,
+      "shift_8bit": 9.593810886430461,
+      "input_psnr_db": 23.347590445045398,
+      "output_psnr_db": 23.347590445045398,
+      "gain_db": 0.0
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "seconds": 29.5469921999902,
+      "applied": false,
+      "shift_8bit": 8.315627387796258,
+      "input_psnr_db": 21.516494760597755,
+      "output_psnr_db": 21.516494760597755,
+      "gain_db": 0.0
+    }
+  ]
+}

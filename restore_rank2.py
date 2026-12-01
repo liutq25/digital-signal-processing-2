@@ -57,6 +57,19 @@ def save_rgb_safe(path: Path, array: np.ndarray, icc_profile=None):
     tmp.replace(path)
 
 
+def read_protection_mask(path, size):
+    with Image.open(path) as src:
+        if src.format != "PNG" or src.mode not in ("1", "L") or "transparency" in src.info:
+            raise ValueError("Use an opaque black-and-white grayscale PNG protection mask")
+        mask = ImageOps.exif_transpose(src).convert("L")
+        if mask.size != size:
+            raise ValueError(f"Mask size {mask.size} differs from displayed input size {size}")
+        colors = mask.getcolors(2)
+        if colors is None or any(value not in (0, 255) for _, value in colors):
+            raise ValueError("The protection mask must contain only black (0) and white (255)")
+        return np.asarray(mask) == 255
+
+
 def backbone_paths(backbone, seed):
     if backbone == "course":
         return FACTORIAL_OUT, f"D_{seed}.pt"
@@ -103,7 +116,11 @@ def restore_array(
     enable_demod: bool = True,
     sensor_artifacts: bool = False,
     skip_cnn: bool = False,
+    protect_mask: np.ndarray | None = None,
 ):
+    if protect_mask is not None:
+        if protect_mask.dtype != np.bool_ or protect_mask.shape != obs.shape[:2]:
+            raise ValueError("protect_mask must be a boolean array matching the input height and width")
     work = obs
     sensor_info = dict(enabled=False, any_applied=False)
     if sensor_artifacts:
@@ -142,6 +159,9 @@ def restore_array(
         peaks=peaks,
         decision=decision,
     )
+    if protect_mask is not None:
+        output = np.where(protect_mask[:, :, None], obs, output)
+        info["protected_pixels"] = int(np.count_nonzero(protect_mask))
     return output, info
 
 
@@ -149,6 +169,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--noisy", type=Path, nargs="+", required=True, help="One or more input images; batches get one output directory per stem")
     parser.add_argument("--out", type=Path, default=ROOT / "results/my_rank2", help="Output directory")
+    parser.add_argument("--protect-mask", type=Path, nargs="+", help="One binary grayscale PNG per input, in displayed orientation; white preserves original pixels")
     parser.add_argument("--backbone", choices=("course", "unet"), default="course",
                         help="CNN denoiser backbone: course (57.5k CourseCNN) or unet (57.2k SpectralResUNet)")
     parser.add_argument("--seed", type=int, choices=(511, 733, 947), default=511)
@@ -168,22 +189,36 @@ def main():
     if len({p.resolve() for p in folders}) != len(folders):
         parser.error("Batch input names must have distinct stems")
     inputs = {path.resolve() for path in args.noisy}
-    for path, folder in zip(args.noisy, folders):
+    masks = args.protect_mask or []
+    if masks and len(masks) != len(args.noisy):
+        parser.error("Supply one protection mask per input, in the same order")
+    inputs.update(mask.resolve() for mask in masks)
+    checked_masks = []
+    for idx, (path, folder) in enumerate(zip(args.noisy, folders)):
         if not path.is_file():
             parser.error(f"Input file does not exist: {path}")
         if any((folder / name).resolve() in inputs for name in ("restored.png", "inference.json", "restored.part.png")):
             parser.error("Choose a different --out directory to avoid overwriting an input")
+        if masks:
+            try:
+                with Image.open(path) as src:
+                    size = src.size[::-1] if src.getexif().get(274) in (5, 6, 7, 8) else src.size
+                payload = masks[idx].read_bytes()
+                checked_masks.append((read_protection_mask(BytesIO(payload), size), sha256(payload).hexdigest()))
+            except (OSError, ValueError) as exc:
+                parser.error(f"Invalid mask for {path.name}: {exc}")
     if not np.isfinite(args.min_rank2) or args.min_rank2 < 0:
         parser.error("--min-rank2 must be finite and >= 0")
 
     torch.set_num_threads(4)
-    for path, folder in zip(args.noisy, folders):
+    for idx, (path, folder) in enumerate(zip(args.noisy, folders)):
         obs, fmt, icc = read_rgb_safe(path)
         if min(obs.shape[:2]) < 16:
             parser.error("Input image must be at least 16x16 pixels")
 
         protect = not args.allow_achromatic
         min_r2 = 0.0 if args.allow_achromatic else args.min_rank2
+        mask, mask_sha = checked_masks[idx] if checked_masks else (None, None)
         output, info = restore_array(
             obs,
             backbone=args.backbone,
@@ -194,7 +229,10 @@ def main():
             enable_demod=not args.no_demod,
             sensor_artifacts=args.sensor_artifacts,
             skip_cnn=args.dsp_only,
+            protect_mask=mask,
         )
+        if mask is not None:
+            info["protect_mask_sha256"] = mask_sha
         folder.mkdir(parents=True, exist_ok=True)
         dest_img = folder / "restored.png"
         save_rgb_safe(dest_img, output, icc_profile=icc)

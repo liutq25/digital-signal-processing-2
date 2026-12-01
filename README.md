@@ -47,8 +47,11 @@ Get-ChildItem ../dsp-course-assets -Filter '*.zip' | ForEach-Object { Expand-Arc
 
 同一进程可连续处理多张图片。批量输入需使用不同的文件主名；每张图的结果分别保存在输出目录下的同名子目录。相同骨干与种子复用已校验的模型。
 
+如果只有局部印花、图标或布纹需要保留，可给 `restore_rank2.py` 增加 `--protect-mask`。用与输入显示方向及尺寸相同的黑白灰度 PNG 标注，白色区域从输入复制像素，黑色区域使用完整恢复结果。白区内的噪声也会保留。批量处理时按输入顺序提供同样数量的掩膜。命令行输出为 8 位 PNG。[六个受控观测的逐区误差](results/paper_extension/texture_protection/metrics.json) · [参考图、输入、掩膜和两种输出](results/paper_extension/texture_protection/comparison.png)
+
 ```powershell
 python restore_rank2.py --noisy kodim04_girl.png kodim08_house.png --out results/my_batch
+python restore_rank2.py --noisy results/paper_extension/texture_protection/input.png --protect-mask results/paper_extension/texture_protection/mask.png --out results/my_masked
 python package_submission.py
 python run_paper_supplements.py --profile-only
 ```
@@ -56,6 +59,8 @@ python run_paper_supplements.py --profile-only
 打包命令会在临时目录解压 ZIP，用内置样图运行 CourseCNN，验证输出后生成 `submission_lightweight.zip`。S3 复测覆盖 7 个模块和 2 种尺寸，每组保存 30 次计时及进程最高驻留内存。拍屏退步分析包含全部 11 个 UHDM 退步场景和华为 P9 的 7 对展示样本。[性能原始记录](results/paper_extension/supplements/s3_profile_v2.json) · [拍屏误差分解及独立设备复核](results/moire_regressions/README.md)
 
 ## 快速验收命令（Windows PowerShell，项目根目录运行）
+
+拍屏入口（`color_guard_moire.py restore`）在 3 张 UHDM 照片上的整条命令耗时中位数为 1080p 中央裁剪 11.44 秒、4K 全图 29.55 秒，含加载权重、读图和写 PNG。在另 40 对 TIP2018 展示图上，固定颜色保护只避免 1 次退步，仍有 37 对输出低于原图。[分辨率、逐图结果及复算步骤](results/moire_regressions/README.md)
 
 ```powershell
 $env:MKL_THREADING_LAYER='SEQUENTIAL'

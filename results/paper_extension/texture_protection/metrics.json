@@ -1,0 +1,118 @@
+{
+  "evaluator_sha256": "9032a33336255215d379dc50b0aa538a6f4a9b6fce68c473590eb669291a1c67",
+  "restore_sha256": "b42061c0f188a8345d8cb69ca9fb8d9abc4d3ccaeae6935fcd0ce8a18cb97756",
+  "weights_sha256": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+  "seed": 511,
+  "units": "RGB RMSE in 8-bit levels",
+  "protocol": "Three synthetic carriers, user-specified geometry, with or without additive noise. Reference and masks are known by construction. Autorestoration uses the same default CourseCNN.",
+  "rows": [
+    {
+      "case": "printed_label",
+      "noise_sigma_8bit": 0,
+      "protected_pixels": 7056,
+      "detected_components": 1,
+      "input": {
+        "inside": 0.0,
+        "outside": 21.644865377389596
+      },
+      "automatic": {
+        "inside": 21.743040867198943,
+        "outside": 2.932836948595985
+      },
+      "protected": {
+        "inside": 0.0,
+        "outside": 2.932836948595985
+      }
+    },
+    {
+      "case": "printed_label",
+      "noise_sigma_8bit": 8,
+      "protected_pixels": 7056,
+      "detected_components": 1,
+      "input": {
+        "inside": 8.023685882896482,
+        "outside": 23.08006166966808
+      },
+      "automatic": {
+        "inside": 21.8130109155133,
+        "outside": 3.3391050436719163
+      },
+      "protected": {
+        "inside": 8.023685882896482,
+        "outside": 3.3391050436719163
+      }
+    },
+    {
+      "case": "woven_patch",
+      "noise_sigma_8bit": 0,
+      "protected_pixels": 9246,
+      "detected_components": 1,
+      "input": {
+        "inside": 0.0,
+        "outside": 21.640341936261397
+      },
+      "automatic": {
+        "inside": 21.77314391510324,
+        "outside": 2.9103628707371585
+      },
+      "protected": {
+        "inside": 0.0,
+        "outside": 2.9103628707371585
+      }
+    },
+    {
+      "case": "woven_patch",
+      "noise_sigma_8bit": 8,
+      "protected_pixels": 9246,
+      "detected_components": 1,
+      "input": {
+        "inside": 8.030742538921308,
+        "outside": 23.113623180760197
+      },
+      "automatic": {
+        "inside": 21.8353918942092,
+        "outside": 3.3454817276166886
+      },
+      "protected": {
+        "inside": 8.030742538921308,
+        "outside": 3.3454817276166886
+      }
+    },
+    {
+      "case": "display_icon",
+      "noise_sigma_8bit": 0,
+      "protected_pixels": 7534,
+      "detected_components": 1,
+      "input": {
+        "inside": 0.0,
+        "outside": 21.64325207252548
+      },
+      "automatic": {
+        "inside": 21.78092672811409,
+        "outside": 2.8553323345513304
+      },
+      "protected": {
+        "inside": 0.0,
+        "outside": 2.8553323345513304
+      }
+    },
+    {
+      "case": "display_icon",
+      "noise_sigma_8bit": 8,
+      "protected_pixels": 7534,
+      "detected_components": 1,
+      "input": {
+        "inside": 8.015169561673684,
+        "outside": 23.053787693173685
+      },
+      "automatic": {
+        "inside": 21.82662496549346,
+        "outside": 3.247133667135397
+      },
+      "protected": {
+        "inside": 8.015169561673684,
+        "outside": 3.247133667135397
+      }
+    }
+  ]
+}

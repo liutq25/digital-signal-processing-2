@@ -2,9 +2,14 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
+import json
+import sys
 
 import numpy as np
+from PIL import Image
 
+import restore_rank2
 from run_paper_supplements import match_ccd_columns
 from run_v2_universality_study import create_run_directory
 from restore_rank2 import restore_array
@@ -12,6 +17,39 @@ from color_guard_moire import accepts, color_shift
 
 
 class ReviewMetricsTest(unittest.TestCase):
+    def test_local_mask_preserves_only_selected_oriented_pixels(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            data = np.random.default_rng(51).integers(16, 230, (32, 48, 3), dtype=np.uint8)
+            exif = Image.Exif()
+            exif[274] = 6
+            source, stencil = root / "pattern.jpg", root / "mask.png"
+            Image.fromarray(data).save(source, exif=exif)
+            keep = np.zeros((48,32), dtype=bool)
+            keep[3:39, 4:27] = True
+            Image.fromarray(keep.astype(np.uint8)*255).save(stencil)
+            obs = restore_rank2.read_rgb_safe(source)[0]
+            ordinary, _ = restore_array(obs, periodic=False)
+            with patch.object(sys, "argv", ["restore_rank2.py", "--noisy", str(source), "--no-periodic",
+                                            "--protect-mask", str(stencil), "--out", str(root/"out")]):
+                restore_rank2.main()
+            with Image.open(root / "out/restored.png") as f:
+                saved = np.array(f)
+            np.testing.assert_array_equal(saved[keep], np.rint(obs[keep]*255).astype(np.uint8))
+            np.testing.assert_array_equal(saved[~keep], np.rint(ordinary[~keep]*255).astype(np.uint8))
+            meta = json.loads((root/"out/inference.json").read_bytes())
+            self.assertEqual(meta["protected_pixels"], int(keep.sum()))
+            self.assertEqual(meta["protect_mask_sha256"], restore_rank2.sha256(stencil.read_bytes()).hexdigest())
+
+    def test_mask_reader_rejects_wrong_size_and_ambiguous_gray(self):
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "mask.png"
+            Image.new("L", (8, 5), 128).save(path)
+            with self.assertRaisesRegex(ValueError, "size"):
+                restore_rank2.read_protection_mask(path, (5,8))
+            with self.assertRaisesRegex(ValueError, "white"):
+                restore_rank2.read_protection_mask(path, (8,5))
+
     def test_color_guard_uses_channel_means_and_includes_limit(self):
         original = np.full((3, 4, 3), 200, dtype=np.uint8)
         shifted = original - 8
