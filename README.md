@@ -62,6 +62,12 @@ python run_paper_supplements.py --profile-only
 
 拍屏入口（`color_guard_moire.py restore`）在 3 张 UHDM 照片上的整条命令耗时中位数为 1080p 中央裁剪 11.44 秒、4K 全图 29.55 秒，含加载权重、读图和写 PNG。在另 40 对 TIP2018 展示图上，固定颜色保护只避免 1 次退步，仍有 37 对输出低于原图。[分辨率、逐图结果及复算步骤](results/moire_regressions/README.md)
 
+拍屏入口另提供 `--dsp-only`。同一批次对照中，4K 完整处理与仅 DSP 的耗时中位数为 26.00、16.72 秒，相对输入的平均 PSNR 增益为 +0.73、+0.09 dB。[逐图速度与画质](results/moire_regressions/README.md#同图比较完整处理与仅运行-dsp)
+
+卷帘频闪强度扫描包含 30 张底图、两个方向和五档强度。标准强度的一半触发 9/60，标准强度触发 31/60，两倍触发 52/60。可用 `python evaluate_rolling_shutter_strength.py` 复算。[逐观测评分](results/paper_extension/supplements/rolling_shutter_strength.json)
+
+英文论文使用 `IEEEtran` 和 `cite`。安装这些 LaTeX 依赖后，在仓库根目录连续执行两次 `pdflatex paper_manuscript.tex`，以解析图表和引文编号。
+
 ```powershell
 $env:MKL_THREADING_LAYER='SEQUENTIAL'
 # 1. 单元测试
@@ -76,6 +82,7 @@ python restore_image.py --noisy results/cubic/examples/CV/input.jpg --cubic-stri
 python evaluate_moire_strength.py restore --input results/moire_strength/examples/median/input.png --output results/my_moire.png
 # 4. 可选：预览或打包不含原始大数据集的轻量作业提交压缩包
 python color_guard_moire.py restore --input results/moire_strength/examples/median/input.png --output results/my_guarded.png --limit 8
+python color_guard_moire.py restore --input results/moire_strength/examples/median/input.png --output results/my_screen_dsp.png --dsp-only
 python package_submission.py --dry-run
 ```
 

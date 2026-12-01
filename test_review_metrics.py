@@ -10,6 +10,7 @@ import numpy as np
 from PIL import Image
 
 import restore_rank2
+import color_guard_moire
 from run_paper_supplements import match_ccd_columns
 from run_v2_universality_study import create_run_directory
 from restore_rank2 import restore_array
@@ -17,6 +18,22 @@ from color_guard_moire import accepts, color_shift
 
 
 class ReviewMetricsTest(unittest.TestCase):
+    def test_dsp_only_respects_color_limit_without_loading_model(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            source, output = root / "input.png", root / "output.png"
+            raw = np.full((20, 24, 3), 100, dtype=np.uint8)
+            candidate = raw + 9
+            Image.fromarray(raw).save(source)
+            with patch.object(color_guard_moire, "weights_info", side_effect=AssertionError("loaded CNN")), \
+                    patch.object(color_guard_moire, "frequency_input", return_value=candidate):
+                for limit, expected in ((8, raw), (9, candidate)):
+                    meta = color_guard_moire.restore(source, output, limit, dsp_only=True)
+                    with Image.open(output) as saved:
+                        np.testing.assert_array_equal(np.asarray(saved), expected)
+                    self.assertEqual(meta["mode"], "dsp-only")
+                    self.assertEqual(meta["stage_seconds"]["cnn"], 0.0)
+
     def test_local_mask_preserves_only_selected_oriented_pixels(self):
         with TemporaryDirectory() as folder:
             root = Path(folder)

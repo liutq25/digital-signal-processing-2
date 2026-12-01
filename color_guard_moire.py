@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+from time import perf_counter
 
 os.environ.setdefault("MKL_THREADING_LAYER", "SEQUENTIAL")
 import numpy as np
@@ -36,23 +37,38 @@ def accepts(shift, limit):
     return shift <= limit
 
 
-def restore(source, destination, limit):
+def restore(source, destination, limit, *, dsp_only=False):
     if destination.suffix.lower() != ".png" or source.resolve() == destination.resolve():
         raise ValueError("Choose a PNG destination distinct from the input")
     accepts(0, limit)
-    selected = read(OUT / "selection.json")
-    arm, seed = selected["selected"], selected["deployment_seed"]
-    checkpoint, signature = weights_info(arm, seed)
-    if signature != selected["weights_sha256"]:
-        raise ValueError("Model differs from the deployment selection")
+    start = perf_counter()
     raw, _ = native_srgb(source, central=False)
     if min(raw.shape[:2]) < 2:
         raise ValueError("Input must be at least two pixels on each axis")
-    net = load_arm("B", 511)
-    net.load_state_dict(torch.load(checkpoint, weights_only=True, map_location="cpu")["model"])
-    image = frequency_input(raw) if arm.endswith("_fft") else raw
-    with torch.inference_mode():
-        candidate = predict(net.eval(), (image, sigma(image)))
+    decode_seconds = perf_counter() - start
+    model_seconds = cnn_seconds = 0.0
+    if dsp_only:
+        use_fft = True
+    else:
+        start = perf_counter()
+        selected = read(OUT / "selection.json")
+        arm, seed = selected["selected"], selected["deployment_seed"]
+        checkpoint, signature = weights_info(arm, seed)
+        if signature != selected["weights_sha256"]:
+            raise ValueError("Model differs from the deployment selection")
+        net = load_arm("B", 511)
+        net.load_state_dict(torch.load(checkpoint, weights_only=True, map_location="cpu")["model"])
+        use_fft = arm.endswith("_fft")
+        model_seconds = perf_counter() - start
+    start = perf_counter()
+    candidate = frequency_input(raw) if use_fft else raw
+    dsp_seconds = perf_counter() - start
+    if not dsp_only:
+        start = perf_counter()
+        with torch.inference_mode():
+            candidate = predict(net.eval(), (candidate, sigma(candidate)))
+        cnn_seconds = perf_counter() - start
+    start = perf_counter()
     shift = color_shift(raw, candidate)
     accept = accepts(shift, limit)
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -63,7 +79,10 @@ def restore(source, destination, limit):
         path.replace(destination)
     finally:
         path.unlink(missing_ok=True)
-    return dict(output=str(destination), applied=accept, color_shift_8bit=shift, limit_8bit=limit)
+    return dict(output=str(destination), applied=accept, color_shift_8bit=shift, limit_8bit=limit,
+                mode="dsp-only" if dsp_only else "full",
+                stage_seconds=dict(decode=decode_seconds, load_model=model_seconds, dsp=dsp_seconds,
+                                   cnn=cnn_seconds, decide_and_save=perf_counter()-start))
 
 
 def summarize(rows, limit):
@@ -112,9 +131,10 @@ if __name__ == "__main__":
     cli.add_argument("--input", required=True, type=Path)
     cli.add_argument("--output", required=True, type=Path)
     cli.add_argument("--limit", default=DEFAULT_LIMIT, type=float, help="Maximum whole-image RGB mean shift (RMS, 8-bit levels)")
+    cli.add_argument("--dsp-only", action="store_true", help="Use local Fourier filtering without loading CNN weights")
     args = parser.parse_args()
     torch.set_num_threads(4)
     if args.action == "restore":
-        print(json.dumps(restore(args.input, args.output, args.limit), ensure_ascii=False))
+        print(json.dumps(restore(args.input, args.output, args.limit, dsp_only=args.dsp_only), ensure_ascii=False))
     else:
         print(json.dumps(assess(DEFAULT_LIMIT), indent=2, allow_nan=False))

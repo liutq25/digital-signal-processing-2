@@ -1,0 +1,123 @@
+{
+  "scene": "0002",
+  "source_sha256": {
+    "moire": "f3a1c538c1ceb356b00737de694495bcae8ee140ad88033e177bd2a5e9271a11",
+    "gt": "4d2a37b0626ceb92d0998ea89830687d578bed4cb500038238d134a4e731838c"
+  },
+  "evaluator_sha256": "bfaa37893b8cacb9aec840e67d70aea90f839b3bb6e33a1aa826a7e41594599a",
+  "cli_sha256": "a4f8a721c35a67ffbf951539e20f52fe18b8cc42b10b24715fe5167398e4c504",
+  "weights_sha256": "33cb84bfad07438920ae9a0e3c14212f1e9a1a0916cfa6ed86b75024eca9893c",
+  "seed": 511,
+  "limit_8bit": 8.0,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.13.5",
+  "torch_threads": 4,
+  "scope": "Fresh CLI process to process exit, with input/output PNG and weight loading in full mode. Source JPEG conversion, crop preparation and scoring excluded. Filesystem cache uncontrolled.",
+  "rows": [
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        960,
+        540,
+        2880,
+        1620
+      ],
+      "mode": "full",
+      "seconds": 9.007873300000028,
+      "stage_seconds": {
+        "decode": 0.0691330999998172,
+        "load_model": 0.015507500000239816,
+        "dsp": 2.170369800000117,
+        "cnn": 2.040015399999902,
+        "decide_and_save": 1.230442199999743
+      },
+      "applied": true,
+      "shift_8bit": 6.310988679678521,
+      "input_psnr_db": 17.456711737023834,
+      "output_psnr_db": 18.381451940473315,
+      "gain_db": 0.9247402034494812
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "crop_xyxy": [
+        960,
+        540,
+        2880,
+        1620
+      ],
+      "mode": "dsp-only",
+      "seconds": 6.320414599999822,
+      "stage_seconds": {
+        "decode": 0.0689609000000928,
+        "load_model": 0.0,
+        "dsp": 2.1882188999998107,
+        "cnn": 0.0,
+        "decide_and_save": 0.869690399999854
+      },
+      "applied": true,
+      "shift_8bit": 0.9171380862586628,
+      "input_psnr_db": 17.456711737023834,
+      "output_psnr_db": 17.761091262023786,
+      "gain_db": 0.3043795249999519
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "mode": "dsp-only",
+      "seconds": 16.125776700000642,
+      "stage_seconds": {
+        "decode": 0.27359230000001844,
+        "load_model": 0.0,
+        "dsp": 8.758583900000303,
+        "cnn": 0.0,
+        "decide_and_save": 3.880230400000073
+      },
+      "applied": true,
+      "shift_8bit": 0.6737014765282328,
+      "input_psnr_db": 18.196662293178434,
+      "output_psnr_db": 18.356898063448664,
+      "gain_db": 0.16023577027022995
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "mode": "full",
+      "seconds": 25.384473199999775,
+      "stage_seconds": {
+        "decode": 0.2743080000000191,
+        "load_model": 0.0192773999997371,
+        "dsp": 8.668679399999746,
+        "cnn": 8.202864699999736,
+        "decide_and_save": 4.8076608999999735
+      },
+      "applied": true,
+      "shift_8bit": 5.186642364030048,
+      "input_psnr_db": 18.196662293178434,
+      "output_psnr_db": 18.5503885008239,
+      "gain_db": 0.35372620764546525
+    }
+  ]
+}

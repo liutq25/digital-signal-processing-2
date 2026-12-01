@@ -65,6 +65,17 @@ P9 仍有 5 图退步。两组均为已检查过的测试样本，结果属于�
 
 每个尺寸仅有三次测量，报告中位数与逐图耗时。中央裁剪与整图的可见内容不同。旁路决策也要先计算候选图，仍会产生推理开销。
 
+### 同图比较完整处理与仅运行 DSP
+
+用相同的六份输入，对同一版本的拍屏命令分别运行完整路径和 `--dsp-only`。两种模式都使用 8 灰阶颜色保护。仅运行 DSP 时跳过权重读取和 CNN；逐图交替两种运行顺序。为比较同一批次的两种模式，下表使用本次配对计时。
+
+| 尺寸 | 完整路径中位数 | 仅 DSP 中位数 | 相对输入的平均 PSNR，完整 / 仅 DSP |
+|---|---:|---:|---:|
+| 1920×1080 中央裁剪 | 9.01 秒 | 6.32 秒 | +0.88 / +0.07 dB |
+| 3840×2160 全图 | 26.00 秒 | 16.72 秒 | +0.73 / +0.09 dB |
+
+仅 DSP 在两个尺寸上均让场景 0000 略有退步，4K 退步 0.07 dB。完整模式 4K 的分阶段中位数为频谱前端 9.62 秒、CNN 8.46 秒、颜色决策及写图 4.77 秒。这些是本机三个场景的测量，阶段中位数分别计算。[场景 0000](native_modes/0000.json) · [场景 0001](native_modes/0001.json) · [场景 0002](native_modes/0002.json)
+
 ### 命令
 
 在项目根目录运行。仅执行第一条 Python 命令即可从归档数据重算 UHDM；增加 PDF 参数将同时运行独立设备评估。脚本会核对论文附件和模型的 SHA-256。
@@ -75,5 +86,5 @@ $pdf = Join-Path $env:TEMP 'dsp-p9-supplement.pdf'
 Invoke-WebRequest 'https://yujingsun.github.io/suppMaterials/imageDemoire.pdf' -OutFile $pdf
 python analyze_moire_regressions.py --p9-pdf $pdf
 python evaluate_tip_panels.py $pdf
-foreach ($id in '0000','0001','0002') { python evaluate_native_moire.py --scene $id --out-dir results/my_native_profile }
+foreach ($id in '0000','0001','0002') { python evaluate_native_moire.py --scene $id --compare-modes --out-dir results/my_native_profile }
 ```

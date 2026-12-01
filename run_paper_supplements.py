@@ -203,6 +203,26 @@ def _additive_row_sinusoid_baseline(rgb: np.ndarray, f0: float, axis: str) -> np
     return np.transpose(out, (1, 0, 2)).copy() if axis == "vertical" else out
 
 
+def synthetic_flicker(clean, index, axis, gain_scale=1.0):
+    axis_index = ("horizontal", "vertical").index(axis)
+    rng = np.random.default_rng(20261126 + 5000 + 2 * index + axis_index)
+    f0 = float(rng.uniform(4.2, 8.8))
+    phi = float(rng.uniform(0.0, 2.0 * np.pi))
+    amp1 = float(rng.uniform(0.32, 0.42)) * gain_scale
+    amp2 = float(rng.uniform(0.02, 0.05)) * gain_scale
+    ch_scale = np.array([1.06, 1.00, 0.92], dtype=np.float64)
+    n_len = clean.shape[axis_index]
+    coord = np.arange(n_len, dtype=np.float64)
+    wave = amp1 * np.cos(2.0 * np.pi * f0 * coord / n_len + phi) + amp2 * np.cos(
+        4.0 * np.pi * f0 * coord / n_len + 2.0 * phi
+    )
+    gain = np.exp(wave[:, None] * ch_scale[None, :])
+    clean_lin = np.power(np.clip(clean, 0.0, 1.0), 2.2)
+    gain = gain[:, None, :] if axis_index == 0 else gain[None, :, :]
+    obs = np.power(np.clip(clean_lin * gain, 0.0, 1.0), 1.0 / 2.2).astype(np.float32)
+    return np.clip(obs + rng.normal(0.0, 3.0 / 255.0, obs.shape).astype(np.float32), 0.0, 1.0), f0
+
+
 def run_s2a_rolling_shutter(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
     print("[S2a] Running controlled rolling-shutter benchmark (30 scenes x H/V = 60 cases)...", flush=True)
     per_scene = {m: [] for m in ("input", "rank2", "add_srgb", "ours_lin")}
@@ -215,28 +235,8 @@ def run_s2a_rolling_shutter(v2_scenes: list[tuple[str, np.ndarray]]) -> dict:
     for i, (sid, clean) in enumerate(v2_scenes):
         sc_p = {m: [] for m in per_scene}
         sc_s = {m: [] for m in per_scene}
-        for ax_idx, axis in enumerate(("horizontal", "vertical")):
-            rng = np.random.default_rng(20261126 + 5000 + i * 2 + ax_idx)
-            f0 = float(rng.uniform(4.2, 8.8))
-            phi = float(rng.uniform(0.0, 2.0 * np.pi))
-            amp1 = float(rng.uniform(0.32, 0.42))
-            amp2 = float(rng.uniform(0.02, 0.05))
-            # Slight realistic AC phosphor color-temp modulation (R > G > B)
-            ch_scale = np.array([1.06, 1.00, 0.92], dtype=np.float64)
-            h, w, _ = clean.shape
-            n_len = h if axis == "horizontal" else w
-            coord = np.arange(n_len, dtype=np.float64)
-            wave = amp1 * np.cos(2.0 * np.pi * f0 * coord / n_len + phi) + amp2 * np.cos(
-                4.0 * np.pi * f0 * coord / n_len + 2.0 * phi
-            )
-            gain = np.exp(wave[:, None] * ch_scale[None, :])
-            clean_lin = np.power(np.clip(clean, 0.0, 1.0), 2.2)
-            if axis == "horizontal":
-                obs_lin = clean_lin * gain[:, None, :]
-            else:
-                obs_lin = clean_lin * gain[None, :, :]
-            obs = np.power(np.clip(obs_lin, 0.0, 1.0), 1.0 / 2.2).astype(np.float32)
-            obs = np.clip(obs + rng.normal(0.0, 3.0 / 255.0, obs.shape).astype(np.float32), 0.0, 1.0)
+        for axis in ("horizontal", "vertical"):
+            obs, f0 = synthetic_flicker(clean, i, axis)
 
             # 1. Input
             sc_p["input"].append(psnr_f(obs, clean))

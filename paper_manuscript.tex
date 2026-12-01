@@ -1,14 +1,12 @@
-% Compile with XeLaTeX (Overleaf: Menu -> Compiler -> XeLaTeX) for seamless Chinese/English support
+% Compile with pdfLaTeX from the repository root so relative figure paths resolve.
 \documentclass[journal]{IEEEtran}
-\usepackage{xeCJK}
-\usepackage{amsmath,amssymb,amsthm}
+\usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 \usepackage{cite}
 
 \newtheorem{theorem}{Theorem}
-\newtheorem{proposition}{Proposition}
 
 \title{Hybrid Physics-Informed Spectral Estimation and Lightweight Convolutional Networks for Non-Stationary Stripe, Sensor Artifact, and Screen Moir\'e Removal}
 
@@ -34,7 +32,11 @@ We unify physics-grounded DSP estimation with lightweight neural denoisers and v
 \subsection{Analytical-Gradient Cubic Variable Projection}
 For a clean RGB image $X \in [0,1]^{H\times W\times 3}$, noisy JPEG-compressed chromatic chirp observations are modeled as
 \begin{equation}
-Y = \mathcal{Q}_{\text{JPEG}}\!\Big(\operatorname{clip}_{[0,1]}\big(X + N + \sum_{k=1}^{K} E_k(x,y)[\mathbf{a}_k\cos 2\pi\phi_k + \mathbf{b}_k\sin 2\pi\phi_k]\big)\Big).
+\begin{aligned}
+Y &= \mathcal{Q}_{\text{JPEG}}\bigl(\operatorname{clip}_{[0,1]}(X + N + S)\bigr),\\
+S &= \sum_{k=1}^{K} E_k(x,y)
+    [\mathbf{a}_k\cos 2\pi\phi_k + \mathbf{b}_k\sin 2\pi\phi_k].
+\end{aligned}
 \end{equation}
 Using resolution-invariant normalized coordinates $(y,x)\in[-0.5,0.5]^2$ with an approximately orthogonal 9-D cubic basis $\mathbf{f}(y,x)$, the linear RGB amplitude matrix $C^*(\Theta)$ admits a closed-form ridge-weighted least-squares projection~\cite{golub2003}:
 \begin{equation}
@@ -68,19 +70,20 @@ Table~\ref{tab:v2} summarizes our 30-scene V2 confirmation (strictly disjoint Ur
 
 \begin{table}[t]
 \centering
-\caption{V2 Unseen 30-Scene Backbone Universality \& 512~px Confirmation (PSNR dB / SSIM).}
+\caption{V2 pipeline performance on 30 scenes at 256~px and on 12 scenes at the 512~px long-side limit. Scores are PSNR in dB. Gain is relative to the no-DSP pipeline, except for the indicated lock-in comparison.}
 \label{tab:v2}
 \scriptsize
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
-Condition / Backbone & No DSP & Old Cubic & Ours (V2) & Gain vs.\ No DSP (95\% CI) \\
+Condition / Backbone & Raw & Cubic & V2 & Gain (95\% CI) \\
 \midrule
-256px All $\cdot$ BM3D~\cite{dabov2007} & 16.86 & --- & \textbf{23.40} & $+6.53$ $[+6.08,+6.97]$ \\
-256px All $\cdot$ DRUNet~\cite{zhang2022} & 17.00 & --- & \textbf{23.44} & $+6.44$ $[+6.03,+6.84]$ \\
-256px All $\cdot$ SpectralUNet (57.2k) & 22.89 & --- & \textbf{24.90} & $+2.01$ $[+1.60,+2.49]$ \\
-256px All $\cdot$ CourseCNN (57.5k) & 23.07 & 25.15 & \textbf{25.53} & $+2.46$ $[+2.02,+2.97]$ \\
-256px VarAmp $\cdot$ CourseCNN & 23.02 & 24.79 & \textbf{25.43} & Lock-in $+0.59$ $[+0.45,+0.74]$ \\
-512px CV (12 sc.) $\cdot$ CourseCNN & 20.48 & 25.02 & \textbf{25.94} & $+5.46$ $[+4.22,+6.46]$ \\
+256 All BM3D~\cite{dabov2007} & 16.86 & --- & \textbf{23.40} & $+6.53$ $[+6.08,+6.97]$ \\
+256 All DRUNet~\cite{zhang2022} & 17.00 & --- & \textbf{23.44} & $+6.44$ $[+6.03,+6.84]$ \\
+256 All SpectralUNet & 22.89 & --- & \textbf{24.90} & $+2.01$ $[+1.60,+2.49]$ \\
+256 All CourseCNN & 23.07 & 25.15 & \textbf{25.53} & $+2.46$ $[+2.02,+2.97]$ \\
+256 QV/CV CourseCNN & 23.02 & 24.79 & \textbf{25.43} & Lock-in $+0.59$ $[+0.45,+0.74]$ \\
+512 CV CourseCNN & 20.48 & 25.02 & \textbf{25.94} & $+5.46$ $[+4.22,+6.46]$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -116,6 +119,9 @@ Fig.~\ref{fig:sensor} and Fig.~\ref{fig:supp} present real-capture restoration, 
 \label{fig:supp}
 \end{figure}
 
+\medskip\noindent\textit{Rolling-shutter detection at matched strengths.}
+On the same 30 scenes and both directions, scaling the simulated log-gain modulation by $0.5$, $1.0$, $1.5$ and $2.0$ resulted in 9, 31, 42 and 52 detections out of 60, respectively. All detections at these strengths had the correct axis and were within 0.5 cycles per image of the injected frequency. The 60 zero-modulation controls retained sensor noise and had zero detections.
+
 \subsection{Real Screen Moir\'e and Out-of-Distribution Failure Taxonomy}
 On UHDM~\cite{yu2022}, per-image strength matching ($\le 0.0477$~dB) isolates $+0.548$~dB of strength confounding, while three distinct architectures independently confirm that local DSP is PSNR-neutral on full-frame natural UHDM ($+0.005$ to $+0.041$~dB) yet decisive on flat-background classroom UI text ($-90.3\%$ SQL chroma ripple at $99.9\%$ stroke retention; Fig.~\ref{fig:uhdm}). Evaluating all unmodified trained models on five out-of-distribution real moir\'e photos (Fig.~\ref{fig:ood}) verifies Win10 UI effectiveness ($-35.8\%$ with sharp text via ScreenMoire DSP) while exposing three explicit failure modes: (i) high-curvature localized color waves (polar bear), (ii) broad curved monochromatic bands (shark), and (iii) high-density fabric weave aliasing (striped shirt), motivating future large-scale GPU teacher-student distillation and semantic-prior integration.
 
@@ -132,6 +138,9 @@ On UHDM~\cite{yu2022}, per-image strength matching ($\le 0.0477$~dB) isolates $+
 \caption{Out-of-distribution real moir\'e stress test: domain hit on Win10 UI vs.\ three physical failure modes.}
 \label{fig:ood}
 \end{figure}
+
+\medskip\noindent\textit{External examples and native UHDM timing.}
+On 40 additional published $142\times142$ display panels, the deployed CNN pipeline and DSP alone averaged $-1.63$ and $-0.027$~dB relative to the observed inputs. The eight-level color guard retained 39 CNN outputs, of which 37 regressed. The device identifier was unavailable for individual panels. On three native $3840\times2160$ UHDM pairs, full and DSP-only processing took median 26.00 and 16.72 seconds end to end, with mean gains of $+0.73$ and $+0.09$~dB, respectively. These measurements include model loading where applicable and PNG input and output. In six constructed negative controls, user masks copied marked pixels from the observation while preserving the restoration outside the mask.
 
 \section{Conclusion}
 We demonstrated a verified, reproducible DSP + lightweight CNN restoration framework spanning 2nd/3rd-order chromatic chirps, dual-axis rolling-shutter flicker, nighttime CCD vertical smear, and text-preserving UI demoir\'eing, with improvements on controlled stripes and documented failures on intentional texture and unfamiliar devices. On seven Huawei P9 display-resolution panels, the frozen deployed model averaged 2.57~dB below the input. Bypassing candidates with whole-image RGB mean shift above eight intensity levels reduced the deficit to 1.66~dB; five panels still regressed.
