@@ -1,4 +1,4 @@
-"""Build a 16-slide 16:9 widescreen academic defense PPTX from verified figures and summary JSONs."""
+"""Build a 17-slide 16:9 widescreen academic defense PPTX from verified figures and summary JSONs."""
 import json
 from pathlib import Path
 
@@ -62,7 +62,7 @@ def add_header(slide, title: str, tag: str, page_num: int):
     pf = ft.text_frame.paragraphs[0]
     pf.alignment = PP_ALIGN.RIGHT
     rf = pf.add_run()
-    rf.text = f"数字信号处理 + CNN 课程大作业答辩  |  {page_num} / 16"
+    rf.text = f"数字信号处理 + CNN 课程大作业答辩  |  {page_num} / 17"
     rf.font.name = FONT
     rf.font.size = Pt(10)
     rf.font.color.rgb = MUTED
@@ -209,7 +209,7 @@ def main():
         ("物理观测模型", "Y = Q_JPEG(clip(X + N + Σ E_k(x,y)·[a_k cos(2πφ_k) + b_k sin(2πφ_k)]))，同时包含空间变频相位、跨通道相移、变幅包络与 4:2:0 色度压缩。"),
         ("两类现有方法局限", "传统固定频点陷波无法跟踪弯曲变频条纹（仅 +0.04 dB）；纯 CNN（含 2D-FFT UNet）受限于固定像素感受野，512px 分辨率下性能暴跌 ~2 dB。"),
         ("本文双主线架构", "① 受控含噪 JPEG 变频彩色条纹：解析梯度三阶变量投影 + Rank-2 双物理门控 + 棋盘锁相包络解调 + 轻量 CNN；② 真实拍屏莫尔纹：强度匹配解耦 + 保字局部 DSP + 多尺度/双分辨率网络诊断。"),
-        ("工程与科学严谨性", "全部实验采用 SHA-256 协议锁 + 64-bit 感知哈希防泄漏 + 场景聚类 95% Bootstrap CI + 12/12 自动化审计与 60/60 单元测试。"),
+        ("工程与科学严谨性", "全部实验采用 SHA-256 协议锁 + 64-bit 感知哈希防泄漏 + 场景聚类 95% Bootstrap CI + 13/13 自动化审计与 76/76 单元测试。"),
     ], font_size=14)
 
     # Slide 3: Innovation 1 - Variable Projection
@@ -303,7 +303,7 @@ def main():
     add_header(s12, "真实拍屏莫尔纹（三）：双分辨率全局网络误差分解与泛化诊断", "05 / 真实拍屏", 12)
     add_picture_fit(s12, EXT / "fig6_dualres_uhdm_diagnosis.png", 0.45, 1.05, 12.4, 4.5)
     add_bullets(s12, 0.6, 5.65, 12.1, 1.4, [
-        ("全局色偏根因证实", "DualResSpectralNet（197.6k，1/16.5 ESDNet）在 28 验证集达 19.99 dB（+0.97 dB），将 36 新测试集整图全局色差由 22.41 降至 19.34（CourseCNN 21.22）。"),
+        ("全局色偏根因证实", "DualResSpectralNet（197.6k，1/30.0 ESDNet）在 28 验证集达 19.99 dB（+0.97 dB），将 36 新测试集整图全局色差由 22.41 降至 19.34（CourseCNN 21.22）。"),
         ("宽带彩纹压制与样本边界", "课堂文件列表宽带彩纹由 15.65 骤降至 1.02（-93.5%）且笔画保留 47.0%（实拍模型最高）；84 对训练样本限制了跨相机全局色阵泛化，明确指向大规模数据扩展方向。"),
     ], font_size=13)
 
@@ -313,29 +313,38 @@ def main():
     add_picture_fit(s13, EXT / "fig7_real_sensor_artifacts.png", 0.45, 1.02, 12.4, 4.55)
     add_bullets(s13, 0.6, 5.65, 12.1, 1.45, [
         ("补齐两类非高频加性真实硬件伪影（real_sensor_artifacts.py）", "① 超市卷帘 AC 频闪（f0=5.73 cyc/H，线性光乘性增益）：双轴自动检测，横拍与 rot90 竖拍主频峰值均降 84.1% 且留白边框零畸变；② 夜间车灯 CCD 垂直拖影：双灯柱暗区过量亮度降 90.7%–97.9% + CourseCNN 低光去噪。"),
-        ("严格防误触发门控（0/36 误触发）", "卷帘依赖三条带硬件相量余弦 ≥ 0.85 与留一条带 R² ≥ 0.40；CCD 依赖饱和列 + 上下暗区相关性 ≥ 0.40；30 张 V2 干净图 + 6 张 Urban 建筑负对照全部 0 误触发。"),
+        ("严格防误触发门控（0/36 误触发）", "卷帘依赖三条带硬件相量余弦 ≥ 0.90 与留一条带 R² ≥ 0.30；CCD 依赖饱和列 + 上下暗区相关性 ≥ 0.40；30 张 V2 干净图 + 6 张 Urban 建筑负对照全部 0 误触发。"),
     ], font_size=13)
 
-    # Slide 14: OOD Real Moire Stress-Test & Future Work (Bad-Case Taxonomy)
+    # Slide 14: Direction 2+3 Research Upgrade (Curved Local VarPro + Closed-Loop PnP-IQ)
+    s14_d23 = prs.slides.add_slide(blank)
+    add_header(s14_d23, "科研进阶（方向 2+3）：分块弯曲彩纹 VarPro 与闭环复 I/Q PnP", "06 / 科研进阶", 14)
+    add_picture_fit(s14_d23, EXT / "fig10_direction23_curved_pnp.png", 0.45, 1.02, 12.4, 4.55)
+    add_bullets(s14_d23, 0.6, 5.62, 12.1, 1.48, [
+        ("方向 3 · 2-DOF 复正交 I/Q 闭环交替 PnP-VarPro（pnp_varpro.py）", "构造精确 90° 正交载波 v_k，在去噪残差 (Y−X^(t-1))−S^(t) 上递进窄带重锁相位且严格奇像素门控（零额外 L-BFGS-B，均值仅增 253 ms）；N=30 中度弯曲 +0.324 dB / +0.190 dB（双骨干均 30/30 全胜），标准 V2 CV 零回归 +0.016 dB。"),
+        ("方向 2 · 128×128 重叠分块局部 Rank-2 VarPro + 2D Hann 融合（curved_local_varpro.py）", "强弯曲非多项式彩纹检出率 0→30/30（+1.450 dB，29/30 胜）；44 负对照为经典 0/8、Urban 1/6、洁净 V2 1/30（29/30 完全旁路，仅玻璃幕墙 urban_023 1/9 块 -1.93 dB），并如实标定北极熊属 1D 反相秩-1 边界。"),
+    ], font_size=12.5)
+
+    # Slide 15: OOD Real Moire Stress-Test & Future Work (Bad-Case Taxonomy)
     s14 = prs.slides.add_slide(blank)
-    add_header(s14, "分布外实拍莫尔纹压力测试：失效模式归档与未来展望", "06 / 不足与展望", 14)
+    add_header(s14, "分布外实拍莫尔纹压力测试：失效模式归档与未来展望", "07 / 不足与展望", 15)
     add_picture_fit(s14, EXT / "fig8_moire_boundary_taxonomy.png", 0.45, 1.02, 12.4, 4.45)
     add_bullets(s14, 0.6, 5.55, 12.1, 1.55, [
-        ("诚实揭示三类真实失效边界（5 张分布外莫尔纹原样实测）", "Win10 白底界面由 ScreenMoire DSP 有效去彩带 -35.8% 且小字锐利；但①高饱和强弯曲局部彩纹（北极熊）、②大尺度单色弧纹（鲨鱼）、③高密布料物理混叠（条纹衬衫）超出全局多项式与 84 图/<200k 网络泛化上限（端到端模型出现糊字/糊毛/毁衣纹）。"),
+        ("诚实揭示三类真实失效边界（5 张分布外莫尔纹原样实测）", "Win10 白底界面由 ScreenMoire DSP 有效去彩带 -35.8% 且小字锐利；但①高饱和强弯曲局部彩纹（北极熊，实测属 1D 反相秩-1 宽环）、②大尺度单色弧纹（鲨鱼）、③高密布料物理混叠（条纹衬衫）超出全局多项式与 84 图/<200k 网络泛化上限。"),
         ("未来展望（Future Work）", "① GPU 大规模跨设备 UHDM/TIP2018 教师网络训练与轻量化蒸馏；② Lab/YCbCr 亮度锁定（100% 锐度）+ 色度结构引导滤波；③ 语义分割先验区分原生高频织物纹与光学莫尔纹；④ 按估计噪声自适应切换 --dsp-only。"),
     ], font_size=13)
 
-    # Slide 15: Rigor, Limitations & Live Demo
+    # Slide 16: Rigor, Limitations & Live Demo
     s15 = prs.slides.add_slide(blank)
-    add_header(s15, "严谨性审计、全栈能力边界与一键复现演示", "07 / 验收与演示", 15)
+    add_header(s15, "严谨性审计、全栈能力边界与一键复现演示", "07 / 验收与演示", 16)
     add_bullets(s15, 0.6, 1.15, 12.1, 5.7, [
-        ("零回归自动化工程闭环", "12/12 份 SHA-256 协议与交付审计脚本全部退出码 0；60/60 项单元测试全过（覆盖变量投影梯度、Rank-1/2 门控、锁相解调、双轴卷帘去频闪、CCD 拖影抑制与 EXIF/16-bit I/O）；全部图表与文档零断链。"),
-        ("清晰界定五类可解域 vs 三类待攻克前沿", "可靠解决：2/3 阶变频条纹、双轴卷帘频闪、夜间 CCD 拖影、浅底 UI 彩纹与高斯/截断噪声；明确列明不足：强弯曲非平稳宽带彩纹、大尺度单色弧纹、布料高频混叠与真实光学色散（urban_081.png）。"),
-        ("推荐现场演示命令（支持任意 JPEG/PNG，自动处理 EXIF 与 16-bit）", "python restore_rank2.py --noisy <含条纹/频闪/拖影实拍图> --sensor-artifacts --backbone course --out results/demo_rank2"),
-        ("完整交互式离线展页与终稿文档", "总入口 README.md · 论文终稿 PAPER_FINAL_REPORT.md · Word 论文（9 原生公式 / 10 图 / 5 表）· 扩展展页 results/paper_extension/index.html"),
+        ("零回归自动化工程闭环", "13/13 份 SHA-256 协议与交付审计脚本全部退出码 0；76/76 项单元测试全过（覆盖变量投影梯度、Rank-1/2 门控、复 I/Q 闭环 PnP、分块弯曲彩纹、双轴卷帘去频闪、CCD 拖影抑制与 EXIF/16-bit I/O）；全部图表与文档零断链。"),
+        ("清晰界定六类可解域 vs 三类待攻克前沿", "可靠解决：2/3 阶变频条纹、强非多项式弯曲彩纹、残余相位漂移闭环精修、双轴卷帘频闪、夜间 CCD 拖影与浅底 UI 彩纹；明确列明边界：1D 反相宽环彩纹（北极熊）、大尺度单色弧纹、布料高频混叠与真实光学色散（urban_081.png）。"),
+        ("推荐现场演示命令（支持任意 JPEG/PNG，自动处理 EXIF 与 16-bit）", "python restore_rank2.py --noisy <含条纹/弯曲/频闪图> --pnp-iq --curved-tiles --sensor-artifacts --backbone course --out results/demo_rank2"),
+        ("完整交互式离线展页与终稿文档", "总入口 README.md · 完整论文 ACADEMIC_PAPER_FULL.md / paper_manuscript.tex · Word 论文（11 原生公式 / 12 图 / 7 表）· 全量展厅 EXPERIMENT_COMPENDIUM.html"),
     ], font_size=14.5)
 
-    # Slide 16: Conclusion & Q&A
+    # Slide 17: Conclusion & Q&A
     s16 = prs.slides.add_slide(blank)
     set_bg(s16, NAVY)
     tb = s16.shapes.add_textbox(Inches(1.0), Inches(1.8), Inches(11.3), Inches(3.8))

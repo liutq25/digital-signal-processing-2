@@ -37,14 +37,14 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>数字信号处理 + CNN 图像复原全量实验成果展厅（21 组锁定归档 · 9 图全览）</h1>
+    <h1>数字信号处理 + CNN 图像复原全量实验成果展厅（21 组锁定归档 · 11 图全览）</h1>
     <p>覆盖：二/三阶连续变频条纹 · 朗伯 Rank-2 门控 · 棋盘锁相解调 · 四家族普适性 · 双轴卷帘去频闪 · 夜间 CCD 垂直拖影 · 真实 UHDM 拍屏与 5 图 OOD 失效剖析</p>
     <div class="kpis">
       <div class="kpi"><b>+5.46 dB</b><span>512px 未见多域 CV 零重训增益（25.94 vs 20.48 dB）</span></div>
       <div class="kpi"><b>+6.53 / +6.44 dB</b><span>跨四家族普适赋能（BM3D / 32.6M DRUNet）</span></div>
       <div class="kpi"><b>0 / 16 · 0 / 36</b><span>经典纹理负对照 &amp; 传感器 36 图双零误触发</span></div>
-      <div class="kpi"><b>+11.30 / -84.4%</b><span>CCD 拖影受控增益 &amp; 超市卷帘主频峰值降幅</span></div>
-      <div class="kpi"><b>60/60 · 12/12</b><span>单元测试 &amp; SHA-256 协议审计全量通过</span></div>
+      <div class="kpi"><b>+11.30 / -84.1%</b><span>CCD 拖影受控增益 &amp; 超市卷帘主频峰值降幅</span></div>
+      <div class="kpi"><b>76/76 · 13/13</b><span>单元测试 &amp; SHA-256 协议审计全量通过</span></div>
     </div>
   </div>
 </header>
@@ -58,6 +58,7 @@
     <a href="#sensor">4. 真实相机传感器实拍扩展</a>
     <a href="#supplements">5. 敏感性/受控基准/耗时剖析</a>
     <a href="#badcases">6. 分布外莫尔纹失效边界</a>
+    <a href="#direction23">7. 方向 2+3：弯曲彩纹与闭环 PnP-IQ</a>
   </div>
 
   <div class="card" id="deliverables">
@@ -65,10 +66,10 @@
     <table>
       <thead><tr><th>交付类别</th><th>文件路径</th><th>规模与验收状态</th></tr></thead>
       <tbody>
-        <tr><td>完整双语摘要学术论文（Markdown）</td><td><a href="ACADEMIC_PAPER_FULL.md">ACADEMIC_PAPER_FULL.md</a></td><td>含中英文摘要、相关工作、定理 1、9 公式、9 图、15 篇文献</td></tr>
-        <tr><td>IEEEtran LaTeX 论文源码</td><td><a href="paper_manuscript.tex">paper_manuscript.tex</a></td><td>Overleaf XeLaTeX 可直接编译，含全部公式/表格/图像/引用</td></tr>
-        <tr><td>课程结题 Word 论文</td><td><a href="课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx">课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx</a></td><td>9 原生 OMML 公式 · 11 图 · 7 表 · XML 校验通过</td></tr>
-        <tr><td>答辩汇报 PPTX</td><td><a href="答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx">答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx</a></td><td>16 页 16:9 宽屏答辩演示文稿</td></tr>
+        <tr><td>完整双语摘要学术论文（Markdown）</td><td><a href="ACADEMIC_PAPER_FULL.md">ACADEMIC_PAPER_FULL.md</a></td><td>含中英文摘要、相关工作、定理 1、10 图（含方向 2+3）、15 篇文献</td></tr>
+        <tr><td>IEEEtran LaTeX 论文源码</td><td><a href="paper_manuscript.tex">paper_manuscript.tex</a></td><td>Overleaf pdfLaTeX 可直接编译，含方向 2+3 全部公式/表格/图像/引用</td></tr>
+        <tr><td>课程结题 Word 论文</td><td><a href="课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx">课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx</a></td><td>11 原生 OMML 公式 · 12 图 · 7 表 · XML 校验通过</td></tr>
+        <tr><td>答辩汇报 PPTX</td><td><a href="答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx">答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx</a></td><td>17 页 16:9 宽屏答辩演示文稿</td></tr>
         <tr><td>子汇报展页合集</td><td><a href="results/paper_extension/index.html">V1/V2 扩展页</a> · <a href="results/moire_strength/index.html">强度匹配消融</a> · <a href="results/cubic/index.html">三阶盲估计</a> · <a href="results/paired_moire/index.html">公开拍屏对照</a></td><td>全部 21 份 <code>summary.json</code> 可追溯</td></tr>
       </tbody>
     </table>
@@ -113,7 +114,7 @@
 
   <div class="card" id="sensor">
     <h2>4. 真实相机传感器实拍扩展：双轴卷帘快门 AC 频闪与夜间 CCD 垂直拖影</h2>
-    <p><span class="badge">实拍超市卷帘 -84.4%（横/竖一致）</span> <span class="badge">实拍车灯 CCD 拖影 -90.7%~-97.9%</span> <span class="badge">36 负对照 0/36 FP</span></p>
+    <p><span class="badge">实拍超市卷帘 -84.1%（横/竖一致）</span> <span class="badge">实拍车灯 CCD 拖影 -90.7%~-97.9%</span> <span class="badge">36 负对照 0/36 FP</span></p>
     <img src="results/paper_extension/fig7_real_sensor_artifacts.png" alt="真实相机传感器实拍验证">
     <div class="cap">图 8：夜间车灯 CCD 垂直拖影抑制与超市双轴卷帘快门去频闪实拍对比及剖面/频谱证据</div>
   </div>
@@ -131,15 +132,32 @@
     <div class="cap">图 10：现有已训练模型在分布外实拍莫尔纹上的能力命中区与三类典型失效边界</div>
   </div>
 
+  <div class="card" id="direction23">
+    <h2>7. 科研进阶（方向 2+3）：分块局部多项式弯曲彩纹与闭环复 I/Q PnP-VarPro</h2>
+    <p><span class="badge">方向 3 闭环 PnP-IQ：+0.324 dB (30/30 全胜)</span> <span class="badge">方向 2+3 强弯曲彩纹：检出 0→30/30 (+1.450 dB)</span> <span class="badge">常规 V2 CV 零回归：+0.016 dB (23/30)</span> <span class="badge badge-warn">44 负对照：经典 0/8 · Urban 1/6 · 洁净 V2 1/30 (urban_023 -1.93 dB)</span></p>
+    <table>
+      <thead><tr><th>非多项式与零回归基准（N=30 未见 V2 / N=44 负对照，256×256）</th><th>全局 V2（标量锁相）</th><th>中间消融</th><th>方向 2+3 完整方法</th><th>相对 V2 增益 (95% CI) / 胜率</th></tr></thead>
+      <tbody>
+        <tr><td>工况 1（方向 3）：中度四阶+正弦 · CourseCNN</td><td>25.52 dB (0.7712)</td><td>25.71 dB (1步 I/Q)</td><td><b>25.84 dB (0.7862)</b></td><td><b>+0.324 dB</b> [+0.272, +0.374] · <b>30/30</b></td></tr>
+        <tr><td>工况 1（方向 3）：中度四阶+正弦 · SpectralUNet</td><td>25.06 dB (0.7510)</td><td>—</td><td><b>25.25 dB (0.7589)</b></td><td><b>+0.190 dB</b> [+0.152, +0.226] · <b>30/30</b></td></tr>
+        <tr><td>工况 2（方向 2+3）：强弯曲非多项式 · CourseCNN</td><td>24.18 dB (检出 0/30)</td><td>25.50 dB (常幅分块)</td><td><b>25.63 dB (0.7819)</b></td><td><b>+1.450 dB</b> [+1.151, +1.729] · <b>29/30</b> (urban_023 -0.93)</td></tr>
+        <tr><td>工况 2（方向 2+3）：强弯曲非多项式 · SpectralUNet</td><td>24.23 dB (0.7173)</td><td>—</td><td><b>25.11 dB (0.7562)</b></td><td><b>+0.880 dB</b> [+0.656, +1.085] · <b>29/30</b></td></tr>
+        <tr><td>工况 4（零回归校验）：标准 V2 三阶变幅 CV · CourseCNN</td><td>25.37 dB (0.7599)</td><td>—</td><td><b>25.39 dB (0.7612)</b></td><td><b>+0.016 dB</b> [+0.005, +0.027] · <b>23/30</b></td></tr>
+      </tbody>
+    </table>
+    <img src="results/paper_extension/fig10_direction23_curved_pnp.png" alt="方向 2+3 分块弯曲彩纹与闭环 PnP-IQ 对照图">
+    <div class="cap">图 11：方向 3 闭环 3 步复 I/Q PnP-VarPro 与方向 2 分块局部 Rank-2 VarPro 在 N=30 未见非多项式场景的定量与视觉对比（<a href="results/paper_extension/direction23/summary.json">汇总 JSON</a> · <a href="results/paper_extension/direction23/protocol.json">SHA-256 协议锁</a>）</div>
+  </div>
+
   <div class="card">
     <h2>一键复现与全量审计命令（Windows PowerShell）</h2>
 <pre>$env:MKL_THREADING_LAYER='SEQUENTIAL'
-# 1. 全量 60 项单元测试
+# 1. 全量 76 项单元测试
 python -m unittest discover -p "test_*.py" -v
-# 2. 全量 12 项 SHA-256 协议与交付审计
+# 2. 全量 13 项 SHA-256 协议与交付审计（含 audit_direction23.py）
 foreach ($s in Get-ChildItem audit_*.py, verify_*.py | Sort-Object Name) { python $s.Name }
-# 3. 统一推理入口（支持高频条纹 + 双轴卷帘频闪 + 夜间 CCD 拖影）
-python restore_rank2.py --noisy &lt;input.jpg&gt; --sensor-artifacts --backbone course --out results/demo_out</pre>
+# 3. 统一推理入口（支持高频条纹 + 方向 2+3 强弯曲/闭环 PnP-IQ + 真实传感器伪影）
+python restore_rank2.py --noisy &lt;input.jpg&gt; --pnp-iq --curved-tiles --sensor-artifacts --backbone course --out results/demo_out</pre>
   </div>
 </main>
 <footer>数字信号处理 + CNN 图像复原课程大作业 · 全量可复现实验归档（2026-11）</footer>

@@ -114,6 +114,9 @@ def restore_array(
     protect_achromatic: bool = True,
     min_rank2_ratio: float = 0.06,
     enable_demod: bool = True,
+    pnp_iq: bool = False,
+    curved_tiles: bool = False,
+    pnp_iters: int = 3,
     sensor_artifacts: bool = False,
     skip_cnn: bool = False,
     protect_mask: np.ndarray | None = None,
@@ -126,27 +129,59 @@ def restore_array(
     if sensor_artifacts:
         work, s_res = suppress_real_sensor_artifacts(work)
         sensor_info = dict(enabled=True, **s_res)
-    if periodic:
-        filtered, peaks, decision = estimate_demod_chromatic_cubic(
-            work,
-            protect_achromatic=protect_achromatic,
-            min_rank2_ratio=min_rank2_ratio,
-            enable_demod=enable_demod,
-        )
-    else:
-        filtered, peaks, decision = work, [], dict(selected="disabled")
-    if skip_cnn:
-        output = np.clip(filtered, 0.0, 1.0).astype(np.float32)
-        weight_name, weight_sha = None, None
-    else:
+    pnp_info = None
+    tiled_info = None
+    if periodic and pnp_iq and not skip_cnn:
+        from pnp_varpro import restore_pnp_varpro
+
         folder, name = backbone_paths(backbone, seed)
         paths = [folder / name, folder / "frozen_weights.json"]
         if backbone == "course":
             paths.append(ROOT / "results/checkpoints/course_cnn.pth")
         versions = tuple(file_version(path) for path in paths)
         model, weight_name, weight_sha = _inference_backbone(backbone, seed, versions)
-        tensor = tensor_features(input_array(filtered))
-        output = infer(model, tensor)
+        output, pnp_info = restore_pnp_varpro(
+            work,
+            model,
+            protect_achromatic=protect_achromatic,
+            min_rank2_ratio=min_rank2_ratio,
+            n_iters=pnp_iters,
+            enable_tiled_fallback=curved_tiles,
+            tile_min_rank2=max(0.10, min_rank2_ratio),
+        )
+        peaks = []
+        decision = pnp_info.get("decision", dict(selected=pnp_info.get("mode", "pnp_iq")))
+        tiled_info = pnp_info.get("tiled_info")
+    else:
+        if periodic:
+            filtered, peaks, decision = estimate_demod_chromatic_cubic(
+                work,
+                protect_achromatic=protect_achromatic,
+                min_rank2_ratio=min_rank2_ratio,
+                enable_demod=enable_demod,
+            )
+            if not peaks and curved_tiles:
+                from curved_local_varpro import estimate_tiled_curved_chromatic
+
+                filtered, tiled_info = estimate_tiled_curved_chromatic(
+                    work,
+                    min_rank2_ratio=max(0.10, min_rank2_ratio),
+                    enable_iq=enable_demod,
+                )
+        else:
+            filtered, peaks, decision = work, [], dict(selected="disabled")
+        if skip_cnn:
+            output = np.clip(filtered, 0.0, 1.0).astype(np.float32)
+            weight_name, weight_sha = None, None
+        else:
+            folder, name = backbone_paths(backbone, seed)
+            paths = [folder / name, folder / "frozen_weights.json"]
+            if backbone == "course":
+                paths.append(ROOT / "results/checkpoints/course_cnn.pth")
+            versions = tuple(file_version(path) for path in paths)
+            model, weight_name, weight_sha = _inference_backbone(backbone, seed, versions)
+            tensor = tensor_features(input_array(filtered))
+            output = infer(model, tensor)
     info = dict(
         backbone=None if skip_cnn else backbone,
         weight_file=weight_name,
@@ -155,10 +190,16 @@ def restore_array(
         protect_achromatic=protect_achromatic,
         min_rank2_ratio=min_rank2_ratio,
         enable_demod=enable_demod,
+        pnp_iq=pnp_iq,
+        curved_tiles=curved_tiles,
         sensor_artifacts=sensor_info,
         peaks=peaks,
         decision=decision,
     )
+    if pnp_info is not None:
+        info["pnp_info"] = pnp_info
+    if tiled_info is not None:
+        info["tiled_info"] = tiled_info
     if protect_mask is not None:
         output = np.where(protect_mask[:, :, None], obs, output)
         info["protected_pixels"] = int(np.count_nonzero(protect_mask))
@@ -175,6 +216,12 @@ def main():
     parser.add_argument("--seed", type=int, choices=(511, 733, 947), default=511)
     parser.add_argument("--no-periodic", action="store_true", help="Skip periodic stripe removal")
     parser.add_argument("--no-demod", action="store_true", help="Disable checkerboard lock-in envelope demodulation")
+    parser.add_argument("--pnp-iq", action="store_true",
+                        help="Enable closed-loop 2-DOF Complex I/Q PnP-VarPro alternating refinement (Direction 3)")
+    parser.add_argument("--pnp-iters", type=int, default=3,
+                        help="Number of PnP-IQ alternating iterations (default 3)")
+    parser.add_argument("--curved-tiles", action="store_true",
+                        help="Enable overlapping local-polynomial Rank-2 tiled fallback for strongly curved moire (Direction 2)")
     parser.add_argument("--allow-achromatic", action="store_true",
                         help="Disable chromatic/Rank-2 texture protection (use for grayscale/in-phase stripes)")
     parser.add_argument("--min-rank2", type=float, default=0.06,
@@ -227,6 +274,9 @@ def main():
             protect_achromatic=protect,
             min_rank2_ratio=min_r2,
             enable_demod=not args.no_demod,
+            pnp_iq=args.pnp_iq,
+            curved_tiles=args.curved_tiles,
+            pnp_iters=args.pnp_iters,
             sensor_artifacts=args.sensor_artifacts,
             skip_cnn=args.dsp_only,
             protect_mask=mask,

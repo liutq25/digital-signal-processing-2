@@ -103,12 +103,12 @@ Condition / Backbone & Raw & Cubic & V2 & Gain (95\% CI) \\
 \end{figure}
 
 \subsection{Real Sensor Benchmarks, Sensitivity, and Runtime Profiling}
-Fig.~\ref{fig:sensor} and Fig.~\ref{fig:supp} present real-capture restoration, controlled $N=30$ V2 sensor benchmarks, $\tau_{\text{rank}}$ sensitivity, and 4-thread CPU profiling. On controlled dual-axis rolling-shutter flicker ($N=60$), 31 of 60 cases triggered; all 31 had the correct axis. Across all cases restoration achieves $+4.75$~dB ($25.13 \to 29.88$~dB, SSIM $0.9392$ exceeding oracle-$f_0$ additive subtraction $0.9372$; real supermarket FFT peak $-84.4\%$ on both horizontal and $90^\circ$-rotated views). On nighttime CCD smear ($N=30$), full-image PSNR improves by $+11.30$~dB ($23.27 \to 34.57$~dB, $+15.71$~dB in smear columns, $57/60$ matched zones at column IoU $\geq 0.5$, three false positives and three misses), while $\gamma_s=1.5$ linearization halves bright-bumper over-subtraction RMSE ($11.58 \to 5.85/255$); both modules incur $0/36$ false positives on clean/Urban controls. Across $\tau_{\text{rank}}\in[0.00,0.12]$, CV PSNR ($25.31$~dB) and classic FP ($0/8$) form a flat stability plateau before recall drops at $\tau \ge 0.16$.
+Fig.~\ref{fig:sensor} and Fig.~\ref{fig:supp} present real-capture restoration, controlled $N=30$ V2 sensor benchmarks, $\tau_{\text{rank}}$ sensitivity, and 4-thread CPU profiling. On controlled dual-axis rolling-shutter flicker ($N=60$), 31 of 60 cases triggered; all 31 had the correct axis. Across all cases restoration achieves $+4.75$~dB ($25.13 \to 29.88$~dB, SSIM $0.9392$ exceeding oracle-$f_0$ additive subtraction $0.9372$; real supermarket FFT peak $-84.1\%$ on both horizontal and $90^\circ$-rotated views). On nighttime CCD smear ($N=30$), full-image PSNR improves by $+11.30$~dB ($23.27 \to 34.57$~dB, $+15.71$~dB in smear columns, $57/60$ matched zones at column IoU $\geq 0.5$, three false positives and three misses), while $\gamma_s=1.5$ linearization halves bright-bumper over-subtraction RMSE ($11.58 \to 5.85/255$); both modules incur $0/36$ false positives on clean/Urban controls. Across $\tau_{\text{rank}}\in[0.00,0.12]$, CV PSNR ($25.31$~dB) and classic FP ($0/8$) form a flat stability plateau before recall drops at $\tau \ge 0.16$.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{results/paper_extension/fig7_real_sensor_artifacts.png}
-\caption{Real camera sensor extensions: nighttime headlight CCD smear ($-91\%$ to $-98\%$) and supermarket rolling-shutter flicker ($-84.4\%$).}
+\caption{Real camera sensor extensions: nighttime headlight CCD smear ($-91\%$ to $-98\%$) and supermarket rolling-shutter flicker ($-84.1\%$).}
 \label{fig:sensor}
 \end{figure}
 
@@ -141,6 +141,38 @@ On UHDM~\cite{yu2022}, per-image strength matching ($\le 0.0477$~dB) isolates $+
 
 \medskip\noindent\textit{External examples and native UHDM timing.}
 On 40 additional published $142\times142$ display panels, the deployed CNN pipeline and DSP alone averaged $-1.63$ and $-0.027$~dB relative to the observed inputs. The eight-level color guard retained 39 CNN outputs, of which 37 regressed. The device identifier was unavailable for individual panels. On three native $3840\times2160$ UHDM pairs, full and DSP-only processing took median 26.00 and 16.72 seconds end to end, with mean gains of $+0.73$ and $+0.09$~dB, respectively. These measurements include model loading where applicable and PNG input and output. In six constructed negative controls, user masks copied marked pixels from the observation while preserving the restoration outside the mask.
+
+\subsection{Non-Polynomial Curved Moir\'e Tiling and Closed-Loop Complex I/Q PnP-VarPro}
+To address phase warps beyond global 3rd-order polynomials and open-loop phase drift, we extend our DSP stage along two orthogonal axes without modifying any frozen protocol scripts: (1) \textbf{2-DOF Complex (I/Q) Closed-Loop PnP-VarPro} (\texttt{pnp\_varpro.py}) pairs each VarPro carrier $u_k$ with its exact $90^\circ$-quadrature twin $v_k=-\mathbf{a}_k\sin\phi_k+\mathbf{b}_k\cos\phi_k$, solves local $2\times 2$ baseband normal equations $(I_k, Q_k)$ on even pixels, and alternates progressive-bandwidth ($\sigma_{\text{frac}}\in\{0.095,0.070,0.055\}$) phase re-locking $\phi_k\leftarrow\phi_k + G_\sigma*\operatorname{atan2}(-Q_k, 1+I_k)$ with the denoiser on clutter-free residuals $(Y-X^{(t-1)})-S^{(t)}$, strictly gated on disjoint odd pixels of original $Y$ with zero extra L-BFGS-B solves ($+253$~ms mean overhead on $256\times256$ CPU); and (2) \textbf{Tiled Local-Polynomial Rank-2 VarPro} (\texttt{curved\_local\_varpro.py}) partitions strongly curved non-polynomial moir\'e into overlapping $128\times128$ tiles ($\text{stride}=64$, mean/P95 $5.50/10.45$~s, peak RSS $449.8$~MiB) with per-tile Rank-2 gating ($\tau_{\text{rank}}=0.10$), Complex I/Q refinement, 2D Hann partition-of-unity blending, and optional strict opponent-chroma projection (\texttt{preserve\_luma=True}).
+
+Table~\ref{tab:d23} and Fig.~\ref{fig:d23} report SHA-256-locked $N=30$ unseen V2 benchmarks under identical frozen weights. Under moderate quartic+sinusoidal phase warps, 3-iteration closed-loop PnP-IQ beats open-loop scalar V2 on $30/30$ scenes for both CourseCNN ($+0.324$~dB, 95\% CI $[+0.272,+0.374]$; $+0.134$~dB over 1-pass Complex I/Q) and SpectralResUNet ($+0.190$~dB, $30/30$ wins), and incurs zero regression on standard V2 3rd-order CV stripes ($+0.016$~dB, $[+0.005,+0.027]$, $23/30$ wins). Under strong non-polynomial warps where global V2 detects $0/30$, tiled Rank-2 + Complex I/Q restores detection to $30/30$ and gains $+1.450$~dB on CourseCNN ($[+1.151,+1.729]$, $29/30$ wins; $+0.880$~dB on SpectralResUNet). Across $44$ negative controls ($\sigma\in\{15,25\}$, Q75), false positives are $0/8$ on classic textures, $1/6$ on Urban100 (\texttt{urban\_081.png}), and $1/30$ on clean V2 ($29/30$ exact $0.00$~dB bypass; single trigger on periodic glass curtain-wall \texttt{urban\_023.png}, $1/9$ tiles, $-1.93$~dB, mean $-0.064$~dB across $N=30$). On real capture \texttt{02\_polar\_bear}, tiled Rank-2 cleanly bypasses ($0/20$ tiles) because its wide-period ($\approx 41$~px) pink-green rings are predominantly 1-D opposite-sign ($R\approx -G$, rank-1) rather than 3-phase rank-2 interference.
+
+\begin{table}[t]
+\centering
+\caption{Controlled $N=30$ non-polynomial \& CV regression benchmarks (256~px unseen V2 scenes, PSNR in dB).}
+\label{tab:d23}
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Regime / Backbone & V2 Scalar & Ablation & \textbf{Ours} & Gain (95\% CI) / Wins \\
+\midrule
+R1 Quartic+Sin CourseCNN & 25.52 & 25.71 (IQ1) & \textbf{25.84} & $+0.324$ $[0.272,0.374]$ (30/30) \\
+R1 Quartic+Sin SpectralUNet & 25.06 & --- & \textbf{25.25} & $+0.190$ $[0.152,0.226]$ (30/30) \\
+R2 Strong Curve CourseCNN & 24.18 & 25.50 (Const) & \textbf{25.63} & $+1.450$ $[1.151,1.729]$ (29/30) \\
+R2 Strong Curve SpectralUNet & 24.23 & --- & \textbf{25.11} & $+0.880$ $[0.656,1.085]$ (29/30) \\
+R4 Standard V2 CV CourseCNN & 25.37 & --- & \textbf{25.39} & $+0.016$ $[0.005,0.027]$ (23/30) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{results/paper_extension/fig10_direction23_curved_pnp.png}
+\caption{Direction 2+3 $N=30$ unseen V2 results: (a) closed-loop Complex I/Q PnP-VarPro ($30/30$ wins); (b) tiled local-polynomial Rank-2 + I/Q on strongly curved non-polynomial moir\'e ($0\to30/30$ detection, $+1.45$~dB) with visual comparison on \texttt{urban\_026.png}.}
+\label{fig:d23}
+\end{figure}
 
 \section{Conclusion}
 We demonstrated a verified, reproducible DSP + lightweight CNN restoration framework spanning 2nd/3rd-order chromatic chirps, dual-axis rolling-shutter flicker, nighttime CCD vertical smear, and text-preserving UI demoir\'eing, with improvements on controlled stripes and documented failures on intentional texture and unfamiliar devices. On seven Huawei P9 display-resolution panels, the frozen deployed model averaged 2.57~dB below the input. Bypassing candidates with whole-image RGB mean shift above eight intensity levels reduced the deficit to 1.66~dB; five panels still regressed.

@@ -1,0 +1,28 @@
+{
+  "origin": "synthetic",
+  "order": "After first coincident case. Same chart, not a new holdout.",
+  "phases_deg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "support": [
+    "global",
+    "local"
+  ],
+  "period_display_px": 24,
+  "direction_deg": 45,
+  "blind_method": "Original structured periodic estimator. All choices identical to initial stress test.",
+  "privileged_control": "Given generating frequency/direction, fit color coefficients only on native Chebyshev radius 192..235. No ground truth phase/amplitude or blank mate used in inference.",
+  "files": {
+    "paper_v3/experiments/exp17_phase_sweep.py": "bf76d73539939e98e2b618d6381748651e68c0b6cee89715a25213d098558693",
+    "paper_v3/measure_capture_pair.py": "6b2119ba8072df0e531a787162a8a27aa2d370e4058dc89b6fa703f2f5df5121",
+    "paper_v3/src/structured_rank2.py": "ae800c26241773db44f90434cb9277bc6c169e16ff7b42f7ff20477b8dbaa228",
+    "paper_v3/results/exp11/capture_target/target.json": "086bb705eb28a752a1042ae44f2cb600cdf76133269769abe013d941be53603a"
+  }
+}

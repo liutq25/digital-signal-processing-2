@@ -1,0 +1,213 @@
+{
+  "regime1_pnp_iq": {
+    "scenes": 30,
+    "means": {
+      "input": {
+        "psnr": 19.452,
+        "ssim": 0.4995
+      },
+      "pure_course": {
+        "psnr": 23.706,
+        "ssim": 0.6677
+      },
+      "v2_course": {
+        "psnr": 25.518,
+        "ssim": 0.7712
+      },
+      "iq1_course": {
+        "psnr": 25.708,
+        "ssim": 0.78
+      },
+      "pnp3_course": {
+        "psnr": 25.842,
+        "ssim": 0.7862
+      },
+      "v2_unet": {
+        "psnr": 25.056,
+        "ssim": 0.751
+      },
+      "pnp3_unet": {
+        "psnr": 25.246,
+        "ssim": 0.7589
+      }
+    },
+    "wins_pnp_over_v2": {
+      "course": 30,
+      "unet": 30
+    },
+    "mean_iters_applied": 2.8,
+    "timing_ms": {
+      "v2_mean": 3439.0,
+      "v2_p95": 8301.5,
+      "pnp3_mean": 3692.2,
+      "pnp3_p95": 7112.3
+    },
+    "contrasts": {
+      "pnp3_minus_v2_course": {
+        "mean": 0.324,
+        "ci95": [
+          0.272,
+          0.374
+        ]
+      },
+      "iq1_minus_v2_course": {
+        "mean": 0.19,
+        "ci95": [
+          0.159,
+          0.22
+        ]
+      },
+      "pnp3_minus_iq1_course": {
+        "mean": 0.134,
+        "ci95": [
+          0.107,
+          0.16
+        ]
+      },
+      "pnp3_minus_v2_unet": {
+        "mean": 0.19,
+        "ci95": [
+          0.152,
+          0.226
+        ]
+      }
+    }
+  },
+  "regime2_tiled_curved": {
+    "scenes": 30,
+    "global_v2_detected": 0,
+    "tiled_detected": 30,
+    "means": {
+      "input": {
+        "psnr": 19.451,
+        "ssim": 0.5006
+      },
+      "pure_course": {
+        "psnr": 23.615,
+        "ssim": 0.6651
+      },
+      "v2_course": {
+        "psnr": 24.182,
+        "ssim": 0.7067
+      },
+      "tiled_const_course": {
+        "psnr": 25.504,
+        "ssim": 0.776
+      },
+      "tiled_iq_course": {
+        "psnr": 25.632,
+        "ssim": 0.7819
+      },
+      "v2_unet": {
+        "psnr": 24.232,
+        "ssim": 0.7173
+      },
+      "tiled_iq_unet": {
+        "psnr": 25.113,
+        "ssim": 0.7562
+      }
+    },
+    "wins_tiled_over_v2": {
+      "course": 29,
+      "unet": 29
+    },
+    "timing_ms": {
+      "tiled_iq_mean": 5498.5,
+      "tiled_iq_p95": 10452.2
+    },
+    "worst_case_course": {
+      "scene_id": "urban_023.png",
+      "v2_psnr": 24.6665,
+      "tiled_iq_psnr": 23.7335,
+      "delta": -0.933,
+      "active_tiles": 9,
+      "total_tiles": 9
+    },
+    "contrasts": {
+      "tiled_iq_minus_v2_course": {
+        "mean": 1.45,
+        "ci95": [
+          1.151,
+          1.729
+        ]
+      },
+      "tiled_iq_minus_tiled_const_course": {
+        "mean": 0.127,
+        "ci95": [
+          0.039,
+          0.187
+        ]
+      },
+      "tiled_iq_minus_v2_unet": {
+        "mean": 0.88,
+        "ci95": [
+          0.656,
+          1.085
+        ]
+      }
+    }
+  },
+  "regime3_controls": {
+    "total_controls": 44,
+    "classic_n": 8,
+    "classic_fp_tiled": 0,
+    "classic_fp_unified": 0,
+    "urban_n": 6,
+    "urban_fp_tiled": 1,
+    "urban_fp_unified": 1,
+    "clean_v2_n": 30,
+    "clean_v2_fp_tiled": 1,
+    "clean_v2_fp_unified": 1,
+    "clean_v2_mean_delta_vs_v2": -0.0644,
+    "clean_v2_worst_delta_vs_v2": -1.9305,
+    "triggered_details": [
+      {
+        "group": "urban",
+        "scene_id": "urban_081.png",
+        "unified_mode": "pnp_iq",
+        "active_tiles": 2,
+        "total_tiles": 9,
+        "tiled_mae_255": 1.4345,
+        "delta_unified_minus_v2": 0.2128
+      },
+      {
+        "group": "clean_v2",
+        "scene_id": "urban_023.png",
+        "unified_mode": "tiled_fallback",
+        "active_tiles": 1,
+        "total_tiles": 9,
+        "tiled_mae_255": 2.6723,
+        "delta_unified_minus_v2": -1.9305
+      }
+    ]
+  },
+  "regime4_v2_cv_regression": {
+    "scenes": 30,
+    "v2_course": {
+      "psnr": 25.373,
+      "ssim": 0.7599
+    },
+    "unified_pnp_course": {
+      "psnr": 25.389,
+      "ssim": 0.7612
+    },
+    "unified_minus_v2": {
+      "mean": 0.016,
+      "ci95": [
+        0.005,
+        0.027
+      ]
+    },
+    "wins": 23,
+    "losses": 7,
+    "ties": 0,
+    "worst_delta": {
+      "scene_id": "bsd_070.png",
+      "delta": -0.0542
+    }
+  },
+  "environment": {
+    "torch_threads": 4,
+    "process_peak_rss_mib": 449.8
+  }
+}

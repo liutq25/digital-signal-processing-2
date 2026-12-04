@@ -1,0 +1,1073 @@
+{
+  "origin": "synthetic",
+  "physical_pairs": 0,
+  "status": "passed",
+  "measurement_sha256": "6b2119ba8072df0e531a787162a8a27aa2d370e4058dc89b6fa703f2f5df5121",
+  "implementation_sha256": "2fa4fb58808737c50335d0d125d5804432f992a477787cd3a4db4ffa3b9c594a",
+  "target_sha256": "086bb705eb28a752a1042ae44f2cb600cdf76133269769abe013d941be53603a",
+  "tested_channels": 14,
+  "max_amplitude_ratio_error": 3.600900536063212e-05,
+  "max_phase_error_deg": 0.008947553538121156,
+  "expected_blank_ratio": 0.6453695431912287,
+  "max_blank_rms_ratio_error": 0.00042518838079264043,
+  "projective_identity": {
+    "marker_max_error_chart_px": [
+      0.7801418917634431,
+      0.8541145637429025
+    ],
+    "panels": [
+      {
+        "label": "灰度 · 水平变化",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.1564837254000752,
+              "dy": -0.11918792161366976,
+              "correlation": 0.9948360323905945
+            },
+            {
+              "dx": -0.4896594817575563,
+              "dy": -0.16126834322525424,
+              "correlation": 0.9935157299041748
+            },
+            {
+              "dx": -0.4133089408435141,
+              "dy": -0.03969456651681231,
+              "correlation": 0.9931829571723938
+            },
+            {
+              "dx": 0.2733039192260459,
+              "dy": -0.056891294195214416,
+              "correlation": 0.9943821430206299
+            }
+          ],
+          [
+            {
+              "dx": -0.18799882227993986,
+              "dy": 0.08673136698763466,
+              "correlation": 0.9996559619903564
+            },
+            {
+              "dx": -0.27289606379236214,
+              "dy": 0.03118115573631588,
+              "correlation": 0.9995008111000061
+            },
+            {
+              "dx": -0.2540708466249486,
+              "dy": -0.025672563886548722,
+              "correlation": 0.9995806813240051
+            },
+            {
+              "dx": -0.16294072312136484,
+              "dy": -0.062162427040682984,
+              "correlation": 0.9997995495796204
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.5155326241875455,
+        "max_pair_corner_offset_px": 0.4362764866667638,
+        "measured_pixels": 67259,
+        "min_native_pixels_per_chart_cycle": 15.280497382360311,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 15.58442422036993,
+            "output_peak": 15.58442422036993,
+            "raw_phase_relative_to_display_deg": 2.016069852486985,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 15.58442422036993,
+            "output_peak": 15.58442422036993,
+            "raw_phase_relative_to_display_deg": 2.016069852486985,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "B": {
+            "raw_peak": 15.584424220369932,
+            "output_peak": 15.584424220369932,
+            "raw_phase_relative_to_display_deg": 2.0160698524869862,
+            "amplitude_ratio": 0.9999999999999999,
+            "phase_change_deg": 0.0
+          }
+        },
+        "raw_blank_rms": 0.2790127885710371,
+        "output_blank_rms": 0.2790127885710371,
+        "blank_rms_ratio": null,
+        "raw_pair_difference_rms": 11.008604972191886,
+        "output_pair_difference_rms": 11.008604972191886
+      },
+      {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.08952464159921754,
+              "dy": -0.049883362364512615,
+              "correlation": 0.9988840818405151
+            },
+            {
+              "dx": -0.06247829179140272,
+              "dy": -0.20433769045042044,
+              "correlation": 0.9989551901817322
+            },
+            {
+              "dx": -0.06762425689221606,
+              "dy": -0.03983136789036015,
+              "correlation": 0.9989119172096252
+            },
+            {
+              "dx": -0.11828907275073466,
+              "dy": -0.020194374039611933,
+              "correlation": 0.9990960955619812
+            }
+          ],
+          [
+            {
+              "dx": -0.24527451278597345,
+              "dy": 0.10943290090988697,
+              "correlation": 0.9995532035827637
+            },
+            {
+              "dx": -0.26351399886174637,
+              "dy": 0.027573630684134556,
+              "correlation": 0.9995624423027039
+            },
+            {
+              "dx": -0.2617372382903755,
+              "dy": -0.012316275787547,
+              "correlation": 0.9996010661125183
+            },
+            {
+              "dx": -0.2680410017578705,
+              "dy": -0.05322975470849778,
+              "correlation": 0.9994395971298218
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.273275292351302,
+        "max_pair_corner_offset_px": 0.3069172793891666,
+        "measured_pixels": 67432,
+        "min_native_pixels_per_chart_cycle": 23.37663945187626,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 19.785507249287498,
+            "output_peak": 19.785507249287498,
+            "raw_phase_relative_to_display_deg": 1.738502126313644,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 19.78614528157938,
+            "output_peak": 19.78614528157938,
+            "raw_phase_relative_to_display_deg": 1.7076601045484094,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 0.27912611911355073,
+        "output_blank_rms": 0.27912611911355073,
+        "blank_rms_ratio": null,
+        "raw_pair_difference_rms": 11.42785273066467,
+        "output_pair_difference_rms": 11.42785273066467
+      },
+      {
+        "label": "三色错相 · 垂直变化",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.07508483628889116,
+              "dy": -0.13444604068657554,
+              "correlation": 0.9989941716194153
+            },
+            {
+              "dx": -0.13514760405540674,
+              "dy": -0.24506512395971172,
+              "correlation": 0.9990161657333374
+            },
+            {
+              "dx": -0.12141308963760003,
+              "dy": -0.17212488937989115,
+              "correlation": 0.9989144206047058
+            },
+            {
+              "dx": -0.10676498061082963,
+              "dy": -0.188823728431262,
+              "correlation": 0.9990609884262085
+            }
+          ],
+          [
+            {
+              "dx": -0.19317369549678343,
+              "dy": 0.05398216685913333,
+              "correlation": 0.9996635913848877
+            },
+            {
+              "dx": -0.12868672087622152,
+              "dy": 0.0088118943906125,
+              "correlation": 0.9998623132705688
+            },
+            {
+              "dx": -0.17294204707363678,
+              "dy": 0.008713272543059777,
+              "correlation": 0.9997780323028564
+            },
+            {
+              "dx": -0.2143791946308725,
+              "dy": -0.02041478000144098,
+              "correlation": 0.9996674060821533
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.2798603041935492,
+        "max_pair_corner_offset_px": 0.2539592161310669,
+        "measured_pixels": 67519,
+        "min_native_pixels_per_chart_cycle": 11.905478577995739,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 15.289017657837912,
+            "output_peak": 15.289017657837912,
+            "raw_phase_relative_to_display_deg": 1.709438187865269,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 15.292107906764214,
+            "output_peak": 15.292107906764214,
+            "raw_phase_relative_to_display_deg": 1.7035055907415662,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "B": {
+            "raw_peak": 15.292506894080228,
+            "output_peak": 15.292506894080228,
+            "raw_phase_relative_to_display_deg": 1.7225841265743742,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 0.2788328517741791,
+        "output_blank_rms": 0.2788328517741791,
+        "blank_rms_ratio": null,
+        "raw_pair_difference_rms": 10.824112730679786,
+        "output_pair_difference_rms": 10.824112730679786
+      },
+      {
+        "label": "局部灰度 · 圆内",
+        "support": "circle",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.022874834998551207,
+              "dy": -0.0033021452081149517,
+              "correlation": 0.9998723864555359
+            },
+            {
+              "dx": -0.08589691267468923,
+              "dy": -0.050330419471893185,
+              "correlation": 0.9998804330825806
+            },
+            {
+              "dx": 0.03243424425253362,
+              "dy": -0.07167741684150773,
+              "correlation": 0.9999088048934937
+            },
+            {
+              "dx": 0.054920688586481844,
+              "dy": -0.05505139104423903,
+              "correlation": 0.9998525381088257
+            }
+          ],
+          [
+            {
+              "dx": -0.1316008316008316,
+              "dy": -0.03581181143478372,
+              "correlation": 0.9997637271881104
+            },
+            {
+              "dx": -0.19951292827520944,
+              "dy": -0.07361185603387438,
+              "correlation": 0.9996846914291382
+            },
+            {
+              "dx": -0.20957075293972097,
+              "dy": -0.22851403822341254,
+              "correlation": 0.9993906617164612
+            },
+            {
+              "dx": -0.06965856268601812,
+              "dy": -0.26266344357762883,
+              "correlation": 0.9995595812797546
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.31006219723289846,
+        "max_pair_corner_offset_px": 0.2883819420014265,
+        "measured_pixels": 24344,
+        "min_native_pixels_per_chart_cycle": 7.666459999687241,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 12.564520671551872,
+            "output_peak": 12.564520671551872,
+            "raw_phase_relative_to_display_deg": 0.5950980001643356,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 12.564520671551872,
+            "output_peak": 12.564520671551872,
+            "raw_phase_relative_to_display_deg": 0.5950980001643356,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "B": {
+            "raw_peak": 12.564520634077356,
+            "output_peak": 12.564520634077356,
+            "raw_phase_relative_to_display_deg": 0.5950977902801573,
+            "amplitude_ratio": 0.9999999999999999,
+            "phase_change_deg": 0.0
+          }
+        },
+        "raw_blank_rms": 0.27700170745153924,
+        "output_blank_rms": 0.27700170745153924,
+        "blank_rms_ratio": null,
+        "raw_pair_difference_rms": 8.897845358128842,
+        "output_pair_difference_rms": 8.897845358128842
+      },
+      {
+        "label": "局部三色 · 圆内",
+        "support": "circle",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.049373425383633804,
+              "dy": 0.006756192627291063,
+              "correlation": 0.9999024271965027
+            },
+            {
+              "dx": -0.07162622218590843,
+              "dy": -0.011479379324899201,
+              "correlation": 0.9999302625656128
+            },
+            {
+              "dx": -0.041724644947580124,
+              "dy": -0.05465443294088473,
+              "correlation": 0.9998610615730286
+            },
+            {
+              "dx": 0.01743434240766151,
+              "dy": -0.0370446605398429,
+              "correlation": 0.9999094009399414
+            }
+          ],
+          [
+            {
+              "dx": -0.24980459379767236,
+              "dy": -0.0021908834660742354,
+              "correlation": 0.9995449781417847
+            },
+            {
+              "dx": -0.24045469742561015,
+              "dy": -0.03572095783377474,
+              "correlation": 0.9996170401573181
+            },
+            {
+              "dx": -0.2552350761262669,
+              "dy": -0.1509578159342192,
+              "correlation": 0.9994391798973083
+            },
+            {
+              "dx": -0.23839224236860224,
+              "dy": -0.17884620703006168,
+              "correlation": 0.9994425773620605
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.2980215210191541,
+        "max_pair_corner_offset_px": 0.29249772659852336,
+        "measured_pixels": 24344,
+        "min_native_pixels_per_chart_cycle": 18.92384218984047,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 17.707390751736387,
+            "output_peak": 17.707390751736387,
+            "raw_phase_relative_to_display_deg": 0.3928575396648804,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 17.706908690950733,
+            "output_peak": 17.706908690950733,
+            "raw_phase_relative_to_display_deg": 0.40046300011145264,
+            "amplitude_ratio": 0.9999999999999999,
+            "phase_change_deg": 0.0
+          },
+          "B": {
+            "raw_peak": 17.70748464553908,
+            "output_peak": 17.70748464553908,
+            "raw_phase_relative_to_display_deg": 0.40441874490165713,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 0.27680504778029624,
+        "output_blank_rms": 0.27680504778029624,
+        "blank_rms_ratio": null,
+        "raw_pair_difference_rms": 12.526371000391768,
+        "output_pair_difference_rms": 12.526371000391768
+      },
+      {
+        "label": "空白对照",
+        "support": "control",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.11882451101519503,
+              "dy": 0.024874415381950458,
+              "correlation": 0.9997907876968384
+            },
+            {
+              "dx": -0.18089765249866618,
+              "dy": -0.03434289713086074,
+              "correlation": 0.999760627746582
+            },
+            {
+              "dx": -0.18590708367100542,
+              "dy": -0.03759922642739886,
+              "correlation": 0.9997294545173645
+            },
+            {
+              "dx": -0.1224161638200434,
+              "dy": -0.040968562652145005,
+              "correlation": 0.999849796295166
+            }
+          ],
+          [
+            {
+              "dx": -0.2050597219290697,
+              "dy": 0.028959315270508632,
+              "correlation": 0.9996158480644226
+            },
+            {
+              "dx": -0.1533185433748976,
+              "dy": -0.025104463385167863,
+              "correlation": 0.9998233318328857
+            },
+            {
+              "dx": -0.18555187430053077,
+              "dy": -0.08847882593538876,
+              "correlation": 0.9997150897979736
+            },
+            {
+              "dx": -0.29173568825471535,
+              "dy": -0.10443697253701666,
+              "correlation": 0.9994231462478638
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.30986576615391065,
+        "max_pair_corner_offset_px": 0.18082405926230488,
+        "measured_pixels": 70300,
+        "min_native_pixels_per_chart_cycle": 15.023740897734823,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {},
+        "raw_blank_rms": 0.2788683008140515,
+        "output_blank_rms": 0.2788683008140515,
+        "blank_rms_ratio": null,
+        "raw_pair_difference_rms": 0.05054119470467155,
+        "output_pair_difference_rms": 0.05054119470467155
+      }
+    ],
+    "measured_panels": 6
+  },
+  "max_projective_raw_amplitude_error": 0.10253424042304604,
+  "max_projective_raw_phase_error_deg": 2.0160698524869862,
+  "known_transfer": {
+    "marker_max_error_chart_px": [
+      0.0,
+      0.0
+    ],
+    "panels": [
+      {
+        "label": "灰度 · 水平变化",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.6033102625916997,
+              "dy": -0.046537296144903935,
+              "correlation": 0.992553174495697
+            },
+            {
+              "dx": -0.5459048050446413,
+              "dy": 0.08189831191629056,
+              "correlation": 0.9930200576782227
+            },
+            {
+              "dx": -0.6641451942135314,
+              "dy": -0.21312166190862453,
+              "correlation": 0.9932343363761902
+            },
+            {
+              "dx": 0.6825010240116903,
+              "dy": 0.11243657684068102,
+              "correlation": 0.9928271174430847
+            }
+          ],
+          [
+            {
+              "dx": 0.32199092212842084,
+              "dy": -0.014178516304883254,
+              "correlation": 0.9973633289337158
+            },
+            {
+              "dx": -0.1342442673976984,
+              "dy": 0.10732782514584378,
+              "correlation": 0.996911883354187
+            },
+            {
+              "dx": -0.21779431741646785,
+              "dy": -0.19394668806276188,
+              "correlation": 0.9964957237243652
+            },
+            {
+              "dx": 0.35880223341038386,
+              "dy": 0.13794887366870226,
+              "correlation": 0.997156023979187
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.6975024600470047,
+        "max_pair_corner_offset_px": 0.4467625598005018,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 16.0,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 16.00120858571338,
+            "output_peak": 8.246907948548733,
+            "raw_phase_relative_to_display_deg": -0.01137488276626574,
+            "amplitude_ratio": 0.5153928157596767,
+            "phase_change_deg": -44.99840246528878
+          },
+          "G": {
+            "raw_peak": 16.00120858571338,
+            "output_peak": 8.246908224726528,
+            "raw_phase_relative_to_display_deg": -0.01137488276626574,
+            "amplitude_ratio": 0.5153928330194851,
+            "phase_change_deg": -44.998402465670075
+          },
+          "B": {
+            "raw_peak": 16.00120858571338,
+            "output_peak": 8.246907924218757,
+            "raw_phase_relative_to_display_deg": -0.01137488276626574,
+            "amplitude_ratio": 0.5153928142391679,
+            "phase_change_deg": -44.99840374881381
+          }
+        },
+        "raw_blank_rms": 8.430232169768916,
+        "output_blank_rms": 5.437033551452182,
+        "blank_rms_ratio": 0.6449446992633916,
+        "raw_pair_difference_rms": 11.30096742174915,
+        "output_pair_difference_rms": 5.837976224833368
+      },
+      {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.4460494989203256,
+              "dy": 0.07610216546363131,
+              "correlation": 0.9947264194488525
+            },
+            {
+              "dx": 0.253992659985235,
+              "dy": -0.10955547484004359,
+              "correlation": 0.9960847496986389
+            },
+            {
+              "dx": 0.295205345075642,
+              "dy": 0.14007592889867945,
+              "correlation": 0.9955629110336304
+            },
+            {
+              "dx": -0.5092526258941266,
+              "dy": -0.08031269680457818,
+              "correlation": 0.994426965713501
+            }
+          ],
+          [
+            {
+              "dx": -0.3972439365519933,
+              "dy": 0.06343617211516354,
+              "correlation": 0.9961404204368591
+            },
+            {
+              "dx": 0.21717108292519569,
+              "dy": -0.011230782108875806,
+              "correlation": 0.9964256286621094
+            },
+            {
+              "dx": 0.2949998146902945,
+              "dy": 0.15528950162679644,
+              "correlation": 0.99582439661026
+            },
+            {
+              "dx": -0.42096021313605037,
+              "dy": -0.15644596723877205,
+              "correlation": 0.9958450794219971
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.5155466673814189,
+        "max_pair_corner_offset_px": 0.1165839826805063,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 12.225814841387182,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.6112785162239798,
+            "phase_change_deg": -21.213138695224604
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 12.225264012170273,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.6112372246059345,
+            "phase_change_deg": -21.212203919793776
+          }
+        },
+        "raw_blank_rms": 8.430176877013102,
+        "output_blank_rms": 5.437034072046205,
+        "blank_rms_ratio": 0.644948991150065,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 7.059661444486683
+      },
+      {
+        "label": "三色错相 · 垂直变化",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.39604320068428567,
+              "dy": -0.06529557739622811,
+              "correlation": 0.9962037801742554
+            },
+            {
+              "dx": -0.333535871815645,
+              "dy": -0.1374446974710655,
+              "correlation": 0.995667576789856
+            },
+            {
+              "dx": -0.38801952158680053,
+              "dy": -0.30585701885811906,
+              "correlation": 0.9949857592582703
+            },
+            {
+              "dx": 0.40452527590178383,
+              "dy": -0.04445753700244288,
+              "correlation": 0.9958730936050415
+            }
+          ],
+          [
+            {
+              "dx": 0.40298307736649236,
+              "dy": 0.009359611179134563,
+              "correlation": 0.9968314170837402
+            },
+            {
+              "dx": -0.327082690311176,
+              "dy": 0.016420595633742884,
+              "correlation": 0.9964073896408081
+            },
+            {
+              "dx": -0.3906127653862502,
+              "dy": -0.1524946695095949,
+              "correlation": 0.9960018396377563
+            },
+            {
+              "dx": 0.4109927749822224,
+              "dy": 0.0804043735198424,
+              "correlation": 0.9965171813964844
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.49407253021922337,
+        "max_pair_corner_offset_px": 0.15400055835534562,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 12.0,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 15.993052332624076,
+            "output_peak": 6.485864017677076,
+            "raw_phase_relative_to_display_deg": -0.0005922544859862726,
+            "amplitude_ratio": 0.40554259954784383,
+            "phase_change_deg": -0.0015625871092133214
+          },
+          "G": {
+            "raw_peak": 15.99658998868804,
+            "output_peak": 6.487249892274796,
+            "raw_phase_relative_to_display_deg": -0.008117265377358978,
+            "amplitude_ratio": 0.40553954917030716,
+            "phase_change_deg": -0.0003666575630494323
+          },
+          "B": {
+            "raw_peak": 15.997814576037587,
+            "output_peak": 6.487689972847001,
+            "raw_phase_relative_to_display_deg": 0.009138715548678782,
+            "amplitude_ratio": 0.405536015060746,
+            "phase_change_deg": 0.0009697266928078087
+          }
+        },
+        "raw_blank_rms": 8.430363499699821,
+        "output_blank_rms": 5.43714401256323,
+        "blank_rms_ratio": 0.6449477549523019,
+        "raw_pair_difference_rms": 11.319306062419084,
+        "output_pair_difference_rms": 4.591695526124527
+      },
+      {
+        "label": "局部灰度 · 圆内",
+        "support": "circle",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.3851934111619917,
+              "dy": 0.0706224832645105,
+              "correlation": 0.9965909123420715
+            },
+            {
+              "dx": -0.3097917009294914,
+              "dy": 0.04193002831193436,
+              "correlation": 0.9959427714347839
+            },
+            {
+              "dx": -0.384689555328089,
+              "dy": -0.18388455015709812,
+              "correlation": 0.9954624176025391
+            },
+            {
+              "dx": 0.4482711180409062,
+              "dy": 0.11124451114446111,
+              "correlation": 0.9961362481117249
+            }
+          ],
+          [
+            {
+              "dx": 0.3851934111619917,
+              "dy": 0.0706224832645105,
+              "correlation": 0.9965909123420715
+            },
+            {
+              "dx": -0.3097917009294914,
+              "dy": 0.04193002831193436,
+              "correlation": 0.9959427714347839
+            },
+            {
+              "dx": -0.384689555328089,
+              "dy": -0.18388455015709812,
+              "correlation": 0.9954624176025391
+            },
+            {
+              "dx": 0.4482711180409062,
+              "dy": 0.11124451114446111,
+              "correlation": 0.9961362481117249
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.4618683108088432,
+        "max_pair_corner_offset_px": 0.0,
+        "measured_pixels": 24344,
+        "min_native_pixels_per_chart_cycle": 8.0,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 13.995416702888445,
+            "output_peak": 2.8619534257959214,
+            "raw_phase_relative_to_display_deg": -0.0296508415140397,
+            "amplitude_ratio": 0.2044921910188824,
+            "phase_change_deg": -77.9512338941376
+          },
+          "G": {
+            "raw_peak": 13.995416702888445,
+            "output_peak": 2.861954130388563,
+            "raw_phase_relative_to_display_deg": -0.0296508415140397,
+            "amplitude_ratio": 0.20449224136340996,
+            "phase_change_deg": -77.95122487515303
+          },
+          "B": {
+            "raw_peak": 13.995416702888441,
+            "output_peak": 2.861953421592179,
+            "raw_phase_relative_to_display_deg": -0.029650841514028803,
+            "amplitude_ratio": 0.20449219071851685,
+            "phase_change_deg": -77.95121545577615
+          }
+        },
+        "raw_blank_rms": 8.424340526866024,
+        "output_blank_rms": 5.435375716264187,
+        "blank_rms_ratio": 0.6451989563966766,
+        "raw_pair_difference_rms": 9.902882417964424,
+        "output_pair_difference_rms": 2.0298987390686145
+      },
+      {
+        "label": "局部三色 · 圆内",
+        "support": "circle",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.341252107925801,
+              "dy": 0.016327635679902447,
+              "correlation": 0.9968105554580688
+            },
+            {
+              "dx": 0.2989261544373519,
+              "dy": 0.05484633828568926,
+              "correlation": 0.9966868758201599
+            },
+            {
+              "dx": 0.36114257359524504,
+              "dy": 0.10073584254528048,
+              "correlation": 0.996232807636261
+            },
+            {
+              "dx": -0.35468786469161,
+              "dy": -0.099193618312668,
+              "correlation": 0.9965938329696655
+            }
+          ],
+          [
+            {
+              "dx": -0.341252107925801,
+              "dy": 0.016327635679902447,
+              "correlation": 0.9968105554580688
+            },
+            {
+              "dx": 0.2989261544373519,
+              "dy": 0.05484633828568926,
+              "correlation": 0.9966868758201599
+            },
+            {
+              "dx": 0.36114257359524504,
+              "dy": 0.10073584254528048,
+              "correlation": 0.996232807636261
+            },
+            {
+              "dx": -0.35468786469161,
+              "dy": -0.099193618312668,
+              "correlation": 0.9965938329696655
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.3749288845051879,
+        "max_pair_corner_offset_px": 0.0,
+        "measured_pixels": 24344,
+        "min_native_pixels_per_chart_cycle": 20.0,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 17.99940423696893,
+            "output_peak": 10.362936345284659,
+            "raw_phase_relative_to_display_deg": -0.009236848748027505,
+            "amplitude_ratio": 0.5757377415859273,
+            "phase_change_deg": -31.178096316142224
+          },
+          "G": {
+            "raw_peak": 17.999818482103773,
+            "output_peak": 10.363900754757159,
+            "raw_phase_relative_to_display_deg": -0.006076560348291489,
+            "amplitude_ratio": 0.5757780704878448,
+            "phase_change_deg": -31.17399678789936
+          },
+          "B": {
+            "raw_peak": 18.00072835868814,
+            "output_peak": 10.364770984503911,
+            "raw_phase_relative_to_display_deg": 0.00516796302102826,
+            "amplitude_ratio": 0.5757973109738809,
+            "phase_change_deg": -31.178996757928395
+          }
+        },
+        "raw_blank_rms": 8.426778950927622,
+        "output_blank_rms": 5.437174917058623,
+        "blank_rms_ratio": 0.6452257676060315,
+        "raw_pair_difference_rms": 12.73411390390064,
+        "output_pair_difference_rms": 7.330110314051348
+      },
+      {
+        "label": "空白对照",
+        "support": "control",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.3620204934709429,
+              "dy": 0.033216607465987535,
+              "correlation": 0.9970093369483948
+            },
+            {
+              "dx": -0.3849859571404231,
+              "dy": -0.05476921390198443,
+              "correlation": 0.996602475643158
+            },
+            {
+              "dx": -0.4092053690687337,
+              "dy": -0.09624912495862208,
+              "correlation": 0.9964151978492737
+            },
+            {
+              "dx": 0.3482352614478909,
+              "dy": 0.02540307820072229,
+              "correlation": 0.996799647808075
+            }
+          ],
+          [
+            {
+              "dx": 0.3620204934709429,
+              "dy": 0.033216607465987535,
+              "correlation": 0.9970093369483948
+            },
+            {
+              "dx": -0.3849859571404231,
+              "dy": -0.05476921390198443,
+              "correlation": 0.996602475643158
+            },
+            {
+              "dx": -0.4092053690687337,
+              "dy": -0.09624912495862208,
+              "correlation": 0.9964151978492737
+            },
+            {
+              "dx": 0.3482352614478909,
+              "dy": 0.02540307820072229,
+              "correlation": 0.996799647808075
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.4203723684187378,
+        "max_pair_corner_offset_px": 0.0,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 16.0,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {},
+        "raw_blank_rms": 8.430283625602796,
+        "output_blank_rms": 5.437063833783379,
+        "blank_rms_ratio": 0.6449443548104361,
+        "raw_pair_difference_rms": 0.0,
+        "output_pair_difference_rms": 0.0
+      }
+    ],
+    "measured_panels": 6
+  },
+  "displaced_panel_result": {
+    "label": "局部灰度 · 圆内",
+    "support": "circle",
+    "local_checks_printed_blank": [
+      [
+        {
+          "dx": 4.934966170500677,
+          "dy": 0.37168555682645316,
+          "correlation": 0.9950593709945679
+        },
+        {
+          "dx": 4.99198105503838,
+          "dy": 0.008019673772293496,
+          "correlation": 1.0
+        },
+        {
+          "dx": 4.991359912616057,
+          "dy": -0.00836050976986065,
+          "correlation": 0.9999964237213135
+        },
+        {
+          "dx": 5.008102887959331,
+          "dy": -0.007966021759517756,
+          "correlation": 1.0
+        }
+      ],
+      [
+        {
+          "dx": 0.0073518391226374625,
+          "dy": 0.04406682868064211,
+          "correlation": 0.9999985694885254
+        },
+        {
+          "dx": -0.008170770184848715,
+          "dy": 0.008758091715171626,
+          "correlation": 0.9999991655349731
+        },
+        {
+          "dx": -0.008143286906861327,
+          "dy": -0.008191260471161302,
+          "correlation": 1.0
+        },
+        {
+          "dx": 0.008102887959330935,
+          "dy": -0.007683128576465164,
+          "correlation": 1.0
+        }
+      ]
+    ],
+    "max_corner_error_px": 5.008109223438449,
+    "max_pair_corner_offset_px": 5.000151879747679,
+    "status": "local_registration_failed"
+  },
+  "obscured_marker_rejected": true
+}

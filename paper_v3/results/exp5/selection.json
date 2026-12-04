@@ -1,0 +1,43 @@
+{
+  "protocol_sha": "b0aa2951d57b043cc02785978aadbcd77c918dd1c650b570fa09ec2c79a5b6dd",
+  "config": {
+    "min_context_fraction": 0.1,
+    "min_context_gain": 0.3,
+    "evidence_scale": "fine",
+    "min_background_spread": 0.025
+  },
+  "synthetic_method": "spread_0.025",
+  "eligible": [
+    [
+      0.6408,
+      "spread_0.025"
+    ],
+    [
+      0.5345,
+      "spread_0.040"
+    ],
+    [
+      0.3868,
+      "spread_0.060"
+    ],
+    [
+      0.3206,
+      "spread_0.080"
+    ],
+    [
+      0.4473,
+      "fine_0.60"
+    ]
+  ],
+  "real_method": "context_esd1",
+  "code": {
+    "src/contextual_varpro.py": "4768ea081098430b739bbf063645c08d9d8d4d93f6a82fb403ed0181b611831e",
+    "src/gpu_varpro.py": "c95239fd8d53c804d56e8537525b1ee4db2a034d7beb160e250f130b211416d7",
+    "experiments/exp5_context_study.py": "db13efc34a706f80e684beaea8427f99e6f9dec70f199d1829bcdd86198cff11",
+    "experiments/exp5_data.py": "6557f6802e9f99d0b3911f7204a8132353df91ecf4c8520021a8958cadcbf6c4",
+    "experiments/exp5_real.py": "567804bf088b2ef15df46882828af11df248adc2e6c5ffcf2c365f6763d13d55",
+    "experiments/exp5_confirm.py": "a95aae72536f06b654c1c282ac8ddee56d6b20a063e5d7c37e29ee8830d74880"
+  },
+  "validation_sha": "5a151d18a0968bf1e257c1d4a827fffc1d2e9ae01cfedf45cc7b08428c33b68f",
+  "real_validation_sha": "6c211d2bcf2b2feb27e5d7377f732f2ce71bd1734b31701d12286e8b3c50877a"
+}

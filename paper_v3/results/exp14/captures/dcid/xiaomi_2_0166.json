@@ -1,0 +1,224 @@
+{
+  "protocol_sha256": "dce2bad72e716fa73faccd2546e5aaa3f5302efa9f59c23d16357b84c040c829",
+  "record": {
+    "dataset": "dcid",
+    "split": "exp10",
+    "identity": "xiaomi_2/0166",
+    "family": "xiaomi_2/0166",
+    "group": "xiaomi_2",
+    "views": [
+      {
+        "label": "center",
+        "alignment": {
+          "dx": 0,
+          "dy": 0,
+          "correlation": 0.976415753364563,
+          "usable": true
+        },
+        "scores": {
+          "input": {
+            "psnr": 16.245752457834243,
+            "texture_psnr": 16.377273136618324,
+            "texture_gradient_mae": 6.592096328735352,
+            "flat_chroma_rms": 4.570958574915825,
+            "ssim": 0.5100371241569519,
+            "interior_psnr": 16.72863674412658,
+            "lowpass_rms": 32.527554509643146
+          },
+          "tone512": {
+            "psnr": 17.019807420836308,
+            "texture_psnr": 16.946565027821702,
+            "texture_gradient_mae": 7.5417962074279785,
+            "flat_chroma_rms": 4.171613396401235,
+            "ssim": 0.7071168422698975,
+            "interior_psnr": 17.372120125919356,
+            "lowpass_rms": 32.61401983287816
+          },
+          "esd_tone512": {
+            "psnr": 17.254011690754535,
+            "texture_psnr": 17.187312648238354,
+            "texture_gradient_mae": 7.81721305847168,
+            "flat_chroma_rms": 2.7793346096759075,
+            "ssim": 0.7586074471473694,
+            "interior_psnr": 17.570474439919888,
+            "lowpass_rms": 32.16514786652926
+          },
+          "rgb_s1": {
+            "psnr": 17.08505465293154,
+            "texture_psnr": 16.82348983648057,
+            "texture_gradient_mae": 8.277093887329102,
+            "flat_chroma_rms": 4.411577146219648,
+            "ssim": 0.7470102310180664,
+            "interior_psnr": 17.427996342303178,
+            "lowpass_rms": 32.525951191983
+          },
+          "chroma_s1": {
+            "psnr": 16.27501336123933,
+            "texture_psnr": 16.427836190187886,
+            "texture_gradient_mae": 6.696405410766602,
+            "flat_chroma_rms": 4.416579332981626,
+            "ssim": 0.513273298740387,
+            "interior_psnr": 16.764504572467736,
+            "lowpass_rms": 32.45173572475074
+          },
+          "rgb_s2": {
+            "psnr": 16.80243896247361,
+            "texture_psnr": 15.9329615876131,
+            "texture_gradient_mae": 11.815560340881348,
+            "flat_chroma_rms": 4.159185559539983,
+            "ssim": 0.647450864315033,
+            "interior_psnr": 17.048147736083965,
+            "lowpass_rms": 32.52639366990447
+          },
+          "chroma_s2": {
+            "psnr": 16.3033497115171,
+            "texture_psnr": 16.470819865612455,
+            "texture_gradient_mae": 6.889122486114502,
+            "flat_chroma_rms": 4.1724244986539185,
+            "ssim": 0.5158565640449524,
+            "interior_psnr": 16.801959197574632,
+            "lowpass_rms": 32.36782196883907
+          },
+          "cnn_chroma": {
+            "psnr": 16.262009365662276,
+            "texture_psnr": 16.41700587631559,
+            "texture_gradient_mae": 6.698919773101807,
+            "flat_chroma_rms": 4.170361578540489,
+            "ssim": 0.5121803283691406,
+            "interior_psnr": 16.74196449376634,
+            "lowpass_rms": 32.49193824053718
+          },
+          "esd_chroma": {
+            "psnr": 16.40481768257954,
+            "texture_psnr": 16.561009761309794,
+            "texture_gradient_mae": 6.907223701477051,
+            "flat_chroma_rms": 2.815621999867973,
+            "ssim": 0.5161979794502258,
+            "interior_psnr": 16.899451220693006,
+            "lowpass_rms": 32.09523161922167
+          }
+        },
+        "projection_diagnostics": {
+          "cnn_chroma": {
+            "clipped_channel_fraction": 0.03645960489908854,
+            "unclipped_rgb_mean_max_error": 3.011276206166258e-08,
+            "final_rgb_mean_max_error": 0.020344197750091553,
+            "comparator_max_score_error": 0.0
+          },
+          "esd_chroma": {
+            "clipped_channel_fraction": 0.06104278564453125,
+            "unclipped_rgb_mean_max_error": 3.880510845988283e-08,
+            "final_rgb_mean_max_error": 0.0547446608543396,
+            "comparator_max_score_error": 0.0
+          }
+        }
+      },
+      {
+        "label": "offset",
+        "alignment": {
+          "dx": 0,
+          "dy": 0,
+          "correlation": 0.9916056394577026,
+          "usable": true
+        },
+        "scores": {
+          "input": {
+            "psnr": 24.90139730172214,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.5262165779955665,
+            "ssim": 0.8090841770172119,
+            "interior_psnr": 25.207925102509662,
+            "lowpass_rms": 12.562958567244092
+          },
+          "tone512": {
+            "psnr": 25.049927485872942,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.4461811333840051,
+            "ssim": 0.8957387804985046,
+            "interior_psnr": 25.350546426306366,
+            "lowpass_rms": 12.645012754901327
+          },
+          "esd_tone512": {
+            "psnr": 26.104462598697154,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.103594740845822,
+            "ssim": 0.9221467971801758,
+            "interior_psnr": 26.230442594693425,
+            "lowpass_rms": 11.661207550941011
+          },
+          "rgb_s1": {
+            "psnr": 25.141638654886155,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.4564202956014358,
+            "ssim": 0.9019390940666199,
+            "interior_psnr": 25.424231831678252,
+            "lowpass_rms": 12.557029773348821
+          },
+          "chroma_s1": {
+            "psnr": 24.911360607710577,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.4564086130430471,
+            "ssim": 0.8116278648376465,
+            "interior_psnr": 25.217317150069757,
+            "lowpass_rms": 12.558748651409278
+          },
+          "rgb_s2": {
+            "psnr": 25.170752724360757,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.4061615117583846,
+            "ssim": 0.9070186614990234,
+            "interior_psnr": 25.449225665736858,
+            "lowpass_rms": 12.540213049149278
+          },
+          "chroma_s2": {
+            "psnr": 24.927465982042854,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.4061498270334012,
+            "ssim": 0.8129757046699524,
+            "interior_psnr": 25.230440773118502,
+            "lowpass_rms": 12.546938228074564
+          },
+          "cnn_chroma": {
+            "psnr": 24.853997124737212,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.4461758434773935,
+            "ssim": 0.8114697933197021,
+            "interior_psnr": 25.17217657357975,
+            "lowpass_rms": 12.625077778253628
+          },
+          "esd_chroma": {
+            "psnr": 25.540422282779357,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 1.103594729340691,
+            "ssim": 0.8228045105934143,
+            "interior_psnr": 25.695144173192034,
+            "lowpass_rms": 11.92876111211595
+          }
+        },
+        "projection_diagnostics": {
+          "cnn_chroma": {
+            "clipped_channel_fraction": 0.0005938212076822916,
+            "unclipped_rgb_mean_max_error": 1.459072063170197e-08,
+            "final_rgb_mean_max_error": 0.008895516395568848,
+            "comparator_max_score_error": 0.0
+          },
+          "esd_chroma": {
+            "clipped_channel_fraction": 0.000698089599609375,
+            "unclipped_rgb_mean_max_error": 3.8494665233201886e-08,
+            "final_rgb_mean_max_error": 0.0391196608543396,
+            "comparator_max_score_error": 0.0
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "pilot_sha256": "9bc56afd46e3b1588a0fb29d8b7f8f1f24ed5d8b5f360bc67dd0c0da06462faa",
+  "phase_summary": {
+    "global": {
+      "periodic": {
+        "print_range": [
+          0.18256281578730874,
+          0.8842696884731858
+        ],
+        "blank_rms_range": [
+          0.04789780431555909,
+          0.05172734040038929
+        ],
+        "phases_with_10pct_change": 8
+      },
+      "known_carrier_ring": {
+        "print_range": [
+          0.9999999879315736,
+          1.000000021857928
+        ],
+        "blank_rms_range": [
+          0.04775321721021615,
+          0.048601358973301104
+        ],
+        "phases_with_10pct_change": 0
+      },
+      "blind_ring": {
+        "print_range": [
+          0.4207913126228785,
+          1.0091578143709021
+        ],
+        "blank_rms_range": [
+          0.048283063351287764,
+          0.0529203620553265
+        ],
+        "phases_with_10pct_change": 7
+      }
+    },
+    "local": {
+      "periodic": {
+        "print_range": [
+          1.0,
+          1.0
+        ],
+        "blank_rms_range": [
+          1.0,
+          1.0
+        ],
+        "phases_with_10pct_change": 0
+      },
+      "known_carrier_ring": {
+        "print_range": [
+          0.999999995970697,
+          1.0000000146018904
+        ],
+        "blank_rms_range": [
+          0.9999890452727082,
+          1.000011187079987
+        ],
+        "phases_with_10pct_change": 0
+      },
+      "blind_ring": {
+        "print_range": [
+          1.0,
+          1.0
+        ],
+        "blank_rms_range": [
+          1.0,
+          1.0
+        ],
+        "phases_with_10pct_change": 0
+      }
+    }
+  },
+  "real_psnr_recomputed_errors": {
+    "dcid_vs_input": 2.5153490401663703e-15,
+    "dcid_vs_original": 4.3021142204224816e-15,
+    "vdmoire_vs_input": 0.0,
+    "vdmoire_vs_original": 1.4432899320127035e-15
+  },
+  "physical_target_pairs": 0
+}

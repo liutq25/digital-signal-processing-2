@@ -1,0 +1,14 @@
+{
+  "purpose": "Post-Exp17 exploratory development. No unseen physical pairs.",
+  "operation": "Use one Exp9 accepted carrier and its estimated phase. Fit RGB coefficients in an outer ring, require four-sector agreement and minimum amplitude. Otherwise return input.",
+  "cases": "Clean and distinct frequency on all six panels and all 16 same-frequency phase/support cases on panel 2. Evaluate standalone on all 40 Exp16 native center boxes; paired contrasts both with input and original standalone periodic filter. No CNN or re-ranking. Report PSNR, texture and SSIM.",
+  "files": {
+    "paper_v3/experiments/exp18_outer_pilot.py": "67dbadaa731b7ec42db3bece18be58bec8864e0624f578e2ff86d60bd422163b",
+    "paper_v3/src/outer_periodic.py": "2fc9e1681447cc90c82e00a8659c8837483dbd1282d30ac9764698a4f5cd83e1",
+    "paper_v3/measure_capture_pair.py": "6b2119ba8072df0e531a787162a8a27aa2d370e4058dc89b6fa703f2f5df5121",
+    "paper_v3/results/exp16/protocol.json": "d5c9192486feaf2d6cc64ff18fdcad1ae8cc4fa3442d2ec11d8e1a9bf30081a6",
+    "paper_v3/results/exp16/ablation.json": "7a759e08970ad6d4886e171deb1ea9ad813b9da0dcea914701f4f0ff5f7deb4d",
+    "paper_v3/results/exp17/phase_sweep.json": "c1456a829e3a9aa8077da272ecc7a79a35a2605da48edc5a73486ce9b8b2854d",
+    "paper_v3/results/exp11/capture_target/target.json": "086bb705eb28a752a1042ae44f2cb600cdf76133269769abe013d941be53603a"
+  }
+}

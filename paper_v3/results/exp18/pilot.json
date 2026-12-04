@@ -1,0 +1,4318 @@
+{
+  "protocol_sha256": "5146707430df471f58b0b4c4706a7de42ab15fea2d57a79cfa9f1de7f632c7af",
+  "device": "cuda",
+  "chart_controls": {
+    "clean": {
+      "marker_max_error_chart_px": [
+        0.0,
+        0.0
+      ],
+      "panels": [
+        {
+          "label": "灰度 · 水平变化",
+          "support": "full",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.3040172486305986,
+                "dy": 0.022892612548601653,
+                "correlation": 0.9946396350860596
+              },
+              {
+                "dx": -0.33702661571980685,
+                "dy": -0.016562931469021894,
+                "correlation": 0.993823230266571
+              },
+              {
+                "dx": -0.37682525640671216,
+                "dy": 0.020760159871398214,
+                "correlation": 0.993244469165802
+              },
+              {
+                "dx": 0.3179083782780531,
+                "dy": 0.015544821769869826,
+                "correlation": 0.9939238429069519
+              }
+            ],
+            [
+              {
+                "dx": 0.007688036345280162,
+                "dy": 0.03784123232947676,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008224863643277777,
+                "dy": 0.00809262068253114,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008373016952842254,
+                "dy": -0.008410808459740118,
+                "correlation": 1.0
+              },
+              {
+                "dx": 0.008056989647564022,
+                "dy": -0.008421648733921204,
+                "correlation": 0.9999979734420776
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.37739668533768334,
+          "max_pair_corner_offset_px": 0.3696051922686533,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 16.0,
+          "status": "measured",
+          "components_printed_blank": [
+            0,
+            0
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 16.00120858571338,
+              "output_peak": 16.00120858571338,
+              "raw_phase_relative_to_display_deg": -0.01137488276626574,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            },
+            "G": {
+              "raw_peak": 16.00120858571338,
+              "output_peak": 16.00120858571338,
+              "raw_phase_relative_to_display_deg": -0.01137488276626574,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            },
+            "B": {
+              "raw_peak": 16.00120858571338,
+              "output_peak": 16.00120858571338,
+              "raw_phase_relative_to_display_deg": -0.01137488276626574,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            }
+          },
+          "raw_blank_rms": 0.28787593350425084,
+          "output_blank_rms": 0.28787593350425084,
+          "blank_rms_ratio": null,
+          "raw_pair_difference_rms": 11.30096742174915,
+          "output_pair_difference_rms": 11.30096742174915
+        },
+        {
+          "label": "红绿反相 · 斜向",
+          "support": "full",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": -0.027357834483496497,
+                "dy": 0.060016841570995585,
+                "correlation": 0.9990974068641663
+              },
+              {
+                "dx": 0.036039453717754175,
+                "dy": -0.07684726930116202,
+                "correlation": 0.9991776347160339
+              },
+              {
+                "dx": -0.0021344956973060416,
+                "dy": -0.002304432726883923,
+                "correlation": 0.9990021586418152
+              },
+              {
+                "dx": -0.08108297564868537,
+                "dy": 0.04092969465104935,
+                "correlation": 0.9992154836654663
+              }
+            ],
+            [
+              {
+                "dx": 0.007367605567449578,
+                "dy": 0.05810345180904537,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.0081670180812226,
+                "dy": 0.008323264143615415,
+                "correlation": 0.9999921917915344
+              },
+              {
+                "dx": -0.008316405652753205,
+                "dy": -0.008544419519809627,
+                "correlation": 1.0
+              },
+              {
+                "dx": 0.008170118414498948,
+                "dy": -0.007872919299899313,
+                "correlation": 0.9999975562095642
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.09082779775087274,
+          "max_pair_corner_offset_px": 0.10172418556221995,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 23.999999999999996,
+          "status": "measured",
+          "components_printed_blank": [
+            0,
+            0
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 20.00040000899933,
+              "output_peak": 20.00040000899933,
+              "raw_phase_relative_to_display_deg": 0.009191676269115618,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            },
+            "G": {
+              "raw_peak": 20.00084994831903,
+              "output_peak": 20.00084994831903,
+              "raw_phase_relative_to_display_deg": -0.0107147980030261,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": -0.0
+            }
+          },
+          "raw_blank_rms": 0.2878759335042508,
+          "output_blank_rms": 0.2878759335042508,
+          "blank_rms_ratio": null,
+          "raw_pair_difference_rms": 11.551863560087629,
+          "output_pair_difference_rms": 11.551863560087629
+        },
+        {
+          "label": "三色错相 · 垂直变化",
+          "support": "full",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.006522336734111692,
+                "dy": -0.04135055152004304,
+                "correlation": 0.9993206262588501
+              },
+              {
+                "dx": -0.01926741766912572,
+                "dy": -0.1472076248538058,
+                "correlation": 0.9992496967315674
+              },
+              {
+                "dx": -0.016054758046475593,
+                "dy": -0.1341724752430579,
+                "correlation": 0.9991955161094666
+              },
+              {
+                "dx": -0.005810576823913197,
+                "dy": -0.13280986343285262,
+                "correlation": 0.9992733597755432
+              }
+            ],
+            [
+              {
+                "dx": 0.007092051939459102,
+                "dy": 0.03133065281181855,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008224863643277777,
+                "dy": 0.00809262068253114,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008373016952842254,
+                "dy": -0.008410808459740118,
+                "correlation": 1.0
+              },
+              {
+                "dx": 0.008056989647564022,
+                "dy": -0.008421648733921204,
+                "correlation": 0.9999979734420776
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.14846318802563604,
+          "max_pair_corner_offset_px": 0.15569233848542552,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 12.0,
+          "status": "measured",
+          "components_printed_blank": [
+            0,
+            0
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 15.993052332624076,
+              "output_peak": 15.993052332624076,
+              "raw_phase_relative_to_display_deg": -0.0005922544859862726,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            },
+            "G": {
+              "raw_peak": 15.99658998868804,
+              "output_peak": 15.99658998868804,
+              "raw_phase_relative_to_display_deg": -0.008117265377358978,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            },
+            "B": {
+              "raw_peak": 15.997814576037587,
+              "output_peak": 15.997814576037587,
+              "raw_phase_relative_to_display_deg": 0.009138715548678782,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 2.7550710799424268e-15
+            }
+          },
+          "raw_blank_rms": 0.2878759335042508,
+          "output_blank_rms": 0.2878759335042508,
+          "blank_rms_ratio": null,
+          "raw_pair_difference_rms": 11.319306062419084,
+          "output_pair_difference_rms": 11.319306062419084
+        },
+        {
+          "label": "局部灰度 · 圆内",
+          "support": "circle",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.0073518391226374625,
+                "dy": 0.04406682868064211,
+                "correlation": 0.9999985694885254
+              },
+              {
+                "dx": -0.008170770184848715,
+                "dy": 0.008758091715171626,
+                "correlation": 0.9999991655349731
+              },
+              {
+                "dx": -0.008143286906861327,
+                "dy": -0.008191260471161302,
+                "correlation": 1.0
+              },
+              {
+                "dx": 0.008102887959330935,
+                "dy": -0.007683128576465164,
+                "correlation": 1.0
+              }
+            ],
+            [
+              {
+                "dx": 0.0073518391226374625,
+                "dy": 0.04406682868064211,
+                "correlation": 0.9999985694885254
+              },
+              {
+                "dx": -0.008170770184848715,
+                "dy": 0.008758091715171626,
+                "correlation": 0.9999991655349731
+              },
+              {
+                "dx": -0.008143286906861327,
+                "dy": -0.008191260471161302,
+                "correlation": 1.0
+              },
+              {
+                "dx": 0.008102887959330935,
+                "dy": -0.007683128576465164,
+                "correlation": 1.0
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.044675887550827735,
+          "max_pair_corner_offset_px": 0.0,
+          "measured_pixels": 24344,
+          "min_native_pixels_per_chart_cycle": 8.0,
+          "status": "measured",
+          "components_printed_blank": [
+            0,
+            0
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 13.995416702888445,
+              "output_peak": 13.995416702888445,
+              "raw_phase_relative_to_display_deg": -0.0296508415140397,
+              "amplitude_ratio": 0.9999999999999999,
+              "phase_change_deg": 0.0
+            },
+            "G": {
+              "raw_peak": 13.995416702888445,
+              "output_peak": 13.995416702888445,
+              "raw_phase_relative_to_display_deg": -0.0296508415140397,
+              "amplitude_ratio": 0.9999999999999999,
+              "phase_change_deg": 0.0
+            },
+            "B": {
+              "raw_peak": 13.995416702888441,
+              "output_peak": 13.995416702888441,
+              "raw_phase_relative_to_display_deg": -0.029650841514028803,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": -3.550888215641004e-18
+            }
+          },
+          "raw_blank_rms": 0.2859533436200777,
+          "output_blank_rms": 0.2859533436200777,
+          "blank_rms_ratio": null,
+          "raw_pair_difference_rms": 9.902882417964424,
+          "output_pair_difference_rms": 9.902882417964424
+        },
+        {
+          "label": "局部三色 · 圆内",
+          "support": "circle",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.007385284021121807,
+                "dy": 0.04063326022158484,
+                "correlation": 0.9999975562095642
+              },
+              {
+                "dx": -0.00826776327861067,
+                "dy": 0.008263815771712427,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008377492073144248,
+                "dy": -0.008550093071466947,
+                "correlation": 0.9999970197677612
+              },
+              {
+                "dx": 0.008374004484231898,
+                "dy": -0.00801342996533852,
+                "correlation": 0.9999993443489075
+              }
+            ],
+            [
+              {
+                "dx": 0.007385284021121807,
+                "dy": 0.04063326022158484,
+                "correlation": 0.9999975562095642
+              },
+              {
+                "dx": -0.00826776327861067,
+                "dy": 0.008263815771712427,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008377492073144248,
+                "dy": -0.008550093071466947,
+                "correlation": 0.9999970197677612
+              },
+              {
+                "dx": 0.008374004484231898,
+                "dy": -0.00801342996533852,
+                "correlation": 0.9999993443489075
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.041298961927724843,
+          "max_pair_corner_offset_px": 0.0,
+          "measured_pixels": 24344,
+          "min_native_pixels_per_chart_cycle": 20.0,
+          "status": "measured",
+          "components_printed_blank": [
+            0,
+            0
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 17.99940423696893,
+              "output_peak": 17.99940423696893,
+              "raw_phase_relative_to_display_deg": -0.009236848748027505,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": 0.0
+            },
+            "G": {
+              "raw_peak": 17.999818482103773,
+              "output_peak": 17.999818482103773,
+              "raw_phase_relative_to_display_deg": -0.006076560348291489,
+              "amplitude_ratio": 0.9999999999999999,
+              "phase_change_deg": 0.0
+            },
+            "B": {
+              "raw_peak": 18.00072835868814,
+              "output_peak": 18.00072835868814,
+              "raw_phase_relative_to_display_deg": 0.00516796302102826,
+              "amplitude_ratio": 1.0,
+              "phase_change_deg": -0.0
+            }
+          },
+          "raw_blank_rms": 0.2859533436200777,
+          "output_blank_rms": 0.2859533436200777,
+          "blank_rms_ratio": null,
+          "raw_pair_difference_rms": 12.73411390390064,
+          "output_pair_difference_rms": 12.73411390390064
+        },
+        {
+          "label": "空白对照",
+          "support": "control",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.007116206216467968,
+                "dy": 0.045726389234986294,
+                "correlation": 0.9999940991401672
+              },
+              {
+                "dx": -0.00801291618050091,
+                "dy": 0.008252885795263279,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008181596157499117,
+                "dy": -0.008476782402134652,
+                "correlation": 0.999992847442627
+              },
+              {
+                "dx": 0.008116776495829411,
+                "dy": -0.008,
+                "correlation": 0.9999987483024597
+              }
+            ],
+            [
+              {
+                "dx": 0.007116206216467968,
+                "dy": 0.045726389234986294,
+                "correlation": 0.9999940991401672
+              },
+              {
+                "dx": -0.00801291618050091,
+                "dy": 0.008252885795263279,
+                "correlation": 1.0
+              },
+              {
+                "dx": -0.008181596157499117,
+                "dy": -0.008476782402134652,
+                "correlation": 0.999992847442627
+              },
+              {
+                "dx": 0.008116776495829411,
+                "dy": -0.008,
+                "correlation": 0.9999987483024597
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.046276809131408005,
+          "max_pair_corner_offset_px": 0.0,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 16.0,
+          "status": "measured",
+          "components_printed_blank": [
+            0,
+            0
+          ],
+          "channels": {},
+          "raw_blank_rms": 0.28788664388280966,
+          "output_blank_rms": 0.28788664388280966,
+          "blank_rms_ratio": null,
+          "raw_pair_difference_rms": 0.0,
+          "output_pair_difference_rms": 0.0
+        }
+      ],
+      "measured_panels": 6
+    },
+    "distinct": {
+      "marker_max_error_chart_px": [
+        0.0,
+        0.0
+      ],
+      "panels": [
+        {
+          "label": "灰度 · 水平变化",
+          "support": "full",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.6033102625916997,
+                "dy": -0.046537296144903935,
+                "correlation": 0.992553174495697
+              },
+              {
+                "dx": -0.5459048050446413,
+                "dy": 0.08189831191629056,
+                "correlation": 0.9930200576782227
+              },
+              {
+                "dx": -0.6641451942135314,
+                "dy": -0.21312166190862453,
+                "correlation": 0.9932343363761902
+              },
+              {
+                "dx": 0.6825010240116903,
+                "dy": 0.11243657684068102,
+                "correlation": 0.9928271174430847
+              }
+            ],
+            [
+              {
+                "dx": 0.32199092212842084,
+                "dy": -0.014178516304883254,
+                "correlation": 0.9973633289337158
+              },
+              {
+                "dx": -0.1342442673976984,
+                "dy": 0.10732782514584378,
+                "correlation": 0.996911883354187
+              },
+              {
+                "dx": -0.21779431741646785,
+                "dy": -0.19394668806276188,
+                "correlation": 0.9964957237243652
+              },
+              {
+                "dx": 0.35880223341038386,
+                "dy": 0.13794887366870226,
+                "correlation": 0.997156023979187
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.6975024600470047,
+          "max_pair_corner_offset_px": 0.4467625598005018,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 16.0,
+          "status": "measured",
+          "components_printed_blank": [
+            1,
+            1
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 16.00120858571338,
+              "output_peak": 16.00106691442413,
+              "raw_phase_relative_to_display_deg": -0.01137488276626574,
+              "amplitude_ratio": 0.9999911462132066,
+              "phase_change_deg": 0.000378950860242009
+            },
+            "G": {
+              "raw_peak": 16.00120858571338,
+              "output_peak": 16.001345289129,
+              "raw_phase_relative_to_display_deg": -0.01137488276626574,
+              "amplitude_ratio": 1.0000085433181427,
+              "phase_change_deg": 0.0001392667057821483
+            },
+            "B": {
+              "raw_peak": 16.00120858571338,
+              "output_peak": 16.001215629911655,
+              "raw_phase_relative_to_display_deg": -0.01137488276626574,
+              "amplitude_ratio": 1.0000004402291387,
+              "phase_change_deg": -0.0005144671569469486
+            }
+          },
+          "raw_blank_rms": 8.430232169768916,
+          "output_blank_rms": 0.4129916066175485,
+          "blank_rms_ratio": 0.048989351455651454,
+          "raw_pair_difference_rms": 11.30096742174915,
+          "output_pair_difference_rms": 11.300997073652521
+        },
+        {
+          "label": "红绿反相 · 斜向",
+          "support": "full",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": -0.4460494989203256,
+                "dy": 0.07610216546363131,
+                "correlation": 0.9947264194488525
+              },
+              {
+                "dx": 0.253992659985235,
+                "dy": -0.10955547484004359,
+                "correlation": 0.9960847496986389
+              },
+              {
+                "dx": 0.295205345075642,
+                "dy": 0.14007592889867945,
+                "correlation": 0.9955629110336304
+              },
+              {
+                "dx": -0.5092526258941266,
+                "dy": -0.08031269680457818,
+                "correlation": 0.994426965713501
+              }
+            ],
+            [
+              {
+                "dx": -0.3972439365519933,
+                "dy": 0.06343617211516354,
+                "correlation": 0.9961404204368591
+              },
+              {
+                "dx": 0.21717108292519569,
+                "dy": -0.011230782108875806,
+                "correlation": 0.9964256286621094
+              },
+              {
+                "dx": 0.2949998146902945,
+                "dy": 0.15528950162679644,
+                "correlation": 0.99582439661026
+              },
+              {
+                "dx": -0.42096021313605037,
+                "dy": -0.15644596723877205,
+                "correlation": 0.9958450794219971
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.5155466673814189,
+          "max_pair_corner_offset_px": 0.1165839826805063,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 23.999999999999996,
+          "status": "measured",
+          "components_printed_blank": [
+            1,
+            1
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 20.00040000899933,
+              "output_peak": 20.008461627905888,
+              "raw_phase_relative_to_display_deg": 0.009191676269115618,
+              "amplitude_ratio": 1.0004030728836888,
+              "phase_change_deg": -0.0014715443503556084
+            },
+            "G": {
+              "raw_peak": 20.00084994831903,
+              "output_peak": 20.005634026084323,
+              "raw_phase_relative_to_display_deg": -0.0107147980030261,
+              "amplitude_ratio": 1.0002391937231496,
+              "phase_change_deg": 0.01424400405065445
+            }
+          },
+          "raw_blank_rms": 8.430176877013102,
+          "output_blank_rms": 0.41211135434177976,
+          "blank_rms_ratio": 0.048885255950619516,
+          "raw_pair_difference_rms": 11.551863560087629,
+          "output_pair_difference_rms": 11.556959102453163
+        },
+        {
+          "label": "三色错相 · 垂直变化",
+          "support": "full",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.39604320068428567,
+                "dy": -0.06529557739622811,
+                "correlation": 0.9962037801742554
+              },
+              {
+                "dx": -0.333535871815645,
+                "dy": -0.1374446974710655,
+                "correlation": 0.995667576789856
+              },
+              {
+                "dx": -0.38801952158680053,
+                "dy": -0.30585701885811906,
+                "correlation": 0.9949857592582703
+              },
+              {
+                "dx": 0.40452527590178383,
+                "dy": -0.04445753700244288,
+                "correlation": 0.9958730936050415
+              }
+            ],
+            [
+              {
+                "dx": 0.40298307736649236,
+                "dy": 0.009359611179134563,
+                "correlation": 0.9968314170837402
+              },
+              {
+                "dx": -0.327082690311176,
+                "dy": 0.016420595633742884,
+                "correlation": 0.9964073896408081
+              },
+              {
+                "dx": -0.3906127653862502,
+                "dy": -0.1524946695095949,
+                "correlation": 0.9960018396377563
+              },
+              {
+                "dx": 0.4109927749822224,
+                "dy": 0.0804043735198424,
+                "correlation": 0.9965171813964844
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.49407253021922337,
+          "max_pair_corner_offset_px": 0.15400055835534562,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 12.0,
+          "status": "measured",
+          "components_printed_blank": [
+            1,
+            1
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 15.993052332624076,
+              "output_peak": 15.993072761744735,
+              "raw_phase_relative_to_display_deg": -0.0005922544859862726,
+              "amplitude_ratio": 1.0000012773747142,
+              "phase_change_deg": 0.00015354432096211643
+            },
+            "G": {
+              "raw_peak": 15.99658998868804,
+              "output_peak": 15.996556861347576,
+              "raw_phase_relative_to_display_deg": -0.008117265377358978,
+              "amplitude_ratio": 0.9999979290998591,
+              "phase_change_deg": 0.0002607079412490649
+            },
+            "B": {
+              "raw_peak": 15.997814576037587,
+              "output_peak": 15.997779935221509,
+              "raw_phase_relative_to_display_deg": 0.009138715548678782,
+              "amplitude_ratio": 0.9999978346532326,
+              "phase_change_deg": 4.6765977246106524e-05
+            }
+          },
+          "raw_blank_rms": 8.430363499699821,
+          "output_blank_rms": 0.4072789097545164,
+          "blank_rms_ratio": 0.04831095477306742,
+          "raw_pair_difference_rms": 11.319306062419084,
+          "output_pair_difference_rms": 11.320313795907772
+        },
+        {
+          "label": "局部灰度 · 圆内",
+          "support": "circle",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.3851934111619917,
+                "dy": 0.0706224832645105,
+                "correlation": 0.9965909123420715
+              },
+              {
+                "dx": -0.3097917009294914,
+                "dy": 0.04193002831193436,
+                "correlation": 0.9959427714347839
+              },
+              {
+                "dx": -0.384689555328089,
+                "dy": -0.18388455015709812,
+                "correlation": 0.9954624176025391
+              },
+              {
+                "dx": 0.4482711180409062,
+                "dy": 0.11124451114446111,
+                "correlation": 0.9961362481117249
+              }
+            ],
+            [
+              {
+                "dx": 0.3851934111619917,
+                "dy": 0.0706224832645105,
+                "correlation": 0.9965909123420715
+              },
+              {
+                "dx": -0.3097917009294914,
+                "dy": 0.04193002831193436,
+                "correlation": 0.9959427714347839
+              },
+              {
+                "dx": -0.384689555328089,
+                "dy": -0.18388455015709812,
+                "correlation": 0.9954624176025391
+              },
+              {
+                "dx": 0.4482711180409062,
+                "dy": 0.11124451114446111,
+                "correlation": 0.9961362481117249
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.4618683108088432,
+          "max_pair_corner_offset_px": 0.0,
+          "measured_pixels": 24344,
+          "min_native_pixels_per_chart_cycle": 8.0,
+          "status": "measured",
+          "components_printed_blank": [
+            1,
+            1
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 13.995416702888445,
+              "output_peak": 13.995397778033693,
+              "raw_phase_relative_to_display_deg": -0.0296508415140397,
+              "amplitude_ratio": 0.9999986477819737,
+              "phase_change_deg": -0.000165723965917702
+            },
+            "G": {
+              "raw_peak": 13.995416702888445,
+              "output_peak": 13.995419397814244,
+              "raw_phase_relative_to_display_deg": -0.0296508415140397,
+              "amplitude_ratio": 1.0000001925577393,
+              "phase_change_deg": 0.00035539294610611777
+            },
+            "B": {
+              "raw_peak": 13.995416702888441,
+              "output_peak": 13.995436164554958,
+              "raw_phase_relative_to_display_deg": -0.029650841514028803,
+              "amplitude_ratio": 1.0000013905742808,
+              "phase_change_deg": -0.00018721911515995535
+            }
+          },
+          "raw_blank_rms": 8.424340526866024,
+          "output_blank_rms": 0.4055220289019101,
+          "blank_rms_ratio": 0.04813694645992309,
+          "raw_pair_difference_rms": 9.902882417964424,
+          "output_pair_difference_rms": 9.902895545132756
+        },
+        {
+          "label": "局部三色 · 圆内",
+          "support": "circle",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": -0.341252107925801,
+                "dy": 0.016327635679902447,
+                "correlation": 0.9968105554580688
+              },
+              {
+                "dx": 0.2989261544373519,
+                "dy": 0.05484633828568926,
+                "correlation": 0.9966868758201599
+              },
+              {
+                "dx": 0.36114257359524504,
+                "dy": 0.10073584254528048,
+                "correlation": 0.996232807636261
+              },
+              {
+                "dx": -0.35468786469161,
+                "dy": -0.099193618312668,
+                "correlation": 0.9965938329696655
+              }
+            ],
+            [
+              {
+                "dx": -0.341252107925801,
+                "dy": 0.016327635679902447,
+                "correlation": 0.9968105554580688
+              },
+              {
+                "dx": 0.2989261544373519,
+                "dy": 0.05484633828568926,
+                "correlation": 0.9966868758201599
+              },
+              {
+                "dx": 0.36114257359524504,
+                "dy": 0.10073584254528048,
+                "correlation": 0.996232807636261
+              },
+              {
+                "dx": -0.35468786469161,
+                "dy": -0.099193618312668,
+                "correlation": 0.9965938329696655
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.3749288845051879,
+          "max_pair_corner_offset_px": 0.0,
+          "measured_pixels": 24344,
+          "min_native_pixels_per_chart_cycle": 20.0,
+          "status": "measured",
+          "components_printed_blank": [
+            1,
+            1
+          ],
+          "channels": {
+            "R": {
+              "raw_peak": 17.99940423696893,
+              "output_peak": 17.996967268074926,
+              "raw_phase_relative_to_display_deg": -0.009236848748027505,
+              "amplitude_ratio": 0.9998646083580369,
+              "phase_change_deg": 0.0017674550547852308
+            },
+            "G": {
+              "raw_peak": 17.999818482103773,
+              "output_peak": 17.999168017496075,
+              "raw_phase_relative_to_display_deg": -0.006076560348291489,
+              "amplitude_ratio": 0.9999638627129299,
+              "phase_change_deg": -0.004164959784405703
+            },
+            "B": {
+              "raw_peak": 18.00072835868814,
+              "output_peak": 18.000792615940355,
+              "raw_phase_relative_to_display_deg": 0.00516796302102826,
+              "amplitude_ratio": 1.0000035697028995,
+              "phase_change_deg": 0.0037090981967423083
+            }
+          },
+          "raw_blank_rms": 8.426778950927622,
+          "output_blank_rms": 0.40411419629464573,
+          "blank_rms_ratio": 0.047955950743214966,
+          "raw_pair_difference_rms": 12.73411390390064,
+          "output_pair_difference_rms": 12.734082839915816
+        },
+        {
+          "label": "空白对照",
+          "support": "control",
+          "local_checks_printed_blank": [
+            [
+              {
+                "dx": 0.3620204934709429,
+                "dy": 0.033216607465987535,
+                "correlation": 0.9970093369483948
+              },
+              {
+                "dx": -0.3849859571404231,
+                "dy": -0.05476921390198443,
+                "correlation": 0.996602475643158
+              },
+              {
+                "dx": -0.4092053690687337,
+                "dy": -0.09624912495862208,
+                "correlation": 0.9964151978492737
+              },
+              {
+                "dx": 0.3482352614478909,
+                "dy": 0.02540307820072229,
+                "correlation": 0.996799647808075
+              }
+            ],
+            [
+              {
+                "dx": 0.3620204934709429,
+                "dy": 0.033216607465987535,
+                "correlation": 0.9970093369483948
+              },
+              {
+                "dx": -0.3849859571404231,
+                "dy": -0.05476921390198443,
+                "correlation": 0.996602475643158
+              },
+              {
+                "dx": -0.4092053690687337,
+                "dy": -0.09624912495862208,
+                "correlation": 0.9964151978492737
+              },
+              {
+                "dx": 0.3482352614478909,
+                "dy": 0.02540307820072229,
+                "correlation": 0.996799647808075
+              }
+            ]
+          ],
+          "max_corner_error_px": 0.4203723684187378,
+          "max_pair_corner_offset_px": 0.0,
+          "measured_pixels": 65025,
+          "min_native_pixels_per_chart_cycle": 16.0,
+          "status": "measured",
+          "components_printed_blank": [
+            1,
+            1
+          ],
+          "channels": {},
+          "raw_blank_rms": 8.430283625602796,
+          "output_blank_rms": 0.40755794125319317,
+          "blank_rms_ratio": 0.048344511211394894,
+          "raw_pair_difference_rms": 0.0,
+          "output_pair_difference_rms": 0.0
+        }
+      ],
+      "measured_panels": 6
+    }
+  },
+  "phase": [
+    {
+      "support": "global",
+      "phase_deg": 0,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.14265018656224107,
+              "dy": -0.08464434583837568,
+              "correlation": 0.9970784783363342
+            },
+            {
+              "dx": -0.19260959115161932,
+              "dy": -0.1907867775808572,
+              "correlation": 0.9965139031410217
+            },
+            {
+              "dx": -0.25270155868731636,
+              "dy": -0.25210441429897046,
+              "correlation": 0.9959567785263062
+            },
+            {
+              "dx": -0.1885366928866204,
+              "dy": -0.1891471192303535,
+              "correlation": 0.9967083930969238
+            }
+          ],
+          [
+            {
+              "dx": -0.11973786862224996,
+              "dy": -0.09527627355220197,
+              "correlation": 0.9969494938850403
+            },
+            {
+              "dx": -0.22660892013270323,
+              "dy": -0.12137050561049069,
+              "correlation": 0.9965064525604248
+            },
+            {
+              "dx": -0.22438418103309726,
+              "dy": -0.22361410817265218,
+              "correlation": 0.9963164329528809
+            },
+            {
+              "dx": -0.1150712506439911,
+              "dy": -0.22269373185220703,
+              "correlation": 0.9966616034507751
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.35695197642263604,
+        "max_pair_corner_offset_px": 0.08076228341438722,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.082233022720164,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0040915688528236,
+            "phase_change_deg": 34.88233762621615
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 10.791251014544956,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.5395396216875228,
+            "phase_change_deg": 27.972052906471557
+          }
+        },
+        "raw_blank_rms": 8.432481112168267,
+        "output_blank_rms": 0.4265282974783607,
+        "blank_rms_ratio": 0.050581589428391416,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 10.086380373626364
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 45,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.23485591218116653,
+              "dy": -0.11162209757173193,
+              "correlation": 0.9957935810089111
+            },
+            {
+              "dx": -0.22524400330851943,
+              "dy": -0.3152186294771444,
+              "correlation": 0.9949977993965149
+            },
+            {
+              "dx": -0.30074372482181594,
+              "dy": -0.30089292751860736,
+              "correlation": 0.9942793250083923
+            },
+            {
+              "dx": -0.3079949842175812,
+              "dy": -0.2156481014324259,
+              "correlation": 0.9952689409255981
+            }
+          ],
+          [
+            {
+              "dx": -0.20288619409879685,
+              "dy": -0.11794809515171453,
+              "correlation": 0.9966092705726624
+            },
+            {
+              "dx": -0.26592361009341126,
+              "dy": -0.22565420002389772,
+              "correlation": 0.9963873624801636
+            },
+            {
+              "dx": -0.28809840025797,
+              "dy": -0.287221049991549,
+              "correlation": 0.9959539175033569
+            },
+            {
+              "dx": -0.21998872866982047,
+              "dy": -0.2562588185685943,
+              "correlation": 0.9965468049049377
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.42542136976228406,
+        "max_pair_corner_offset_px": 0.09836979938710366,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 8.41599457276946,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.4207913126228785,
+            "phase_change_deg": 39.2908446098637
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 9.40404768619842,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.4701824027727773,
+            "phase_change_deg": -39.00519981540468
+          }
+        },
+        "raw_blank_rms": 8.433462523057935,
+        "output_blank_rms": 0.420570313421956,
+        "blank_rms_ratio": 0.049869233695184444,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 6.952783386371317
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 90,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.21734079714858934,
+              "dy": -0.03151634021731735,
+              "correlation": 0.9942776560783386
+            },
+            {
+              "dx": -0.10454044076266798,
+              "dy": -0.30563321257437154,
+              "correlation": 0.9937436580657959
+            },
+            {
+              "dx": -0.20381499944995454,
+              "dy": -0.20393328008704611,
+              "correlation": 0.9925021529197693
+            },
+            {
+              "dx": -0.2954355385360271,
+              "dy": -0.10884793559413511,
+              "correlation": 0.9940455555915833
+            }
+          ],
+          [
+            {
+              "dx": -0.17004246626888136,
+              "dy": -0.03489664168513609,
+              "correlation": 0.996535062789917
+            },
+            {
+              "dx": -0.1618722156119428,
+              "dy": -0.1988579254890266,
+              "correlation": 0.9963478446006775
+            },
+            {
+              "dx": -0.20332690857286517,
+              "dy": -0.20361056625704818,
+              "correlation": 0.9956279397010803
+            },
+            {
+              "dx": -0.20012163776164502,
+              "dy": -0.1568084918373208,
+              "correlation": 0.9964922070503235
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.3230175914457042,
+        "max_pair_corner_offset_px": 0.12119362334514869,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 10.606401648104503,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.5303094759770841,
+            "phase_change_deg": -7.835626984070239
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 16.366207301728192,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.8182755904882778,
+            "phase_change_deg": -27.65604670217288
+          }
+        },
+        "raw_blank_rms": 8.430920077367112,
+        "output_blank_rms": 0.43108036004413525,
+        "blank_rms_ratio": 0.05113087967722227,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 8.524464795744613
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 135,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.08285935170357281,
+              "dy": 0.09787216261933784,
+              "correlation": 0.9939947128295898
+            },
+            {
+              "dx": 0.09606023513336559,
+              "dy": -0.1682575829635805,
+              "correlation": 0.9934938549995422
+            },
+            {
+              "dx": 0.01722829386763813,
+              "dy": 0.01701700533386244,
+              "correlation": 0.9928253889083862
+            },
+            {
+              "dx": -0.1604162029824171,
+              "dy": 0.0944457920359224,
+              "correlation": 0.9938578605651855
+            }
+          ],
+          [
+            {
+              "dx": -0.031204628745068196,
+              "dy": 0.09697399054629259,
+              "correlation": 0.9967830181121826
+            },
+            {
+              "dx": 0.024740825010177395,
+              "dy": -0.059823463525268454,
+              "correlation": 0.9965180158615112
+            },
+            {
+              "dx": -0.0012067623805925541,
+              "dy": -0.0018729545364930406,
+              "correlation": 0.9961844682693481
+            },
+            {
+              "dx": -0.05683145192681977,
+              "dy": 0.023332925350216416,
+              "correlation": 0.9966399669647217
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.19374773030573458,
+        "max_pair_corner_offset_px": 0.12978604130907775,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 16.788186865396607,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.8393925550410308,
+            "phase_change_deg": -10.261726655769227
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.083373361810462,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0041259953304318,
+            "phase_change_deg": -12.843404428387679
+          }
+        },
+        "raw_blank_rms": 8.42563889465843,
+        "output_blank_rms": 0.4254634653550236,
+        "blank_rms_ratio": 0.05049628528760627,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 10.783856604010214
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 180,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.10805918980936369,
+              "dy": 0.2070284809683249,
+              "correlation": 0.994453489780426
+            },
+            {
+              "dx": 0.2683080879284482,
+              "dy": 0.04723647167480833,
+              "correlation": 0.9939581155776978
+            },
+            {
+              "dx": 0.2070163029614341,
+              "dy": 0.20625966041646163,
+              "correlation": 0.993743360042572
+            },
+            {
+              "dx": 0.05056366506938482,
+              "dy": 0.2621182811329405,
+              "correlation": 0.994297206401825
+            }
+          ],
+          [
+            {
+              "dx": 0.14879788582601036,
+              "dy": 0.20655358607816737,
+              "correlation": 0.9966902136802673
+            },
+            {
+              "dx": 0.2071320518432733,
+              "dy": 0.15344200682730477,
+              "correlation": 0.9961440563201904
+            },
+            {
+              "dx": 0.19217381571952208,
+              "dy": 0.19226550871263415,
+              "correlation": 0.9959377646446228
+            },
+            {
+              "dx": 0.1485584822984614,
+              "dy": 0.20118934558385052,
+              "correlation": 0.9963118433952332
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.29223072598023353,
+        "max_pair_corner_offset_px": 0.1225647709911897,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.183559959625537,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0091578143709021,
+            "phase_change_deg": 1.711696198803812
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 19.740157826754178,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.9869659478352937,
+            "phase_change_deg": 1.5745653373972006
+          }
+        },
+        "raw_blank_rms": 8.43248517364506,
+        "output_blank_rms": 0.4071462158478993,
+        "blank_rms_ratio": 0.048283063351287764,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.531804646115765
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 225,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.20894248327876647,
+              "dy": 0.2323810992276531,
+              "correlation": 0.9954510927200317
+            },
+            {
+              "dx": 0.28020440208258723,
+              "dy": 0.18251033282575593,
+              "correlation": 0.9953829646110535
+            },
+            {
+              "dx": 0.26355280541095966,
+              "dy": 0.26355280541095966,
+              "correlation": 0.9950210452079773
+            },
+            {
+              "dx": 0.17985851177353218,
+              "dy": 0.277306346799227,
+              "correlation": 0.9956000447273254
+            }
+          ],
+          [
+            {
+              "dx": 0.2255701403707567,
+              "dy": 0.22252034816545563,
+              "correlation": 0.9967797994613647
+            },
+            {
+              "dx": 0.23607189681153742,
+              "dy": 0.27029423926527235,
+              "correlation": 0.9962233901023865
+            },
+            {
+              "dx": 0.24484622810646808,
+              "dy": 0.24559705186733402,
+              "correlation": 0.9958459138870239
+            },
+            {
+              "dx": 0.26405292940033964,
+              "dy": 0.23235617879433662,
+              "correlation": 0.9963919520378113
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.37271995181365636,
+        "max_pair_corner_offset_px": 0.0982532047888567,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 19.3349574079493,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.9667285353917616,
+            "phase_change_deg": 17.479645737401043
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 15.516228775155223,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.7757784701774278,
+            "phase_change_deg": 11.83858538682597
+          }
+        },
+        "raw_blank_rms": 8.433420294298777,
+        "output_blank_rms": 0.41307291754747316,
+        "blank_rms_ratio": 0.04898047329939453,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 10.288010129798211
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 270,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.17849664770203677,
+              "dy": 0.1599707836684117,
+              "correlation": 0.9970017671585083
+            },
+            {
+              "dx": 0.15694817886336887,
+              "dy": 0.15478214381181502,
+              "correlation": 0.99692702293396
+            },
+            {
+              "dx": 0.15228571270234473,
+              "dy": 0.15216427177576725,
+              "correlation": 0.9965680837631226
+            },
+            {
+              "dx": 0.14974584201795058,
+              "dy": 0.1522029696300089,
+              "correlation": 0.9971182942390442
+            }
+          ],
+          [
+            {
+              "dx": 0.189095707303362,
+              "dy": 0.14759819748670183,
+              "correlation": 0.9969618916511536
+            },
+            {
+              "dx": 0.1239118934256721,
+              "dy": 0.2278163055026133,
+              "correlation": 0.9966076612472534
+            },
+            {
+              "dx": 0.15959852829780327,
+              "dy": 0.15959298397340613,
+              "correlation": 0.9960812330245972
+            },
+            {
+              "dx": 0.2242239334914333,
+              "dy": 0.12189580864417318,
+              "correlation": 0.9967641234397888
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.25933458385875796,
+        "max_pair_corner_offset_px": 0.08040839580885707,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          1,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 14.24468185959737,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.7122198482624281,
+            "phase_change_deg": 34.7019890678479
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 9.179903628569095,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.45897567614823387,
+            "phase_change_deg": 3.4996790890326883
+          }
+        },
+        "raw_blank_rms": 8.430794373076203,
+        "output_blank_rms": 0.442614854670836,
+        "blank_rms_ratio": 0.052499780576351074,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 7.755126527474792
+      }
+    },
+    {
+      "support": "global",
+      "phase_deg": 315,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.025340676484291974,
+              "dy": 0.02964477756908728,
+              "correlation": 0.997855544090271
+            },
+            {
+              "dx": -0.018635094345713685,
+              "dy": 0.003300295122544612,
+              "correlation": 0.9974385499954224
+            },
+            {
+              "dx": -0.050849875454016744,
+              "dy": -0.050553845647415115,
+              "correlation": 0.9974420666694641
+            },
+            {
+              "dx": 0.006709766408524483,
+              "dy": -0.013538768775663856,
+              "correlation": 0.9975970387458801
+            }
+          ],
+          [
+            {
+              "dx": 0.046679554241528316,
+              "dy": 0.02146061560761154,
+              "correlation": 0.9972955584526062
+            },
+            {
+              "dx": -0.04737617830747861,
+              "dy": 0.07383941605839416,
+              "correlation": 0.9968904256820679
+            },
+            {
+              "dx": -0.028492764758611858,
+              "dy": -0.0273833563326176,
+              "correlation": 0.996753454208374
+            },
+            {
+              "dx": 0.07523655299422112,
+              "dy": -0.04367478642651221,
+              "correlation": 0.9970234632492065
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.08773118963553751,
+        "max_pair_corner_offset_px": 0.07616966252846095,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          1
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 17.468686325496176,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 0.8734168475448495,
+            "phase_change_deg": 40.50566633408405
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 8.678655261637411,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 0.4339143228444053,
+            "phase_change_deg": 25.15290237022692
+          }
+        },
+        "raw_blank_rms": 8.425624694479742,
+        "output_blank_rms": 0.44588710937416765,
+        "blank_rms_ratio": 0.0529203620553265,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 8.839180224520645
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 0,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.10558491674006963,
+              "dy": 0.006721689302197265,
+              "correlation": 0.9994352459907532
+            },
+            {
+              "dx": -0.09730175134772771,
+              "dy": -0.11419013087984792,
+              "correlation": 0.9992631673812866
+            },
+            {
+              "dx": -0.11051017800868751,
+              "dy": -0.11187494327978946,
+              "correlation": 0.9991191625595093
+            },
+            {
+              "dx": -0.10442813040387859,
+              "dy": -0.09470757515877831,
+              "correlation": 0.9993208050727844
+            }
+          ],
+          [
+            {
+              "dx": -0.07886559089829756,
+              "dy": -0.003170756781366113,
+              "correlation": 0.9994418621063232
+            },
+            {
+              "dx": -0.12649413373323923,
+              "dy": -0.032541947875263426,
+              "correlation": 0.9994849562644958
+            },
+            {
+              "dx": -0.09795579137403404,
+              "dy": -0.09800757604912887,
+              "correlation": 0.9995782971382141
+            },
+            {
+              "dx": -0.03421150475381102,
+              "dy": -0.12600862892336068,
+              "correlation": 0.999489963054657
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.15725298845290003,
+        "max_pair_corner_offset_px": 0.08670998199337861,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.431813079291006,
+        "output_blank_rms": 8.431813079291006,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 45,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.15051365625312643,
+              "dy": -0.008252868340338521,
+              "correlation": 0.9987545013427734
+            },
+            {
+              "dx": -0.07366298101197602,
+              "dy": -0.2027499627952463,
+              "correlation": 0.9982459545135498
+            },
+            {
+              "dx": -0.13937484069791692,
+              "dy": -0.13950079377035124,
+              "correlation": 0.9978432059288025
+            },
+            {
+              "dx": -0.19507120546349727,
+              "dy": -0.06972951045956742,
+              "correlation": 0.9983811974525452
+            }
+          ],
+          [
+            {
+              "dx": -0.11940511015040514,
+              "dy": -0.01747476125907709,
+              "correlation": 0.999390721321106
+            },
+            {
+              "dx": -0.1230126920507682,
+              "dy": -0.11698288443677855,
+              "correlation": 0.9993710517883301
+            },
+            {
+              "dx": -0.1403873140611844,
+              "dy": -0.14018387346631792,
+              "correlation": 0.9993592500686646
+            },
+            {
+              "dx": -0.11427956669340743,
+              "dy": -0.11577398666125255,
+              "correlation": 0.9993934035301208
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.21571690287282658,
+        "max_pair_corner_offset_px": 0.09895143106473919,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.432950304016849,
+        "output_blank_rms": 8.432950304016849,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 90,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.13114421918158842,
+              "dy": 0.010021659257915268,
+              "correlation": 0.9979719519615173
+            },
+            {
+              "dx": 0.020543140028288543,
+              "dy": -0.22980508875231015,
+              "correlation": 0.9975783228874207
+            },
+            {
+              "dx": -0.08084203026356516,
+              "dy": -0.08144045616002991,
+              "correlation": 0.9968888163566589
+            },
+            {
+              "dx": -0.2246951479491771,
+              "dy": 0.028718058256793067,
+              "correlation": 0.9977244138717651
+            }
+          ],
+          [
+            {
+              "dx": -0.09257955912244673,
+              "dy": 0.005204328283282601,
+              "correlation": 0.9995448589324951
+            },
+            {
+              "dx": -0.03853125312753678,
+              "dy": -0.13381347472817628,
+              "correlation": 0.9994336366653442
+            },
+            {
+              "dx": -0.08685334598955861,
+              "dy": -0.0874475473063916,
+              "correlation": 0.9992675185203552
+            },
+            {
+              "dx": -0.12894645387226988,
+              "dy": -0.029214464115995844,
+              "correlation": 0.9994827508926392
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.23072147585060004,
+        "max_pair_corner_offset_px": 0.11271279381546408,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.430258817857792,
+        "output_blank_rms": 8.430258817857792,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 135,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.0605324894975176,
+              "dy": 0.05306293097523539,
+              "correlation": 0.9975156188011169
+            },
+            {
+              "dx": 0.1342288026914045,
+              "dy": -0.18353564431212444,
+              "correlation": 0.9974355101585388
+            },
+            {
+              "dx": 0.02727251729434455,
+              "dy": 0.02730214684041723,
+              "correlation": 0.9969562888145447
+            },
+            {
+              "dx": -0.17326022843921593,
+              "dy": 0.1313908391287269,
+              "correlation": 0.9976233839988708
+            }
+          ],
+          [
+            {
+              "dx": -0.011436501612394312,
+              "dy": 0.05331782637663203,
+              "correlation": 0.9995646476745605
+            },
+            {
+              "dx": 0.06870791534032074,
+              "dy": -0.07554692627433822,
+              "correlation": 0.9995393753051758
+            },
+            {
+              "dx": 0.00975765234798752,
+              "dy": 0.009562040125370833,
+              "correlation": 0.999428391456604
+            },
+            {
+              "dx": -0.0731116937370133,
+              "dy": 0.06755769712958824,
+              "correlation": 0.9995625019073486
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.22738228648035594,
+        "max_pair_corner_offset_px": 0.126311321356076,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.425127752924045,
+        "output_blank_rms": 8.425127752924045,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 180,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.03232576272873567,
+              "dy": 0.0976586891693949,
+              "correlation": 0.9976182579994202
+            },
+            {
+              "dx": 0.19396631501017952,
+              "dy": -0.07156607468731918,
+              "correlation": 0.997852623462677
+            },
+            {
+              "dx": 0.12016201114177942,
+              "dy": 0.12016201114177942,
+              "correlation": 0.9978235363960266
+            },
+            {
+              "dx": -0.07243542578321652,
+              "dy": 0.19129711961789855,
+              "correlation": 0.9980279207229614
+            }
+          ],
+          [
+            {
+              "dx": 0.0763334978120713,
+              "dy": 0.09808375050134435,
+              "correlation": 0.9994199872016907
+            },
+            {
+              "dx": 0.13221100912503828,
+              "dy": 0.029182597855063754,
+              "correlation": 0.9994432330131531
+            },
+            {
+              "dx": 0.09675487015651242,
+              "dy": 0.09667945205479452,
+              "correlation": 0.9995018839836121
+            },
+            {
+              "dx": 0.023532829750145264,
+              "dy": 0.12636985750802487,
+              "correlation": 0.9994848370552063
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.20674775550118832,
+        "max_pair_corner_offset_px": 0.11816942423495032,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.431806247481815,
+        "output_blank_rms": 8.431806247481815,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 225,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.08706210716012483,
+              "dy": 0.11771458718327335,
+              "correlation": 0.9984622001647949
+            },
+            {
+              "dx": 0.16232981964252016,
+              "dy": 0.02665496978305066,
+              "correlation": 0.9986791014671326
+            },
+            {
+              "dx": 0.13507502323728587,
+              "dy": 0.1351827961752053,
+              "correlation": 0.9988104104995728
+            },
+            {
+              "dx": 0.02572373128615883,
+              "dy": 0.1593542290800932,
+              "correlation": 0.9987589120864868
+            }
+          ],
+          [
+            {
+              "dx": 0.1224199768087803,
+              "dy": 0.11554862554167881,
+              "correlation": 0.9994645118713379
+            },
+            {
+              "dx": 0.11598175937218304,
+              "dy": 0.12104518515217681,
+              "correlation": 0.9993547201156616
+            },
+            {
+              "dx": 0.13256865704510176,
+              "dy": 0.13270432150447609,
+              "correlation": 0.9993295073509216
+            },
+            {
+              "dx": 0.11445689473275067,
+              "dy": 0.11209502782322325,
+              "correlation": 0.9993827939033508
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.19110115197010305,
+        "max_pair_corner_offset_px": 0.10515538715754329,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.432906427770286,
+        "output_blank_rms": 8.432906427770286,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 270,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": 0.06190661457573449,
+              "dy": 0.09627407920529411,
+              "correlation": 0.9994204640388489
+            },
+            {
+              "dx": 0.07830147404354613,
+              "dy": 0.05084587190296413,
+              "correlation": 0.9995039701461792
+            },
+            {
+              "dx": 0.08953885097952895,
+              "dy": 0.08964498506329532,
+              "correlation": 0.9995938539505005
+            },
+            {
+              "dx": 0.050164514339388414,
+              "dy": 0.07686807101304344,
+              "correlation": 0.9995446801185608
+            }
+          ],
+          [
+            {
+              "dx": 0.08537191963128178,
+              "dy": 0.08856420435606459,
+              "correlation": 0.9996514320373535
+            },
+            {
+              "dx": 0.03623783714578355,
+              "dy": 0.13348673464883237,
+              "correlation": 0.9994874596595764
+            },
+            {
+              "dx": 0.09324475576905569,
+              "dy": 0.09329959232588249,
+              "correlation": 0.9992937445640564
+            },
+            {
+              "dx": 0.12806866763629954,
+              "dy": 0.03778904157726322,
+              "correlation": 0.9994979500770569
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.13831807245697184,
+        "max_pair_corner_offset_px": 0.09273004768923743,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.430133015209767,
+        "output_blank_rms": 8.430133015209767,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    },
+    {
+      "support": "local",
+      "phase_deg": 315,
+      "measurement": {
+        "label": "红绿反相 · 斜向",
+        "support": "full",
+        "local_checks_printed_blank": [
+          [
+            {
+              "dx": -0.01931613390251293,
+              "dy": 0.050936224623846144,
+              "correlation": 0.9998224377632141
+            },
+            {
+              "dx": -0.018748213146840845,
+              "dy": -0.013749655108985561,
+              "correlation": 0.9998176693916321
+            },
+            {
+              "dx": -0.013042175526986012,
+              "dy": -0.013042175526986012,
+              "correlation": 0.9998164176940918
+            },
+            {
+              "dx": -0.008213839727856005,
+              "dy": -0.019257695421033057,
+              "correlation": 0.9998434782028198
+            }
+          ],
+          [
+            {
+              "dx": 0.0025983939102430047,
+              "dy": 0.04040274615907222,
+              "correlation": 0.9996430277824402
+            },
+            {
+              "dx": -0.060695237837398816,
+              "dy": 0.06948072358366843,
+              "correlation": 0.9996017217636108
+            },
+            {
+              "dx": -0.0030117555620324493,
+              "dy": -0.0030602661945832747,
+              "correlation": 0.9995104670524597
+            },
+            {
+              "dx": 0.06723033453400341,
+              "dy": -0.05426271063296181,
+              "correlation": 0.9996228814125061
+            }
+          ]
+        ],
+        "max_corner_error_px": 0.09225769803029202,
+        "max_pair_corner_offset_px": 0.09320326613221701,
+        "measured_pixels": 65025,
+        "min_native_pixels_per_chart_cycle": 23.999999999999996,
+        "status": "measured",
+        "components_printed_blank": [
+          0,
+          0
+        ],
+        "channels": {
+          "R": {
+            "raw_peak": 20.00040000899933,
+            "output_peak": 20.00040000899933,
+            "raw_phase_relative_to_display_deg": 0.009191676269115618,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": 0.0
+          },
+          "G": {
+            "raw_peak": 20.00084994831903,
+            "output_peak": 20.00084994831903,
+            "raw_phase_relative_to_display_deg": -0.0107147980030261,
+            "amplitude_ratio": 1.0,
+            "phase_change_deg": -0.0
+          }
+        },
+        "raw_blank_rms": 8.425111950202783,
+        "output_blank_rms": 8.425111950202783,
+        "blank_rms_ratio": 1.0,
+        "raw_pair_difference_rms": 11.551863560087629,
+        "output_pair_difference_rms": 11.551863560087629
+      }
+    }
+  ],
+  "real_development": {
+    "dcid": {
+      "psnr": {
+        "means": {
+          "input": 19.41681623296607,
+          "original": 19.59243227096143,
+          "outer": 19.44004876635889
+        },
+        "differences": {
+          "outer_vs_input": {
+            "mean": 0.023232533392818056,
+            "ci95": [
+              0.0,
+              0.09293013357126156
+            ]
+          },
+          "outer_vs_original": {
+            "mean": -0.15238350460254324,
+            "ci95": [
+              -0.27380892918961786,
+              -0.036569925304171316
+            ]
+          }
+        },
+        "group_means": {
+          "iphone_1": {
+            "input": 19.232112895951,
+            "original": 19.232112895951,
+            "outer": 19.232112895951
+          },
+          "iphone_2": {
+            "input": 19.049826216196916,
+            "original": 19.505916979596016,
+            "outer": 19.049826216196916
+          },
+          "p40_1": {
+            "input": 20.43341957325881,
+            "original": 20.881537017299316,
+            "outer": 20.43341957325881
+          },
+          "p40_2": {
+            "input": 21.752619436031626,
+            "original": 21.902107456564195,
+            "outer": 21.89201463638852
+          },
+          "xiaomi_1": {
+            "input": 18.582688711088494,
+            "original": 18.582688711088494,
+            "outer": 18.582688711088494
+          },
+          "xiaomi_2": {
+            "input": 17.450230565269578,
+            "original": 17.450230565269578,
+            "outer": 17.450230565269578
+          }
+        },
+        "captures_by_group": {
+          "iphone_1": 4,
+          "iphone_2": 4,
+          "p40_1": 4,
+          "p40_2": 4,
+          "xiaomi_1": 4,
+          "xiaomi_2": 4
+        },
+        "families": 24
+      },
+      "texture_psnr": {
+        "means": {
+          "input": 18.187827582994206,
+          "original": 18.2956721204975,
+          "outer": 18.199282820273236
+        },
+        "differences": {
+          "outer_vs_input": {
+            "mean": 0.011455237279029973,
+            "ci95": [
+              0.0,
+              0.04582094911610923
+            ]
+          },
+          "outer_vs_original": {
+            "mean": -0.09638930022426351,
+            "ci95": [
+              -0.1756341629350854,
+              -0.0215953891034724
+            ]
+          }
+        },
+        "group_means": {
+          "iphone_1": {
+            "input": 17.682576209384365,
+            "original": 17.682576209384365,
+            "outer": 17.682576209384365
+          },
+          "iphone_2": {
+            "input": 17.836317440852156,
+            "original": 18.025344178080392,
+            "outer": 17.836317440852156
+          },
+          "p40_1": {
+            "input": 19.244219596099224,
+            "original": 19.619312243685588,
+            "outer": 19.244219596099224
+          },
+          "p40_2": {
+            "input": 21.210700415487942,
+            "original": 21.29364825569312,
+            "outer": 21.279431839162115
+          },
+          "xiaomi_1": {
+            "input": 15.503813213732988,
+            "original": 15.503813213732988,
+            "outer": 15.503813213732988
+          },
+          "xiaomi_2": {
+            "input": 17.64933862240857,
+            "original": 17.64933862240857,
+            "outer": 17.64933862240857
+          }
+        },
+        "captures_by_group": {
+          "iphone_1": 3,
+          "iphone_2": 4,
+          "p40_1": 3,
+          "p40_2": 4,
+          "xiaomi_1": 4,
+          "xiaomi_2": 3
+        },
+        "families": 21
+      },
+      "ssim": {
+        "means": {
+          "input": 0.4446123770127694,
+          "original": 0.44837655934194726,
+          "outer": 0.4452931775401036
+        },
+        "differences": {
+          "outer_vs_input": {
+            "mean": 0.0006808005273342133,
+            "ci95": [
+              0.0,
+              0.002723202109336853
+            ]
+          },
+          "outer_vs_original": {
+            "mean": -0.003083381801843643,
+            "ci95": [
+              -0.006371194394650344,
+              -0.0004796638375237361
+            ]
+          }
+        },
+        "group_means": {
+          "iphone_1": {
+            "input": 0.4950331151485443,
+            "original": 0.4950331151485443,
+            "outer": 0.4950331151485443
+          },
+          "iphone_2": {
+            "input": 0.45049650222063065,
+            "original": 0.45946527272462845,
+            "outer": 0.45049650222063065
+          },
+          "p40_1": {
+            "input": 0.43129613995552063,
+            "original": 0.44093232601881027,
+            "outer": 0.43129613995552063
+          },
+          "p40_2": {
+            "input": 0.5640356987714767,
+            "original": 0.5680158361792564,
+            "outer": 0.568120501935482
+          },
+          "xiaomi_1": {
+            "input": 0.32836733013391495,
+            "original": 0.32836733013391495,
+            "outer": 0.32836733013391495
+          },
+          "xiaomi_2": {
+            "input": 0.398445475846529,
+            "original": 0.398445475846529,
+            "outer": 0.398445475846529
+          }
+        },
+        "captures_by_group": {
+          "iphone_1": 4,
+          "iphone_2": 4,
+          "p40_1": 4,
+          "p40_2": 4,
+          "xiaomi_1": 4,
+          "xiaomi_2": 4
+        },
+        "families": 24
+      },
+      "accepted": 1
+    },
+    "vdmoire": {
+      "psnr": {
+        "means": {
+          "input": 20.107301856017806,
+          "original": 20.134904482045904,
+          "outer": 20.107301856017806
+        },
+        "differences": {
+          "outer_vs_input": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "outer_vs_original": {
+            "mean": -0.027602626028098598,
+            "ci95": [
+              -0.07342444051899477,
+              0.0
+            ]
+          }
+        },
+        "group_means": {
+          "iphone": {
+            "input": 23.22058155127668,
+            "original": 23.22058155127668,
+            "outer": 23.22058155127668
+          },
+          "tcl": {
+            "input": 16.99402216075893,
+            "original": 17.04922741281513,
+            "outer": 16.99402216075893
+          }
+        },
+        "captures_by_group": {
+          "iphone": 8,
+          "tcl": 8
+        },
+        "families": 8
+      },
+      "texture_psnr": {
+        "means": {
+          "input": 20.778256434455127,
+          "original": 20.82475982194673,
+          "outer": 20.778256434455127
+        },
+        "differences": {
+          "outer_vs_input": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "outer_vs_original": {
+            "mean": -0.04650338749160454,
+            "ci95": [
+              -0.10997421622093029,
+              0.0
+            ]
+          }
+        },
+        "group_means": {
+          "iphone": {
+            "input": 22.941251336668664,
+            "original": 22.941251336668664,
+            "outer": 22.941251336668664
+          },
+          "tcl": {
+            "input": 18.61526153224159,
+            "original": 18.7082683072248,
+            "outer": 18.61526153224159
+          }
+        },
+        "captures_by_group": {
+          "iphone": 8,
+          "tcl": 8
+        },
+        "families": 8
+      },
+      "ssim": {
+        "means": {
+          "input": 0.7698246464133263,
+          "original": 0.7782889977097511,
+          "outer": 0.7698246464133263
+        },
+        "differences": {
+          "outer_vs_input": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "outer_vs_original": {
+            "mean": -0.008464351296424866,
+            "ci95": [
+              -0.021132424473762512,
+              0.0
+            ]
+          }
+        },
+        "group_means": {
+          "iphone": {
+            "input": 0.7901011183857918,
+            "original": 0.7901011183857918,
+            "outer": 0.7901011183857918
+          },
+          "tcl": {
+            "input": 0.7495481744408607,
+            "original": 0.7664768770337105,
+            "outer": 0.7495481744408607
+          }
+        },
+        "captures_by_group": {
+          "iphone": 8,
+          "tcl": 8
+        },
+        "families": 8
+      },
+      "accepted": 0
+    }
+  },
+  "rows": [
+    {
+      "dataset": "dcid",
+      "group": "iphone_1",
+      "family": "iphone_1/0122",
+      "identity": "iphone_1/0122",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.58627928308464,
+              "texture_psnr": 18.22832454561353,
+              "texture_gradient_mae": 6.208230018615723,
+              "flat_chroma_rms": 1.1892132052723625,
+              "ssim": 0.6069738864898682,
+              "interior_psnr": 19.64779034316582,
+              "lowpass_rms": 20.55248678606347
+            },
+            "original": {
+              "psnr": 19.58627928308464,
+              "texture_psnr": 18.22832454561353,
+              "texture_gradient_mae": 6.208230018615723,
+              "flat_chroma_rms": 1.1892132052723625,
+              "ssim": 0.6069738864898682,
+              "interior_psnr": 19.64779034316582,
+              "lowpass_rms": 20.55248678606347
+            },
+            "outer": {
+              "psnr": 19.58627928308464,
+              "texture_psnr": 18.22832454561353,
+              "texture_gradient_mae": 6.208230018615723,
+              "flat_chroma_rms": 1.1892132052723625,
+              "ssim": 0.6069738864898682,
+              "interior_psnr": 19.64779034316582,
+              "lowpass_rms": 20.55248678606347
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_1",
+      "family": "iphone_1/0003",
+      "identity": "iphone_1/0003",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.52383284093318,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 3.1436578770232035,
+              "ssim": 0.3504970073699951,
+              "interior_psnr": 19.60978224437127,
+              "lowpass_rms": 18.58375537700442
+            },
+            "original": {
+              "psnr": 19.52383284093318,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 3.1436578770232035,
+              "ssim": 0.3504970073699951,
+              "interior_psnr": 19.60978224437127,
+              "lowpass_rms": 18.58375537700442
+            },
+            "outer": {
+              "psnr": 19.52383284093318,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 3.1436578770232035,
+              "ssim": 0.3504970073699951,
+              "interior_psnr": 19.60978224437127,
+              "lowpass_rms": 18.58375537700442
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_1",
+      "family": "iphone_1/0040",
+      "identity": "iphone_1/0040",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.699614921570713,
+              "texture_psnr": 18.137605233215133,
+              "texture_gradient_mae": 5.26267671585083,
+              "flat_chroma_rms": 3.0368332937251585,
+              "ssim": 0.6253225803375244,
+              "interior_psnr": 19.826881307088172,
+              "lowpass_rms": 13.017638928127205
+            },
+            "original": {
+              "psnr": 19.699614921570713,
+              "texture_psnr": 18.137605233215133,
+              "texture_gradient_mae": 5.26267671585083,
+              "flat_chroma_rms": 3.0368332937251585,
+              "ssim": 0.6253225803375244,
+              "interior_psnr": 19.826881307088172,
+              "lowpass_rms": 13.017638928127205
+            },
+            "outer": {
+              "psnr": 19.699614921570713,
+              "texture_psnr": 18.137605233215133,
+              "texture_gradient_mae": 5.26267671585083,
+              "flat_chroma_rms": 3.0368332937251585,
+              "ssim": 0.6253225803375244,
+              "interior_psnr": 19.826881307088172,
+              "lowpass_rms": 13.017638928127205
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_1",
+      "family": "iphone_1/0109",
+      "identity": "iphone_1/0109",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 18.118724538215467,
+              "texture_psnr": 16.681798849324437,
+              "texture_gradient_mae": 8.4508695602417,
+              "flat_chroma_rms": 2.506302202511853,
+              "ssim": 0.39733898639678955,
+              "interior_psnr": 18.288632365277977,
+              "lowpass_rms": 15.063180295136876
+            },
+            "original": {
+              "psnr": 18.118724538215467,
+              "texture_psnr": 16.681798849324437,
+              "texture_gradient_mae": 8.4508695602417,
+              "flat_chroma_rms": 2.506302202511853,
+              "ssim": 0.39733898639678955,
+              "interior_psnr": 18.288632365277977,
+              "lowpass_rms": 15.063180295136876
+            },
+            "outer": {
+              "psnr": 18.118724538215467,
+              "texture_psnr": 16.681798849324437,
+              "texture_gradient_mae": 8.4508695602417,
+              "flat_chroma_rms": 2.506302202511853,
+              "ssim": 0.39733898639678955,
+              "interior_psnr": 18.288632365277977,
+              "lowpass_rms": 15.063180295136876
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_2",
+      "family": "iphone_2/0142",
+      "identity": "iphone_2/0142",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 18.131302409318856,
+              "texture_psnr": 19.137259851966803,
+              "texture_gradient_mae": 2.854124069213867,
+              "flat_chroma_rms": 1.9635708555583025,
+              "ssim": 0.33341050148010254,
+              "interior_psnr": 17.353650767237394,
+              "lowpass_rms": 23.21070028768387
+            },
+            "original": {
+              "psnr": 18.131302409318856,
+              "texture_psnr": 19.137259851966803,
+              "texture_gradient_mae": 2.854124069213867,
+              "flat_chroma_rms": 1.9635708555583025,
+              "ssim": 0.33341050148010254,
+              "interior_psnr": 17.353650767237394,
+              "lowpass_rms": 23.21070028768387
+            },
+            "outer": {
+              "psnr": 18.131302409318856,
+              "texture_psnr": 19.137259851966803,
+              "texture_gradient_mae": 2.854124069213867,
+              "flat_chroma_rms": 1.9635708555583025,
+              "ssim": 0.33341050148010254,
+              "interior_psnr": 17.353650767237394,
+              "lowpass_rms": 23.21070028768387
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_2",
+      "family": "iphone_2/0114",
+      "identity": "iphone_2/0114",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.678806530302758,
+              "texture_psnr": 18.48210812960174,
+              "texture_gradient_mae": 6.437431335449219,
+              "flat_chroma_rms": 1.8045216924887384,
+              "ssim": 0.6084801554679871,
+              "interior_psnr": 19.15517077891517,
+              "lowpass_rms": 18.917414381601088
+            },
+            "original": {
+              "psnr": 19.678806530302758,
+              "texture_psnr": 18.48210812960174,
+              "texture_gradient_mae": 6.437431335449219,
+              "flat_chroma_rms": 1.8045216924887384,
+              "ssim": 0.6084801554679871,
+              "interior_psnr": 19.15517077891517,
+              "lowpass_rms": 18.917414381601088
+            },
+            "outer": {
+              "psnr": 19.678806530302758,
+              "texture_psnr": 18.48210812960174,
+              "texture_gradient_mae": 6.437431335449219,
+              "flat_chroma_rms": 1.8045216924887384,
+              "ssim": 0.6084801554679871,
+              "interior_psnr": 19.15517077891517,
+              "lowpass_rms": 18.917414381601088
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_2",
+      "family": "iphone_2/0045",
+      "identity": "iphone_2/0045",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.338703804661893,
+              "texture_psnr": 15.911531414678219,
+              "texture_gradient_mae": 11.468046188354492,
+              "flat_chroma_rms": 6.790880320086633,
+              "ssim": 0.5528092980384827,
+              "interior_psnr": 17.992132887311854,
+              "lowpass_rms": 11.274589275925836
+            },
+            "original": {
+              "psnr": 20.106678301306687,
+              "texture_psnr": 16.17110968909918,
+              "texture_gradient_mae": 11.350854873657227,
+              "flat_chroma_rms": 4.7016014123643215,
+              "ssim": 0.5750332474708557,
+              "interior_psnr": 18.54145125993251,
+              "lowpass_rms": 10.392452293220815
+            },
+            "outer": {
+              "psnr": 19.338703804661893,
+              "texture_psnr": 15.911531414678219,
+              "texture_gradient_mae": 11.468046188354492,
+              "flat_chroma_rms": 6.790880320086633,
+              "ssim": 0.5528092980384827,
+              "interior_psnr": 17.992132887311854,
+              "lowpass_rms": 11.274589275925836
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "iphone_2",
+      "family": "iphone_2/0181",
+      "identity": "iphone_2/0181",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.050492120504153,
+              "texture_psnr": 17.814370367161857,
+              "texture_gradient_mae": 5.419491291046143,
+              "flat_chroma_rms": 8.21175776657899,
+              "ssim": 0.3072860538959503,
+              "interior_psnr": 18.156492919695353,
+              "lowpass_rms": 17.81696875967056
+            },
+            "original": {
+              "psnr": 20.106880677455763,
+              "texture_psnr": 18.31089904165384,
+              "texture_gradient_mae": 5.288154125213623,
+              "flat_chroma_rms": 5.347526922544886,
+              "ssim": 0.3209371864795685,
+              "interior_psnr": 19.049659854772194,
+              "lowpass_rms": 16.63162858593262
+            },
+            "outer": {
+              "psnr": 19.050492120504153,
+              "texture_psnr": 17.814370367161857,
+              "texture_gradient_mae": 5.419491291046143,
+              "flat_chroma_rms": 8.21175776657899,
+              "ssim": 0.3072860538959503,
+              "interior_psnr": 18.156492919695353,
+              "lowpass_rms": 17.81696875967056
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_1",
+      "family": "p40_1/0183",
+      "identity": "p40_1/0183",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 20.733537489347707,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 10.146748182678559,
+              "ssim": 0.34548625349998474,
+              "interior_psnr": 20.80557412041547,
+              "lowpass_rms": 14.163307052715915
+            },
+            "original": {
+              "psnr": 20.733537489347707,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 10.146748182678559,
+              "ssim": 0.34548625349998474,
+              "interior_psnr": 20.80557412041547,
+              "lowpass_rms": 14.163307052715915
+            },
+            "outer": {
+              "psnr": 20.733537489347707,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 10.146748182678559,
+              "ssim": 0.34548625349998474,
+              "interior_psnr": 20.80557412041547,
+              "lowpass_rms": 14.163307052715915
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_1",
+      "family": "p40_1/0135",
+      "identity": "p40_1/0135",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.57107136345883,
+              "texture_psnr": 17.805160866184863,
+              "texture_gradient_mae": 7.8556437492370605,
+              "flat_chroma_rms": 6.648198463518625,
+              "ssim": 0.314353346824646,
+              "interior_psnr": 19.87229814087566,
+              "lowpass_rms": 12.417097475320253
+            },
+            "original": {
+              "psnr": 20.533177017489624,
+              "texture_psnr": 18.151441866702356,
+              "texture_gradient_mae": 7.827288627624512,
+              "flat_chroma_rms": 6.299921372829597,
+              "ssim": 0.3218473494052887,
+              "interior_psnr": 21.08031790705375,
+              "lowpass_rms": 7.928839337174995
+            },
+            "outer": {
+              "psnr": 19.57107136345883,
+              "texture_psnr": 17.805160866184863,
+              "texture_gradient_mae": 7.8556437492370605,
+              "flat_chroma_rms": 6.648198463518625,
+              "ssim": 0.314353346824646,
+              "interior_psnr": 19.87229814087566,
+              "lowpass_rms": 12.417097475320253
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_1",
+      "family": "p40_1/0153",
+      "identity": "p40_1/0153",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 19.790359687421063,
+              "texture_psnr": 17.321324040524175,
+              "texture_gradient_mae": 11.70004653930664,
+              "flat_chroma_rms": 5.223078795749448,
+              "ssim": 0.4451840817928314,
+              "interior_psnr": 19.95966665305097,
+              "lowpass_rms": 8.759827788591565
+            },
+            "original": {
+              "psnr": 19.790359687421063,
+              "texture_psnr": 17.321324040524175,
+              "texture_gradient_mae": 11.70004653930664,
+              "flat_chroma_rms": 5.223078795749448,
+              "ssim": 0.4451840817928314,
+              "interior_psnr": 19.95966665305097,
+              "lowpass_rms": 8.759827788591565
+            },
+            "outer": {
+              "psnr": 19.790359687421063,
+              "texture_psnr": 17.321324040524175,
+              "texture_gradient_mae": 11.70004653930664,
+              "flat_chroma_rms": 5.223078795749448,
+              "ssim": 0.4451840817928314,
+              "interior_psnr": 19.95966665305097,
+              "lowpass_rms": 8.759827788591565
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_1",
+      "family": "p40_1/0191",
+      "identity": "p40_1/0191",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 21.63870975280764,
+              "texture_psnr": 22.606173881588628,
+              "texture_gradient_mae": 3.5896553993225098,
+              "flat_chroma_rms": 7.022864511710635,
+              "ssim": 0.6201608777046204,
+              "interior_psnr": 21.99272751876056,
+              "lowpass_rms": 15.704271093440425
+            },
+            "original": {
+              "psnr": 22.469073874938875,
+              "texture_psnr": 23.38517082383024,
+              "texture_gradient_mae": 3.529963731765747,
+              "flat_chroma_rms": 3.5604176885293355,
+              "ssim": 0.6512116193771362,
+              "interior_psnr": 22.87381094902802,
+              "lowpass_rms": 15.594998347601475
+            },
+            "outer": {
+              "psnr": 21.63870975280764,
+              "texture_psnr": 22.606173881588628,
+              "texture_gradient_mae": 3.5896553993225098,
+              "flat_chroma_rms": 7.022864511710635,
+              "ssim": 0.6201608777046204,
+              "interior_psnr": 21.99272751876056,
+              "lowpass_rms": 15.704271093440425
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_2",
+      "family": "p40_2/0129",
+      "identity": "p40_2/0129",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 20.97092514409493,
+              "texture_psnr": 20.316159235983434,
+              "texture_gradient_mae": 2.3546762466430664,
+              "flat_chroma_rms": 4.610482989177345,
+              "ssim": 0.40916359424591064,
+              "interior_psnr": 21.10800881212353,
+              "lowpass_rms": 13.683104225748444
+            },
+            "original": {
+              "psnr": 20.97092514409493,
+              "texture_psnr": 20.316159235983434,
+              "texture_gradient_mae": 2.3546762466430664,
+              "flat_chroma_rms": 4.610482989177345,
+              "ssim": 0.40916359424591064,
+              "interior_psnr": 21.10800881212353,
+              "lowpass_rms": 13.683104225748444
+            },
+            "outer": {
+              "psnr": 20.97092514409493,
+              "texture_psnr": 20.316159235983434,
+              "texture_gradient_mae": 2.3546762466430664,
+              "flat_chroma_rms": 4.610482989177345,
+              "ssim": 0.40916359424591064,
+              "interior_psnr": 21.10800881212353,
+              "lowpass_rms": 13.683104225748444
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_2",
+      "family": "p40_2/0110",
+      "identity": "p40_2/0110",
+      "accepted": 1,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 23.291915791070284,
+              "texture_psnr": 23.965774865630177,
+              "texture_gradient_mae": 1.8320832252502441,
+              "flat_chroma_rms": 4.172960331689583,
+              "ssim": 0.4239833354949951,
+              "interior_psnr": 22.32969737673443,
+              "lowpass_rms": 11.024974339817355
+            },
+            "original": {
+              "psnr": 23.889867873200565,
+              "texture_psnr": 24.297566226450886,
+              "texture_gradient_mae": 1.813929557800293,
+              "flat_chroma_rms": 2.741301617885157,
+              "ssim": 0.4399038851261139,
+              "interior_psnr": 22.932476584912603,
+              "lowpass_rms": 10.808229571258817
+            },
+            "outer": {
+              "psnr": 23.849496592497857,
+              "texture_psnr": 24.24070056032685,
+              "texture_gradient_mae": 1.784806489944458,
+              "flat_chroma_rms": 3.014352464636558,
+              "ssim": 0.44032254815101624,
+              "interior_psnr": 22.94914093990284,
+              "lowpass_rms": 10.823065060675038
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_2",
+      "family": "p40_2/0190",
+      "identity": "p40_2/0190",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 21.039673286810796,
+              "texture_psnr": 20.680086777768047,
+              "texture_gradient_mae": 1.2922656536102295,
+              "flat_chroma_rms": 1.5126239254360376,
+              "ssim": 0.830467939376831,
+              "interior_psnr": 21.833322162105215,
+              "lowpass_rms": 21.700647307510597
+            },
+            "original": {
+              "psnr": 21.039673286810796,
+              "texture_psnr": 20.680086777768047,
+              "texture_gradient_mae": 1.2922656536102295,
+              "flat_chroma_rms": 1.5126239254360376,
+              "ssim": 0.830467939376831,
+              "interior_psnr": 21.833322162105215,
+              "lowpass_rms": 21.700647307510597
+            },
+            "outer": {
+              "psnr": 21.039673286810796,
+              "texture_psnr": 20.680086777768047,
+              "texture_gradient_mae": 1.2922656536102295,
+              "flat_chroma_rms": 1.5126239254360376,
+              "ssim": 0.830467939376831,
+              "interior_psnr": 21.833322162105215,
+              "lowpass_rms": 21.700647307510597
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "p40_2",
+      "family": "p40_2/0108",
+      "identity": "p40_2/0108",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 21.707963522150493,
+              "texture_psnr": 19.88078078257012,
+              "texture_gradient_mae": 4.502047061920166,
+              "flat_chroma_rms": 4.1215107418589545,
+              "ssim": 0.5925279259681702,
+              "interior_psnr": 22.67249294254752,
+              "lowpass_rms": 14.572282018999982
+            },
+            "original": {
+              "psnr": 21.707963522150493,
+              "texture_psnr": 19.88078078257012,
+              "texture_gradient_mae": 4.502047061920166,
+              "flat_chroma_rms": 4.1215107418589545,
+              "ssim": 0.5925279259681702,
+              "interior_psnr": 22.67249294254752,
+              "lowpass_rms": 14.572282018999982
+            },
+            "outer": {
+              "psnr": 21.707963522150493,
+              "texture_psnr": 19.88078078257012,
+              "texture_gradient_mae": 4.502047061920166,
+              "flat_chroma_rms": 4.1215107418589545,
+              "ssim": 0.5925279259681702,
+              "interior_psnr": 22.67249294254752,
+              "lowpass_rms": 14.572282018999982
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_1",
+      "family": "xiaomi_1/0195",
+      "identity": "xiaomi_1/0195",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 17.43778078579307,
+              "texture_psnr": 14.667717350737204,
+              "texture_gradient_mae": 2.1030259132385254,
+              "flat_chroma_rms": 1.8659276080003053,
+              "ssim": 0.20904064178466797,
+              "interior_psnr": 17.554767282291838,
+              "lowpass_rms": 25.097817460752708
+            },
+            "original": {
+              "psnr": 17.43778078579307,
+              "texture_psnr": 14.667717350737204,
+              "texture_gradient_mae": 2.1030259132385254,
+              "flat_chroma_rms": 1.8659276080003053,
+              "ssim": 0.20904064178466797,
+              "interior_psnr": 17.554767282291838,
+              "lowpass_rms": 25.097817460752708
+            },
+            "outer": {
+              "psnr": 17.43778078579307,
+              "texture_psnr": 14.667717350737204,
+              "texture_gradient_mae": 2.1030259132385254,
+              "flat_chroma_rms": 1.8659276080003053,
+              "ssim": 0.20904064178466797,
+              "interior_psnr": 17.554767282291838,
+              "lowpass_rms": 25.097817460752708
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_1",
+      "family": "xiaomi_1/0081",
+      "identity": "xiaomi_1/0081",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 20.338522924078504,
+              "texture_psnr": 16.535865859620003,
+              "texture_gradient_mae": 7.040311336517334,
+              "flat_chroma_rms": 0.8697134697467975,
+              "ssim": 0.33137384057044983,
+              "interior_psnr": 22.14779389767572,
+              "lowpass_rms": 12.177523090016937
+            },
+            "original": {
+              "psnr": 20.338522924078504,
+              "texture_psnr": 16.535865859620003,
+              "texture_gradient_mae": 7.040311336517334,
+              "flat_chroma_rms": 0.8697134697467975,
+              "ssim": 0.33137384057044983,
+              "interior_psnr": 22.14779389767572,
+              "lowpass_rms": 12.177523090016937
+            },
+            "outer": {
+              "psnr": 20.338522924078504,
+              "texture_psnr": 16.535865859620003,
+              "texture_gradient_mae": 7.040311336517334,
+              "flat_chroma_rms": 0.8697134697467975,
+              "ssim": 0.33137384057044983,
+              "interior_psnr": 22.14779389767572,
+              "lowpass_rms": 12.177523090016937
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_1",
+      "family": "xiaomi_1/0062",
+      "identity": "xiaomi_1/0062",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 17.950180637155214,
+              "texture_psnr": 14.496773544625377,
+              "texture_gradient_mae": 12.090801239013672,
+              "flat_chroma_rms": 1.6733913887179337,
+              "ssim": 0.5610988736152649,
+              "interior_psnr": 18.277663086309026,
+              "lowpass_rms": 16.37386792380252
+            },
+            "original": {
+              "psnr": 17.950180637155214,
+              "texture_psnr": 14.496773544625377,
+              "texture_gradient_mae": 12.090801239013672,
+              "flat_chroma_rms": 1.6733913887179337,
+              "ssim": 0.5610988736152649,
+              "interior_psnr": 18.277663086309026,
+              "lowpass_rms": 16.37386792380252
+            },
+            "outer": {
+              "psnr": 17.950180637155214,
+              "texture_psnr": 14.496773544625377,
+              "texture_gradient_mae": 12.090801239013672,
+              "flat_chroma_rms": 1.6733913887179337,
+              "ssim": 0.5610988736152649,
+              "interior_psnr": 18.277663086309026,
+              "lowpass_rms": 16.37386792380252
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_1",
+      "family": "xiaomi_1/0194",
+      "identity": "xiaomi_1/0194",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 18.604270497327185,
+              "texture_psnr": 16.314896099949365,
+              "texture_gradient_mae": 2.192777395248413,
+              "flat_chroma_rms": 2.4939350872828276,
+              "ssim": 0.2119559645652771,
+              "interior_psnr": 18.8198181744312,
+              "lowpass_rms": 14.863922436933235
+            },
+            "original": {
+              "psnr": 18.604270497327185,
+              "texture_psnr": 16.314896099949365,
+              "texture_gradient_mae": 2.192777395248413,
+              "flat_chroma_rms": 2.4939350872828276,
+              "ssim": 0.2119559645652771,
+              "interior_psnr": 18.8198181744312,
+              "lowpass_rms": 14.863922436933235
+            },
+            "outer": {
+              "psnr": 18.604270497327185,
+              "texture_psnr": 16.314896099949365,
+              "texture_gradient_mae": 2.192777395248413,
+              "flat_chroma_rms": 2.4939350872828276,
+              "ssim": 0.2119559645652771,
+              "interior_psnr": 18.8198181744312,
+              "lowpass_rms": 14.863922436933235
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_2",
+      "family": "xiaomi_2/0138",
+      "identity": "xiaomi_2/0138",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 18.39966050563282,
+              "texture_psnr": 18.246114003943006,
+              "texture_gradient_mae": 2.2271642684936523,
+              "flat_chroma_rms": 6.948509164280639,
+              "ssim": 0.5374910831451416,
+              "interior_psnr": 17.73502761808929,
+              "lowpass_rms": 28.10328228944241
+            },
+            "original": {
+              "psnr": 18.39966050563282,
+              "texture_psnr": 18.246114003943006,
+              "texture_gradient_mae": 2.2271642684936523,
+              "flat_chroma_rms": 6.948509164280639,
+              "ssim": 0.5374910831451416,
+              "interior_psnr": 17.73502761808929,
+              "lowpass_rms": 28.10328228944241
+            },
+            "outer": {
+              "psnr": 18.39966050563282,
+              "texture_psnr": 18.246114003943006,
+              "texture_gradient_mae": 2.2271642684936523,
+              "flat_chroma_rms": 6.948509164280639,
+              "ssim": 0.5374910831451416,
+              "interior_psnr": 17.73502761808929,
+              "lowpass_rms": 28.10328228944241
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_2",
+      "family": "xiaomi_2/0060",
+      "identity": "xiaomi_2/0060",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 14.573453308018376,
+              "texture_psnr": 14.191696530519247,
+              "texture_gradient_mae": 3.992889404296875,
+              "flat_chroma_rms": 5.688121979527069,
+              "ssim": 0.24840311706066132,
+              "interior_psnr": 15.413211358922815,
+              "lowpass_rms": 36.94879555172848
+            },
+            "original": {
+              "psnr": 14.573453308018376,
+              "texture_psnr": 14.191696530519247,
+              "texture_gradient_mae": 3.992889404296875,
+              "flat_chroma_rms": 5.688121979527069,
+              "ssim": 0.24840311706066132,
+              "interior_psnr": 15.413211358922815,
+              "lowpass_rms": 36.94879555172848
+            },
+            "outer": {
+              "psnr": 14.573453308018376,
+              "texture_psnr": 14.191696530519247,
+              "texture_gradient_mae": 3.992889404296875,
+              "flat_chroma_rms": 5.688121979527069,
+              "ssim": 0.24840311706066132,
+              "interior_psnr": 15.413211358922815,
+              "lowpass_rms": 36.94879555172848
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_2",
+      "family": "xiaomi_2/0013",
+      "identity": "xiaomi_2/0013",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 18.934044525861943,
+              "texture_psnr": 20.510205332763462,
+              "texture_gradient_mae": 4.956594467163086,
+              "flat_chroma_rms": 1.8679765774572492,
+              "ssim": 0.45939889550209045,
+              "interior_psnr": 18.08212375024784,
+              "lowpass_rms": 22.369447050209182
+            },
+            "original": {
+              "psnr": 18.934044525861943,
+              "texture_psnr": 20.510205332763462,
+              "texture_gradient_mae": 4.956594467163086,
+              "flat_chroma_rms": 1.8679765774572492,
+              "ssim": 0.45939889550209045,
+              "interior_psnr": 18.08212375024784,
+              "lowpass_rms": 22.369447050209182
+            },
+            "outer": {
+              "psnr": 18.934044525861943,
+              "texture_psnr": 20.510205332763462,
+              "texture_gradient_mae": 4.956594467163086,
+              "flat_chroma_rms": 1.8679765774572492,
+              "ssim": 0.45939889550209045,
+              "interior_psnr": 18.08212375024784,
+              "lowpass_rms": 22.369447050209182
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "dcid",
+      "group": "xiaomi_2",
+      "family": "xiaomi_2/0095",
+      "identity": "xiaomi_2/0095",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 17.893763921565174,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 1.8488785960863696,
+              "ssim": 0.34848880767822266,
+              "interior_psnr": 17.771832505523918,
+              "lowpass_rms": 26.81603258719869
+            },
+            "original": {
+              "psnr": 17.893763921565174,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 1.8488785960863696,
+              "ssim": 0.34848880767822266,
+              "interior_psnr": 17.771832505523918,
+              "lowpass_rms": 26.81603258719869
+            },
+            "outer": {
+              "psnr": 17.893763921565174,
+              "texture_psnr": null,
+              "texture_gradient_mae": null,
+              "flat_chroma_rms": 1.8488785960863696,
+              "ssim": 0.34848880767822266,
+              "interior_psnr": 17.771832505523918,
+              "lowpass_rms": 26.81603258719869
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v10011",
+      "identity": "iphone/v10011",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 22.539242035042456,
+              "texture_psnr": 20.764109961018335,
+              "texture_gradient_mae": 6.247444152832031,
+              "flat_chroma_rms": 9.827935550312128,
+              "ssim": 0.7327998280525208,
+              "interior_psnr": 22.411649602513112,
+              "lowpass_rms": 11.473311402888571
+            },
+            "original": {
+              "psnr": 22.539242035042456,
+              "texture_psnr": 20.764109961018335,
+              "texture_gradient_mae": 6.247444152832031,
+              "flat_chroma_rms": 9.827935550312128,
+              "ssim": 0.7327998280525208,
+              "interior_psnr": 22.411649602513112,
+              "lowpass_rms": 11.473311402888571
+            },
+            "outer": {
+              "psnr": 22.539242035042456,
+              "texture_psnr": 20.764109961018335,
+              "texture_gradient_mae": 6.247444152832031,
+              "flat_chroma_rms": 9.827935550312128,
+              "ssim": 0.7327998280525208,
+              "interior_psnr": 22.411649602513112,
+              "lowpass_rms": 11.473311402888571
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v10011",
+      "identity": "tcl/v10011",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 22.141500723063498,
+              "texture_psnr": 22.189960863541984,
+              "texture_gradient_mae": 5.912049293518066,
+              "flat_chroma_rms": 5.643246755540179,
+              "ssim": 0.79600590467453,
+              "interior_psnr": 22.61853389466061,
+              "lowpass_rms": 14.807762603746877
+            },
+            "original": {
+              "psnr": 22.141500723063498,
+              "texture_psnr": 22.189960863541984,
+              "texture_gradient_mae": 5.912049293518066,
+              "flat_chroma_rms": 5.643246755540179,
+              "ssim": 0.79600590467453,
+              "interior_psnr": 22.61853389466061,
+              "lowpass_rms": 14.807762603746877
+            },
+            "outer": {
+              "psnr": 22.141500723063498,
+              "texture_psnr": 22.189960863541984,
+              "texture_gradient_mae": 5.912049293518066,
+              "flat_chroma_rms": 5.643246755540179,
+              "ssim": 0.79600590467453,
+              "interior_psnr": 22.61853389466061,
+              "lowpass_rms": 14.807762603746877
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v21040",
+      "identity": "iphone/v21040",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 21.92254100444883,
+              "texture_psnr": 23.912995388981923,
+              "texture_gradient_mae": 3.0697097778320312,
+              "flat_chroma_rms": 9.299189803155063,
+              "ssim": 0.7658838629722595,
+              "interior_psnr": 22.282864173149385,
+              "lowpass_rms": 16.26500642163595
+            },
+            "original": {
+              "psnr": 21.92254100444883,
+              "texture_psnr": 23.912995388981923,
+              "texture_gradient_mae": 3.0697097778320312,
+              "flat_chroma_rms": 9.299189803155063,
+              "ssim": 0.7658838629722595,
+              "interior_psnr": 22.282864173149385,
+              "lowpass_rms": 16.26500642163595
+            },
+            "outer": {
+              "psnr": 21.92254100444883,
+              "texture_psnr": 23.912995388981923,
+              "texture_gradient_mae": 3.0697097778320312,
+              "flat_chroma_rms": 9.299189803155063,
+              "ssim": 0.7658838629722595,
+              "interior_psnr": 22.282864173149385,
+              "lowpass_rms": 16.26500642163595
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v21040",
+      "identity": "tcl/v21040",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 11.734722438237204,
+              "texture_psnr": 16.081501928752175,
+              "texture_gradient_mae": 4.3924055099487305,
+              "flat_chroma_rms": 3.7954683939897054,
+              "ssim": 0.7146041989326477,
+              "interior_psnr": 11.701935324393917,
+              "lowpass_rms": 65.10945400832694
+            },
+            "original": {
+              "psnr": 11.734722438237204,
+              "texture_psnr": 16.081501928752175,
+              "texture_gradient_mae": 4.3924055099487305,
+              "flat_chroma_rms": 3.7954683939897054,
+              "ssim": 0.7146041989326477,
+              "interior_psnr": 11.701935324393917,
+              "lowpass_rms": 65.10945400832694
+            },
+            "outer": {
+              "psnr": 11.734722438237204,
+              "texture_psnr": 16.081501928752175,
+              "texture_gradient_mae": 4.3924055099487305,
+              "flat_chroma_rms": 3.7954683939897054,
+              "ssim": 0.7146041989326477,
+              "interior_psnr": 11.701935324393917,
+              "lowpass_rms": 65.10945400832694
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v21032",
+      "identity": "iphone/v21032",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 27.15105033044718,
+              "texture_psnr": 25.81589072917289,
+              "texture_gradient_mae": 2.5189085006713867,
+              "flat_chroma_rms": 2.7658394740212455,
+              "ssim": 0.8816630244255066,
+              "interior_psnr": 26.991607914380175,
+              "lowpass_rms": 9.40843167256837
+            },
+            "original": {
+              "psnr": 27.15105033044718,
+              "texture_psnr": 25.81589072917289,
+              "texture_gradient_mae": 2.5189085006713867,
+              "flat_chroma_rms": 2.7658394740212455,
+              "ssim": 0.8816630244255066,
+              "interior_psnr": 26.991607914380175,
+              "lowpass_rms": 9.40843167256837
+            },
+            "outer": {
+              "psnr": 27.15105033044718,
+              "texture_psnr": 25.81589072917289,
+              "texture_gradient_mae": 2.5189085006713867,
+              "flat_chroma_rms": 2.7658394740212455,
+              "ssim": 0.8816630244255066,
+              "interior_psnr": 26.991607914380175,
+              "lowpass_rms": 9.40843167256837
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v21032",
+      "identity": "tcl/v21032",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 17.751806439135237,
+              "texture_psnr": 16.96528395088083,
+              "texture_gradient_mae": 4.113060474395752,
+              "flat_chroma_rms": 2.6314845202919876,
+              "ssim": 0.6725956797599792,
+              "interior_psnr": 19.913904217927367,
+              "lowpass_rms": 31.5960347455
+            },
+            "original": {
+              "psnr": 17.751806439135237,
+              "texture_psnr": 16.96528395088083,
+              "texture_gradient_mae": 4.113060474395752,
+              "flat_chroma_rms": 2.6314845202919876,
+              "ssim": 0.6725956797599792,
+              "interior_psnr": 19.913904217927367,
+              "lowpass_rms": 31.5960347455
+            },
+            "outer": {
+              "psnr": 17.751806439135237,
+              "texture_psnr": 16.96528395088083,
+              "texture_gradient_mae": 4.113060474395752,
+              "flat_chroma_rms": 2.6314845202919876,
+              "ssim": 0.6725956797599792,
+              "interior_psnr": 19.913904217927367,
+              "lowpass_rms": 31.5960347455
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v21016",
+      "identity": "iphone/v21016",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 20.32135866156608,
+              "texture_psnr": 22.329880523390937,
+              "texture_gradient_mae": 3.6702778339385986,
+              "flat_chroma_rms": 4.921167361894838,
+              "ssim": 0.7994831204414368,
+              "interior_psnr": 19.737434763788375,
+              "lowpass_rms": 22.986402219175766
+            },
+            "original": {
+              "psnr": 20.32135866156608,
+              "texture_psnr": 22.329880523390937,
+              "texture_gradient_mae": 3.6702778339385986,
+              "flat_chroma_rms": 4.921167361894838,
+              "ssim": 0.7994831204414368,
+              "interior_psnr": 19.737434763788375,
+              "lowpass_rms": 22.986402219175766
+            },
+            "outer": {
+              "psnr": 20.32135866156608,
+              "texture_psnr": 22.329880523390937,
+              "texture_gradient_mae": 3.6702778339385986,
+              "flat_chroma_rms": 4.921167361894838,
+              "ssim": 0.7994831204414368,
+              "interior_psnr": 19.737434763788375,
+              "lowpass_rms": 22.986402219175766
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v21016",
+      "identity": "tcl/v21016",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 12.404889978024187,
+              "texture_psnr": 16.922601186682343,
+              "texture_gradient_mae": 5.029994487762451,
+              "flat_chroma_rms": 6.151645187138376,
+              "ssim": 0.7000047564506531,
+              "interior_psnr": 11.181076528694444,
+              "lowpass_rms": 59.36408558356381
+            },
+            "original": {
+              "psnr": 12.47995747854665,
+              "texture_psnr": 17.19408024648588,
+              "texture_gradient_mae": 4.945097923278809,
+              "flat_chroma_rms": 3.9349920869436055,
+              "ssim": 0.7675678133964539,
+              "interior_psnr": 11.194731225680599,
+              "lowpass_rms": 59.45837432513269
+            },
+            "outer": {
+              "psnr": 12.404889978024187,
+              "texture_psnr": 16.922601186682343,
+              "texture_gradient_mae": 5.029994487762451,
+              "flat_chroma_rms": 6.151645187138376,
+              "ssim": 0.7000047564506531,
+              "interior_psnr": 11.181076528694444,
+              "lowpass_rms": 59.36408558356381
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v21024",
+      "identity": "iphone/v21024",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 21.950002230278013,
+              "texture_psnr": 21.298579078772363,
+              "texture_gradient_mae": 5.462853908538818,
+              "flat_chroma_rms": 12.286456239562048,
+              "ssim": 0.6773915886878967,
+              "interior_psnr": 22.72023750398528,
+              "lowpass_rms": 13.911960005651219
+            },
+            "original": {
+              "psnr": 21.950002230278013,
+              "texture_psnr": 21.298579078772363,
+              "texture_gradient_mae": 5.462853908538818,
+              "flat_chroma_rms": 12.286456239562048,
+              "ssim": 0.6773915886878967,
+              "interior_psnr": 22.72023750398528,
+              "lowpass_rms": 13.911960005651219
+            },
+            "outer": {
+              "psnr": 21.950002230278013,
+              "texture_psnr": 21.298579078772363,
+              "texture_gradient_mae": 5.462853908538818,
+              "flat_chroma_rms": 12.286456239562048,
+              "ssim": 0.6773915886878967,
+              "interior_psnr": 22.72023750398528,
+              "lowpass_rms": 13.911960005651219
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v21024",
+      "identity": "tcl/v21024",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 15.511137612820878,
+              "texture_psnr": 16.60517030917019,
+              "texture_gradient_mae": 6.5039496421813965,
+              "flat_chroma_rms": 1.7917458154520853,
+              "ssim": 0.6809062957763672,
+              "interior_psnr": 18.304952641068827,
+              "lowpass_rms": 40.195497770766785
+            },
+            "original": {
+              "psnr": 15.511137612820878,
+              "texture_psnr": 16.60517030917019,
+              "texture_gradient_mae": 6.5039496421813965,
+              "flat_chroma_rms": 1.7917458154520853,
+              "ssim": 0.6809062957763672,
+              "interior_psnr": 18.304952641068827,
+              "lowpass_rms": 40.195497770766785
+            },
+            "outer": {
+              "psnr": 15.511137612820878,
+              "texture_psnr": 16.60517030917019,
+              "texture_gradient_mae": 6.5039496421813965,
+              "flat_chroma_rms": 1.7917458154520853,
+              "ssim": 0.6809062957763672,
+              "interior_psnr": 18.304952641068827,
+              "lowpass_rms": 40.195497770766785
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v21008",
+      "identity": "iphone/v21008",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 24.814220139523332,
+              "texture_psnr": 25.09401050639105,
+              "texture_gradient_mae": 2.804488182067871,
+              "flat_chroma_rms": 2.8184140742922934,
+              "ssim": 0.8528954982757568,
+              "interior_psnr": 24.809993559720258,
+              "lowpass_rms": 12.490999172248662
+            },
+            "original": {
+              "psnr": 24.814220139523332,
+              "texture_psnr": 25.09401050639105,
+              "texture_gradient_mae": 2.804488182067871,
+              "flat_chroma_rms": 2.8184140742922934,
+              "ssim": 0.8528954982757568,
+              "interior_psnr": 24.809993559720258,
+              "lowpass_rms": 12.490999172248662
+            },
+            "outer": {
+              "psnr": 24.814220139523332,
+              "texture_psnr": 25.09401050639105,
+              "texture_gradient_mae": 2.804488182067871,
+              "flat_chroma_rms": 2.8184140742922934,
+              "ssim": 0.8528954982757568,
+              "interior_psnr": 24.809993559720258,
+              "lowpass_rms": 12.490999172248662
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v21008",
+      "identity": "tcl/v21008",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 18.256669265855543,
+              "texture_psnr": 23.32072417442918,
+              "texture_gradient_mae": 2.705498456954956,
+              "flat_chroma_rms": 1.2785034434896505,
+              "ssim": 0.8393233418464661,
+              "interior_psnr": 19.80538230149886,
+              "lowpass_rms": 30.545204053902058
+            },
+            "original": {
+              "psnr": 18.256669265855543,
+              "texture_psnr": 23.32072417442918,
+              "texture_gradient_mae": 2.705498456954956,
+              "flat_chroma_rms": 1.2785034434896505,
+              "ssim": 0.8393233418464661,
+              "interior_psnr": 19.80538230149886,
+              "lowpass_rms": 30.545204053902058
+            },
+            "outer": {
+              "psnr": 18.256669265855543,
+              "texture_psnr": 23.32072417442918,
+              "texture_gradient_mae": 2.705498456954956,
+              "flat_chroma_rms": 1.2785034434896505,
+              "ssim": 0.8393233418464661,
+              "interior_psnr": 19.80538230149886,
+              "lowpass_rms": 30.545204053902058
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v20000",
+      "identity": "iphone/v20000",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 25.804023931753747,
+              "texture_psnr": 25.100416744390817,
+              "texture_gradient_mae": 2.2189383506774902,
+              "flat_chroma_rms": 3.41374884884211,
+              "ssim": 0.8882028460502625,
+              "interior_psnr": 26.702580874443825,
+              "lowpass_rms": 10.756260358029689
+            },
+            "original": {
+              "psnr": 25.804023931753747,
+              "texture_psnr": 25.100416744390817,
+              "texture_gradient_mae": 2.2189383506774902,
+              "flat_chroma_rms": 3.41374884884211,
+              "ssim": 0.8882028460502625,
+              "interior_psnr": 26.702580874443825,
+              "lowpass_rms": 10.756260358029689
+            },
+            "outer": {
+              "psnr": 25.804023931753747,
+              "texture_psnr": 25.100416744390817,
+              "texture_gradient_mae": 2.2189383506774902,
+              "flat_chroma_rms": 3.41374884884211,
+              "ssim": 0.8882028460502625,
+              "interior_psnr": 26.702580874443825,
+              "lowpass_rms": 10.756260358029689
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v20000",
+      "identity": "tcl/v20000",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 17.203696730619466,
+              "texture_psnr": 16.485941211302272,
+              "texture_gradient_mae": 3.906613349914551,
+              "flat_chroma_rms": 4.940892121440992,
+              "ssim": 0.7511685490608215,
+              "interior_psnr": 17.321480751143653,
+              "lowpass_rms": 32.53739044529857
+            },
+            "original": {
+              "psnr": 17.570271246546604,
+              "texture_psnr": 16.958516351364395,
+              "texture_gradient_mae": 3.7284514904022217,
+              "flat_chroma_rms": 3.310654600604207,
+              "ssim": 0.8190351128578186,
+              "interior_psnr": 17.795672255212637,
+              "lowpass_rms": 32.34942121858027
+            },
+            "outer": {
+              "psnr": 17.203696730619466,
+              "texture_psnr": 16.485941211302272,
+              "texture_gradient_mae": 3.906613349914551,
+              "flat_chroma_rms": 4.940892121440992,
+              "ssim": 0.7511685490608215,
+              "interior_psnr": 17.321480751143653,
+              "lowpass_rms": 32.53739044529857
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "iphone",
+      "family": "v10013",
+      "identity": "iphone/v10013",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 21.262214077153814,
+              "texture_psnr": 19.214127761230998,
+              "texture_gradient_mae": 8.855834007263184,
+              "flat_chroma_rms": 1.699154062072674,
+              "ssim": 0.7224891781806946,
+              "interior_psnr": 20.607110065880775,
+              "lowpass_rms": 13.83796898245255
+            },
+            "original": {
+              "psnr": 21.262214077153814,
+              "texture_psnr": 19.214127761230998,
+              "texture_gradient_mae": 8.855834007263184,
+              "flat_chroma_rms": 1.699154062072674,
+              "ssim": 0.7224891781806946,
+              "interior_psnr": 20.607110065880775,
+              "lowpass_rms": 13.83796898245255
+            },
+            "outer": {
+              "psnr": 21.262214077153814,
+              "texture_psnr": 19.214127761230998,
+              "texture_gradient_mae": 8.855834007263184,
+              "flat_chroma_rms": 1.699154062072674,
+              "ssim": 0.7224891781806946,
+              "interior_psnr": 20.607110065880775,
+              "lowpass_rms": 13.83796898245255
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dataset": "vdmoire",
+      "group": "tcl",
+      "family": "v10013",
+      "identity": "tcl/v10013",
+      "accepted": 0,
+      "views": [
+        {
+          "label": "center",
+          "scores": {
+            "input": {
+              "psnr": 20.947754098315436,
+              "texture_psnr": 20.35090863317375,
+              "texture_gradient_mae": 6.519811630249023,
+              "flat_chroma_rms": 1.9901512651164832,
+              "ssim": 0.8417766690254211,
+              "interior_psnr": 20.284205310539484,
+              "lowpass_rms": 16.463443684550143
+            },
+            "original": {
+              "psnr": 20.947754098315436,
+              "texture_psnr": 20.35090863317375,
+              "texture_gradient_mae": 6.519811630249023,
+              "flat_chroma_rms": 1.9901512651164832,
+              "ssim": 0.8417766690254211,
+              "interior_psnr": 20.284205310539484,
+              "lowpass_rms": 16.463443684550143
+            },
+            "outer": {
+              "psnr": 20.947754098315436,
+              "texture_psnr": 20.35090863317375,
+              "texture_gradient_mae": 6.519811630249023,
+              "flat_chroma_rms": 1.9901512651164832,
+              "ssim": 0.8417766690254211,
+              "interior_psnr": 20.284205310539484,
+              "lowpass_rms": 16.463443684550143
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

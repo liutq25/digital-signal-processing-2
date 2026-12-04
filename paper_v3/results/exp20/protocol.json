@@ -1,0 +1,60 @@
+{
+  "scope": "Synthetic temporal stability of one red-green chart panel, two active channels. No photos.",
+  "phases_deg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "cases": {
+    "stable": [
+      [
+        0,
+        0,
+        0
+      ],
+      0.5
+    ],
+    "slow_rotation": [
+      [
+        -22.5,
+        0,
+        22.5
+      ],
+      0.5
+    ],
+    "fast_rotation": [
+      [
+        -90,
+        0,
+        90
+      ],
+      0.5
+    ],
+    "middle_excursion": [
+      [
+        0,
+        90,
+        0
+      ],
+      0.5
+    ],
+    "linear_unequal_times": [
+      [
+        -60,
+        null,
+        60
+      ],
+      0.3333333333333333
+    ]
+  },
+  "channel_flag": "Max of pre/post blank endpoint phasor shifts over raw bracket print amplitude > 0.10. Diagnostic only; zero endpoint drift cannot rule out middle-frame excursions.",
+  "metric": "Absolute error in print retention relative to an independently rendered blank at the exact middle nuisance coefficient and a separately inferred frozen filter output. Report all cases, missing metrics and flags.",
+  "files": {
+    "paper_v3/experiments/exp20_bracket_drift.py": "40f4ddaba88331ecbb3b72ca71638fc6ea6ab8cc86a448c24765a9eb9b1b1cb6",
+    "paper_v3/measure_capture_bracket.py": "52c1a70497a5459b78481ac532e46111fce794f06f71d6a62cbdc3922f75728e",
+    "paper_v3/measure_capture_pair.py": "6b2119ba8072df0e531a787162a8a27aa2d370e4058dc89b6fa703f2f5df5121",
+    "paper_v3/src/structured_rank2.py": "ae800c26241773db44f90434cb9277bc6c169e16ff7b42f7ff20477b8dbaa228",
+    "paper_v3/results/exp11/capture_target/target.json": "086bb705eb28a752a1042ae44f2cb600cdf76133269769abe013d941be53603a"
+  }
+}

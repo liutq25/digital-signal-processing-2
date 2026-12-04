@@ -1,0 +1,12 @@
+{
+  "purpose": "Exploratory reuse of scored captures after the DCID RGB/SSIM discrepancy. No tuning, and no use of the three reserved DCID folders or 19 remaining video IDs.",
+  "tone": "Apply the repository's existing preserve_tone to the frozen CNN correction, sigma=8. The periodic pipeline preserves the low frequencies of the filtered image; the CNN-only control applies the identical operation using the raw image as its anchor.",
+  "advance": "Use fresh data for this variant only if both benchmarks gain >=0.20 dB over Exp9, have a positive lower 95% PSNR bound vs raw, and mean SSIM loss vs Exp9 <=0.005. Report paired means, texture, low-frequency error and all criteria even on failure.",
+  "signatures": {
+    "paper_v3/experiments/exp10_tone_pilot.py": "b3ff0980e3dffa60921394f83bec739c98b5710a1b38f4d7fe0d3761a82c5da0",
+    "paper_v3/results/exp10/protocol.json": "15a706ee1a5e3a41aa6fa8982b4c82277dcced31192dbb4f813debcf5f10a98e",
+    "paper_v3/results/exp10/vdmoire_protocol.json": "8f77d226a88e1f7f39e71674ce81545132364dd89898905e9aab49b2deb9e6fd",
+    "restore_photo.py": "b0bc3eb6b7326d73a5afb27d3a81e36046bacac9128eada601d46a42c3953180"
+  },
+  "metrics": "Native PSNR/SSIM and reference texture PSNR from Exp10. Broad RGB error is RMS of Gaussian(sigma=8) applied to prediction-reference, in 8-bit levels. Average within each capture, reference family and then group. 5000 paired family resamples."
+}

@@ -1,0 +1,32 @@
+{
+  "input_sha256": "ae14d33551475f63c617eb604d0a4d7866d4c25575eef1f4dbffd70e8ed95a38",
+  "crop_xyxy": [
+    1306,
+    944,
+    1562,
+    1200
+  ],
+  "input_size": [
+    2869,
+    2144
+  ],
+  "context_size": 512,
+  "context_border_padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "device": "cuda",
+  "candidate_protocol_sha256": "dce2bad72e716fa73faccd2546e5aaa3f5302efa9f59c23d16357b84c040c829",
+  "experimental": true,
+  "method": "Frozen UHDM ESDNet residual projected to zero arithmetic RGB mean, sigma-8 highpass, clipped.",
+  "limitations": "A single native output crop, not full-image restoration. Does not guarantee weighted luminance preservation. Gamut clipping can change arithmetic RGB mean. No periodic filter.",
+  "diagnostics": {
+    "clipped_channel_fraction": 0.005902608235677083,
+    "unclipped_rgb_mean_max_error": 4.532436648219118e-08,
+    "final_rgb_mean_max_error": 0.01833367347717285
+  },
+  "restored_rgb8_sha256": "5caadd122fdb4e501349a01dbe33e5c33049bef8308231fceeebbcb5fed2b5d2",
+  "prediction_float32_sha256": "b2013412af3dcb2c8605edfe49c3914b330ff55e28824ac0d5638c44e6e4c92f"
+}

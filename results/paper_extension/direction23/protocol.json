@@ -1,0 +1,38 @@
+{
+  "version": "direction23_v1_locked",
+  "torch_threads": 4,
+  "seeds": {
+    "backbone": 511,
+    "regime1_noise_base": 96000,
+    "regime1_stripe_base": 20261210,
+    "regime2_noise_base": 97000,
+    "regime2_stripe_base": 20261220,
+    "regime3_bases": [
+      81000,
+      82000,
+      83000
+    ],
+    "regime4_v2_base": 60000
+  },
+  "code_sha256": {
+    "curved_local_varpro.py": "344bf4641ebdb17daf4d1d1c7992151e489ef8b13b7e4872bfa6ba9782b92463",
+    "pnp_varpro.py": "c7be7d26c60f84c5c59442612069ebdf8e1985e8e746bfa43adb2b12b9c4fea5",
+    "run_direction23_study.py": "df44035be15440ea21bffb782a8e9973e91d58798a7f706f7b227e9e9b9d12f0",
+    "restore_rank2.py": "66e643c55a3a8fbd8a29095583cf2bb5bc06b0a4ade6070352d46caa33be206a"
+  },
+  "input_sha256": {
+    "data/external_v2/manifest.json": "1f34384191428a62a5a3ac86bce2aa36665d164e33831530df486c66a3da04d4",
+    "data/external_benchmarks/manifest.json": "b1b0a25624e818e1514fc50bbb5b2de8f2439da45a69323c57fd2c34d0380e30",
+    "results/factorial/D_511.pt": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+    "results/factorial/B_511.pt": "3942f8997ad104e2827e101cf63a9482619c76b1f68004a23aeac29ffde15807",
+    "results/paper_extension/unet_jpeg/D_unet_511.pt": "e80e4a941c4fc6badd38cee979275e244380de64504a67b87709c012f3b15b6c"
+  },
+  "output_sha256": {
+    "results/paper_extension/direction23/regime1_pnp_iq.json": "0b5afa651ebd099323b203fa0468976dcd1ada9b2087d2ba08c263e5e74ed1dd",
+    "results/paper_extension/direction23/regime2_tiled_curved.json": "a4650f20734fa56d36eeae091f4e4e9e030822386a2b82928afa10cef17016aa",
+    "results/paper_extension/direction23/regime3_controls.json": "c7f40625f13ebdebcbf0f5ba58e905a78a2e881f148890411baeffceb91245f3",
+    "results/paper_extension/direction23/regime4_v2_cv_regression.json": "f7075cfb419066a9c2acdcf0133dd8985eb61e9b07bb2a02b70ca40228c02081",
+    "results/paper_extension/direction23/summary.json": "c56eb56755f5665ef66cca84426bb0394129c15cf67011bf3c2477caa207a07a",
+    "results/paper_extension/fig10_direction23_curved_pnp.png": "d1531f01d41c6f8665be68896ab745c9d0f99da351d9273fc88ecdb71e6fd3ed"
+  }
+}

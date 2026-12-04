@@ -1,0 +1,18 @@
+{
+  "files": {
+    "paper_v3/experiments/exp11_guarded_confirmation.py": "52fff65eb95a112ee45df9174645b3a96dd8adbcd3153d355adde2336a324d05",
+    "paper_v3/results/exp11/design.json": "3d2a58e8a46182940f16f17c745b75a213abff7f06ea2ed70c5563c06b749bf5",
+    "paper_v3/results/exp11/development.json": "5e9773b9cdea5a5c725593235eff57fe4b4407cad5fd5d383a8aa7bc4de6e049"
+  },
+  "initial_cutoff": 0,
+  "cutoff": 1,
+  "selected_on": "Development sweep inspected before reserve selection, download, and scoring. Post-development amendment retains the original grid, both architectures, all five outcome thresholds and all reserved IDs. Require nonnegative point gains for full and texture PSNR in every development device group, then maximize the original objective. The all-on tone pilot remains a comparator.",
+  "reserve_scoring": "Run the frozen extraction and inference once to record input, filter, tone-CNN, filter+tone-CNN, Exp9 and UHDM-ESDNet. Route between the two pixel predictions using only the pre-output observation statistic. Select each crop's branch before aggregating its metrics. Same routing for matched control.",
+  "criteria": {
+    "dcid_quality": "DCID lower 95% bound vs raw input >+0.20 dB.",
+    "video_quality": "VDMoire lower 95% bound vs raw input >-0.10 dB and mean >=0 dB.",
+    "texture": "Both datasets lower reference-texture PSNR bound vs raw >-0.20 dB and >=8 eligible families per group.",
+    "periodic": "DCID lower PSNR bound vs same routing and CNN without the periodic filter >0; VDMoire lower bound >-0.10 dB.",
+    "ssim": "Both lower SSIM bounds vs raw >-0.01."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "captures": 206,
+  "score_boxes": 412,
+  "captures_by_dataset": {
+    "dcid": 120,
+    "vdmoire": 86
+  },
+  "comparators_replayed": 824,
+  "source_files_unchanged": true,
+  "independent_confirmation": false,
+  "qualifies_for_new_data_confirmation": {
+    "cnn_chroma": false,
+    "esd_chroma": true
+  },
+  "projection_diagnostics": {
+    "cnn_chroma": {
+      "comparators_replayed": 412,
+      "max_score_replay_error": 0.0,
+      "mean_clipped_channel_fraction_in_context": 0.004154007797488118,
+      "max_clipped_channel_fraction_in_context": 0.06412378946940105,
+      "max_unclipped_rgb_mean_error": 4.0978193283081055e-08,
+      "max_final_rgb_mean_error": 0.04158657789230347
+    },
+    "esd_chroma": {
+      "comparators_replayed": 412,
+      "max_score_replay_error": 0.0,
+      "mean_clipped_channel_fraction_in_context": 0.006644005142755108,
+      "max_clipped_channel_fraction_in_context": 0.12855402628580728,
+      "max_unclipped_rgb_mean_error": 8.630255621255856e-08,
+      "max_final_rgb_mean_error": 0.08262163400650024
+    }
+  },
+  "projection_sha256": "4e9b871bbfa22a79de2b5b0a752e77ef38b9e806d8c966f5932d30065466e4ce"
+}

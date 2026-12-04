@@ -1,0 +1,2017 @@
+{
+  "revision": "51c674aa3f71c4cbbddb5cfcba9fbe3536eb0722",
+  "files": {
+    "paper_v3/experiments/exp7_component_confirmation.py": "a058bb702e92fed323219f929dfd069176d433d72ac39edc60b8378e69ab6bd5",
+    "paper_v3/src/component_varpro.py": "65ef721d098b1364215e119cb911bf4a6709ab34f3378ad9ecc9ecb189056b2f",
+    "paper_v3/src/contextual_varpro.py": "4768ea081098430b739bbf063645c08d9d8d4d93f6a82fb403ed0181b611831e",
+    "paper_v3/src/adaptive_varpro.py": "c50e44a21bc301e3db70dd9978bc9def11da98de9c60c2094ccd2a642b9d8b91",
+    "paper_v3/src/gpu_varpro.py": "c95239fd8d53c804d56e8537525b1ee4db2a034d7beb160e250f130b211416d7",
+    "paper_v3/src/positive_cone_gate.py": "b4f8aad2e17e0d969468e172ad3ad7805a26ed70f9265dca60235135539ea5d7",
+    "paper_v3/src/regional_amplitude.py": "d0a42a92c2f14d43575346220931068b9ab0ff650c8aaf14981e98e8a716c688",
+    "paper_v3/src/metrics_v3.py": "5b2cb083fa1fead761beea30028d36f31ec5bcbf398b5ddffcefbcab654de3c4",
+    "paper_v3/src/classical_baselines.py": "624087f720f5650093dd880504c2062fdfbea3cfa9565014a198e85376521f39",
+    "paper_v3/src/setup_workspace.py": "52e67be6711b61dd384e4a5bb8e25d72c8002bdd979179135882de525ee367a7",
+    "paper_v3/experiments/exp1_positive_cone_ablation.py": "5622663d70121c71eaa3c07450da124002a3a763c3998f00506d115f055c8197",
+    "paper_v3/experiments/exp4_regional_amplitude.py": "8ef11d321971858add17db14d3bec709f56f595ccf4fa9c0658b469f50bf8e98",
+    "paper_v3/experiments/exp5_context_study.py": "db13efc34a706f80e684beaea8427f99e6f9dec70f199d1829bcdd86198cff11",
+    "paper_v3/experiments/exp6_rank_confirmation.py": "9f85985852ec461bf0d13cf3e4efac37faa80be469ff13b04d26c87ed3eedcfa",
+    "cubic_study.py": "647d94de5e2a30cba7a7524ddc618d33b9c1fe55ff70f05020cdac48f9b5c597",
+    "stripe_ablation.py": "27ab8dad6539dd3fb3e1a85954eb726411d5a2a19fc32c65b65151b81824af18",
+    "factorial_confirm.py": "35405216f0877a978fd6b80249907f81367ac4c700eae41c822faa3bfa317dcc",
+    "factorial_train.py": "42b6f5f486f97bc6a5ff0f4e59aba15e88830a6986cf64141c16cf64a34a357b",
+    "train_jpeg_course.py": "bf3b3e10474a578eab9a4926595164131522d624251dbce99b85d31bdbfa5e7b",
+    "run_paper_supplements.py": "fe441115e4ae956b7ba74367ca9469acb9835113f35c7e3ec5f9c5332cc2d568",
+    "jpeg_restoration.py": "549c8fc0d3bde084abb2077c5f504de19758f29b39771af5345af5e80d62d348",
+    "tiny_cnn.py": "fad0c2a58bbc2366ca6cad2bfdac4a7f4974f4feda90addbc92a51a3324c66fb",
+    "results/checkpoints/course_cnn.pth": "a283da09736514ca9aedb4b57338733448b0d018952f5fcb944a3602bcca29d3",
+    "results/factorial/D_511.pt": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+    "paper_v3/results/exp6/wavelet_selection.json": "c4470fc97b6785cb9a442413d100188e6b48a3b705ffcdf29e2210a78b18193f",
+    "paper_v3/experiments/exp9_confirmation.py": "779e0113717e06bdbebbd68ea2554b32929eab632519693f31ff1f5283805c56",
+    "paper_v3/experiments/exp9_data.py": "220deadfbd283141668c50448227c1e47428ac11aabf4da16211f09fdf94935a",
+    "paper_v3/experiments/exp8_cycle_confirmation.py": "8ff30a2d4a0c3baa9e7fc7422a5827c603172848a00d90913070084320861c30",
+    "paper_v3/src/cycle_validation.py": "aa8e1c1d718dc9ef146e7f2495ac0a8faf91cca9005d244a4c48fb193565b899",
+    "paper_v3/src/structured_rank2.py": "ae800c26241773db44f90434cb9277bc6c169e16ff7b42f7ff20477b8dbaa228",
+    "pnp_varpro.py": "c7be7d26c60f84c5c59442612069ebdf8e1985e8e746bfa43adb2b12b9c4fea5",
+    "third_party/esdnet/LICENSE.md": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "third_party/esdnet/nets.py": "ba23408fd8b2ccf7e44e16cada9b7ddf47bb7943ac4deb4929c5ed0aef90dedd",
+    "third_party/esdnet/uhdm_checkpoint.pth": "254235cd25f90a3f1785885385dc6cb3f2178e053291ab53d1943bd7c2f7de65",
+    "paper_v3/experiments/exp10_dcid.py": "c48ec80ab8db229c48e516bd90582f1b46c54c3a362423f8abe48ba34aa659f4",
+    "paper_v3/experiments/exp10_dcid_data.py": "75c53ddf00802185877005b7e8225ead501099c4ba4a819b46360303ff1658c6",
+    "paper_v3/results/exp10/selection.json": "e9a9cc3d600a3a7755200a5abc8c361c269d20d3f529af706c0f8788ebb18c0a",
+    "paper_v3/results/exp9/protocol.json": "a7abcddb9c2a72ebed38fb5c604db2c43f490366781a43866f48f40117e166d3",
+    "paper_v3/experiments/exp9_replay.py": "e30422e607874bdd725b82d529a1a7acd12e5821108e67bc945dc5c06f0aedb7",
+    "paper_v3/experiments/exp5_real.py": "567804bf088b2ef15df46882828af11df248adc2e6c5ffcf2c365f6763d13d55",
+    "factorial_infer.py": "14fe516b240cc93274db97e14ab24ee69a130616126656abe131db3638ad97d9",
+    "restore_photo.py": "b0bc3eb6b7326d73a5afb27d3a81e36046bacac9128eada601d46a42c3953180"
+  },
+  "captures": [
+    {
+      "identity": "iphone_1/0109",
+      "group": "iphone_1",
+      "size": [
+        2869,
+        2144
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1306,
+          944,
+          1562,
+          1200
+        ],
+        "offset": [
+          589,
+          408,
+          845,
+          664
+        ]
+      },
+      "family": "iphone_1/0109"
+    },
+    {
+      "identity": "iphone_1/0136",
+      "group": "iphone_1",
+      "size": [
+        2949,
+        2163
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1346,
+          953,
+          1602,
+          1209
+        ],
+        "offset": [
+          2083,
+          412,
+          2339,
+          668
+        ]
+      },
+      "family": "iphone_1/0136"
+    },
+    {
+      "identity": "iphone_1/0122",
+      "group": "iphone_1",
+      "size": [
+        3260,
+        2129
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1502,
+          936,
+          1758,
+          1192
+        ],
+        "offset": [
+          2317,
+          1468,
+          2573,
+          1724
+        ]
+      },
+      "family": "iphone_1/0122"
+    },
+    {
+      "identity": "iphone_1/0040",
+      "group": "iphone_1",
+      "size": [
+        2879,
+        2087
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1311,
+          915,
+          1567,
+          1171
+        ],
+        "offset": [
+          591,
+          1437,
+          847,
+          1693
+        ]
+      },
+      "family": "iphone_1/0040"
+    },
+    {
+      "identity": "iphone_1/0069",
+      "group": "iphone_1",
+      "size": [
+        2811,
+        2071
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1277,
+          907,
+          1533,
+          1163
+        ],
+        "offset": [
+          1980,
+          389,
+          2236,
+          645
+        ]
+      },
+      "family": "iphone_1/0069"
+    },
+    {
+      "identity": "iphone_1/0003",
+      "group": "iphone_1",
+      "size": [
+        2933,
+        2181
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1338,
+          962,
+          1594,
+          1218
+        ],
+        "offset": [
+          2071,
+          1507,
+          2327,
+          1763
+        ]
+      },
+      "family": "iphone_1/0003"
+    },
+    {
+      "identity": "iphone_1/0165",
+      "group": "iphone_1",
+      "size": [
+        3159,
+        2103
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1451,
+          923,
+          1707,
+          1179
+        ],
+        "offset": [
+          661,
+          1449,
+          917,
+          1705
+        ]
+      },
+      "family": "iphone_1/0165"
+    },
+    {
+      "identity": "iphone_1/0043",
+      "group": "iphone_1",
+      "size": [
+        2719,
+        2118
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1231,
+          931,
+          1487,
+          1187
+        ],
+        "offset": [
+          551,
+          401,
+          807,
+          657
+        ]
+      },
+      "family": "iphone_1/0043"
+    },
+    {
+      "identity": "iphone_1/0116",
+      "group": "iphone_1",
+      "size": [
+        2839,
+        2106
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1291,
+          925,
+          1547,
+          1181
+        ],
+        "offset": [
+          2001,
+          398,
+          2257,
+          654
+        ]
+      },
+      "family": "iphone_1/0116"
+    },
+    {
+      "identity": "iphone_1/0107",
+      "group": "iphone_1",
+      "size": [
+        3207,
+        2095
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1475,
+          919,
+          1731,
+          1175
+        ],
+        "offset": [
+          2277,
+          1443,
+          2533,
+          1699
+        ]
+      },
+      "family": "iphone_1/0107"
+    },
+    {
+      "identity": "iphone_1/0173",
+      "group": "iphone_1",
+      "size": [
+        2773,
+        2086
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1258,
+          915,
+          1514,
+          1171
+        ],
+        "offset": [
+          1951,
+          1436,
+          2207,
+          1692
+        ]
+      },
+      "family": "iphone_1/0173"
+    },
+    {
+      "identity": "iphone_1/0035",
+      "group": "iphone_1",
+      "size": [
+        2839,
+        2104
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1291,
+          924,
+          1547,
+          1180
+        ],
+        "offset": [
+          2001,
+          1450,
+          2257,
+          1706
+        ]
+      },
+      "family": "iphone_1/0035"
+    },
+    {
+      "identity": "iphone_2/0167",
+      "group": "iphone_2",
+      "size": [
+        2630,
+        1956
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1187,
+          850,
+          1443,
+          1106
+        ],
+        "offset": [
+          1844,
+          1339,
+          2100,
+          1595
+        ]
+      },
+      "family": "iphone_2/0167"
+    },
+    {
+      "identity": "iphone_2/0181",
+      "group": "iphone_2",
+      "size": [
+        2695,
+        2007
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1219,
+          875,
+          1475,
+          1131
+        ],
+        "offset": [
+          1893,
+          1377,
+          2149,
+          1633
+        ]
+      },
+      "family": "iphone_2/0181"
+    },
+    {
+      "identity": "iphone_2/0033",
+      "group": "iphone_2",
+      "size": [
+        2597,
+        2006
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1170,
+          875,
+          1426,
+          1131
+        ],
+        "offset": [
+          1819,
+          373,
+          2075,
+          629
+        ]
+      },
+      "family": "iphone_2/0033"
+    },
+    {
+      "identity": "iphone_2/0104",
+      "group": "iphone_2",
+      "size": [
+        2739,
+        2037
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1241,
+          890,
+          1497,
+          1146
+        ],
+        "offset": [
+          556,
+          1399,
+          812,
+          1655
+        ]
+      },
+      "family": "iphone_2/0104"
+    },
+    {
+      "identity": "iphone_2/0114",
+      "group": "iphone_2",
+      "size": [
+        3227,
+        2127
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1485,
+          935,
+          1741,
+          1191
+        ],
+        "offset": [
+          678,
+          1467,
+          934,
+          1723
+        ]
+      },
+      "family": "iphone_2/0114"
+    },
+    {
+      "identity": "iphone_2/0025",
+      "group": "iphone_2",
+      "size": [
+        2678,
+        2005
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1211,
+          874,
+          1467,
+          1130
+        ],
+        "offset": [
+          1880,
+          1375,
+          2136,
+          1631
+        ]
+      },
+      "family": "iphone_2/0025"
+    },
+    {
+      "identity": "iphone_2/0161",
+      "group": "iphone_2",
+      "size": [
+        2811,
+        2133
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1277,
+          938,
+          1533,
+          1194
+        ],
+        "offset": [
+          1980,
+          1471,
+          2236,
+          1727
+        ]
+      },
+      "family": "iphone_2/0161"
+    },
+    {
+      "identity": "iphone_2/0134",
+      "group": "iphone_2",
+      "size": [
+        3237,
+        2135
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1490,
+          939,
+          1746,
+          1195
+        ],
+        "offset": [
+          681,
+          1473,
+          937,
+          1729
+        ]
+      },
+      "family": "iphone_2/0134"
+    },
+    {
+      "identity": "iphone_2/0080",
+      "group": "iphone_2",
+      "size": [
+        3125,
+        2282
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1434,
+          1013,
+          1690,
+          1269
+        ],
+        "offset": [
+          2215,
+          442,
+          2471,
+          698
+        ]
+      },
+      "family": "iphone_2/0080"
+    },
+    {
+      "identity": "iphone_2/0045",
+      "group": "iphone_2",
+      "size": [
+        2919,
+        2183
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1331,
+          963,
+          1587,
+          1219
+        ],
+        "offset": [
+          601,
+          417,
+          857,
+          673
+        ]
+      },
+      "family": "iphone_2/0045"
+    },
+    {
+      "identity": "iphone_2/0098",
+      "group": "iphone_2",
+      "size": [
+        2540,
+        2095
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1142,
+          919,
+          1398,
+          1175
+        ],
+        "offset": [
+          1777,
+          395,
+          2033,
+          651
+        ]
+      },
+      "family": "iphone_2/0098"
+    },
+    {
+      "identity": "iphone_2/0142",
+      "group": "iphone_2",
+      "size": [
+        3199,
+        2062
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1471,
+          903,
+          1727,
+          1159
+        ],
+        "offset": [
+          2271,
+          1418,
+          2527,
+          1674
+        ]
+      },
+      "family": "iphone_2/0142"
+    },
+    {
+      "identity": "p40_1/0128",
+      "group": "p40_1",
+      "size": [
+        3395,
+        2546
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1569,
+          1145,
+          1825,
+          1401
+        ],
+        "offset": [
+          720,
+          1781,
+          976,
+          2037
+        ]
+      },
+      "family": "p40_1/0128"
+    },
+    {
+      "identity": "p40_1/0137",
+      "group": "p40_1",
+      "size": [
+        3391,
+        2567
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1567,
+          1155,
+          1823,
+          1411
+        ],
+        "offset": [
+          2415,
+          1797,
+          2671,
+          2053
+        ]
+      },
+      "family": "p40_1/0137"
+    },
+    {
+      "identity": "p40_1/0191",
+      "group": "p40_1",
+      "size": [
+        2959,
+        2172
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1351,
+          958,
+          1607,
+          1214
+        ],
+        "offset": [
+          2091,
+          415,
+          2347,
+          671
+        ]
+      },
+      "family": "p40_1/0191"
+    },
+    {
+      "identity": "p40_1/0156",
+      "group": "p40_1",
+      "size": [
+        2995,
+        2151
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1369,
+          947,
+          1625,
+          1203
+        ],
+        "offset": [
+          620,
+          409,
+          876,
+          665
+        ]
+      },
+      "family": "p40_1/0156"
+    },
+    {
+      "identity": "p40_1/0135",
+      "group": "p40_1",
+      "size": [
+        3372,
+        2553
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1558,
+          1148,
+          1814,
+          1404
+        ],
+        "offset": [
+          2401,
+          510,
+          2657,
+          766
+        ]
+      },
+      "family": "p40_1/0135"
+    },
+    {
+      "identity": "p40_1/0041",
+      "group": "p40_1",
+      "size": [
+        3101,
+        2275
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1422,
+          1009,
+          1678,
+          1265
+        ],
+        "offset": [
+          647,
+          440,
+          903,
+          696
+        ]
+      },
+      "family": "p40_1/0041"
+    },
+    {
+      "identity": "p40_1/0016",
+      "group": "p40_1",
+      "size": [
+        3462,
+        2565
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1603,
+          1154,
+          1859,
+          1410
+        ],
+        "offset": [
+          737,
+          1795,
+          993,
+          2051
+        ]
+      },
+      "family": "p40_1/0016"
+    },
+    {
+      "identity": "p40_1/0057",
+      "group": "p40_1",
+      "size": [
+        3271,
+        2311
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1507,
+          1027,
+          1763,
+          1283
+        ],
+        "offset": [
+          2325,
+          449,
+          2581,
+          705
+        ]
+      },
+      "family": "p40_1/0057"
+    },
+    {
+      "identity": "p40_1/0188",
+      "group": "p40_1",
+      "size": [
+        2966,
+        2150
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1355,
+          947,
+          1611,
+          1203
+        ],
+        "offset": [
+          613,
+          409,
+          869,
+          665
+        ]
+      },
+      "family": "p40_1/0188"
+    },
+    {
+      "identity": "p40_1/0153",
+      "group": "p40_1",
+      "size": [
+        2996,
+        2153
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1370,
+          948,
+          1626,
+          1204
+        ],
+        "offset": [
+          2119,
+          1486,
+          2375,
+          1742
+        ]
+      },
+      "family": "p40_1/0153"
+    },
+    {
+      "identity": "p40_1/0183",
+      "group": "p40_1",
+      "size": [
+        3103,
+        2309
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1423,
+          1026,
+          1679,
+          1282
+        ],
+        "offset": [
+          2199,
+          1603,
+          2455,
+          1859
+        ]
+      },
+      "family": "p40_1/0183"
+    },
+    {
+      "identity": "p40_1/0051",
+      "group": "p40_1",
+      "size": [
+        3143,
+        2305
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1443,
+          1024,
+          1699,
+          1280
+        ],
+        "offset": [
+          657,
+          1600,
+          913,
+          1856
+        ]
+      },
+      "family": "p40_1/0051"
+    },
+    {
+      "identity": "p40_2/0163",
+      "group": "p40_2",
+      "size": [
+        3247,
+        2370
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1495,
+          1057,
+          1751,
+          1313
+        ],
+        "offset": [
+          683,
+          464,
+          939,
+          720
+        ]
+      },
+      "family": "p40_2/0163"
+    },
+    {
+      "identity": "p40_2/0158",
+      "group": "p40_2",
+      "size": [
+        3473,
+        2631
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1608,
+          1187,
+          1864,
+          1443
+        ],
+        "offset": [
+          740,
+          529,
+          996,
+          785
+        ]
+      },
+      "family": "p40_2/0158"
+    },
+    {
+      "identity": "p40_2/0190",
+      "group": "p40_2",
+      "size": [
+        3314,
+        2515
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1529,
+          1129,
+          1785,
+          1385
+        ],
+        "offset": [
+          2357,
+          500,
+          2613,
+          756
+        ]
+      },
+      "family": "p40_2/0190"
+    },
+    {
+      "identity": "p40_2/0029",
+      "group": "p40_2",
+      "size": [
+        3492,
+        2556
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1618,
+          1150,
+          1874,
+          1406
+        ],
+        "offset": [
+          745,
+          1789,
+          1001,
+          2045
+        ]
+      },
+      "family": "p40_2/0029"
+    },
+    {
+      "identity": "p40_2/0026",
+      "group": "p40_2",
+      "size": [
+        3185,
+        2454
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1464,
+          1099,
+          1720,
+          1355
+        ],
+        "offset": [
+          2260,
+          485,
+          2516,
+          741
+        ]
+      },
+      "family": "p40_2/0026"
+    },
+    {
+      "identity": "p40_2/0110",
+      "group": "p40_2",
+      "size": [
+        3380,
+        2599
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1562,
+          1171,
+          1818,
+          1427
+        ],
+        "offset": [
+          2407,
+          1821,
+          2663,
+          2077
+        ]
+      },
+      "family": "p40_2/0110"
+    },
+    {
+      "identity": "p40_2/0108",
+      "group": "p40_2",
+      "size": [
+        3351,
+        2530
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1547,
+          1137,
+          1803,
+          1393
+        ],
+        "offset": [
+          2385,
+          504,
+          2641,
+          760
+        ]
+      },
+      "family": "p40_2/0108"
+    },
+    {
+      "identity": "p40_2/0170",
+      "group": "p40_2",
+      "size": [
+        3399,
+        2567
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1571,
+          1155,
+          1827,
+          1411
+        ],
+        "offset": [
+          721,
+          1797,
+          977,
+          2053
+        ]
+      },
+      "family": "p40_2/0170"
+    },
+    {
+      "identity": "p40_2/0154",
+      "group": "p40_2",
+      "size": [
+        3362,
+        2519
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1553,
+          1131,
+          1809,
+          1387
+        ],
+        "offset": [
+          2393,
+          501,
+          2649,
+          757
+        ]
+      },
+      "family": "p40_2/0154"
+    },
+    {
+      "identity": "p40_2/0036",
+      "group": "p40_2",
+      "size": [
+        3238,
+        2455
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1491,
+          1099,
+          1747,
+          1355
+        ],
+        "offset": [
+          681,
+          485,
+          937,
+          741
+        ]
+      },
+      "family": "p40_2/0036"
+    },
+    {
+      "identity": "p40_2/0113",
+      "group": "p40_2",
+      "size": [
+        3707,
+        2452
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1725,
+          1098,
+          1981,
+          1354
+        ],
+        "offset": [
+          2652,
+          485,
+          2908,
+          741
+        ]
+      },
+      "family": "p40_2/0113"
+    },
+    {
+      "identity": "p40_2/0129",
+      "group": "p40_2",
+      "size": [
+        3315,
+        2469
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1529,
+          1106,
+          1785,
+          1362
+        ],
+        "offset": [
+          700,
+          1723,
+          956,
+          1979
+        ]
+      },
+      "family": "p40_2/0129"
+    },
+    {
+      "identity": "xiaomi_1/0189",
+      "group": "xiaomi_1",
+      "size": [
+        2815,
+        2115
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1279,
+          929,
+          1535,
+          1185
+        ],
+        "offset": [
+          1983,
+          1458,
+          2239,
+          1714
+        ]
+      },
+      "family": "xiaomi_1/0189"
+    },
+    {
+      "identity": "xiaomi_1/0062",
+      "group": "xiaomi_1",
+      "size": [
+        3709,
+        2066
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1726,
+          905,
+          1982,
+          1161
+        ],
+        "offset": [
+          799,
+          388,
+          1055,
+          644
+        ]
+      },
+      "family": "xiaomi_1/0062"
+    },
+    {
+      "identity": "xiaomi_1/0099",
+      "group": "xiaomi_1",
+      "size": [
+        2783,
+        2092
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1263,
+          918,
+          1519,
+          1174
+        ],
+        "offset": [
+          567,
+          395,
+          823,
+          651
+        ]
+      },
+      "family": "xiaomi_1/0099"
+    },
+    {
+      "identity": "xiaomi_1/0195",
+      "group": "xiaomi_1",
+      "size": [
+        3739,
+        2103
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1741,
+          923,
+          1997,
+          1179
+        ],
+        "offset": [
+          2676,
+          397,
+          2932,
+          653
+        ]
+      },
+      "family": "xiaomi_1/0195"
+    },
+    {
+      "identity": "xiaomi_1/0162",
+      "group": "xiaomi_1",
+      "size": [
+        2855,
+        2119
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1299,
+          931,
+          1555,
+          1187
+        ],
+        "offset": [
+          585,
+          1461,
+          841,
+          1717
+        ]
+      },
+      "family": "xiaomi_1/0162"
+    },
+    {
+      "identity": "xiaomi_1/0091",
+      "group": "xiaomi_1",
+      "size": [
+        3695,
+        2068
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1719,
+          906,
+          1975,
+          1162
+        ],
+        "offset": [
+          795,
+          1423,
+          1051,
+          1679
+        ]
+      },
+      "family": "xiaomi_1/0091"
+    },
+    {
+      "identity": "xiaomi_1/0094",
+      "group": "xiaomi_1",
+      "size": [
+        3655,
+        2036
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1699,
+          890,
+          1955,
+          1146
+        ],
+        "offset": [
+          2613,
+          1399,
+          2869,
+          1655
+        ]
+      },
+      "family": "xiaomi_1/0094"
+    },
+    {
+      "identity": "xiaomi_1/0056",
+      "group": "xiaomi_1",
+      "size": [
+        2865,
+        2095
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1304,
+          919,
+          1560,
+          1175
+        ],
+        "offset": [
+          2020,
+          1443,
+          2276,
+          1699
+        ]
+      },
+      "family": "xiaomi_1/0056"
+    },
+    {
+      "identity": "xiaomi_1/0194",
+      "group": "xiaomi_1",
+      "size": [
+        3693,
+        2053
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1718,
+          898,
+          1974,
+          1154
+        ],
+        "offset": [
+          795,
+          385,
+          1051,
+          641
+        ]
+      },
+      "family": "xiaomi_1/0194"
+    },
+    {
+      "identity": "xiaomi_1/0081",
+      "group": "xiaomi_1",
+      "size": [
+        2863,
+        2114
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1303,
+          929,
+          1559,
+          1185
+        ],
+        "offset": [
+          2019,
+          1457,
+          2275,
+          1713
+        ]
+      },
+      "family": "xiaomi_1/0081"
+    },
+    {
+      "identity": "xiaomi_1/0101",
+      "group": "xiaomi_1",
+      "size": [
+        2803,
+        2100
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1273,
+          922,
+          1529,
+          1178
+        ],
+        "offset": [
+          572,
+          1447,
+          828,
+          1703
+        ]
+      },
+      "family": "xiaomi_1/0101"
+    },
+    {
+      "identity": "xiaomi_1/0119",
+      "group": "xiaomi_1",
+      "size": [
+        2800,
+        2103
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1272,
+          923,
+          1528,
+          1179
+        ],
+        "offset": [
+          1972,
+          397,
+          2228,
+          653
+        ]
+      },
+      "family": "xiaomi_1/0119"
+    },
+    {
+      "identity": "xiaomi_2/0138",
+      "group": "xiaomi_2",
+      "size": [
+        3159,
+        2453
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1451,
+          1098,
+          1707,
+          1354
+        ],
+        "offset": [
+          2241,
+          485,
+          2497,
+          741
+        ]
+      },
+      "family": "xiaomi_2/0138"
+    },
+    {
+      "identity": "xiaomi_2/0166",
+      "group": "xiaomi_2",
+      "size": [
+        2930,
+        2199
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1337,
+          971,
+          1593,
+          1227
+        ],
+        "offset": [
+          604,
+          1521,
+          860,
+          1777
+        ]
+      },
+      "family": "xiaomi_2/0166"
+    },
+    {
+      "identity": "xiaomi_2/0060",
+      "group": "xiaomi_2",
+      "size": [
+        2839,
+        2135
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1291,
+          939,
+          1547,
+          1195
+        ],
+        "offset": [
+          2001,
+          405,
+          2257,
+          661
+        ]
+      },
+      "family": "xiaomi_2/0060"
+    },
+    {
+      "identity": "xiaomi_2/0171",
+      "group": "xiaomi_2",
+      "size": [
+        2742,
+        2015
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1243,
+          879,
+          1499,
+          1135
+        ],
+        "offset": [
+          1928,
+          1383,
+          2184,
+          1639
+        ]
+      },
+      "family": "xiaomi_2/0171"
+    },
+    {
+      "identity": "xiaomi_2/0179",
+      "group": "xiaomi_2",
+      "size": [
+        2791,
+        2099
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1267,
+          921,
+          1523,
+          1177
+        ],
+        "offset": [
+          569,
+          1446,
+          825,
+          1702
+        ]
+      },
+      "family": "xiaomi_2/0179"
+    },
+    {
+      "identity": "xiaomi_2/0147",
+      "group": "xiaomi_2",
+      "size": [
+        2777,
+        2055
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1260,
+          899,
+          1516,
+          1155
+        ],
+        "offset": [
+          1954,
+          385,
+          2210,
+          641
+        ]
+      },
+      "family": "xiaomi_2/0147"
+    },
+    {
+      "identity": "xiaomi_2/0176",
+      "group": "xiaomi_2",
+      "size": [
+        3202,
+        2108
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1473,
+          926,
+          1729,
+          1182
+        ],
+        "offset": [
+          672,
+          1453,
+          928,
+          1709
+        ]
+      },
+      "family": "xiaomi_2/0176"
+    },
+    {
+      "identity": "xiaomi_2/0020",
+      "group": "xiaomi_2",
+      "size": [
+        2927,
+        2169
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1335,
+          956,
+          1591,
+          1212
+        ],
+        "offset": [
+          2067,
+          414,
+          2323,
+          670
+        ]
+      },
+      "family": "xiaomi_2/0020"
+    },
+    {
+      "identity": "xiaomi_2/0131",
+      "group": "xiaomi_2",
+      "size": [
+        3220,
+        2127
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1482,
+          935,
+          1738,
+          1191
+        ],
+        "offset": [
+          677,
+          403,
+          933,
+          659
+        ]
+      },
+      "family": "xiaomi_2/0131"
+    },
+    {
+      "identity": "xiaomi_2/0095",
+      "group": "xiaomi_2",
+      "size": [
+        2823,
+        2092
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1283,
+          918,
+          1539,
+          1174
+        ],
+        "offset": [
+          577,
+          395,
+          833,
+          651
+        ]
+      },
+      "family": "xiaomi_2/0095"
+    },
+    {
+      "identity": "xiaomi_2/0059",
+      "group": "xiaomi_2",
+      "size": [
+        2879,
+        2119
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1311,
+          931,
+          1567,
+          1187
+        ],
+        "offset": [
+          2031,
+          1461,
+          2287,
+          1717
+        ]
+      },
+      "family": "xiaomi_2/0059"
+    },
+    {
+      "identity": "xiaomi_2/0013",
+      "group": "xiaomi_2",
+      "size": [
+        3182,
+        2074
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1463,
+          909,
+          1719,
+          1165
+        ],
+        "offset": [
+          667,
+          1427,
+          923,
+          1683
+        ]
+      },
+      "family": "xiaomi_2/0013"
+    }
+  ],
+  "similar_reference_pairs": [],
+  "source_paper": "https://arxiv.org/html/2506.08361v1",
+  "release": "https://huggingface.co/datasets/Mrduckk/DCID",
+  "display_labels": "The paper describes a 3x3 design. Retain release group suffixes; the mapping to REDMI RMMNT238NF, AOC 24B1XH5 and KTC H27T13 is unverified.",
+  "reserved": [
+    "iphone_3",
+    "p40_3",
+    "xiaomi_3"
+  ],
+  "seed": 843102,
+  "bootstrap_draws": 5000,
+  "selection_rule": "First 12 keys in SHA256(exp10/dcid/group/key) order per group, without reusing numeric keys across groups. Reserve all three *_3 groups before model evaluation.",
+  "inputs": "Released main-camera *_m.jpg, source-derived spatially and color-aligned *_gt.jpg. PIL RGB, convert tagged crops to sRGB, assume sRGB if untagged. Two native 256px crops, one centered, the other centered in an identity-hashed quadrant. No extra alignment.",
+  "endpoints": "Full crop RGB PSNR. Texture PSNR and Sobel vector MAE (8-bit units) on reference detail pixels with local RMS gradient >= max(0.010, 75th percentile). Flat chroma RMS is high-pass chromatic residual (sigma=8, 8-bit units) on reference pixels with RMS gradient <= min(0.010, 25th percentile). Require 256 pixels for either mask. Masks are proxies for reference detail and flatness; intentional print is unlabelled.",
+  "inference": "All six pipelines use only the same observed crop. Fixed CourseCNN D_511 and Exp9. ESDNet uses original UHDM weights, one forward pass. Report raw input and filter alone.",
+  "aggregation": "Mean dB across available views per capture, then mean captures per reference family within group, then equal group means. Cluster reference thumbnails by dHash and correlation or spatially distributed ORB homography inliers. Draw families with replacement globally, keep shared draws across groups, normalize within groups, retry empty strata. Percentile 95% intervals conditional on observed device groups.",
+  "alignment": "Report direct native coordinates for all captures. Also repeat PSNR on views whose sigma-2 luminance template match within +/-6 px has correlation >=0.65, std >=0.02 in both images and estimated translation <=2px in each axis. No GT-guided registration.",
+  "criteria": {
+    "cnn_gain": "Pooled Exp9 minus CNN >=0.20 dB and lower 95% bound >0.",
+    "all_groups": "Exp9 minus CNN positive on average in each of six device folders.",
+    "texture": "Pooled lower texture PSNR bound vs CNN >-0.20 dB with at least 8 eligible captures in each group.",
+    "input_gain": "Pooled lower full PSNR bound for Exp9 minus raw input >0.",
+    "specialist": "Pooled lower full PSNR bound for Exp9 minus original ESDNet >0."
+  }
+}

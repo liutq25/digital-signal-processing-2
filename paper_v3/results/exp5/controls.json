@@ -1,0 +1,2474 @@
+{
+  "general_cubic": {
+    "summary": {
+      "previous": {
+        "full_vs_cnn": {
+          "n": 30,
+          "mean": 4.1558,
+          "std": 2.6154,
+          "ci95": [
+            3.2544,
+            5.0506
+          ],
+          "wilcoxon_p": 3.7896e-06,
+          "wins": 28,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        },
+        "full_vs_previous": {
+          "n": 30,
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wilcoxon_p": 1.0,
+          "wins": 0,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        }
+      },
+      "context": {
+        "full_vs_cnn": {
+          "n": 30,
+          "mean": 3.1246,
+          "std": 2.2296,
+          "ci95": [
+            2.3637,
+            3.9158
+          ],
+          "wilcoxon_p": 5.6061e-06,
+          "wins": 27,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        },
+        "full_vs_previous": {
+          "n": 30,
+          "mean": -1.0312,
+          "std": 2.4251,
+          "ci95": [
+            -1.9188,
+            -0.2074
+          ],
+          "wilcoxon_p": 0.20589,
+          "wins": 13,
+          "worst": -8.027885917777965,
+          "loss_gt_1db": 8
+        }
+      }
+    },
+    "rows": [
+      {
+        "scene": "cf_urban_002.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.428043044652508
+          },
+          "cnn": {
+            "full": 21.50352669737572
+          },
+          "previous": {
+            "full": 26.532651918973734
+          },
+          "context": {
+            "full": 26.560122809474485
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 1.228690899999492,
+        "candidates": [
+          {
+            "background_spread": 0.04720909742728158,
+            "fine": {
+              "context_fraction": 0.880498468875885,
+              "context_gain": 1.0288545312935988,
+              "context_pixel_fraction": 0.8886260986328125
+            },
+            "coarse": {
+              "context_fraction": 0.49940696358680725,
+              "context_gain": 1.0154482150315367,
+              "context_pixel_fraction": 0.5150146484375
+            }
+          },
+          {
+            "background_spread": 0.06812659706757902,
+            "fine": {
+              "context_fraction": 0.5919225215911865,
+              "context_gain": 0.9650957741348419,
+              "context_pixel_fraction": 0.5916290283203125
+            },
+            "coarse": {
+              "context_fraction": 0.11252330988645554,
+              "context_gain": 0.8451171267317494,
+              "context_pixel_fraction": 0.1240692138671875
+            }
+          },
+          {
+            "background_spread": 0.06897863126479928,
+            "fine": {
+              "context_fraction": 0.7212714552879333,
+              "context_gain": 0.9834716492345692,
+              "context_pixel_fraction": 0.715789794921875
+            },
+            "coarse": {
+              "context_fraction": 0.24917608499526978,
+              "context_gain": 0.9239606966985334,
+              "context_pixel_fraction": 0.28033447265625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_008.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 18.53270703256213
+          },
+          "cnn": {
+            "full": 20.564434239982173
+          },
+          "previous": {
+            "full": 20.794994104111197
+          },
+          "context": {
+            "full": 20.922832107709873
+          }
+        },
+        "decisions": {
+          "context": [
+            true
+          ]
+        },
+        "candidate_seconds": 0.7203620000000228,
+        "candidates": [
+          {
+            "background_spread": 0.06107230700454661,
+            "fine": {
+              "context_fraction": 0.47923406958580017,
+              "context_gain": 0.8291003004086754,
+              "context_pixel_fraction": 0.543609619140625
+            },
+            "coarse": {
+              "context_fraction": 0.08856891095638275,
+              "context_gain": 0.7520734914319952,
+              "context_pixel_fraction": 0.10784912109375
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_014.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.263786246590474
+          },
+          "cnn": {
+            "full": 20.349904758327494
+          },
+          "previous": {
+            "full": 25.908978270052778
+          },
+          "context": {
+            "full": 25.88338832585997
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.5507978000005096,
+        "candidates": [
+          {
+            "background_spread": 0.04225020178971271,
+            "fine": {
+              "context_fraction": 0.6279524564743042,
+              "context_gain": 1.0049408674288696,
+              "context_pixel_fraction": 0.6306304931640625
+            },
+            "coarse": {
+              "context_fraction": 0.1697954535484314,
+              "context_gain": 0.9723971111822958,
+              "context_pixel_fraction": 0.1710357666015625
+            }
+          },
+          {
+            "background_spread": 0.055510771243171164,
+            "fine": {
+              "context_fraction": 0.6637746691703796,
+              "context_gain": 0.9726117317458867,
+              "context_pixel_fraction": 0.670684814453125
+            },
+            "coarse": {
+              "context_fraction": 0.17536012828350067,
+              "context_gain": 0.951918140061145,
+              "context_pixel_fraction": 0.1809539794921875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_020.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.13715755284099
+          },
+          "cnn": {
+            "full": 18.767514532592276
+          },
+          "previous": {
+            "full": 23.887500257658342
+          },
+          "context": {
+            "full": 23.820022230910705
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 90.99030850000054,
+        "candidates": [
+          {
+            "background_spread": 0.13186017112837317,
+            "fine": {
+              "context_fraction": 0.6462544798851013,
+              "context_gain": 1.0300377158778848,
+              "context_pixel_fraction": 0.6343536376953125
+            },
+            "coarse": {
+              "context_fraction": 0.3517555296421051,
+              "context_gain": 0.9996575143996104,
+              "context_pixel_fraction": 0.364990234375
+            }
+          },
+          {
+            "background_spread": 0.15395347897853762,
+            "fine": {
+              "context_fraction": 0.7157982587814331,
+              "context_gain": 1.0594025755067407,
+              "context_pixel_fraction": 0.6866912841796875
+            },
+            "coarse": {
+              "context_fraction": 0.40966707468032837,
+              "context_gain": 1.0203988587663042,
+              "context_pixel_fraction": 0.4184112548828125
+            }
+          },
+          {
+            "background_spread": 0.060106686887646324,
+            "fine": {
+              "context_fraction": 0.7286896109580994,
+              "context_gain": 1.0563825931631283,
+              "context_pixel_fraction": 0.7019805908203125
+            },
+            "coarse": {
+              "context_fraction": 0.42173370718955994,
+              "context_gain": 1.0322133257271362,
+              "context_pixel_fraction": 0.4312286376953125
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_023.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.3176231681918
+          },
+          "cnn": {
+            "full": 20.76528916348646
+          },
+          "previous": {
+            "full": 24.56051164318054
+          },
+          "context": {
+            "full": 24.681599672617413
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.690005000000383,
+        "candidates": [
+          {
+            "background_spread": 0.11015926944688417,
+            "fine": {
+              "context_fraction": 0.6701368689537048,
+              "context_gain": 1.1083837931198262,
+              "context_pixel_fraction": 0.5899200439453125
+            },
+            "coarse": {
+              "context_fraction": 0.4774572551250458,
+              "context_gain": 0.9990015838267308,
+              "context_pixel_fraction": 0.48907470703125
+            }
+          },
+          {
+            "background_spread": 0.11017763947102445,
+            "fine": {
+              "context_fraction": 0.5611796975135803,
+              "context_gain": 1.0491571609198302,
+              "context_pixel_fraction": 0.4959259033203125
+            },
+            "coarse": {
+              "context_fraction": 0.30435287952423096,
+              "context_gain": 1.0547283495718778,
+              "context_pixel_fraction": 0.2675323486328125
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_026.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.66679111198964
+          },
+          "cnn": {
+            "full": 22.30556447901783
+          },
+          "previous": {
+            "full": 29.582056992091104
+          },
+          "context": {
+            "full": 23.922305248870536
+          }
+        },
+        "decisions": {
+          "context": [
+            false,
+            true
+          ]
+        },
+        "candidate_seconds": 0.6338931999998749,
+        "candidates": [
+          {
+            "background_spread": 0.05376728001809741,
+            "fine": {
+              "context_fraction": 0.09644980728626251,
+              "context_gain": 0.8817200436774416,
+              "context_pixel_fraction": 0.112274169921875
+            },
+            "coarse": {
+              "context_fraction": 0.07782396674156189,
+              "context_gain": 0.9088812762304694,
+              "context_pixel_fraction": 0.0909881591796875
+            }
+          },
+          {
+            "background_spread": 0.06657784553425548,
+            "fine": {
+              "context_fraction": 0.19656577706336975,
+              "context_gain": 0.9240173597725498,
+              "context_pixel_fraction": 0.215484619140625
+            },
+            "coarse": {
+              "context_fraction": 0.2276301383972168,
+              "context_gain": 0.9156485285424815,
+              "context_pixel_fraction": 0.2567596435546875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_032.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.18550400287239
+          },
+          "cnn": {
+            "full": 22.29573288162839
+          },
+          "previous": {
+            "full": 27.90079287227026
+          },
+          "context": {
+            "full": 27.966267285779637
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.7697312000000238,
+        "candidates": [
+          {
+            "background_spread": 0.05765229087345779,
+            "fine": {
+              "context_fraction": 0.27444738149642944,
+              "context_gain": 0.9541369186825939,
+              "context_pixel_fraction": 0.2899627685546875
+            },
+            "coarse": {
+              "context_fraction": 0.3237733542919159,
+              "context_gain": 0.9789668936136708,
+              "context_pixel_fraction": 0.3210906982421875
+            }
+          },
+          {
+            "background_spread": 0.1687734069723251,
+            "fine": {
+              "context_fraction": 0.3253978192806244,
+              "context_gain": 0.961481657337774,
+              "context_pixel_fraction": 0.3274078369140625
+            },
+            "coarse": {
+              "context_fraction": 0.356556236743927,
+              "context_gain": 0.9881346266558927,
+              "context_pixel_fraction": 0.343109130859375
+            }
+          },
+          {
+            "background_spread": 0.14538387174582532,
+            "fine": {
+              "context_fraction": 0.3219752013683319,
+              "context_gain": 1.0005551752311002,
+              "context_pixel_fraction": 0.326385498046875
+            },
+            "coarse": {
+              "context_fraction": 0.35961267352104187,
+              "context_gain": 1.002352858185134,
+              "context_pixel_fraction": 0.3606414794921875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_035.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.655021934970534
+          },
+          "cnn": {
+            "full": 21.05375788325769
+          },
+          "previous": {
+            "full": 25.625249538680666
+          },
+          "context": {
+            "full": 25.24313417066816
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.95900150000125,
+        "candidates": [
+          {
+            "background_spread": 0.060330875523287635,
+            "fine": {
+              "context_fraction": 0.8359424471855164,
+              "context_gain": 1.003627799283291,
+              "context_pixel_fraction": 0.8347625732421875
+            },
+            "coarse": {
+              "context_fraction": 0.3054746091365814,
+              "context_gain": 0.9426824333391359,
+              "context_pixel_fraction": 0.3247528076171875
+            }
+          },
+          {
+            "background_spread": 0.07225235009706861,
+            "fine": {
+              "context_fraction": 0.8530523777008057,
+              "context_gain": 0.9803616698992891,
+              "context_pixel_fraction": 0.8520355224609375
+            },
+            "coarse": {
+              "context_fraction": 0.3992036283016205,
+              "context_gain": 0.9410438417134708,
+              "context_pixel_fraction": 0.431549072265625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_038.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 18.17202446220033
+          },
+          "cnn": {
+            "full": 22.022389021674694
+          },
+          "previous": {
+            "full": 25.864425420091436
+          },
+          "context": {
+            "full": 22.44505049177075
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            false
+          ]
+        },
+        "candidate_seconds": 0.6276691000002756,
+        "candidates": [
+          {
+            "background_spread": 0.1601399416174455,
+            "fine": {
+              "context_fraction": 0.1882108896970749,
+              "context_gain": 0.987063173022606,
+              "context_pixel_fraction": 0.186798095703125
+            },
+            "coarse": {
+              "context_fraction": 0.27508866786956787,
+              "context_gain": 1.0306848384864817,
+              "context_pixel_fraction": 0.250213623046875
+            }
+          },
+          {
+            "background_spread": 0.06606609250014786,
+            "fine": {
+              "context_fraction": 0.09397512674331665,
+              "context_gain": 0.9241566309930609,
+              "context_pixel_fraction": 0.108184814453125
+            },
+            "coarse": {
+              "context_fraction": 0.146238774061203,
+              "context_gain": 0.9401497866345963,
+              "context_pixel_fraction": 0.1583099365234375
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_044.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.086034521630484
+          },
+          "cnn": {
+            "full": 19.06152936323614
+          },
+          "previous": {
+            "full": 24.748879730037544
+          },
+          "context": {
+            "full": 24.67734153500741
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 1.866551300001447,
+        "candidates": [
+          {
+            "background_spread": 0.09523235483476758,
+            "fine": {
+              "context_fraction": 0.8189284801483154,
+              "context_gain": 0.9590992381515636,
+              "context_pixel_fraction": 0.798095703125
+            },
+            "coarse": {
+              "context_fraction": 0.41111478209495544,
+              "context_gain": 0.9173658276954166,
+              "context_pixel_fraction": 0.4330596923828125
+            }
+          },
+          {
+            "background_spread": 0.041812900048933226,
+            "fine": {
+              "context_fraction": 0.3969472050666809,
+              "context_gain": 0.9584910515322593,
+              "context_pixel_fraction": 0.411376953125
+            },
+            "coarse": {
+              "context_fraction": 0.21247649192810059,
+              "context_gain": 0.9290504955987166,
+              "context_pixel_fraction": 0.2353363037109375
+            }
+          },
+          {
+            "background_spread": 0.054586877137584776,
+            "fine": {
+              "context_fraction": 0.9315856695175171,
+              "context_gain": 1.028829406132406,
+              "context_pixel_fraction": 0.9204864501953125
+            },
+            "coarse": {
+              "context_fraction": 0.5770214796066284,
+              "context_gain": 1.0151149548714529,
+              "context_pixel_fraction": 0.5771484375
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_047.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.993473116430284
+          },
+          "cnn": {
+            "full": 19.18645029774576
+          },
+          "previous": {
+            "full": 19.26965584018063
+          },
+          "context": {
+            "full": 19.313403649515227
+          }
+        },
+        "decisions": {
+          "context": [
+            true
+          ]
+        },
+        "candidate_seconds": 0.47047009999914735,
+        "candidates": [
+          {
+            "background_spread": 0.09047545378145525,
+            "fine": {
+              "context_fraction": 0.9334416389465332,
+              "context_gain": 1.065662787134427,
+              "context_pixel_fraction": 0.9105987548828125
+            },
+            "coarse": {
+              "context_fraction": 0.11889041215181351,
+              "context_gain": 0.9789956180549102,
+              "context_pixel_fraction": 0.1220855712890625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_050.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.02402606436776
+          },
+          "cnn": {
+            "full": 18.565942778788546
+          },
+          "previous": {
+            "full": 20.71815030592117
+          },
+          "context": {
+            "full": 18.565942778788546
+          }
+        },
+        "decisions": {
+          "context": [
+            false
+          ]
+        },
+        "candidate_seconds": 0.6133009000004677,
+        "candidates": [
+          {
+            "background_spread": 0.020468764558064,
+            "fine": {
+              "context_fraction": 0.026175204664468765,
+              "context_gain": 0.6319476674547247,
+              "context_pixel_fraction": 0.0402374267578125
+            },
+            "coarse": {
+              "context_fraction": 0.0028202743269503117,
+              "context_gain": 0.47206119820295434,
+              "context_pixel_fraction": 0.0055694580078125
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_056.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.87430486537739
+          },
+          "cnn": {
+            "full": 20.944555542001662
+          },
+          "previous": {
+            "full": 24.44501700808996
+          },
+          "context": {
+            "full": 24.38009623357774
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.5064480999990337,
+        "candidates": [
+          {
+            "background_spread": 0.0834827715216487,
+            "fine": {
+              "context_fraction": 0.8449823260307312,
+              "context_gain": 0.9560058071887498,
+              "context_pixel_fraction": 0.848419189453125
+            },
+            "coarse": {
+              "context_fraction": 0.35345083475112915,
+              "context_gain": 0.9061800661555213,
+              "context_pixel_fraction": 0.3926849365234375
+            }
+          },
+          {
+            "background_spread": 0.0834983409617249,
+            "fine": {
+              "context_fraction": 0.8880338072776794,
+              "context_gain": 0.9576747272208466,
+              "context_pixel_fraction": 0.8922271728515625
+            },
+            "coarse": {
+              "context_fraction": 0.46778932213783264,
+              "context_gain": 0.9455632913830965,
+              "context_pixel_fraction": 0.4730987548828125
+            }
+          },
+          {
+            "background_spread": 0.07531849899219138,
+            "fine": {
+              "context_fraction": 0.420409619808197,
+              "context_gain": 0.958993872975466,
+              "context_pixel_fraction": 0.4506683349609375
+            },
+            "coarse": {
+              "context_fraction": 0.10238966345787048,
+              "context_gain": 0.9072390118143545,
+              "context_pixel_fraction": 0.1125030517578125
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_059.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.449322816311593
+          },
+          "cnn": {
+            "full": 21.32966342996708
+          },
+          "previous": {
+            "full": 23.324726203112405
+          },
+          "context": {
+            "full": 23.34618482428169
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 1.1023165000005974,
+        "candidates": [
+          {
+            "background_spread": 0.05696638917146985,
+            "fine": {
+              "context_fraction": 0.3041079044342041,
+              "context_gain": 0.9587878595327738,
+              "context_pixel_fraction": 0.2935791015625
+            },
+            "coarse": {
+              "context_fraction": 0.3398467004299164,
+              "context_gain": 0.9002554244482452,
+              "context_pixel_fraction": 0.3604278564453125
+            }
+          },
+          {
+            "background_spread": 0.07310448045227,
+            "fine": {
+              "context_fraction": 0.37639251351356506,
+              "context_gain": 0.9284308549093276,
+              "context_pixel_fraction": 0.3480682373046875
+            },
+            "coarse": {
+              "context_fraction": 0.3720230460166931,
+              "context_gain": 0.8714124060861616,
+              "context_pixel_fraction": 0.3899993896484375
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_urban_062.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.20400265811338
+          },
+          "cnn": {
+            "full": 18.121414860379076
+          },
+          "previous": {
+            "full": 18.121414860379076
+          },
+          "context": {
+            "full": 21.70097714831708
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.25568919999932405,
+        "candidates": [
+          {
+            "background_spread": 0.09661653487941746,
+            "fine": {
+              "context_fraction": 0.287563681602478,
+              "context_gain": 0.8704048896781093,
+              "context_pixel_fraction": 0.2993621826171875
+            },
+            "coarse": {
+              "context_fraction": 0.29830577969551086,
+              "context_gain": 0.979010294737905,
+              "context_pixel_fraction": 0.2887725830078125
+            }
+          },
+          {
+            "background_spread": 0.12147307865021127,
+            "fine": {
+              "context_fraction": 0.632577121257782,
+              "context_gain": 1.0046472230703862,
+              "context_pixel_fraction": 0.57159423828125
+            },
+            "coarse": {
+              "context_fraction": 0.6644874811172485,
+              "context_gain": 0.9755367919423766,
+              "context_pixel_fraction": 0.6373138427734375
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_070.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.372482794853614
+          },
+          "cnn": {
+            "full": 19.675032252065677
+          },
+          "previous": {
+            "full": 27.255580237061743
+          },
+          "context": {
+            "full": 27.308324765272452
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.5238234999997076,
+        "candidates": [
+          {
+            "background_spread": 0.0563240644039814,
+            "fine": {
+              "context_fraction": 0.4351157546043396,
+              "context_gain": 1.021226230928388,
+              "context_pixel_fraction": 0.4652557373046875
+            },
+            "coarse": {
+              "context_fraction": 0.29845908284187317,
+              "context_gain": 1.0004706554810108,
+              "context_pixel_fraction": 0.3341064453125
+            }
+          },
+          {
+            "background_spread": 0.05189730055567501,
+            "fine": {
+              "context_fraction": 0.56772381067276,
+              "context_gain": 1.0169800316670154,
+              "context_pixel_fraction": 0.601898193359375
+            },
+            "coarse": {
+              "context_fraction": 0.4496616721153259,
+              "context_gain": 0.9975722586805115,
+              "context_pixel_fraction": 0.48089599609375
+            }
+          },
+          {
+            "background_spread": 0.043352322390354935,
+            "fine": {
+              "context_fraction": 0.5975630879402161,
+              "context_gain": 1.0404367967594366,
+              "context_pixel_fraction": 0.625274658203125
+            },
+            "coarse": {
+              "context_fraction": 0.4608704149723053,
+              "context_gain": 0.9850371903574336,
+              "context_pixel_fraction": 0.4980926513671875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_072.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.613667094613614
+          },
+          "cnn": {
+            "full": 18.28575964942099
+          },
+          "previous": {
+            "full": 25.863690554629773
+          },
+          "context": {
+            "full": 21.381515418061745
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            false
+          ]
+        },
+        "candidate_seconds": 0.38591679999990447,
+        "candidates": [
+          {
+            "background_spread": 0.13441935616816653,
+            "fine": {
+              "context_fraction": 0.11535582691431046,
+              "context_gain": 0.9309922932432537,
+              "context_pixel_fraction": 0.1230621337890625
+            },
+            "coarse": {
+              "context_fraction": 0.08142047375440598,
+              "context_gain": 0.947572344957481,
+              "context_pixel_fraction": 0.0886383056640625
+            }
+          },
+          {
+            "background_spread": 0.11861445529773032,
+            "fine": {
+              "context_fraction": 0.019447484984993935,
+              "context_gain": 1.0327078771283376,
+              "context_pixel_fraction": 0.0225830078125
+            },
+            "coarse": {
+              "context_fraction": 0.015555951744318008,
+              "context_gain": 0.9783322073626116,
+              "context_pixel_fraction": 0.0166015625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_074.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.099432581591337
+          },
+          "cnn": {
+            "full": 20.063357462705138
+          },
+          "previous": {
+            "full": 26.67995861259537
+          },
+          "context": {
+            "full": 26.772129707675035
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.2558991000005335,
+        "candidates": [
+          {
+            "background_spread": 0.10536409244451478,
+            "fine": {
+              "context_fraction": 0.5442618727684021,
+              "context_gain": 1.0104941984018043,
+              "context_pixel_fraction": 0.5308990478515625
+            },
+            "coarse": {
+              "context_fraction": 0.502835214138031,
+              "context_gain": 0.9672022246436419,
+              "context_pixel_fraction": 0.51751708984375
+            }
+          },
+          {
+            "background_spread": 0.10440527057424315,
+            "fine": {
+              "context_fraction": 0.10391630232334137,
+              "context_gain": 0.9593302186372328,
+              "context_pixel_fraction": 0.1058502197265625
+            },
+            "coarse": {
+              "context_fraction": 0.1545816957950592,
+              "context_gain": 0.9528208667138501,
+              "context_pixel_fraction": 0.152587890625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_076.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.290166592127242
+          },
+          "cnn": {
+            "full": 19.106768181817475
+          },
+          "previous": {
+            "full": 28.208654630170045
+          },
+          "context": {
+            "full": 23.058936231881233
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            false
+          ]
+        },
+        "candidate_seconds": 0.8318021999984921,
+        "candidates": [
+          {
+            "background_spread": 0.12435190303798244,
+            "fine": {
+              "context_fraction": 0.4157692492008209,
+              "context_gain": 1.0734219851985896,
+              "context_pixel_fraction": 0.39178466796875
+            },
+            "coarse": {
+              "context_fraction": 0.3015460968017578,
+              "context_gain": 1.0261778621255186,
+              "context_pixel_fraction": 0.2978057861328125
+            }
+          },
+          {
+            "background_spread": 0.12376123438686984,
+            "fine": {
+              "context_fraction": 0.2609475255012512,
+              "context_gain": 1.0447459262698215,
+              "context_pixel_fraction": 0.249908447265625
+            },
+            "coarse": {
+              "context_fraction": 0.1863173544406891,
+              "context_gain": 0.9908872335613728,
+              "context_pixel_fraction": 0.1840057373046875
+            }
+          },
+          {
+            "background_spread": 0.12527254269307372,
+            "fine": {
+              "context_fraction": 0.0792662501335144,
+              "context_gain": 1.1552906281687794,
+              "context_pixel_fraction": 0.068756103515625
+            },
+            "coarse": {
+              "context_fraction": 0.0015516927232965827,
+              "context_gain": 0.626937830526429,
+              "context_pixel_fraction": 0.00152587890625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_078.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 18.194256274730407
+          },
+          "cnn": {
+            "full": 23.091886101932417
+          },
+          "previous": {
+            "full": 28.688640810670503
+          },
+          "context": {
+            "full": 28.697413784379854
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.296076799999355,
+        "candidates": [
+          {
+            "background_spread": 0.14637041413774898,
+            "fine": {
+              "context_fraction": 0.43604907393455505,
+              "context_gain": 1.0183713062124768,
+              "context_pixel_fraction": 0.428558349609375
+            },
+            "coarse": {
+              "context_fraction": 0.42268040776252747,
+              "context_gain": 0.9961470836305644,
+              "context_pixel_fraction": 0.4300689697265625
+            }
+          },
+          {
+            "background_spread": 0.17071113633131013,
+            "fine": {
+              "context_fraction": 0.5636221766471863,
+              "context_gain": 0.9757802263645264,
+              "context_pixel_fraction": 0.5594635009765625
+            },
+            "coarse": {
+              "context_fraction": 0.5487292408943176,
+              "context_gain": 0.9499416377259754,
+              "context_pixel_fraction": 0.5628814697265625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_080.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.722093940363088
+          },
+          "cnn": {
+            "full": 22.051156982982544
+          },
+          "previous": {
+            "full": 27.721643274024444
+          },
+          "context": {
+            "full": 22.983437480108705
+          }
+        },
+        "decisions": {
+          "context": [
+            false,
+            true
+          ]
+        },
+        "candidate_seconds": 0.4098708000001352,
+        "candidates": [
+          {
+            "background_spread": 0.05797549056261352,
+            "fine": {
+              "context_fraction": 0.01489880308508873,
+              "context_gain": 1.030686151352652,
+              "context_pixel_fraction": 0.0155792236328125
+            },
+            "coarse": {
+              "context_fraction": 0.0070805856958031654,
+              "context_gain": 0.9409665060615766,
+              "context_pixel_fraction": 0.0078582763671875
+            }
+          },
+          {
+            "background_spread": 0.06129862636735753,
+            "fine": {
+              "context_fraction": 0.13795210421085358,
+              "context_gain": 1.01275868079209,
+              "context_pixel_fraction": 0.1340179443359375
+            },
+            "coarse": {
+              "context_fraction": 0.0926767885684967,
+              "context_gain": 1.010716396264759,
+              "context_pixel_fraction": 0.088531494140625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_082.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 15.18274712882921
+          },
+          "cnn": {
+            "full": 18.378192927077507
+          },
+          "previous": {
+            "full": 27.190976274592494
+          },
+          "context": {
+            "full": 19.16309035681453
+          }
+        },
+        "decisions": {
+          "context": [
+            false,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.7447138999996241,
+        "candidates": [
+          {
+            "background_spread": 0.08114991628998786,
+            "fine": {
+              "context_fraction": 0.09910912811756134,
+              "context_gain": 0.9409887256667818,
+              "context_pixel_fraction": 0.107666015625
+            },
+            "coarse": {
+              "context_fraction": 0.09588222205638885,
+              "context_gain": 0.966693448813678,
+              "context_pixel_fraction": 0.0992279052734375
+            }
+          },
+          {
+            "background_spread": 0.08462617108514918,
+            "fine": {
+              "context_fraction": 0.2596602141857147,
+              "context_gain": 0.9072647183590157,
+              "context_pixel_fraction": 0.2816162109375
+            },
+            "coarse": {
+              "context_fraction": 0.2719824016094208,
+              "context_gain": 0.9348847760800925,
+              "context_pixel_fraction": 0.2834930419921875
+            }
+          },
+          {
+            "background_spread": 0.085757186144981,
+            "fine": {
+              "context_fraction": 0.193194180727005,
+              "context_gain": 0.9012079720345383,
+              "context_pixel_fraction": 0.2090301513671875
+            },
+            "coarse": {
+              "context_fraction": 0.2280663549900055,
+              "context_gain": 0.9531368562849506,
+              "context_pixel_fraction": 0.223602294921875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_084.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 18.69838337337964
+          },
+          "cnn": {
+            "full": 22.337909871103918
+          },
+          "previous": {
+            "full": 23.108735014133522
+          },
+          "context": {
+            "full": 23.102839241846098
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.43456960000003164,
+        "candidates": [
+          {
+            "background_spread": 0.08242627132402831,
+            "fine": {
+              "context_fraction": 0.7761219143867493,
+              "context_gain": 0.971806533250986,
+              "context_pixel_fraction": 0.6879119873046875
+            },
+            "coarse": {
+              "context_fraction": 0.4231007993221283,
+              "context_gain": 0.9358842120823195,
+              "context_pixel_fraction": 0.39508056640625
+            }
+          },
+          {
+            "background_spread": 0.10664056755558239,
+            "fine": {
+              "context_fraction": 0.7054915428161621,
+              "context_gain": 1.0265011907976427,
+              "context_pixel_fraction": 0.6189422607421875
+            },
+            "coarse": {
+              "context_fraction": 0.23131383955478668,
+              "context_gain": 0.9661374924234634,
+              "context_pixel_fraction": 0.2224273681640625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_086.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 16.77058903105412
+          },
+          "cnn": {
+            "full": 19.712552192084775
+          },
+          "previous": {
+            "full": 19.712552192084775
+          },
+          "context": {
+            "full": 19.712552192084775
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.07278600000063307,
+        "candidates": []
+      },
+      {
+        "scene": "cf_bsd_088.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.3411234090693
+          },
+          "cnn": {
+            "full": 22.68050695004312
+          },
+          "previous": {
+            "full": 27.609571929467137
+          },
+          "context": {
+            "full": 27.611548576362146
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.8909407000010106,
+        "candidates": [
+          {
+            "background_spread": 0.06850205083596872,
+            "fine": {
+              "context_fraction": 0.5265325903892517,
+              "context_gain": 0.9478196700832228,
+              "context_pixel_fraction": 0.529296875
+            },
+            "coarse": {
+              "context_fraction": 0.42628923058509827,
+              "context_gain": 0.9360257867573856,
+              "context_pixel_fraction": 0.432342529296875
+            }
+          },
+          {
+            "background_spread": 0.06909371876638185,
+            "fine": {
+              "context_fraction": 0.153524711728096,
+              "context_gain": 0.9020600451367076,
+              "context_pixel_fraction": 0.160980224609375
+            },
+            "coarse": {
+              "context_fraction": 0.07712510973215103,
+              "context_gain": 0.8230142796238075,
+              "context_pixel_fraction": 0.0805206298828125
+            }
+          },
+          {
+            "background_spread": 0.08044018165732016,
+            "fine": {
+              "context_fraction": 0.48187413811683655,
+              "context_gain": 0.953800166422749,
+              "context_pixel_fraction": 0.4741973876953125
+            },
+            "coarse": {
+              "context_fraction": 0.3645608425140381,
+              "context_gain": 0.9442739701995013,
+              "context_pixel_fraction": 0.3584442138671875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_090.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 18.516595739042646
+          },
+          "cnn": {
+            "full": 23.701813199464766
+          },
+          "previous": {
+            "full": 27.010463351401334
+          },
+          "context": {
+            "full": 26.99725621381665
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.39476660000036645,
+        "candidates": [
+          {
+            "background_spread": 0.039279765272047504,
+            "fine": {
+              "context_fraction": 0.16873523592948914,
+              "context_gain": 0.987999089978387,
+              "context_pixel_fraction": 0.16943359375
+            },
+            "coarse": {
+              "context_fraction": 0.013275764882564545,
+              "context_gain": 0.8105805721859507,
+              "context_pixel_fraction": 0.0139923095703125
+            }
+          },
+          {
+            "background_spread": 0.04422241041924431,
+            "fine": {
+              "context_fraction": 0.5358722805976868,
+              "context_gain": 0.9762445224691629,
+              "context_pixel_fraction": 0.526641845703125
+            },
+            "coarse": {
+              "context_fraction": 0.06517566740512848,
+              "context_gain": 0.9569138021757194,
+              "context_pixel_fraction": 0.0683746337890625
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_092.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 18.36199322799779
+          },
+          "cnn": {
+            "full": 23.18205006685115
+          },
+          "previous": {
+            "full": 26.30038595399405
+          },
+          "context": {
+            "full": 26.71915927157633
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.7504312000000937,
+        "candidates": [
+          {
+            "background_spread": 0.048605216483009105,
+            "fine": {
+              "context_fraction": 0.10542192310094833,
+              "context_gain": 1.1383331632918041,
+              "context_pixel_fraction": 0.0809173583984375
+            },
+            "coarse": {
+              "context_fraction": 0.015174243599176407,
+              "context_gain": 0.9358128746497317,
+              "context_pixel_fraction": 0.015899658203125
+            }
+          },
+          {
+            "background_spread": 0.04530380425859965,
+            "fine": {
+              "context_fraction": 0.7164630889892578,
+              "context_gain": 0.9771172030306637,
+              "context_pixel_fraction": 0.6259307861328125
+            },
+            "coarse": {
+              "context_fraction": 0.6343034505844116,
+              "context_gain": 1.002679058192825,
+              "context_pixel_fraction": 0.522918701171875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_094.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.99336217805258
+          },
+          "cnn": {
+            "full": 20.64049778915321
+          },
+          "previous": {
+            "full": 22.23477812286163
+          },
+          "context": {
+            "full": 23.450730521110987
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.6658657999996649,
+        "candidates": [
+          {
+            "background_spread": 0.15641771329382945,
+            "fine": {
+              "context_fraction": 0.6349846720695496,
+              "context_gain": 0.9537759755038814,
+              "context_pixel_fraction": 0.6483154296875
+            },
+            "coarse": {
+              "context_fraction": 0.5420666933059692,
+              "context_gain": 0.956168530657006,
+              "context_pixel_fraction": 0.5478668212890625
+            }
+          },
+          {
+            "background_spread": 0.1457846548479322,
+            "fine": {
+              "context_fraction": 0.7835025191307068,
+              "context_gain": 1.0072455302819034,
+              "context_pixel_fraction": 0.78338623046875
+            },
+            "coarse": {
+              "context_fraction": 0.7084604501724243,
+              "context_gain": 1.002212301564474,
+              "context_pixel_fraction": 0.714080810546875
+            }
+          },
+          {
+            "background_spread": 0.14596212738501918,
+            "fine": {
+              "context_fraction": 0.20342420041561127,
+              "context_gain": 1.142664827816203,
+              "context_pixel_fraction": 0.145965576171875
+            },
+            "coarse": {
+              "context_fraction": 0.24376168847084045,
+              "context_gain": 1.140930428060165,
+              "context_pixel_fraction": 0.1589813232421875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_096.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.385287884462535
+          },
+          "cnn": {
+            "full": 20.003203428192414
+          },
+          "previous": {
+            "full": 22.434941120783556
+          },
+          "context": {
+            "full": 20.003203428192414
+          }
+        },
+        "decisions": {
+          "context": [
+            false,
+            false
+          ]
+        },
+        "candidate_seconds": 0.4296255999997811,
+        "candidates": [
+          {
+            "background_spread": 0.10035320612634852,
+            "fine": {
+              "context_fraction": 0.07285389304161072,
+              "context_gain": 0.9559388783842011,
+              "context_pixel_fraction": 0.0751953125
+            },
+            "coarse": {
+              "context_fraction": 0.1109151765704155,
+              "context_gain": 0.9691911408583382,
+              "context_pixel_fraction": 0.1142120361328125
+            }
+          },
+          {
+            "background_spread": 0.11328364791498324,
+            "fine": {
+              "context_fraction": 0.08978521078824997,
+              "context_gain": 1.0416477967226125,
+              "context_pixel_fraction": 0.088531494140625
+            },
+            "coarse": {
+              "context_fraction": 0.117291659116745,
+              "context_gain": 0.9946477141699612,
+              "context_pixel_fraction": 0.1170654296875
+            }
+          }
+        ]
+      },
+      {
+        "scene": "cf_bsd_098.png",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 17.954086376482007
+          },
+          "cnn": {
+            "full": 23.144433882522343
+          },
+          "previous": {
+            "full": 26.2626504443667
+          },
+          "context": {
+            "full": 26.24076276326435
+          }
+        },
+        "decisions": {
+          "context": [
+            true,
+            true
+          ]
+        },
+        "candidate_seconds": 0.37059640000006766,
+        "candidates": [
+          {
+            "background_spread": 0.07324669511487042,
+            "fine": {
+              "context_fraction": 0.4262731075286865,
+              "context_gain": 0.9793604005821267,
+              "context_pixel_fraction": 0.4414825439453125
+            },
+            "coarse": {
+              "context_fraction": 0.3164157271385193,
+              "context_gain": 0.9499393112092137,
+              "context_pixel_fraction": 0.34033203125
+            }
+          },
+          {
+            "background_spread": 0.07605074828920498,
+            "fine": {
+              "context_fraction": 0.6022353768348694,
+              "context_gain": 0.9601491615008916,
+              "context_pixel_fraction": 0.6008758544921875
+            },
+            "coarse": {
+              "context_fraction": 0.3901538848876953,
+              "context_gain": 0.9331824168491748,
+              "context_pixel_fraction": 0.40228271484375
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "clean_ui": {
+    "summary": {
+      "previous": {
+        "full_vs_cnn": {
+          "n": 30,
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wilcoxon_p": 1.0,
+          "wins": 0,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        },
+        "full_vs_previous": {
+          "n": 30,
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wilcoxon_p": 1.0,
+          "wins": 0,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        }
+      },
+      "context": {
+        "full_vs_cnn": {
+          "n": 30,
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wilcoxon_p": 1.0,
+          "wins": 0,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        },
+        "full_vs_previous": {
+          "n": 30,
+          "mean": 0.0,
+          "std": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "wilcoxon_p": 1.0,
+          "wins": 0,
+          "worst": 0.0,
+          "loss_gt_1db": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "scene": "46146",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 27.45455804913142
+          },
+          "previous": {
+            "full": 27.45455804913142
+          },
+          "context": {
+            "full": 27.45455804913142
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.17618399999992107,
+        "candidates": []
+      },
+      {
+        "scene": "5459",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 120.0
+          },
+          "previous": {
+            "full": 120.0
+          },
+          "context": {
+            "full": 120.0
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.015570300000035786,
+        "candidates": []
+      },
+      {
+        "scene": "56017",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 32.61635270828549
+          },
+          "previous": {
+            "full": 32.61635270828549
+          },
+          "context": {
+            "full": 32.61635270828549
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.01485319999846979,
+        "candidates": []
+      },
+      {
+        "scene": "69818",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 27.836080262683474
+          },
+          "previous": {
+            "full": 27.836080262683474
+          },
+          "context": {
+            "full": 27.836080262683474
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.132563700000901,
+        "candidates": []
+      },
+      {
+        "scene": "13921",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 28.26512621813981
+          },
+          "previous": {
+            "full": 28.26512621813981
+          },
+          "context": {
+            "full": 28.26512621813981
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.14007029999993392,
+        "candidates": []
+      },
+      {
+        "scene": "69845",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 34.327602605760475
+          },
+          "previous": {
+            "full": 34.327602605760475
+          },
+          "context": {
+            "full": 34.327602605760475
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.11717830000088725,
+        "candidates": []
+      },
+      {
+        "scene": "2251",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 30.754426434167257
+          },
+          "previous": {
+            "full": 30.754426434167257
+          },
+          "context": {
+            "full": 30.754426434167257
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.11958360000062385,
+        "candidates": []
+      },
+      {
+        "scene": "60834",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 30.207965124704543
+          },
+          "previous": {
+            "full": 30.207965124704543
+          },
+          "context": {
+            "full": 30.207965124704543
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.1266498999993928,
+        "candidates": []
+      },
+      {
+        "scene": "38714",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 27.836080262683474
+          },
+          "previous": {
+            "full": 27.836080262683474
+          },
+          "context": {
+            "full": 27.836080262683474
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.1196654999985185,
+        "candidates": []
+      },
+      {
+        "scene": "33579",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 34.410388033281826
+          },
+          "previous": {
+            "full": 34.410388033281826
+          },
+          "context": {
+            "full": 34.410388033281826
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.12503260000084992,
+        "candidates": []
+      },
+      {
+        "scene": "22069",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 28.058992008364374
+          },
+          "previous": {
+            "full": 28.058992008364374
+          },
+          "context": {
+            "full": 28.058992008364374
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.1179338000001735,
+        "candidates": []
+      },
+      {
+        "scene": "64656",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 26.58578233772311
+          },
+          "previous": {
+            "full": 26.58578233772311
+          },
+          "context": {
+            "full": 26.58578233772311
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.13903360000040266,
+        "candidates": []
+      },
+      {
+        "scene": "44150",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 28.76571011664791
+          },
+          "previous": {
+            "full": 28.76571011664791
+          },
+          "context": {
+            "full": 28.76571011664791
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.12674599999991187,
+        "candidates": []
+      },
+      {
+        "scene": "47816",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 27.75899488136712
+          },
+          "previous": {
+            "full": 27.75899488136712
+          },
+          "context": {
+            "full": 27.75899488136712
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.010444699999425211,
+        "candidates": []
+      },
+      {
+        "scene": "18558",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 36.592502923324645
+          },
+          "previous": {
+            "full": 36.592502923324645
+          },
+          "context": {
+            "full": 36.592502923324645
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.12124039999980596,
+        "candidates": []
+      },
+      {
+        "scene": "52489",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 29.33180643818137
+          },
+          "previous": {
+            "full": 29.33180643818137
+          },
+          "context": {
+            "full": 29.33180643818137
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.05414489999930083,
+        "candidates": []
+      },
+      {
+        "scene": "24090",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 28.77988419008624
+          },
+          "previous": {
+            "full": 28.77988419008624
+          },
+          "context": {
+            "full": 28.77988419008624
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.00973350000094797,
+        "candidates": []
+      },
+      {
+        "scene": "2317",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 25.6928486219796
+          },
+          "previous": {
+            "full": 25.6928486219796
+          },
+          "context": {
+            "full": 25.6928486219796
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.1192841000010958,
+        "candidates": []
+      },
+      {
+        "scene": "38410",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 29.564611214153523
+          },
+          "previous": {
+            "full": 29.564611214153523
+          },
+          "context": {
+            "full": 29.564611214153523
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.010243100001389394,
+        "candidates": []
+      },
+      {
+        "scene": "17105",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 36.77334575046052
+          },
+          "previous": {
+            "full": 36.77334575046052
+          },
+          "context": {
+            "full": 36.77334575046052
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.14636569999856874,
+        "candidates": []
+      },
+      {
+        "scene": "27594",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 32.18299797929231
+          },
+          "previous": {
+            "full": 32.18299797929231
+          },
+          "context": {
+            "full": 32.18299797929231
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.12429599999995844,
+        "candidates": []
+      },
+      {
+        "scene": "41743",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 29.965935410632607
+          },
+          "previous": {
+            "full": 29.965935410632607
+          },
+          "context": {
+            "full": 29.965935410632607
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.12581440000030852,
+        "candidates": []
+      },
+      {
+        "scene": "52188",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 30.104147893359226
+          },
+          "previous": {
+            "full": 30.104147893359226
+          },
+          "context": {
+            "full": 30.104147893359226
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.016351300000678748,
+        "candidates": []
+      },
+      {
+        "scene": "33932",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 30.99235786094591
+          },
+          "previous": {
+            "full": 30.99235786094591
+          },
+          "context": {
+            "full": 30.99235786094591
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.018375199999354663,
+        "candidates": []
+      },
+      {
+        "scene": "62326",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 31.870116891715412
+          },
+          "previous": {
+            "full": 31.870116891715412
+          },
+          "context": {
+            "full": 31.870116891715412
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.01081499999963853,
+        "candidates": []
+      },
+      {
+        "scene": "17587",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 32.14316667573535
+          },
+          "previous": {
+            "full": 32.14316667573535
+          },
+          "context": {
+            "full": 32.14316667573535
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.010996700000760029,
+        "candidates": []
+      },
+      {
+        "scene": "62722",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 31.363078987289384
+          },
+          "previous": {
+            "full": 31.363078987289384
+          },
+          "context": {
+            "full": 31.363078987289384
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.015183700001216494,
+        "candidates": []
+      },
+      {
+        "scene": "37883",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 26.176919980143932
+          },
+          "previous": {
+            "full": 26.176919980143932
+          },
+          "context": {
+            "full": 26.176919980143932
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.1060224000011658,
+        "candidates": []
+      },
+      {
+        "scene": "10183",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 120.0
+          },
+          "previous": {
+            "full": 120.0
+          },
+          "context": {
+            "full": 120.0
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.00943120000010822,
+        "candidates": []
+      },
+      {
+        "scene": "48269",
+        "box_y_x_size": null,
+        "scores": {
+          "input": {
+            "full": 120.0
+          },
+          "cnn": {
+            "full": 29.763344469903576
+          },
+          "previous": {
+            "full": 29.763344469903576
+          },
+          "context": {
+            "full": 29.763344469903576
+          }
+        },
+        "decisions": {
+          "context": []
+        },
+        "candidate_seconds": 0.009019600000101491,
+        "candidates": []
+      }
+    ]
+  }
+}

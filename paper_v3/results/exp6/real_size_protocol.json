@@ -1,0 +1,49 @@
+{
+  "splits": {
+    "validation": [
+      "0082",
+      "0488",
+      "0192",
+      "0440",
+      "0028",
+      "0076",
+      "0498",
+      "0189",
+      "0066",
+      "0343",
+      "0280",
+      "0104"
+    ],
+    "confirmation": [
+      "0432",
+      "0128",
+      "0327",
+      "0400",
+      "0329",
+      "0222",
+      "0251",
+      "0457",
+      "0451",
+      "0314",
+      "0105",
+      "0277",
+      "0478",
+      "0316",
+      "0271",
+      "0047",
+      "0486",
+      "0202",
+      "0000",
+      "0001",
+      "0002"
+    ]
+  },
+  "sizes": [
+    256,
+    512,
+    1024
+  ],
+  "scored_size": 256,
+  "criterion": "Take smallest native input within 0.05 dB of best validation PSNR. Confirmation requires a positive lower paired scene-bootstrap bound versus 256.",
+  "code": "f7c20291d48648f8ba7ca0329b195653820863f2a872f896b3e50741eedd61c2"
+}

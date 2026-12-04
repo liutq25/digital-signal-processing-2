@@ -1,0 +1,47 @@
+{
+  "measurements_sha256": "214b22ffd3dcf7a7a38f07ffc7ef23883fcb99b7c549271c6818dd45ed300c09",
+  "entry_checks": [
+    {
+      "id": "iphone_3/0038",
+      "applied_cnn": true,
+      "rgb8_sha256": "ab4f68b4138e603e0ea056cc20b1c15c19dd366ca06fda28d48d9ec9cd722110",
+      "psnr": 23.918782126419455
+    },
+    {
+      "id": "iphone_3/0042",
+      "applied_cnn": false,
+      "rgb8_sha256": "c60206e1d1eeeedfd8bb254f41a22fbf35b04bea546fac5fe3cbb45323e1dcd4",
+      "psnr": 20.45587114820544
+    }
+  ],
+  "posthoc_paired_tone_cnn_minus_filter": {
+    "dcid": {
+      "off": {
+        "crops": 89,
+        "gain_gt_020": 64,
+        "loss_gt_020": 4,
+        "mean_delta_db": 1.0403874380435965
+      },
+      "on": {
+        "crops": 7,
+        "gain_gt_020": 6,
+        "loss_gt_020": 0,
+        "mean_delta_db": 1.1227111116236081
+      }
+    },
+    "vdmoire": {
+      "off": {
+        "crops": 75,
+        "gain_gt_020": 0,
+        "loss_gt_020": 18,
+        "mean_delta_db": -0.10907400715854555
+      },
+      "on": {
+        "crops": 1,
+        "gain_gt_020": 0,
+        "loss_gt_020": 0,
+        "mean_delta_db": 0.04938555911682485
+      }
+    }
+  }
+}

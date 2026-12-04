@@ -1,0 +1,97 @@
+{
+  "sources": [
+    {
+      "domain": "bees",
+      "path": "train/bees/522104315_5d3cb2758e.jpg",
+      "sha256": "00b525f5b966fc61525b4877ff9143649111a3637e735522365f3fe26e29aa4d",
+      "dhash": "86d4c61f13a72763"
+    },
+    {
+      "domain": "toolbox",
+      "path": "images/imdata/fabric.png",
+      "sha256": "a41044de24d4e093b0bb51b36c93381ceb300839ac23f654cdb2c5c26e57d80e",
+      "dhash": "e0e0f0d4e0f8d0e0"
+    },
+    {
+      "domain": "bees",
+      "path": "train/bees/2538361678_9da84b77e3.jpg",
+      "sha256": "5123c57ae83db83ddbf26665390f1d997e17bd5c28cb565694b0c3fa8e4b5c0f",
+      "dhash": "fdfffe7e7ede9a9b"
+    },
+    {
+      "domain": "toolbox",
+      "path": "images/imdata/threads.png",
+      "sha256": "cb561dd01dafc257cfd19df73c6d7c4b2fb8d7d2d96ddd3b750bf96b083973b9",
+      "dhash": "c63597998d533167"
+    },
+    {
+      "domain": "bees",
+      "path": "train/bees/537309131_532bfa59ea.jpg",
+      "sha256": "38bf341f6df5f7b4f70b1b7b95b482bf329f68e2255f4971f49a3541e8cc6686",
+      "dhash": "69c08040619180e4"
+    },
+    {
+      "domain": "toolbox",
+      "path": "vision/visiondata/bricks.jpg",
+      "sha256": "5e3f3cdd59685e57e31a0b98490da08c457f7e867f0544e6ef12fa1282d048a4",
+      "dhash": "a05040a040a08050"
+    },
+    {
+      "domain": "bees",
+      "path": "train/bees/446296270_d9e8b93ecf.jpg",
+      "sha256": "a61ee99f4552f3a79e2e7a16b938eb901faea78275712afb97846b9497bf12c3",
+      "dhash": "2f03892161c08058"
+    },
+    {
+      "domain": "toolbox",
+      "path": "vision/visiondata/carpet.jpg",
+      "sha256": "f005b7a15d413ab8291d2a7b4bf06e92d6641b670878811d36c905fa5d5389ec",
+      "dhash": "000010908000002c"
+    },
+    {
+      "domain": "bees",
+      "path": "train/bees/2486746709_c43cec0e42.jpg",
+      "sha256": "9eee960184fe64fa28840a5ab08a51dd6169efd9b385d6a99725a06a282c23ea",
+      "dhash": "c7876761c3c3d1d3"
+    },
+    {
+      "domain": "toolbox",
+      "path": "vision/visiondata/stapleRemover.jpg",
+      "sha256": "7e7927210579d2983c0748fc2aca7078a49ce664736b7abd19129ff63d77e136",
+      "dhash": "201851495917333f"
+    },
+    {
+      "domain": "bees",
+      "path": "train/bees/2227611847_ec72d40403.jpg",
+      "sha256": "ed331763202117218bbb38e8be3a7be344556a917b280ed8a517a24b6dec366c",
+      "dhash": "dfdd5e5f4f4d2d4f"
+    },
+    {
+      "domain": "toolbox",
+      "path": "images/imdata/football.jpg",
+      "sha256": "04a1eb919f68329247a91fb8cd5198a093ed59676cd9054ae1069766ac5c886d",
+      "dhash": "c5797070e1e1e303"
+    }
+  ],
+  "groups": [
+    "plain",
+    "full_texture",
+    "embedded_texture",
+    "mixed",
+    "local",
+    "CF",
+    "CV",
+    "rank2_mixed"
+  ],
+  "patch_size": 128,
+  "constrained_TV": false,
+  "domain": "Each RGB channel is processed separately on the 0..255 scale, then clipped to 0..1. Compare all methods after the same D_511 CourseCNN.",
+  "implementation": "Author v1.2 with graphics and console display calls removed for batch execution. Verify the first channel against the complete original function within 1e-10.",
+  "author_url": "https://members.loria.fr/FSur/software/ARPENOS/",
+  "author_hashes": {
+    "ARPENOS.m": "0f21fbf3e806439d16799e26f4749c0b6fc25f9328281d69314ab875510f5ada",
+    "sym_conv2.m": "d431399d8bd5fd05d6f0b7833e6e3d0de61a0f375c87b47eec0ec209ef84a4d7"
+  },
+  "code": "7d864feba64bae673576a10ef2b64adc2d798270ad20a3e9c169e87c6ecb240c",
+  "exp8_protocol_sha256": "e5b876f3c8f0c26b7fad71d215a230deb9c199c73dbc8682d4a9ec6d025d5e47"
+}

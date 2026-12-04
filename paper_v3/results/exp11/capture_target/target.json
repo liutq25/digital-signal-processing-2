@@ -1,0 +1,182 @@
+{
+  "size": [
+    1920,
+    1080
+  ],
+  "unit": "nonlinear RGB8 code values, assumed sRGB",
+  "fiducial_dictionary": "OpenCV DICT_4X4_50",
+  "marker_boxes_xyxy": {
+    "0": [
+      64,
+      64,
+      172,
+      172
+    ],
+    "1": [
+      1748,
+      64,
+      1856,
+      172
+    ],
+    "2": [
+      1748,
+      908,
+      1856,
+      1016
+    ],
+    "3": [
+      64,
+      908,
+      172,
+      1016
+    ]
+  },
+  "patch_size": 288,
+  "panels": [
+    {
+      "label": "灰度 · 水平变化",
+      "box_xyxy": [
+        350,
+        190,
+        638,
+        478
+      ],
+      "support": "full",
+      "period_px": 16,
+      "wavevector_degrees": 0,
+      "phase_offset_cycles": [
+        0,
+        0,
+        0
+      ],
+      "peak_amplitude_rgb8": [
+        16,
+        16,
+        16
+      ],
+      "printed_pixels": 82944
+    },
+    {
+      "label": "红绿反相 · 斜向",
+      "box_xyxy": [
+        810,
+        190,
+        1098,
+        478
+      ],
+      "support": "full",
+      "period_px": 24,
+      "wavevector_degrees": 45,
+      "phase_offset_cycles": [
+        0,
+        0.5,
+        0
+      ],
+      "peak_amplitude_rgb8": [
+        20,
+        20,
+        0
+      ],
+      "printed_pixels": 82944
+    },
+    {
+      "label": "三色错相 · 垂直变化",
+      "box_xyxy": [
+        1270,
+        190,
+        1558,
+        478
+      ],
+      "support": "full",
+      "period_px": 12,
+      "wavevector_degrees": 90,
+      "phase_offset_cycles": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "peak_amplitude_rgb8": [
+        16,
+        16,
+        16
+      ],
+      "printed_pixels": 82944
+    },
+    {
+      "label": "局部灰度 · 圆内",
+      "box_xyxy": [
+        350,
+        595,
+        638,
+        883
+      ],
+      "support": "circle",
+      "period_px": 8,
+      "wavevector_degrees": 30,
+      "phase_offset_cycles": [
+        0,
+        0,
+        0
+      ],
+      "peak_amplitude_rgb8": [
+        14,
+        14,
+        14
+      ],
+      "printed_pixels": 28968
+    },
+    {
+      "label": "局部三色 · 圆内",
+      "box_xyxy": [
+        810,
+        595,
+        1098,
+        883
+      ],
+      "support": "circle",
+      "period_px": 20,
+      "wavevector_degrees": -30,
+      "phase_offset_cycles": [
+        0,
+        0.3333333333333333,
+        0.6666666666666666
+      ],
+      "peak_amplitude_rgb8": [
+        18,
+        18,
+        18
+      ],
+      "printed_pixels": 28968
+    },
+    {
+      "label": "空白对照",
+      "box_xyxy": [
+        1270,
+        595,
+        1558,
+        883
+      ],
+      "support": "control",
+      "period_px": 16,
+      "wavevector_degrees": 0,
+      "phase_offset_cycles": [
+        0,
+        0,
+        0
+      ],
+      "peak_amplitude_rgb8": [
+        0,
+        0,
+        0
+      ],
+      "printed_pixels": 0
+    }
+  ],
+  "files": {
+    "with_print.png": "187d09f313ba9f9347691f201380d25d55f7a3ad11093378a87490d268e70c4e",
+    "without_print.png": "6221588d0aa6167f0c4638b99d71626270964dd08351ffed7fcf8248761183c2",
+    "print_mask.png": "d0586b7142a753f0923b42c4f35887ddb88504ecd1216e7926d0cf728143c3a3"
+  },
+  "delta_int16_le_sha256": "79c69392a484a85768e81fed50ce8850866798fc15151f847b28bd4ee0b85e00",
+  "acquisition": "Display the two 1920x1080 PNGs at 1:1 screen pixels in turn, keep the phone fixed, lock focus/exposure/white balance. Photograph both with the same settings and record camera, display, distance and pose. Four corner IDs permit alignment; verify local residuals on the screen plane before evaluating. The mask marks intentional support, including zero crossings."
+}

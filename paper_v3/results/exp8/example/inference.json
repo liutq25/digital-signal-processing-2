@@ -1,0 +1,45 @@
+{
+  "method": "cycles",
+  "device": "cuda",
+  "input_format": "PNG",
+  "shape": [
+    256,
+    256,
+    3
+  ],
+  "input_sha256": "d323e0e63e78e3c7546f9ccff52a0dc162ef8ba23a43c9d87819a1afc213bf36",
+  "weight_file": "D_511.pt",
+  "weight_sha256": "8fd680717b55e65c527c0f8984e789dcf8e396a628d6131642149ba7cdf8e7e2",
+  "applied_components": 1,
+  "decision": {
+    "reference_candidates": 0,
+    "branch": "context",
+    "context": {
+      "candidates": [
+        {
+          "background_spread": 0.11503094345299725,
+          "fine": {
+            "context_fraction": 0.8890452980995178,
+            "context_gain": 1.2533630510816582,
+            "context_pixel_fraction": 0.4442901611328125
+          },
+          "coarse": {
+            "context_fraction": 0.4454187750816345,
+            "context_gain": 1.0829518382641352,
+            "context_pixel_fraction": 0.285675048828125
+          }
+        }
+      ],
+      "applied": [
+        true
+      ]
+    },
+    "cross_cycle_scores": [
+      0.9468770434959558
+    ],
+    "cross_cycle_applied": [
+      true
+    ]
+  },
+  "restored_rgb8_sha256": "98ffa4f1c819431464dcb3f7ac185604296655ea62b66f7f54bcd55d8231efc9"
+}

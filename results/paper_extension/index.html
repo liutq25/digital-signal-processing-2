@@ -75,6 +75,12 @@ th{background:#f1f5f9}
 <img src="fig8_moire_boundary_taxonomy.png" alt="分布外实拍莫尔纹边界剖析">
 </div>
 
+<div class="card">
+<h2>9. 科研进阶（方向 2+3）：分块局部弯曲彩纹与闭环复 I/Q PnP-VarPro</h2>
+<p>在不改动冻结协议前提下，新增 <code>curved_local_varpro.py</code>（128×128 重叠分块 Rank-2 + 2D Hann 单位分解）与 <code>pnp_varpro.py</code>（2-DOF 复正交 I/Q 锁相 + 3 步闭环交替 PnP-VarPro）。在 30 张未见 V2 非多项式弯曲场景上，方向 3 闭环 PnP-IQ 相对全局 V2 <b>+0.324 dB</b>（95% CI [+0.272, +0.374]，<b>30/30 全胜</b>；标准 V2 CV 零回归 <b>+0.016 dB</b>），方向 2+3 将强非多项式弯曲检出率从 <b>0/30 提升至 30/30</b>（<b>+1.450 dB</b>，29/30 胜；44 负对照：经典纹理 0/8、Urban 1/6、洁净 V2 1/30，其中 29/30 完全旁路，仅玻璃幕墙 urban_023 1/9 块 -1.93 dB）。</p>
+<img src="fig10_direction23_curved_pnp.png" alt="方向 2+3 分块弯曲彩纹与闭环 PnP-IQ 对照">
+</div>
+
 <p><a href="generalization/summary.json">泛化汇总 JSON</a> · <a href="unet_moire/summary.json">UHDM UNet 汇总 JSON</a> · <a href="audit.json">扩展审计记录</a> · <a href="../moire_strength/index.html">强度匹配拍屏图页</a> · <a href="../cubic/index.html">三阶确认图页</a></p>
 </body>
 </html>

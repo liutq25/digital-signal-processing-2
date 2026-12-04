@@ -1,0 +1,79 @@
+{
+  "ids": {
+    "validation": [
+      "0082",
+      "0488",
+      "0192",
+      "0440",
+      "0028",
+      "0076",
+      "0498",
+      "0189",
+      "0066",
+      "0343",
+      "0280",
+      "0104"
+    ],
+    "confirmation": [
+      "0432",
+      "0128",
+      "0327",
+      "0400",
+      "0329",
+      "0222",
+      "0251",
+      "0457",
+      "0451",
+      "0314",
+      "0105",
+      "0277",
+      "0478",
+      "0316",
+      "0271",
+      "0047",
+      "0486",
+      "0202",
+      "0000",
+      "0001",
+      "0002"
+    ]
+  },
+  "sigma": 4.0,
+  "ridge_relative": 0.02,
+  "bounds": [
+    [
+      -0.2,
+      0.35
+    ],
+    [
+      -0.25,
+      0.55
+    ],
+    [
+      0.0,
+      0.6
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "recipes": {
+    "identity": [],
+    "single": [
+      0,
+      1
+    ],
+    "ensemble": [
+      2,
+      3
+    ],
+    "combined": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "selection": "Leave both crops of each scene out together. Require positive lower 95% paired bound over ESD identity; pick the cheapest passing recipe within 0.02 dB of the best mean. Fallback is identity. Confirm all held-out captures once with frozen coefficients."
+}

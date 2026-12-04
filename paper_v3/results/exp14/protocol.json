@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-04T04:53:44.288331+00:00",
+  "files": {
+    "paper_v3/experiments/exp14_chroma_projection.py": "9ff4bb73fa828b5cf8fbd0375cfa5d329b4259f259e0439e088dbeac99cf46a5",
+    "paper_v3/results/exp13/protocol.json": "55a12c39455e06001c58403f125e01fbdedb88d3a24be418b1996d21f9022603",
+    "paper_v3/results/exp13/controls.json": "215dc7a313180a124d210474f23218aca4f2fbb6dfc62cadd06aee18b1d6da50",
+    "paper_v3/results/exp13/verification.json": "b2e36fa50c0a62aa07168664a7d2e3e6958f2ec95b4344ff2259f96cdcfffc29"
+  },
+  "purpose": "Post-Exp13 diagnostic ablation. Test whether chroma-only learned residuals reduce the texture damage of full RGB corrections. All images have been scored already.",
+  "data": "All 206 captures, same native 512px contexts and 412 central 256px score boxes.",
+  "operation": "For each frozen model residual r=prediction-observed, use P(r)=r-mean_RGB(r). Return clip(observed+P(r)-Gaussian_sigma8(P(r)),0,1). No routing, learned parameters, reference at inference, dataset-dependent setting or coefficient sweep.",
+  "interpretation": "The projection preserves arithmetic RGB mean before clipping, not weighted luminance. Report clipping and both mean errors. Compare CNN and ESDNet separately with their full RGB tone-preserving arms and both chroma controls.",
+  "statistics": "Same Exp12 capture/family/group means and 5000 paired draws. All seven metrics, alignment, prior-round and video-prefix sensitivity. Unadjusted descriptive intervals.",
+  "screen": "A candidate warrants independent confirmation only if its PSNR gain versus input is at least 0.10 dB in each dataset with lower CI>0, texture-PSNR lower CI>=-0.05 dB, SSIM lower CI>=-0.002, and PSNR lower CI versus chroma_s2>0 in each dataset. These are post-Exp13 development criteria, not a held-out success claim. Report all outcomes and do not retune within this experiment."
+}

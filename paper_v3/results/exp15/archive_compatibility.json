@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-04T06:42:13.655450+00:00",
+  "files": {
+    "paper_v3/experiments/exp15_archive_compat.py": "49d2130e9e7f21c67d4e8c9f51b3988a1526378425b95345a848fb7358eacddd",
+    "paper_v3/results/exp15/design.json": "a5ff70496d8468d051e27bf6e80a7ce772c59969ff8883936b74208183417d2c",
+    "data/paired_moire/uhdm/zip-directory.bin": "ca5fdcb387391009a293043a857c43576811a4a83369be8cba673d8073787e81",
+    "paper_v3/experiments/exp10_vdmoire_data.py": "cfb69a853f9aec57c811ad2b9702813b44929b6bea84ed9ff0dc5efbfca37f46",
+    "data/paired_moire/uhdm/selection.json": "151e0c271bec0ec887801dff60d8c831894e295d66ede3529439e010bcbc1df4",
+    "data/uhdm_screen_test/sources.json": "8221e9e57e698c9281ddf72aaa2e9c61ec32b56df455179f7de7809edf1c3576"
+  },
+  "reason": "Python 3.11.15 rejects absolute ZIP64 EOCD offsets in a tail-only BytesIO. The cached directory itself is unchanged. Read it using the existing ArchiveTail wrapper which exposes original absolute archive offsets.",
+  "scope": "Reader compatibility only. All 500 test entries parsed; complete member metadata for 30 prior pairs and CRC/size for three original pairs verified. Candidate, sample ranking, geometry, exclusions, metrics and decision thresholds unchanged. No new sample scored.",
+  "runtime": "For selection only, replace the imported UHDM directory function in memory. The report independently uses this reader and checks this amendment. No frozen source modified."
+}

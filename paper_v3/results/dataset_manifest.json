@@ -1,0 +1,1750 @@
+{
+  "protocol_seed": 20261201,
+  "deduplication": "strict_sha256_and_64bit_dhash_disjointness_between_train_val_and_eval",
+  "counts": {
+    "train_scenes": 120,
+    "val_scenes": 20,
+    "eval_v2_256": 30,
+    "eval_multiscale_1024": 30,
+    "eval_colored_periodic_controls": 3,
+    "total_colored_periodic_pool_found": 3,
+    "real_user_moire_cases": 5
+  },
+  "elapsed_sec": 40.61,
+  "splits": {
+    "train_scenes": [
+      {
+        "id": "trn_000_0013035",
+        "abs_path": "D:/hymenoptera_data/train/ants/0013035.jpg",
+        "width": 768,
+        "height": 512,
+        "sha256": "3238568557b6136ee97388a7ee2737d62fe4f2b1ee554993bff79216341a0951",
+        "dhash": "240427273e307260"
+      },
+      {
+        "id": "trn_001_1030023514_aad5c608f9",
+        "abs_path": "D:/hymenoptera_data/train/ants/1030023514_aad5c608f9.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "cde30d2e1eebc5dc36b73fe9b608dc2f640d2157df83dfe36aa8661caef2845a",
+        "dhash": "bae6c31b5c7470b1"
+      },
+      {
+        "id": "trn_002_1095476100_3906d8afde",
+        "abs_path": "D:/hymenoptera_data/train/ants/1095476100_3906d8afde.jpg",
+        "width": 500,
+        "height": 282,
+        "sha256": "6987a77f6185262ddaf50328ba3e6afc4d63bb1151d296f043bc0ae8260dda69",
+        "dhash": "9b8b1b3b3f7f7f7f"
+      },
+      {
+        "id": "trn_003_1099452230_d1949d3250",
+        "abs_path": "D:/hymenoptera_data/train/ants/1099452230_d1949d3250.jpg",
+        "width": 500,
+        "height": 335,
+        "sha256": "edbdcae6314daba498da9092949f723d64da84273030ee298ec844ba56b32c5e",
+        "dhash": "0f2701088490c4f0"
+      },
+      {
+        "id": "trn_004_116570827_e9c126745d",
+        "abs_path": "D:/hymenoptera_data/train/ants/116570827_e9c126745d.jpg",
+        "width": 500,
+        "height": 348,
+        "sha256": "34808e8fc58eaa6bb975f1d649b23df7e6275d32e4f4575c43a5b3d904862e84",
+        "dhash": "ccd5d1e4465cf0b0"
+      },
+      {
+        "id": "trn_005_1225872729_6f0856588f",
+        "abs_path": "D:/hymenoptera_data/train/ants/1225872729_6f0856588f.jpg",
+        "width": 500,
+        "height": 321,
+        "sha256": "12317d6b525b2a865788c9db09cd4cb584d8878b618e2fca9e9f80aa56d41ce0",
+        "dhash": "fffffff7d3af0f1f"
+      },
+      {
+        "id": "trn_006_1262877379_64fcada201",
+        "abs_path": "D:/hymenoptera_data/train/ants/1262877379_64fcada201.jpg",
+        "width": 500,
+        "height": 500,
+        "sha256": "5fdf4839e46bbc87164a91fb3133f86173b373ac6ec1c789d0584a38db74fe5e",
+        "dhash": "984247030311096b"
+      },
+      {
+        "id": "trn_007_1269756697_0bce92cdab",
+        "abs_path": "D:/hymenoptera_data/train/ants/1269756697_0bce92cdab.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "969de90b007739a4aabb6f36b6e583c5577bff7a91bd5c314c70d022be8d7fc0",
+        "dhash": "8121c9ab233579f8"
+      },
+      {
+        "id": "trn_008_1286984635_5119e80de1",
+        "abs_path": "D:/hymenoptera_data/train/ants/1286984635_5119e80de1.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "85bd3250f30d508e747a93c719b7e92c0b5fa30f168a5351550421711c561d6b",
+        "dhash": "a527338f8696b838"
+      },
+      {
+        "id": "trn_009_132478121_2a430adea2",
+        "abs_path": "D:/hymenoptera_data/train/ants/132478121_2a430adea2.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "b2fff47d304c14ca5a456ac3299b0b535485ef287343b5175b9ae8f2ec1284ff",
+        "dhash": "504e8f8e8f4d1816"
+      },
+      {
+        "id": "trn_010_1360291657_dc248c5eea",
+        "abs_path": "D:/hymenoptera_data/train/ants/1360291657_dc248c5eea.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "f8e3364b6ea6c7389d8f53a59df0db1970b491be6462cc4b6799bbe03609e0e8",
+        "dhash": "f4f466ce989084c4"
+      },
+      {
+        "id": "trn_011_1368913450_e146e2fb6d",
+        "abs_path": "D:/hymenoptera_data/train/ants/1368913450_e146e2fb6d.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "9603b2365fe18a3482dcad0d4f4df65beb3b2c77f00ecca74068ff660c0b0253",
+        "dhash": "7d63030b2713fefc"
+      },
+      {
+        "id": "trn_012_1473187633_63ccaacea6",
+        "abs_path": "D:/hymenoptera_data/train/ants/1473187633_63ccaacea6.jpg",
+        "width": 441,
+        "height": 500,
+        "sha256": "aff55f5644589a66260b1297549566f6c753f865b019909c1f21f7f7cf395b10",
+        "dhash": "868b8b8e0ce4b7c8"
+      },
+      {
+        "id": "trn_013_148715752_302c84f5a4",
+        "abs_path": "D:/hymenoptera_data/train/ants/148715752_302c84f5a4.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "ec1c2145eaa0552f8d1ec986adb99611b0497adaf136d185b49d1d0d1517be5e",
+        "dhash": "f0f0e8f8f8f8f8e4"
+      },
+      {
+        "id": "trn_014_1489674356_09d48dde0a",
+        "abs_path": "D:/hymenoptera_data/train/ants/1489674356_09d48dde0a.jpg",
+        "width": 500,
+        "height": 400,
+        "sha256": "60d3d476d22d7f6e8bbd47395274d126856072b44d06fa72ccfc04748402a723",
+        "dhash": "2c6dc98f8783ac65"
+      },
+      {
+        "id": "trn_015_149244013_c529578289",
+        "abs_path": "D:/hymenoptera_data/train/ants/149244013_c529578289.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "21117e062518dc0f7738216697ce9dcabb77171e70ecafd957d15af06d5845e6",
+        "dhash": "0f0f79f3e383070d"
+      },
+      {
+        "id": "trn_016_150801003_3390b73135",
+        "abs_path": "D:/hymenoptera_data/train/ants/150801003_3390b73135.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "bbdec2bbe8df8b19d7a7a1d4512affe456294ed521d95b5e5dede43fc8e9bd99",
+        "dhash": "b4b4171ecebdae1a"
+      },
+      {
+        "id": "trn_017_150801171_cd86f17ed8",
+        "abs_path": "D:/hymenoptera_data/train/ants/150801171_cd86f17ed8.jpg",
+        "width": 500,
+        "height": 374,
+        "sha256": "0d2b2c9d3ecb7d3f81071c83bd4e95576ac0c58c93d4b84e1cd2971ce67c9c43",
+        "dhash": "7475755537571666"
+      },
+      {
+        "id": "trn_018_154124431_65460430f2",
+        "abs_path": "D:/hymenoptera_data/train/ants/154124431_65460430f2.jpg",
+        "width": 343,
+        "height": 496,
+        "sha256": "b8753fa97bf8243ee1d3a46bf003d62bbc297ed9477ac8fabd76289cd37f50ac",
+        "dhash": "00022707070f4f02"
+      },
+      {
+        "id": "trn_019_162603798_40b51f1654",
+        "abs_path": "D:/hymenoptera_data/train/ants/162603798_40b51f1654.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "3f8b91ef04ac711551a283c92ce65fe65d410eec1bc37b8769c26ad8ed21261d",
+        "dhash": "11193b3f1f0f1b11"
+      },
+      {
+        "id": "trn_020_1660097129_384bf54490",
+        "abs_path": "D:/hymenoptera_data/train/ants/1660097129_384bf54490.jpg",
+        "width": 500,
+        "height": 415,
+        "sha256": "cb6c9fb52dae4a06555f3878bed6b8bfd1ccd089fd639a9ec03bf219da1c9807",
+        "dhash": "e6673777f4fc9c1c"
+      },
+      {
+        "id": "trn_021_167890289_dd5ba923f3",
+        "abs_path": "D:/hymenoptera_data/train/ants/167890289_dd5ba923f3.jpg",
+        "width": 500,
+        "height": 330,
+        "sha256": "185e370601c2bc0e4a689bbf8f85cd1be169bbd63f9692a59a14f8df7684ddd9",
+        "dhash": "e2e267662626e666"
+      },
+      {
+        "id": "trn_022_1693954099_46d4c20605",
+        "abs_path": "D:/hymenoptera_data/train/ants/1693954099_46d4c20605.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "0987a8b36669f38f387b52b24e886f767a4bc6c70a6dc933a039ac754752a406",
+        "dhash": "ecfcfceeee7e7f1b"
+      },
+      {
+        "id": "trn_023_175998972",
+        "abs_path": "D:/hymenoptera_data/train/ants/175998972.jpg",
+        "width": 479,
+        "height": 359,
+        "sha256": "b2c0a29656763b256082cb0109ddf101f3c4f4a80180370c07dffe99741dea55",
+        "dhash": "000507171f0d0800"
+      },
+      {
+        "id": "trn_024_178538489_bec7649292",
+        "abs_path": "D:/hymenoptera_data/train/ants/178538489_bec7649292.jpg",
+        "width": 500,
+        "height": 462,
+        "sha256": "6b6d19183a277aba3a0a4f494e25d7a030452a0817f6f8a9168de4758fb9e661",
+        "dhash": "544131b3088c1bb7"
+      },
+      {
+        "id": "trn_025_1804095607_0341701e1c",
+        "abs_path": "D:/hymenoptera_data/train/ants/1804095607_0341701e1c.jpg",
+        "width": 500,
+        "height": 314,
+        "sha256": "f64c52368d4daf7e0b4c99c4db2dbe73ebba0d806befe4f238d800875d367f55",
+        "dhash": "bcb83c1e1f5d7d6c"
+      },
+      {
+        "id": "trn_026_1808777855_2a895621d7",
+        "abs_path": "D:/hymenoptera_data/train/ants/1808777855_2a895621d7.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "49d2b778efa8b00a617610396080f2be31a7e457de3df536ba9803ed91cf17cd",
+        "dhash": "83435461200031e3"
+      },
+      {
+        "id": "trn_027_188552436_605cc9b36b",
+        "abs_path": "D:/hymenoptera_data/train/ants/188552436_605cc9b36b.jpg",
+        "width": 500,
+        "height": 361,
+        "sha256": "10dda2c31eeb13eacc2d686f1824b7a997abde79bfa93f849a34deea86796628",
+        "dhash": "2c090393cbd95919"
+      },
+      {
+        "id": "trn_028_1917341202_d00a7f9af5",
+        "abs_path": "D:/hymenoptera_data/train/ants/1917341202_d00a7f9af5.jpg",
+        "width": 500,
+        "height": 423,
+        "sha256": "f961d7672c2afe281f66e683c8a6c582b23fa0e949024a4a5f5407647227971f",
+        "dhash": "1c1c3170dbd23331"
+      },
+      {
+        "id": "trn_029_1924473702_daa9aacdbe",
+        "abs_path": "D:/hymenoptera_data/train/ants/1924473702_daa9aacdbe.jpg",
+        "width": 500,
+        "height": 400,
+        "sha256": "6512a5c17e269e4e808ef97c414cc6469f141188c4d690bceb8704961fd87fa8",
+        "dhash": "c7e4e0e2f2f6bc1c"
+      },
+      {
+        "id": "trn_030_196057951_63bf063b92",
+        "abs_path": "D:/hymenoptera_data/train/ants/196057951_63bf063b92.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "1168f31ecea4c23fadde631665c548ff583fb554598bf78f5e801936b7907189",
+        "dhash": "3c3e7c6ccc8c0d81"
+      },
+      {
+        "id": "trn_031_196757565_326437f5fe",
+        "abs_path": "D:/hymenoptera_data/train/ants/196757565_326437f5fe.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "94069f43693848d5e87cffc02e20b326aaf2df3161cf4c8071b80cf1dcbd8fa9",
+        "dhash": "ae76d69c0d648e9e"
+      },
+      {
+        "id": "trn_032_201558278_fe4caecc76",
+        "abs_path": "D:/hymenoptera_data/train/ants/201558278_fe4caecc76.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "43915c97805589f57be380f6862e0576bb0a678469840ac6914b32d6e2bb2d82",
+        "dhash": "9f93c1e0f0787e7f"
+      },
+      {
+        "id": "trn_033_201790779_527f4c0168",
+        "abs_path": "D:/hymenoptera_data/train/ants/201790779_527f4c0168.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "729dada3d64da9567c1614dd470c0c71dadd7c38318b8de473fbae31115e7e7e",
+        "dhash": "d9d89e333131f1f0"
+      },
+      {
+        "id": "trn_034_207947948_3ab29d7207",
+        "abs_path": "D:/hymenoptera_data/train/ants/207947948_3ab29d7207.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "00122cf8a45b29aecadd67aaa51f50616592eff39ac07d72d531ab6957022967",
+        "dhash": "7d61a3834e7e0e67"
+      },
+      {
+        "id": "trn_035_20935278_9190345f6b",
+        "abs_path": "D:/hymenoptera_data/train/ants/20935278_9190345f6b.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "59eb80a7dc1231a64c4c2134d83ff65698b41145fb01c72cf77e836f566a4015",
+        "dhash": "7e3c38397c6c60f0"
+      },
+      {
+        "id": "trn_036_224655713_3956f7d39a",
+        "abs_path": "D:/hymenoptera_data/train/ants/224655713_3956f7d39a.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "faa92d1b724cd519ff9ad9593b2f6c4f5d4091881200232448225f60dc8bf5a2",
+        "dhash": "faf29cdc4ab61c89"
+      },
+      {
+        "id": "trn_037_2265824718_2c96f485da",
+        "abs_path": "D:/hymenoptera_data/train/ants/2265824718_2c96f485da.jpg",
+        "width": 500,
+        "height": 409,
+        "sha256": "0536b659209dbe1c4108916ed986d2b39efb1562cfa4a4752b6160e7016d665a",
+        "dhash": "674f0f0743637131"
+      },
+      {
+        "id": "trn_038_2265825502_fff99cfd2d",
+        "abs_path": "D:/hymenoptera_data/train/ants/2265825502_fff99cfd2d.jpg",
+        "width": 500,
+        "height": 409,
+        "sha256": "77aa705e6bf3a27fdda1cb03fbc33ed24683ed71e4c5145e01058b50a660efd5",
+        "dhash": "071f1d1f0f0f0f37"
+      },
+      {
+        "id": "trn_039_226951206_d6bf946504",
+        "abs_path": "D:/hymenoptera_data/train/ants/226951206_d6bf946504.jpg",
+        "width": 500,
+        "height": 434,
+        "sha256": "c500f73879a3165a91af0d136fbc8f1b2873325e320c14d9ac1af7313550f130",
+        "dhash": "c48e8e8e98ceeece"
+      },
+      {
+        "id": "trn_040_2278278459_6b99605e50",
+        "abs_path": "D:/hymenoptera_data/train/ants/2278278459_6b99605e50.jpg",
+        "width": 500,
+        "height": 334,
+        "sha256": "024e16bfbae3be46850fc9a7e2fb5ede97f62ca2fa8c15327b309e2f9057e80e",
+        "dhash": "0e2f8787c7e3f179"
+      },
+      {
+        "id": "trn_041_2288450226_a6e96e8fdf",
+        "abs_path": "D:/hymenoptera_data/train/ants/2288450226_a6e96e8fdf.jpg",
+        "width": 500,
+        "height": 500,
+        "sha256": "46838f0c697e49c20f2d21751539d297c22f783f180e4609fd7021dc97c045b0",
+        "dhash": "f8362e8e98999cfc"
+      },
+      {
+        "id": "trn_042_2288481644_83ff7e4572",
+        "abs_path": "D:/hymenoptera_data/train/ants/2288481644_83ff7e4572.jpg",
+        "width": 500,
+        "height": 500,
+        "sha256": "85e5704ab196de4b64917e920c0a4c9f0d816fdcc3a24c7dab780541a76a8286",
+        "dhash": "0380c0ccc4e3f97c"
+      },
+      {
+        "id": "trn_043_2292213964_ca51ce4bef",
+        "abs_path": "D:/hymenoptera_data/train/ants/2292213964_ca51ce4bef.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "a479b7186ccf4e11aafaa120d478f70d3e9c0a18c25ddfe154ac0be41ce5e296",
+        "dhash": "fcffffae2f1f13f9"
+      },
+      {
+        "id": "trn_044_24335309_c5ea483bb8",
+        "abs_path": "D:/hymenoptera_data/train/ants/24335309_c5ea483bb8.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "ebbd37366cc7fba1ccd88b97aa62bbc645b1b2833bd5e277cdb4046d051eb2df",
+        "dhash": "e7c7c7ec7ce889c1"
+      },
+      {
+        "id": "trn_045_245647475_9523dfd13e",
+        "abs_path": "D:/hymenoptera_data/train/ants/245647475_9523dfd13e.jpg",
+        "width": 500,
+        "height": 325,
+        "sha256": "2dd85dd03ec840fa3abf22404ca085c2969f6c17f9017ba11cae00221ccb4597",
+        "dhash": "f0f0f0f0f0f0f0f0"
+      },
+      {
+        "id": "trn_046_255434217_1b2b3fe0a4",
+        "abs_path": "D:/hymenoptera_data/train/ants/255434217_1b2b3fe0a4.jpg",
+        "width": 500,
+        "height": 357,
+        "sha256": "455dadda93737276211715a9ab6dd3885d49ab956be0681167aaf72617badb8d",
+        "dhash": "e3e1f1f4e3e3e3e3"
+      },
+      {
+        "id": "trn_047_258217966_d9d90d18d3",
+        "abs_path": "D:/hymenoptera_data/train/ants/258217966_d9d90d18d3.jpg",
+        "width": 357,
+        "height": 500,
+        "sha256": "e16983e22b73da861e3048f43bad06413b2c694f84d3eaa7293caf60460f3b6b",
+        "dhash": "c48c8d19b46353e2"
+      },
+      {
+        "id": "trn_048_275429470_b2d7d9290b",
+        "abs_path": "D:/hymenoptera_data/train/ants/275429470_b2d7d9290b.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "8b34505595cdc2cd6b3def43ff9538e4fee4a5cba2796e7eef4e2a7f181eeeda",
+        "dhash": "c2a0214244534606"
+      },
+      {
+        "id": "trn_049_28847243_e79fe052cd",
+        "abs_path": "D:/hymenoptera_data/train/ants/28847243_e79fe052cd.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "2a8607d96383d06e9fbdee4aada22bf2ca2464e0befb1419600b69884fc3479e",
+        "dhash": "ac6c7166c3a92918"
+      },
+      {
+        "id": "trn_050_318052216_84dff3f98a",
+        "abs_path": "D:/hymenoptera_data/train/ants/318052216_84dff3f98a.jpg",
+        "width": 375,
+        "height": 500,
+        "sha256": "b9d0841df8662d368a7370e0101705251f85c2578f8b59713b7c53b338988b14",
+        "dhash": "f3b3e62633b179f8"
+      },
+      {
+        "id": "trn_051_334167043_cbd1adaeb9",
+        "abs_path": "D:/hymenoptera_data/train/ants/334167043_cbd1adaeb9.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "48c588df08fb649826f57a3dec8fa4c77001c19abe3b431d3a35732d18022612",
+        "dhash": "2761f40c565c78c3"
+      },
+      {
+        "id": "trn_052_339670531_94b75ae47a",
+        "abs_path": "D:/hymenoptera_data/train/ants/339670531_94b75ae47a.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "69977536445124deff5e4d629ea672220d31eea647217bfaf45327f65871aae9",
+        "dhash": "376b6b39393c1f0d"
+      },
+      {
+        "id": "trn_053_342438950_a3da61deab",
+        "abs_path": "D:/hymenoptera_data/train/ants/342438950_a3da61deab.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "043fafcb391194d4cd3a003e2748cf507062521c896452dfdcfd8be515b839d5",
+        "dhash": "7e3371f078c34242"
+      },
+      {
+        "id": "trn_054_36439863_0bec9f554f",
+        "abs_path": "D:/hymenoptera_data/train/ants/36439863_0bec9f554f.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "bdbfa86e686704982d6fe1fabceff7061f0faf104b09fe14bc1d35527f1d2c42",
+        "dhash": "00000008c8c00308"
+      },
+      {
+        "id": "trn_055_374435068_7eee412ec4",
+        "abs_path": "D:/hymenoptera_data/train/ants/374435068_7eee412ec4.jpg",
+        "width": 399,
+        "height": 500,
+        "sha256": "e56f0e367be88e2edbf5978d1ed1f5225405faf950079257db84c6ff5af730a7",
+        "dhash": "93c38c0dc7d38383"
+      },
+      {
+        "id": "trn_056_382971067_0bfd33afe0",
+        "abs_path": "D:/hymenoptera_data/train/ants/382971067_0bfd33afe0.jpg",
+        "width": 488,
+        "height": 500,
+        "sha256": "12deccb1dc2bd3ddd607adc276631fd78915a425428cd0ff4339d8b9fd0ec545",
+        "dhash": "1f1f1f1f1f8f0f1b"
+      },
+      {
+        "id": "trn_057_384191229_5779cf591b",
+        "abs_path": "D:/hymenoptera_data/train/ants/384191229_5779cf591b.jpg",
+        "width": 500,
+        "height": 358,
+        "sha256": "ced15df636ac35f8336c5b7b7634f538c27e0da71dd28e38c35cc0a7407d1145",
+        "dhash": "5f4f332f2b0b3b19"
+      },
+      {
+        "id": "trn_058_386190770_672743c9a7",
+        "abs_path": "D:/hymenoptera_data/train/ants/386190770_672743c9a7.jpg",
+        "width": 500,
+        "height": 384,
+        "sha256": "a8e9d17bdf5734984560c9423a594219b7d674bd81cd402d49f93c5c2a9e6c94",
+        "dhash": "4f6b2727070f0f4d"
+      },
+      {
+        "id": "trn_059_392382602_1b7bed32fa",
+        "abs_path": "D:/hymenoptera_data/train/ants/392382602_1b7bed32fa.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "e4d19281442f8d7e21c4520dcdeea1ce6953b627df50767c130b245f6d614765",
+        "dhash": "909048b0b4989418"
+      },
+      {
+        "id": "trn_060_403746349_71384f5b58",
+        "abs_path": "D:/hymenoptera_data/train/ants/403746349_71384f5b58.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "96cf465cb5309bc15426e78933d76a8c3bd938f3ab9e31f4539dc0099620e0b7",
+        "dhash": "0402042c4c9edbfa"
+      },
+      {
+        "id": "trn_061_408393566_b5b694119b",
+        "abs_path": "D:/hymenoptera_data/train/ants/408393566_b5b694119b.jpg",
+        "width": 500,
+        "height": 356,
+        "sha256": "1ea7b663b61145a5ed7c57c19a46b07cfb66f983b299516b0860a890f6ac4a6f",
+        "dhash": "5507070f05010f0b"
+      },
+      {
+        "id": "trn_062_424119020_6d57481dab",
+        "abs_path": "D:/hymenoptera_data/train/ants/424119020_6d57481dab.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "b04fd7f3e4dcf75b58279c5f886586ec1f97b56c229a7fb5a0346c1237498d81",
+        "dhash": "6160c0d0d8d0c82b"
+      },
+      {
+        "id": "trn_063_424873399_47658a91fb",
+        "abs_path": "D:/hymenoptera_data/train/ants/424873399_47658a91fb.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "249754d214ac2a39ea5cd9cfa1d053a0be1d606892245bda3b3cbdb7ff65b027",
+        "dhash": "795b1f1b0f16928e"
+      },
+      {
+        "id": "trn_064_450057712_771b3bfc91",
+        "abs_path": "D:/hymenoptera_data/train/ants/450057712_771b3bfc91.jpg",
+        "width": 500,
+        "height": 407,
+        "sha256": "cd6ef27e922861a0d805fadca227050ee6dc348d3cb75b8df8210701bd9b2926",
+        "dhash": "f458450d8c8c1ccf"
+      },
+      {
+        "id": "trn_065_45472593_bfd624f8dc",
+        "abs_path": "D:/hymenoptera_data/train/ants/45472593_bfd624f8dc.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "f176f471c1c8a1078c709e1f3c1355ce4040577b161d087039c948ff91814f91",
+        "dhash": "e0a4a4888cd86823"
+      },
+      {
+        "id": "trn_066_459694881_ac657d3187",
+        "abs_path": "D:/hymenoptera_data/train/ants/459694881_ac657d3187.jpg",
+        "width": 500,
+        "height": 374,
+        "sha256": "124936da4c11eaa2b77b46caef4cb4cf2100456bd55e93208d1012cff20191cb",
+        "dhash": "e7aacccc8c8dcccc"
+      },
+      {
+        "id": "trn_067_460372577_f2f6a8c9fc",
+        "abs_path": "D:/hymenoptera_data/train/ants/460372577_f2f6a8c9fc.jpg",
+        "width": 500,
+        "height": 407,
+        "sha256": "6d18f71e5cd717ce1947141a2e79ee16d29f2dfb98c1a4216e2a8c7a1aa12cba",
+        "dhash": "85e9ebc645eb9898"
+      },
+      {
+        "id": "trn_068_460874319_0a45ab4d05",
+        "abs_path": "D:/hymenoptera_data/train/ants/460874319_0a45ab4d05.jpg",
+        "width": 500,
+        "height": 444,
+        "sha256": "c0b1c5246de4697ecc857209099b11d8557f3b6c95da14160e8a532d242d6872",
+        "dhash": "476cc4c52f252da5"
+      },
+      {
+        "id": "trn_069_466430434_4000737de9",
+        "abs_path": "D:/hymenoptera_data/train/ants/466430434_4000737de9.jpg",
+        "width": 500,
+        "height": 374,
+        "sha256": "e7419fb8adb405ea1879ee97e8c5c3aa9ee0e93adaaccd5fd790a98fcf6ddec9",
+        "dhash": "67e363e361606be3"
+      },
+      {
+        "id": "trn_070_470127037_513711fd21",
+        "abs_path": "D:/hymenoptera_data/train/ants/470127037_513711fd21.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "6411202cf275eeb4efc76c396b85287067a1504e0750bf3454667edd0d238d2b",
+        "dhash": "8189292536a41f9f"
+      },
+      {
+        "id": "trn_071_474806473_ca6caab245",
+        "abs_path": "D:/hymenoptera_data/train/ants/474806473_ca6caab245.jpg",
+        "width": 333,
+        "height": 500,
+        "sha256": "e6eb7768e6455ba610f96fd45643f19c4a37396aaa53b753ef67ece41b64c990",
+        "dhash": "b7b76f6e652576df"
+      },
+      {
+        "id": "trn_072_475961153_b8c13fd405",
+        "abs_path": "D:/hymenoptera_data/train/ants/475961153_b8c13fd405.jpg",
+        "width": 333,
+        "height": 500,
+        "sha256": "ef5da0fe6e3c54399d181d7ce9f9eb3f22af1d8e0ddc2abec7f3f7d2f177f65d",
+        "dhash": "dc3c6cb796924b6b"
+      },
+      {
+        "id": "trn_073_484293231_e53cfc0c89",
+        "abs_path": "D:/hymenoptera_data/train/ants/484293231_e53cfc0c89.jpg",
+        "width": 500,
+        "height": 397,
+        "sha256": "e4d093de320982690108bb8800a6c2a305af3d7078ecebf521ac6891c824c941",
+        "dhash": "0ba7171b8eca6b31"
+      },
+      {
+        "id": "trn_074_49375974_e28ba6f17e",
+        "abs_path": "D:/hymenoptera_data/train/ants/49375974_e28ba6f17e.jpg",
+        "width": 500,
+        "height": 313,
+        "sha256": "531140e98cace602dc1c2fab61e11990e8cdb001e63a131e69a4ded355dc369d",
+        "dhash": "4086f21ffeecf8f0"
+      },
+      {
+        "id": "trn_075_506249802_207cd979b4",
+        "abs_path": "D:/hymenoptera_data/train/ants/506249802_207cd979b4.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "3a293253e7177058a90036844da977a348899f01964f2be644c7e6627415816f",
+        "dhash": "607a3a3e0e032263"
+      },
+      {
+        "id": "trn_076_506249836_717b73f540",
+        "abs_path": "D:/hymenoptera_data/train/ants/506249836_717b73f540.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "fee567a3c8696ebd3b5a79d56f7d51dade20e9b10bebceaa8fbfb321b757b99d",
+        "dhash": "1b17574e0b0c3a96"
+      },
+      {
+        "id": "trn_077_512164029_c0a66b8498",
+        "abs_path": "D:/hymenoptera_data/train/ants/512164029_c0a66b8498.jpg",
+        "width": 500,
+        "height": 339,
+        "sha256": "8429ddbd89986a61765d5f8fbf884a03caaa61c87f652a8b7dda2f96fd7f0c0f",
+        "dhash": "7e7c9c9c9cb6a383"
+      },
+      {
+        "id": "trn_078_512863248_43c8ce579b",
+        "abs_path": "D:/hymenoptera_data/train/ants/512863248_43c8ce579b.jpg",
+        "width": 500,
+        "height": 400,
+        "sha256": "d618a21026ebea84e8694537bcea802e63c91b34a8f49888120e6c8526a58cab",
+        "dhash": "99d898891939783c"
+      },
+      {
+        "id": "trn_079_518773929_734dbc5ff4",
+        "abs_path": "D:/hymenoptera_data/train/ants/518773929_734dbc5ff4.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "40b8ab871b7a356cdf659010d66a3264abcc9fdba57f035547aff05e14985ed3",
+        "dhash": "c3c1e1e9e0e0e0e0"
+      },
+      {
+        "id": "trn_080_522163566_fec115ca66",
+        "abs_path": "D:/hymenoptera_data/train/ants/522163566_fec115ca66.jpg",
+        "width": 500,
+        "height": 332,
+        "sha256": "071cae789ba02d4e67fc3f85c7d4f180610f5ffa54b27aa82bed9974632bf05d",
+        "dhash": "c52c29232c1293d3"
+      },
+      {
+        "id": "trn_081_522415432_2218f34bf8",
+        "abs_path": "D:/hymenoptera_data/train/ants/522415432_2218f34bf8.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "982d26b11b0e36b7caa04655d271c1faadb4c811305edcb708303f0b654ee373",
+        "dhash": "767e72eececec8c0"
+      },
+      {
+        "id": "trn_082_531979952_bde12b3bc0",
+        "abs_path": "D:/hymenoptera_data/train/ants/531979952_bde12b3bc0.jpg",
+        "width": 417,
+        "height": 500,
+        "sha256": "8e74f7f99ee5f9ad5983427d6f4c79ea6fbf88ec956681f97c0b1904bd8bc972",
+        "dhash": "969e99d293979707"
+      },
+      {
+        "id": "trn_083_533848102_70a85ad6dd",
+        "abs_path": "D:/hymenoptera_data/train/ants/533848102_70a85ad6dd.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "6f655e4121c0f2988c66570551d77d0205b8e0c8918f6ef4acc906a756a69efa",
+        "dhash": "c2c8ccccccc8d8c5"
+      },
+      {
+        "id": "trn_084_540889389_48bb588b21",
+        "abs_path": "D:/hymenoptera_data/train/ants/540889389_48bb588b21.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "ea664001b5ca2c21143486e0c998eb47a19fb9e909129b234e7ee3a8ce1c1196",
+        "dhash": "6b1a1e0a02010909"
+      },
+      {
+        "id": "trn_085_541630764_dbd285d63c",
+        "abs_path": "D:/hymenoptera_data/train/ants/541630764_dbd285d63c.jpg",
+        "width": 500,
+        "height": 402,
+        "sha256": "4ab7e98cb997781d979ea7817da399772c06c0f9dba5e7a3f937491b65f4b5b5",
+        "dhash": "b3376fcbebe2caca"
+      },
+      {
+        "id": "trn_086_543417860_b14237f569",
+        "abs_path": "D:/hymenoptera_data/train/ants/543417860_b14237f569.jpg",
+        "width": 500,
+        "height": 432,
+        "sha256": "f0a6a5c26704abdad963c4947ee715c7ba02da909671853d1f8e2edb480d299b",
+        "dhash": "1634370706c7c746"
+      },
+      {
+        "id": "trn_087_560966032_988f4d7bc4",
+        "abs_path": "D:/hymenoptera_data/train/ants/560966032_988f4d7bc4.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "015ce1515ec80ddc65440fb6924f5d9f01314ef133f962c6a87a8d97c95b2294",
+        "dhash": "d231b13323436e5c"
+      },
+      {
+        "id": "trn_088_5650366_e22b7e1065",
+        "abs_path": "D:/hymenoptera_data/train/ants/5650366_e22b7e1065.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "5679e698775373bf28f3025d0bf2d66aff0a2c3d3c6eedee97a3a0ef2f17b5cd",
+        "dhash": "8004040c06040703"
+      },
+      {
+        "id": "trn_089_6240329_72c01e663e",
+        "abs_path": "D:/hymenoptera_data/train/ants/6240329_72c01e663e.jpg",
+        "width": 500,
+        "height": 369,
+        "sha256": "aaab945b1e116f687cb48fb156416c0e7315b49886199ebcfdd89aad7d31fcb0",
+        "dhash": "97d9d8cc2ea66beb"
+      },
+      {
+        "id": "trn_090_649026570_e58656104b",
+        "abs_path": "D:/hymenoptera_data/train/ants/649026570_e58656104b.jpg",
+        "width": 500,
+        "height": 369,
+        "sha256": "174984b1066c20e6e076b9317ccfd5f6429478c8e013f6da8cc381f83fd1f9d2",
+        "dhash": "f3f3a71f3e1b0f06"
+      },
+      {
+        "id": "trn_091_67270775_e9fdf77e9d",
+        "abs_path": "D:/hymenoptera_data/train/ants/67270775_e9fdf77e9d.jpg",
+        "width": 500,
+        "height": 500,
+        "sha256": "ce7c33d97dafcf7eb1b07d5164f4caec39e7977bedbbe82ee3006018ba18d4c4",
+        "dhash": "88f0f0cccc66f0d8"
+      },
+      {
+        "id": "trn_092_6743948_2b8c096dda",
+        "abs_path": "D:/hymenoptera_data/train/ants/6743948_2b8c096dda.jpg",
+        "width": 375,
+        "height": 500,
+        "sha256": "46d861baac4e7aec35f8d0a0b65859e017f0435dd95226b831e4b6fb287ead10",
+        "dhash": "e6b45383073e3f47"
+      },
+      {
+        "id": "trn_093_684133190_35b62c0c1d",
+        "abs_path": "D:/hymenoptera_data/train/ants/684133190_35b62c0c1d.jpg",
+        "width": 500,
+        "height": 328,
+        "sha256": "dae108635438f6863d330b039dea6dc735aa19c07b3082df54753b5356e74a3d",
+        "dhash": "0000020c1c38e6e7"
+      },
+      {
+        "id": "trn_094_69639610_95e0de17aa",
+        "abs_path": "D:/hymenoptera_data/train/ants/69639610_95e0de17aa.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "3daa8f8742c09ff02473d8f83c1fb2f2df7395ba25e6f3506a90a59016a2c2bc",
+        "dhash": "7d7f5e1f1f3f3f7e"
+      },
+      {
+        "id": "trn_095_707895295_009cf23188",
+        "abs_path": "D:/hymenoptera_data/train/ants/707895295_009cf23188.jpg",
+        "width": 500,
+        "height": 366,
+        "sha256": "b7bb6ab3cd7e2ea4082dc3cfe9b30f37956a426136618f3231bc735c80582279",
+        "dhash": "0f0f17078e850121"
+      },
+      {
+        "id": "trn_096_7759525_1363d24e88",
+        "abs_path": "D:/hymenoptera_data/train/ants/7759525_1363d24e88.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "eded8e83741bc350ac7567e4e0a4d4e6d599ff7a07957be10407696145f79127",
+        "dhash": "e8e8e6e66e1c3838"
+      },
+      {
+        "id": "trn_097_795000156_a9900a4a71",
+        "abs_path": "D:/hymenoptera_data/train/ants/795000156_a9900a4a71.jpg",
+        "width": 375,
+        "height": 500,
+        "sha256": "8b9c5867041405b275fed08361ae30b24b929430f21e63bd5fe2f566374285d9",
+        "dhash": "eec9ce66f3333630"
+      },
+      {
+        "id": "trn_098_822537660_caf4ba5514",
+        "abs_path": "D:/hymenoptera_data/train/ants/822537660_caf4ba5514.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "a26692100cd72d1a9fb0db37dae59773ac437264f73728787804188c6e70ee2c",
+        "dhash": "c8ccccccdccfdedc"
+      },
+      {
+        "id": "trn_099_82852639_52b7f7f5e3",
+        "abs_path": "D:/hymenoptera_data/train/ants/82852639_52b7f7f5e3.jpg",
+        "width": 415,
+        "height": 500,
+        "sha256": "9a3944b870e3ecf30a9787970717ff014f191840e0e9a956bc1d3e71470e1278",
+        "dhash": "3a7e3e3e1e3f3fbf"
+      },
+      {
+        "id": "trn_100_841049277_b28e58ad05",
+        "abs_path": "D:/hymenoptera_data/train/ants/841049277_b28e58ad05.jpg",
+        "width": 360,
+        "height": 270,
+        "sha256": "aa83ba3fbabc89ae15ae1528e3e4bebe3e788b9200d26c6e9a6e095e9a71d16b",
+        "dhash": "1cb8903096829090"
+      },
+      {
+        "id": "trn_101_886401651_f878e888cd",
+        "abs_path": "D:/hymenoptera_data/train/ants/886401651_f878e888cd.jpg",
+        "width": 500,
+        "height": 372,
+        "sha256": "fb77cca0e33c8834f6e5b7417e02d5af56f75414fdc23667414da5b1356eccf5",
+        "dhash": "8f8fcfab179f3328"
+      },
+      {
+        "id": "trn_102_892108839_f1aad4ca46",
+        "abs_path": "D:/hymenoptera_data/train/ants/892108839_f1aad4ca46.jpg",
+        "width": 375,
+        "height": 500,
+        "sha256": "6a1be285a4f758ccacd32124f7dbec8cc102015becf0886c470b3fdc43e54265",
+        "dhash": "3ed3f2ede9e2e2b8"
+      },
+      {
+        "id": "trn_103_938946700_ca1c669085",
+        "abs_path": "D:/hymenoptera_data/train/ants/938946700_ca1c669085.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "fb5d7f4a2e3fabb09649c71cc77ff0db926273384d5d233cbecbfc193c47b601",
+        "dhash": "626363b1b0b8b8dc"
+      },
+      {
+        "id": "trn_104_957233405_25c1d1187b",
+        "abs_path": "D:/hymenoptera_data/train/ants/957233405_25c1d1187b.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "2798c8d79c1816dfaf55b11546468752cdaed6eff42b12092cf5aeb7d09f2f81",
+        "dhash": "eaf1bb0b0f7f66e6"
+      },
+      {
+        "id": "trn_105_9715481_b3cb4114ff",
+        "abs_path": "D:/hymenoptera_data/train/ants/9715481_b3cb4114ff.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "037eb509996da60ed9d94250a888be56cdf2d575e3351cd517acff410b6c7b92",
+        "dhash": "dc1d1cb2a30303c7"
+      },
+      {
+        "id": "trn_106_998118368_6ac1d91f81",
+        "abs_path": "D:/hymenoptera_data/train/ants/998118368_6ac1d91f81.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "2f64150b41950d915a603a7ebc2bc03e9c128b252933a7c158e086438a0a6c00",
+        "dhash": "82bbbaf9e18383a7"
+      },
+      {
+        "id": "trn_107_kurokusa",
+        "abs_path": "D:/hymenoptera_data/train/ants/kurokusa.jpg",
+        "width": 300,
+        "height": 256,
+        "sha256": "d756cc80d5c79ad24750e562e13ed03e95d0b9537dc5e2778806c9e25e4ef866",
+        "dhash": "323a3c3838190141"
+      },
+      {
+        "id": "trn_108_MehdiabadiAnt2_600",
+        "abs_path": "D:/hymenoptera_data/train/ants/MehdiabadiAnt2_600.jpg",
+        "width": 600,
+        "height": 445,
+        "sha256": "f224c32a3f98211572cf92392d411c1cb71cb19f93325e48664e862e8f9c1fd5",
+        "dhash": "981931351dcdc6c4"
+      },
+      {
+        "id": "trn_109_Nepenthes_rafflesiana_ant",
+        "abs_path": "D:/hymenoptera_data/train/ants/Nepenthes_rafflesiana_ant.jpg",
+        "width": 1488,
+        "height": 1984,
+        "sha256": "f6f365f9ff5374e16c1edafb8bd0682c5dbb44318d619a596ab45a881343401d",
+        "dhash": "d0d8fac8c355e46f"
+      },
+      {
+        "id": "trn_110_swiss-army-ant",
+        "abs_path": "D:/hymenoptera_data/train/ants/swiss-army-ant.jpg",
+        "width": 280,
+        "height": 261,
+        "sha256": "a8ca6dbf13be7eb54b4e20409d31020000fc8f84c9765c313fb98556cc249149",
+        "dhash": "e0ec7ecd5cf0c000"
+      },
+      {
+        "id": "trn_111_termite-vs-ant",
+        "abs_path": "D:/hymenoptera_data/train/ants/termite-vs-ant.jpg",
+        "width": 400,
+        "height": 323,
+        "sha256": "0ef7fd28d61143501a7f0df1be65320981eedb957982803a868a67851d4ed21e",
+        "dhash": "969399dc988ccc98"
+      },
+      {
+        "id": "trn_112_VietnameseAntMimicSpider",
+        "abs_path": "D:/hymenoptera_data/train/ants/VietnameseAntMimicSpider.jpg",
+        "width": 646,
+        "height": 705,
+        "sha256": "d5e5fec4850d25de2d630c8a6d56506c7909e7009c6d9c7ab378a385c6f8bb20",
+        "dhash": "190d8b0b072713e7"
+      },
+      {
+        "id": "trn_113_1092977343_cb42b38d62",
+        "abs_path": "D:/hymenoptera_data/train/bees/1092977343_cb42b38d62.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "42c1c35173af40865b2835f708e1b24585d8bb355348c39ebbbd5d071efad986",
+        "dhash": "8e878f4f2e3e3871"
+      },
+      {
+        "id": "trn_114_1093831624_fb5fbe2308",
+        "abs_path": "D:/hymenoptera_data/train/bees/1093831624_fb5fbe2308.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "a2a2b59d1e5c68e428367acbb1f6337002445716ff3779a00dbeb91dc4ce9ec3",
+        "dhash": "1b373c1e1f1f5733"
+      },
+      {
+        "id": "trn_115_1097045929_1753d1c765",
+        "abs_path": "D:/hymenoptera_data/train/bees/1097045929_1753d1c765.jpg",
+        "width": 464,
+        "height": 500,
+        "sha256": "c9bd85169262918eb451b95ca35396c7b4ce1a0ee54e5343df99b315f4107ac2",
+        "dhash": "2f0e8f1f1f1f1f17"
+      },
+      {
+        "id": "trn_116_1232245714_f862fbe385",
+        "abs_path": "D:/hymenoptera_data/train/bees/1232245714_f862fbe385.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "8b487ebcaf6fc39f138ddad748d552cca6d94440567bee9c11e8ed99990bab3b",
+        "dhash": "94f1c84ccc4c780d"
+      },
+      {
+        "id": "trn_117_129236073_0985e91c7d",
+        "abs_path": "D:/hymenoptera_data/train/bees/129236073_0985e91c7d.jpg",
+        "width": 500,
+        "height": 434,
+        "sha256": "a46cd23c22cdbb8831eca437da845504acc6748bf686ba9125c8c8d3328a8aca",
+        "dhash": "79670b1b1f1f3e32"
+      },
+      {
+        "id": "trn_118_1295655112_7813f37d21",
+        "abs_path": "D:/hymenoptera_data/train/bees/1295655112_7813f37d21.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "a58e51f8bd829d3843443aafe26b2523caa16519db6e5f327ddd00ec6df7caa1",
+        "dhash": "ebafcccc0d0e2e66"
+      },
+      {
+        "id": "trn_119_132511197_0b86ad0fff",
+        "abs_path": "D:/hymenoptera_data/train/bees/132511197_0b86ad0fff.jpg",
+        "width": 500,
+        "height": 365,
+        "sha256": "2ee92fc6a325f9dcebc197d462461e6db5228b6243b71237a2b08bcd75379928",
+        "dhash": "171919193950fcfc"
+      }
+    ],
+    "val_scenes": [
+      {
+        "id": "val_00_10308379_1b6c72e180",
+        "abs_path": "D:/hymenoptera_data/val/ants/10308379_1b6c72e180.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "0f49e0625d10816f5fb25d45bc0dad652cf1cc4aa3fd2438079c22b573315d3c",
+        "dhash": "cc8b0b0f0f0e8ecc"
+      },
+      {
+        "id": "val_01_1053149811_f62a3410d3",
+        "abs_path": "D:/hymenoptera_data/val/ants/1053149811_f62a3410d3.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "820e7d9d9336ba3afe9ca85c99008947a5e2d2c7cc0b3bc35e8aef1bbff69685",
+        "dhash": "9ac3630f8f9f0e47"
+      },
+      {
+        "id": "val_02_1073564163_225a64f170",
+        "abs_path": "D:/hymenoptera_data/val/ants/1073564163_225a64f170.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "f5f79d54c14c4421098f0e689f2e8eee81d1d958199ef4094476361c7e57bbd7",
+        "dhash": "93a30d0c2f0f0507"
+      },
+      {
+        "id": "val_03_1119630822_cd325ea21a",
+        "abs_path": "D:/hymenoptera_data/val/ants/1119630822_cd325ea21a.jpg",
+        "width": 500,
+        "height": 400,
+        "sha256": "0390dab5ce323438a130ad7ef89594bc382bc420bfcb29b0a19bf18c8bce88e3",
+        "dhash": "d000386646551f3f"
+      },
+      {
+        "id": "val_04_1124525276_816a07c17f",
+        "abs_path": "D:/hymenoptera_data/val/ants/1124525276_816a07c17f.jpg",
+        "width": 500,
+        "height": 334,
+        "sha256": "ae0a25a4b26130e21eeacf2a024372ff17d8e495eb539cf26b92c36062ecfbec",
+        "dhash": "298be7e6eaa974ef"
+      },
+      {
+        "id": "val_05_11381045_b352a47d8c",
+        "abs_path": "D:/hymenoptera_data/val/ants/11381045_b352a47d8c.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "d1e35961c9aa6143e99699ef29b466eac42ae2d948e2661666a86e7efaa23238",
+        "dhash": "2e6e6642e2999f1e"
+      },
+      {
+        "id": "val_06_119785936_dd428e40c3",
+        "abs_path": "D:/hymenoptera_data/val/ants/119785936_dd428e40c3.jpg",
+        "width": 500,
+        "height": 334,
+        "sha256": "e5096716b6d1af87494a2e89f719e5de9c8251f9ac3ab5698c1627748abf6ce2",
+        "dhash": "b1bc6ccccefeb6f6"
+      },
+      {
+        "id": "val_07_1247887232_edcb61246c",
+        "abs_path": "D:/hymenoptera_data/val/ants/1247887232_edcb61246c.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "55859e38ac139410de4f8e20fd766b142ac8fdd0d8e3c2ca699dda1ed5faf31d",
+        "dhash": "4763d199a4860703"
+      },
+      {
+        "id": "val_08_1262751255_c56c042b7b",
+        "abs_path": "D:/hymenoptera_data/val/ants/1262751255_c56c042b7b.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "567da412b2393d2d6edce43174eed3ef32a9c518187640d9f16ec723db07e422",
+        "dhash": "e6860e0c1a090c8c"
+      },
+      {
+        "id": "val_09_1337725712_2eb53cd742",
+        "abs_path": "D:/hymenoptera_data/val/ants/1337725712_2eb53cd742.jpg",
+        "width": 500,
+        "height": 376,
+        "sha256": "a2baeb4021ee7438c3d35fe3c008f4b8948c49d075ccad6237e49ab161e8589a",
+        "dhash": "1b08c0d8c3efffff"
+      },
+      {
+        "id": "val_10_1358854066_5ad8015f7f",
+        "abs_path": "D:/hymenoptera_data/val/ants/1358854066_5ad8015f7f.jpg",
+        "width": 500,
+        "height": 361,
+        "sha256": "048f7f33c19fb9f159b5703f9ad11a9fd8b2b5ae1a5cbfa0a29fac5404c41a84",
+        "dhash": "6d9cd957673f5efc"
+      },
+      {
+        "id": "val_11_1440002809_b268d9a66a",
+        "abs_path": "D:/hymenoptera_data/val/ants/1440002809_b268d9a66a.jpg",
+        "width": 500,
+        "height": 411,
+        "sha256": "93801a8ce0c13492047834bfca800039ea5454cc6e111eff3b4141a45dce7c51",
+        "dhash": "1b98981a00106888"
+      },
+      {
+        "id": "val_12_147542264_79506478c2",
+        "abs_path": "D:/hymenoptera_data/val/ants/147542264_79506478c2.jpg",
+        "width": 400,
+        "height": 462,
+        "sha256": "95dabd6f33fa0ef85070cbd10e77ae46b0ad3632b1dde86caf32eda2fe47d0b3",
+        "dhash": "7c7070181b170e24"
+      },
+      {
+        "id": "val_13_152286280_411648ec27",
+        "abs_path": "D:/hymenoptera_data/val/ants/152286280_411648ec27.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "cb86de5c5423ed4f5c054e8b4ec76e030f3a0983578bbc3c794ac9cbc6118e65",
+        "dhash": "cececc9c1973e7f1"
+      },
+      {
+        "id": "val_14_153320619_2aeb5fa0ee",
+        "abs_path": "D:/hymenoptera_data/val/ants/153320619_2aeb5fa0ee.jpg",
+        "width": 500,
+        "height": 400,
+        "sha256": "e5c0d1f5a99054b07617da5fcf023071b5501ec80e64d08f5be582d8cc46fbd5",
+        "dhash": "5262239399028282"
+      },
+      {
+        "id": "val_15_153783656_85f9c3ac70",
+        "abs_path": "D:/hymenoptera_data/val/ants/153783656_85f9c3ac70.jpg",
+        "width": 500,
+        "height": 333,
+        "sha256": "4e33f884d27a9d2a237af9d060f8be3f404a60cc4073a561bd9a592454bc50b3",
+        "dhash": "0c1d170f9b1b9297"
+      },
+      {
+        "id": "val_16_157401988_d0564a9d02",
+        "abs_path": "D:/hymenoptera_data/val/ants/157401988_d0564a9d02.jpg",
+        "width": 500,
+        "height": 375,
+        "sha256": "abc22e4ed61d36c4f805fece9c9655131763023bb0b97ce9f9a8da4ff1efc6aa",
+        "dhash": "f0f0a4ece4e4e8e0"
+      },
+      {
+        "id": "val_17_159515240_d5981e20d1",
+        "abs_path": "D:/hymenoptera_data/val/ants/159515240_d5981e20d1.jpg",
+        "width": 382,
+        "height": 500,
+        "sha256": "6291bf0d3702757fb3e8334d428df09192ea70194402d90230d89bb601b06502",
+        "dhash": "f0388cce03260981"
+      },
+      {
+        "id": "val_18_161076144_124db762d6",
+        "abs_path": "D:/hymenoptera_data/val/ants/161076144_124db762d6.jpg",
+        "width": 333,
+        "height": 500,
+        "sha256": "2c250fad5769715cabf4f6cbbb3d00559ab31f13360e915ea7f717a891a16a5f",
+        "dhash": "931131214b1b1934"
+      },
+      {
+        "id": "val_19_161292361_c16e0bf57a",
+        "abs_path": "D:/hymenoptera_data/val/ants/161292361_c16e0bf57a.jpg",
+        "width": 375,
+        "height": 500,
+        "sha256": "e61fd4eae1d674dcf228924b2ca907639565a3b19da0e6fad96f16b10e835ccc",
+        "dhash": "7393b26ce9e9013e"
+      }
+    ],
+    "eval_v2_256": [
+      {
+        "id": "urban_002.png",
+        "rel_path": "data/external_v2/Urban100/urban_002.png",
+        "width": 512,
+        "height": 384,
+        "sha256": "f8c521b30e89a8500cfac842d9a5518c8f5a493a187160e3b6861852eefc4d44",
+        "dhash": "840d880811100113"
+      },
+      {
+        "id": "urban_008.png",
+        "rel_path": "data/external_v2/Urban100/urban_008.png",
+        "width": 512,
+        "height": 286,
+        "sha256": "758b4a4850dc9176ea57d3de0613c3a3b576cfc9e0b91078c2bee0f084ea03d8",
+        "dhash": "6c79389a04c04c8c"
+      },
+      {
+        "id": "urban_014.png",
+        "rel_path": "data/external_v2/Urban100/urban_014.png",
+        "width": 512,
+        "height": 512,
+        "sha256": "6b2e654f6517f423fbaac250dae20240c39d78b67883c3573efd448be3c45b2a",
+        "dhash": "cf5f3f0f1f1f1b02"
+      },
+      {
+        "id": "urban_020.png",
+        "rel_path": "data/external_v2/Urban100/urban_020.png",
+        "width": 640,
+        "height": 480,
+        "sha256": "a25ac7694e7f76b22c717acfd2fdc89f9cc00a1c8e4bf0d08e4d717c47757b95",
+        "dhash": "b4b7a6761a0a8ae0"
+      },
+      {
+        "id": "urban_023.png",
+        "rel_path": "data/external_v2/Urban100/urban_023.png",
+        "width": 512,
+        "height": 512,
+        "sha256": "87737bac9f6cb4615cf69b64326ea36fbcd1abbda85e1ea827ae04d5a2cccf7d",
+        "dhash": "ffffe7cd9d0f0781"
+      },
+      {
+        "id": "urban_026.png",
+        "rel_path": "data/external_v2/Urban100/urban_026.png",
+        "width": 512,
+        "height": 384,
+        "sha256": "43415d26404d668f724aafaea6869e8caea60dc3ceafb7440932bb5d2c71332a",
+        "dhash": "333b25131d0e030e"
+      },
+      {
+        "id": "urban_032.png",
+        "rel_path": "data/external_v2/Urban100/urban_032.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "7f8f942e85c9763db9ea05cce38ba42c36b8155e50fb42c63893fdcc88d70284",
+        "dhash": "fefffffffff6f7f7"
+      },
+      {
+        "id": "urban_035.png",
+        "rel_path": "data/external_v2/Urban100/urban_035.png",
+        "width": 512,
+        "height": 344,
+        "sha256": "cf123f94f998c0e4d257c782e42cda23f69e0ac4c72a7e2d63baaa9289fa03d4",
+        "dhash": "2d377f7bb9ed6571"
+      },
+      {
+        "id": "urban_038.png",
+        "rel_path": "data/external_v2/Urban100/urban_038.png",
+        "width": 384,
+        "height": 512,
+        "sha256": "3bfed3dc55be8a0022ee90f2a97d03366699e7cc22d1d33d4b48d16c235d56d0",
+        "dhash": "7031331313337978"
+      },
+      {
+        "id": "urban_044.png",
+        "rel_path": "data/external_v2/Urban100/urban_044.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "bb66b19aed2e60243cbebebc7caa70c9149a13d0041284ca085290c694e21e57",
+        "dhash": "e1e0e0e19c3d30b0"
+      },
+      {
+        "id": "urban_047.png",
+        "rel_path": "data/external_v2/Urban100/urban_047.png",
+        "width": 512,
+        "height": 308,
+        "sha256": "9ba90cb50208bad193e16e96801218870f4605fe0b23826e14d7c9cde2660c31",
+        "dhash": "c2484fcd8d8b0d0d"
+      },
+      {
+        "id": "urban_050.png",
+        "rel_path": "data/external_v2/Urban100/urban_050.png",
+        "width": 340,
+        "height": 512,
+        "sha256": "454db55b9881476a00cd7019764713d674b7b5d2c8109c1bee7f06af2a070230",
+        "dhash": "5ebfcf9f3f1f1f7e"
+      },
+      {
+        "id": "urban_056.png",
+        "rel_path": "data/external_v2/Urban100/urban_056.png",
+        "width": 512,
+        "height": 384,
+        "sha256": "363247ff3130cd495c6e1f218f8402caa7db066f650ee41effc2e5a296b01211",
+        "dhash": "72309090e0c8b838"
+      },
+      {
+        "id": "urban_059.png",
+        "rel_path": "data/external_v2/Urban100/urban_059.png",
+        "width": 512,
+        "height": 332,
+        "sha256": "74e1a8d797fa45e8d8a5d0ec6d4133fa01e81323ad5cb22e308e598beec842bc",
+        "dhash": "e0c08cf871f2f899"
+      },
+      {
+        "id": "urban_062.png",
+        "rel_path": "data/external_v2/Urban100/urban_062.png",
+        "width": 512,
+        "height": 340,
+        "sha256": "9baa6b37960fdf554f5a8ff5aa6f29cbb8dc660b5ed9da194f3240292e0f102c",
+        "dhash": "f1e7232024646869"
+      },
+      {
+        "id": "bsd_070.png",
+        "rel_path": "data/external_v2/BSD100/bsd_070.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "89f6fb32071c5db7fd3d16120189bca8afafb550b85f323ad674608e8fc71e6d",
+        "dhash": "98b496888d859898"
+      },
+      {
+        "id": "bsd_072.png",
+        "rel_path": "data/external_v2/BSD100/bsd_072.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "558057f626b89baba6dcb3e634ab616a024efdab34b4e69771776039b9f8d3c0",
+        "dhash": "30e4dcd8f8327cd8"
+      },
+      {
+        "id": "bsd_074.png",
+        "rel_path": "data/external_v2/BSD100/bsd_074.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "e369ee45133f35f731068fc52eb1ff254bf159320ee3972042d1695af0ef7fd4",
+        "dhash": "f01e0eace5393969"
+      },
+      {
+        "id": "bsd_076.png",
+        "rel_path": "data/external_v2/BSD100/bsd_076.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "e472234351316249a478a1f9020052ffb44ce6cc48d352f0743c12906ba2952d",
+        "dhash": "c7df0b099f9fdfde"
+      },
+      {
+        "id": "bsd_078.png",
+        "rel_path": "data/external_v2/BSD100/bsd_078.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "19eabed3f635ed701e1c1005808f347f33f2451434da4ab2405a2dba2ffb905f",
+        "dhash": "d3e3cc9cdcccd8f9"
+      },
+      {
+        "id": "bsd_080.png",
+        "rel_path": "data/external_v2/BSD100/bsd_080.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "1bd5f3962a2b6c1c1a17d7e8277aaaa897e7203be412526a1c6a54767d16280e",
+        "dhash": "7330b0b0a68cecb0"
+      },
+      {
+        "id": "bsd_082.png",
+        "rel_path": "data/external_v2/BSD100/bsd_082.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "bc0e1a20e408e1e0d8d27a721bb0623342bcaaef035ad1c013e98fc9fc00254c",
+        "dhash": "b2b83c1c8cc0a2e2"
+      },
+      {
+        "id": "bsd_084.png",
+        "rel_path": "data/external_v2/BSD100/bsd_084.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "fcff9179fb9dc6e2ae60e5dcba24aa7a35c6c6dea709be6168f137966823cc64",
+        "dhash": "1c3672f9f1f03030"
+      },
+      {
+        "id": "bsd_086.png",
+        "rel_path": "data/external_v2/BSD100/bsd_086.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "d67c229cf14be9655f6dd20ce39cb4c467e99e1a9f3a0f562ab02f72a98f9b77",
+        "dhash": "8889c1c8ca9c80e0"
+      },
+      {
+        "id": "bsd_088.png",
+        "rel_path": "data/external_v2/BSD100/bsd_088.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "e4fdc767eafac2b4e83459d0b4e592a90318114b695ede749a9cf15d227eeb04",
+        "dhash": "5ac066f431f0c230"
+      },
+      {
+        "id": "bsd_090.png",
+        "rel_path": "data/external_v2/BSD100/bsd_090.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "c5dfd25885c441f3a134b6dbb505e4dc4eb826bc6af21b16d066196a1d1cbe96",
+        "dhash": "e8f8e4e4f2e2c2f2"
+      },
+      {
+        "id": "bsd_092.png",
+        "rel_path": "data/external_v2/BSD100/bsd_092.png",
+        "width": 320,
+        "height": 480,
+        "sha256": "9a96eec5dc0cc6c1da7381d1e825f169c1b3db61a50b736607def53e29693fd5",
+        "dhash": "e303100048e2f093"
+      },
+      {
+        "id": "bsd_094.png",
+        "rel_path": "data/external_v2/BSD100/bsd_094.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "27db5bf8ddee449e33374fdedaa0a1f75ea493e3acbd4684efc41223b9b30039",
+        "dhash": "b5cca4af8f832470"
+      },
+      {
+        "id": "bsd_096.png",
+        "rel_path": "data/external_v2/BSD100/bsd_096.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "573ae5b7fe45ed3a4868cb9be5ed99a963f2bf7c05725136bb10ad8d67cf46b8",
+        "dhash": "ec8f078f8e78e8f4"
+      },
+      {
+        "id": "bsd_098.png",
+        "rel_path": "data/external_v2/BSD100/bsd_098.png",
+        "width": 480,
+        "height": 320,
+        "sha256": "e3d2dea931110714308af73769074964240a3bd321a20e78b3802cd8a5d0c6e3",
+        "dhash": "9eb6cae0ecd8f8b8"
+      }
+    ],
+    "eval_multiscale_1024": [
+      {
+        "id": "ms_00_0000_gt",
+        "rel_path": "data/uhdm_screen_test/0000_gt.jpg",
+        "paired_moire_rel_path": "data/uhdm_screen_test/0000_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "a37e7942b9595a1b606489288285363443a24a116a2fa35c68f1a0872118d1e8",
+        "dhash": "9c98915b71723236"
+      },
+      {
+        "id": "ms_01_0001_gt",
+        "rel_path": "data/uhdm_screen_test/0001_gt.jpg",
+        "paired_moire_rel_path": "data/uhdm_screen_test/0001_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "6f51852faee4df431a2237ee5de8da423baf2b09c22f8d75a36cbacec51816f3",
+        "dhash": "f8d8f8e0e83877e0"
+      },
+      {
+        "id": "ms_02_0002_gt",
+        "rel_path": "data/uhdm_screen_test/0002_gt.jpg",
+        "paired_moire_rel_path": "data/uhdm_screen_test/0002_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "4d2a37b0626ceb92d0998ea89830687d578bed4cb500038238d134a4e731838c",
+        "dhash": "d9ef3f3fb97f7ffe"
+      },
+      {
+        "id": "ms_03_0028_gt",
+        "rel_path": "data/paired_moire/uhdm/0028_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0028_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "3be72a2bad9afbbac6f7aefdea9a926328dd704a90172e92be9e4cfe2f266075",
+        "dhash": "f0683c3c5e4feae6"
+      },
+      {
+        "id": "ms_04_0047_gt",
+        "rel_path": "data/paired_moire/uhdm/0047_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0047_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "600342ada5816601295767ba29f05b2776920aa71ba07ab397e2c57db794dd0e",
+        "dhash": "e2b772757733383a"
+      },
+      {
+        "id": "ms_05_0066_gt",
+        "rel_path": "data/paired_moire/uhdm/0066_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0066_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "a0056a2f7d774c605801ca8420e3b4502cc33cbe615cb469c0cf6a425324220e",
+        "dhash": "2f2f0f8393131b0f"
+      },
+      {
+        "id": "ms_06_0076_gt",
+        "rel_path": "data/paired_moire/uhdm/0076_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0076_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "c87553c18b65f67196aa56af4bd48e35d897f484385756dd2ff0d8276040e315",
+        "dhash": "d3c7c4e6f0d1d7c5"
+      },
+      {
+        "id": "ms_07_0082_gt",
+        "rel_path": "data/paired_moire/uhdm/0082_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0082_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "3278d2a11d837accf7d7bb642d1b5c90d9c68c9fe593b9d638bbe24dffcd3806",
+        "dhash": "55545554d4d4949c"
+      },
+      {
+        "id": "ms_08_0104_gt",
+        "rel_path": "data/paired_moire/uhdm/0104_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0104_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "7bc1756040d18cc62157b80e4cf5398855ec7ff6c4ea8866fc79da7018eab9e7",
+        "dhash": "0900f0f2ff7f7cb4"
+      },
+      {
+        "id": "ms_09_0105_gt",
+        "rel_path": "data/paired_moire/uhdm/0105_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0105_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "9ad6653cd486ffffe70844108d6e938ac4f6b27bddd5e742cf1981932ef12464",
+        "dhash": "3833615858b999d0"
+      },
+      {
+        "id": "ms_10_0128_gt",
+        "rel_path": "data/paired_moire/uhdm/0128_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0128_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "13747fc985ee02fabb607147e1b42504bb686f7a5751a0d3bde22267de683c31",
+        "dhash": "00813970541a9e9a"
+      },
+      {
+        "id": "ms_11_0189_gt",
+        "rel_path": "data/paired_moire/uhdm/0189_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0189_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "f369648d656bf3e080a355392467d2d1fb4ec5579f28d7ca45912fdc3c2d2b99",
+        "dhash": "bcb5b134b4b439f9"
+      },
+      {
+        "id": "ms_12_0192_gt",
+        "rel_path": "data/paired_moire/uhdm/0192_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0192_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "a7d85284ed97975580b26664686d45706d82cfc33b550348ba9bf344f369318f",
+        "dhash": "0f0f030101030303"
+      },
+      {
+        "id": "ms_13_0202_gt",
+        "rel_path": "data/paired_moire/uhdm/0202_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0202_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "b1d7b53cafd558959291996498fc29fd64b9ba9bd76dc2f72bb65d8939d1a5ec",
+        "dhash": "8cd9d3ff7df3bb7d"
+      },
+      {
+        "id": "ms_14_0222_gt",
+        "rel_path": "data/paired_moire/uhdm/0222_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0222_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "6bc6b7fe048aac748e0c99af77b2959937a932e82338b688be2d526e86188eea",
+        "dhash": "6001014dfdacad13"
+      },
+      {
+        "id": "ms_15_0251_gt",
+        "rel_path": "data/paired_moire/uhdm/0251_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0251_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "91163580ad037341c6170c7ce9849494feae1c9c4ce1bf4b07a8199d756b6a08",
+        "dhash": "50d3a95053d133a6"
+      },
+      {
+        "id": "ms_16_0271_gt",
+        "rel_path": "data/paired_moire/uhdm/0271_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0271_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "2495d415e57f89e52ba755d5facbe17dee4554e13d1e837044a133cf0339bd81",
+        "dhash": "dd43425500000000"
+      },
+      {
+        "id": "ms_17_0277_gt",
+        "rel_path": "data/paired_moire/uhdm/0277_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0277_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "b44e0b32c683be0f052b1d55448a8e22b5411ece389b801dc3decea736cb3b3e",
+        "dhash": "aba9b9b9a2a63ca8"
+      },
+      {
+        "id": "ms_18_0280_gt",
+        "rel_path": "data/paired_moire/uhdm/0280_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0280_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "76e3051ec7af9f4cb642cc27ee3e78ada24bd2c7764d3a0d16eb705162338a4b",
+        "dhash": "0102008002828102"
+      },
+      {
+        "id": "ms_19_0314_gt",
+        "rel_path": "data/paired_moire/uhdm/0314_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0314_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "529b7aae4146fc3302d717e80b124394b285679d44b3c0a30da991fc84f86396",
+        "dhash": "f9f9b9b99d8c8627"
+      },
+      {
+        "id": "ms_20_0316_gt",
+        "rel_path": "data/paired_moire/uhdm/0316_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0316_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "a85315929f3e080b31ce344c990ded18c4784cb424caa77fc00b32c6aa33ad64",
+        "dhash": "d7cdfd3e570929df"
+      },
+      {
+        "id": "ms_21_0327_gt",
+        "rel_path": "data/paired_moire/uhdm/0327_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0327_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "6ad050d9c21bbfd0eb916f59b5a11bcf098afc51870e31d58acb53415272dc8e",
+        "dhash": "989498c8e8404606"
+      },
+      {
+        "id": "ms_22_0329_gt",
+        "rel_path": "data/paired_moire/uhdm/0329_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0329_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "3d147e7174bc298ab11ba29d6b7841fa12d414b24c18d9ae76861762a05e5f62",
+        "dhash": "676666676464662c"
+      },
+      {
+        "id": "ms_23_0343_gt",
+        "rel_path": "data/paired_moire/uhdm/0343_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0343_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "7099941b13bcb71f4cbbfb96bfbf3a7b21db7bec4edbd301734d4acff1dc7a85",
+        "dhash": "ac4cecfcf1e7e7e2"
+      },
+      {
+        "id": "ms_24_0400_gt",
+        "rel_path": "data/paired_moire/uhdm/0400_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0400_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "704e9297cd6d33903b1e2a6e84e5b9a4102700e71ee48eaa3643717d2779d786",
+        "dhash": "4747a93b327264e4"
+      },
+      {
+        "id": "ms_25_0432_gt",
+        "rel_path": "data/paired_moire/uhdm/0432_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0432_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "657ee43bb41e97fe9f487710511ef6bb4eaaa6a67c0d4a4cac07e4a6135abf66",
+        "dhash": "e1e1e1c6c6c6c666"
+      },
+      {
+        "id": "ms_26_0440_gt",
+        "rel_path": "data/paired_moire/uhdm/0440_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0440_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "f6909dd57e106eeb216ec9bee1066546ca6dfcb0e6ad1ecf4ecd5efbded3e08c",
+        "dhash": "7171fafbf979797d"
+      },
+      {
+        "id": "ms_27_0451_gt",
+        "rel_path": "data/paired_moire/uhdm/0451_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0451_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "abfd4f42eb4a3cc029c5138abc4e3dd01231da2fa78b55e603da4c64138c67fb",
+        "dhash": "2c0c068e8a8a8e8e"
+      },
+      {
+        "id": "ms_28_0457_gt",
+        "rel_path": "data/paired_moire/uhdm/0457_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0457_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "dcb9077d944ce185d77da0c3f76c123d6b8a7e607561f342381227ccbe98f068",
+        "dhash": "4f1f1f9f9e8e8699"
+      },
+      {
+        "id": "ms_29_0478_gt",
+        "rel_path": "data/paired_moire/uhdm/0478_gt.jpg",
+        "paired_moire_rel_path": "data/paired_moire/uhdm/0478_moire.jpg",
+        "width": 3840,
+        "height": 2160,
+        "sha256": "720cffb160b4b23fee5355b0d106963f99a19b1f7ad438500cfe667eba208253",
+        "dhash": "3f1b323e3fba337e"
+      }
+    ],
+    "eval_colored_periodic_controls": [
+      {
+        "id": "ctrl_enrico_patterns_56017_gt_br",
+        "rel_path": "data/paired_moire/enrico_patterns/56017_gt.png",
+        "crop_box": [
+          618,
+          1248,
+          874,
+          1504
+        ],
+        "sha256": "4890ce28e8101fca631f6a08702853ed4ebfbf9dc303b669166d3f31140d7678",
+        "score": 5.8185,
+        "peak_ratio": 11.3008,
+        "chroma_ratio": 0.2651,
+        "chroma_mse": 0.000349,
+        "rank2_ratio": 0.2977,
+        "cone_viol": 0.0,
+        "ky": 9.0,
+        "kx": 0.0
+      },
+      {
+        "id": "ctrl_Urban100_urban_081_tl",
+        "rel_path": "data/external_benchmarks/Urban100/urban_081.png",
+        "crop_box": [
+          64,
+          64,
+          320,
+          320
+        ],
+        "sha256": "0c6367851ea442576b04fc92b8c4ef434089e60f06c1e27cba97125ab3ba24cb",
+        "score": 4.3848,
+        "peak_ratio": 9.2153,
+        "chroma_ratio": 0.2264,
+        "chroma_mse": 0.0005,
+        "rank2_ratio": 0.3331,
+        "cone_viol": 0.0,
+        "ky": 14.0,
+        "kx": -15.0
+      },
+      {
+        "id": "ctrl_enrico_patterns_60834_gt_tl",
+        "rel_path": "data/paired_moire/enrico_patterns/60834_gt.png",
+        "crop_box": [
+          206,
+          416,
+          462,
+          672
+        ],
+        "sha256": "781f7a7dd9c0725ebfe0f817b7a64ba642bcfa61f2070562f27cd60e67e8ce19",
+        "score": 3.6786,
+        "peak_ratio": 7.0756,
+        "chroma_ratio": 0.2703,
+        "chroma_mse": 0.00027,
+        "rank2_ratio": 0.1574,
+        "cone_viol": 0.0,
+        "ky": 13.0,
+        "kx": 1.0
+      }
+    ],
+    "real_user_moire_cases": [
+      {
+        "id": "01_ppt_text",
+        "rel_path": "results/user_moire_cases/01_ppt_text/0_orig.png",
+        "width": 949,
+        "height": 741,
+        "sha256": "cd0c333623f6422f8391c40dfb40d960a4f43a6c1671f1bde9fcad0358833575"
+      },
+      {
+        "id": "02_polar_bear",
+        "rel_path": "results/user_moire_cases/02_polar_bear/0_orig.png",
+        "width": 790,
+        "height": 830,
+        "sha256": "1343371a1768c32f22b94084481c4eaf0f77862a09c900aaa7e179627072f309"
+      },
+      {
+        "id": "03_shark",
+        "rel_path": "results/user_moire_cases/03_shark/0_orig.png",
+        "width": 755,
+        "height": 466,
+        "sha256": "420415feb771b0e5cb9d4de7751274ca04ff3fd3eadfe394772f09add0271660"
+      },
+      {
+        "id": "04_win10_ui",
+        "rel_path": "results/user_moire_cases/04_win10_ui/0_orig.png",
+        "width": 769,
+        "height": 1024,
+        "sha256": "91588b9e0cdc982d7c36421210df069a2f957ca595c99f5dec424d348ebb9b2a"
+      },
+      {
+        "id": "05_shirt",
+        "rel_path": "results/user_moire_cases/05_shirt/0_orig.png",
+        "width": 720,
+        "height": 404,
+        "sha256": "3a3922e0e32175ae9bff7a73b7c2602c8b555b045b4faa7c3d2bb08b16b78def"
+      }
+    ]
+  }
+}

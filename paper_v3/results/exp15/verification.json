@@ -1,0 +1,463 @@
+{
+  "status": "passed",
+  "source_files_checked": 156,
+  "planned_captures": 78,
+  "scored_captures": 76,
+  "scored_boxes": 152,
+  "excluded": [
+    "dcid/xiaomi_1/0150",
+    "uhdm/uhdm/0096"
+  ],
+  "previous_ids_disjoint": true,
+  "deterministic_selection_reproduced": true,
+  "previous_reference_screen_count": 287,
+  "new_device_confirmation": false,
+  "conditional_new_scene_confirmation": true,
+  "training_content_disjointness_verified": false,
+  "confirmation_sha256": "94de42f3854e10d3d7b004807d22ef7118ec639f881dfe370e08100472fe0a0a",
+  "failures": {
+    "dcid": {
+      "captures": 53,
+      "losses_gt_020": 0,
+      "gains_gt_020": 30,
+      "worst": {
+        "identity": "iphone_2/0014",
+        "delta": 0.002739421120066865
+      },
+      "median_example": {
+        "identity": "xiaomi_2/0112",
+        "delta": 0.22556125800827687
+      },
+      "ranked_deltas": [
+        {
+          "identity": "iphone_2/0014",
+          "delta": 0.002739421120066865
+        },
+        {
+          "identity": "p40_1/0096",
+          "delta": 0.011573557438318005
+        },
+        {
+          "identity": "xiaomi_3/0097",
+          "delta": 0.022956317098980605
+        },
+        {
+          "identity": "xiaomi_1/0106",
+          "delta": 0.04484623589541137
+        },
+        {
+          "identity": "iphone_1/0019",
+          "delta": 0.06065447084058384
+        },
+        {
+          "identity": "xiaomi_1/0123",
+          "delta": 0.08124435273070318
+        },
+        {
+          "identity": "p40_3/0132",
+          "delta": 0.09880907297372588
+        },
+        {
+          "identity": "iphone_3/0063",
+          "delta": 0.10440718225287604
+        },
+        {
+          "identity": "xiaomi_3/0078",
+          "delta": 0.10576909387444289
+        },
+        {
+          "identity": "xiaomi_2/0118",
+          "delta": 0.12250271532639978
+        },
+        {
+          "identity": "p40_3/0049",
+          "delta": 0.12934778668691216
+        },
+        {
+          "identity": "iphone_1/0185",
+          "delta": 0.13181614349970872
+        },
+        {
+          "identity": "p40_3/0115",
+          "delta": 0.13470749937658155
+        },
+        {
+          "identity": "p40_1/0087",
+          "delta": 0.1349918389178928
+        },
+        {
+          "identity": "xiaomi_2/0001",
+          "delta": 0.13634184455907494
+        },
+        {
+          "identity": "xiaomi_3/0007",
+          "delta": 0.13653766541883616
+        },
+        {
+          "identity": "iphone_3/0065",
+          "delta": 0.14178673882477533
+        },
+        {
+          "identity": "p40_3/0172",
+          "delta": 0.15822653378006635
+        },
+        {
+          "identity": "iphone_1/0004",
+          "delta": 0.16008011352669094
+        },
+        {
+          "identity": "p40_2/0121",
+          "delta": 0.1849688941412122
+        },
+        {
+          "identity": "iphone_1/0009",
+          "delta": 0.18716244511785618
+        },
+        {
+          "identity": "iphone_1/0068",
+          "delta": 0.18767138666038896
+        },
+        {
+          "identity": "xiaomi_2/0175",
+          "delta": 0.1894992687903727
+        },
+        {
+          "identity": "xiaomi_3/0012",
+          "delta": 0.21579333338191642
+        },
+        {
+          "identity": "iphone_2/0092",
+          "delta": 0.21799365980081298
+        },
+        {
+          "identity": "iphone_3/0030",
+          "delta": 0.22529383982737272
+        },
+        {
+          "identity": "xiaomi_2/0112",
+          "delta": 0.22556125800827687
+        },
+        {
+          "identity": "xiaomi_1/0023",
+          "delta": 0.23126513234434398
+        },
+        {
+          "identity": "iphone_2/0048",
+          "delta": 0.23988671723454758
+        },
+        {
+          "identity": "xiaomi_2/0083",
+          "delta": 0.2471586366844818
+        },
+        {
+          "identity": "p40_2/0133",
+          "delta": 0.25005162504484346
+        },
+        {
+          "identity": "xiaomi_3/0193",
+          "delta": 0.2557148184696363
+        },
+        {
+          "identity": "xiaomi_3/0102",
+          "delta": 0.2710754636863868
+        },
+        {
+          "identity": "p40_2/0002",
+          "delta": 0.27600314455347963
+        },
+        {
+          "identity": "iphone_2/0071",
+          "delta": 0.29031344933068937
+        },
+        {
+          "identity": "p40_1/0140",
+          "delta": 0.2958387641121405
+        },
+        {
+          "identity": "iphone_3/0120",
+          "delta": 0.29773704159558356
+        },
+        {
+          "identity": "xiaomi_2/0011",
+          "delta": 0.29855020025543944
+        },
+        {
+          "identity": "xiaomi_1/0066",
+          "delta": 0.3436335598588123
+        },
+        {
+          "identity": "iphone_3/0130",
+          "delta": 0.359918979600069
+        },
+        {
+          "identity": "p40_2/0028",
+          "delta": 0.3902540610487044
+        },
+        {
+          "identity": "iphone_2/0155",
+          "delta": 0.39736604969189315
+        },
+        {
+          "identity": "p40_1/0018",
+          "delta": 0.4143040596711529
+        },
+        {
+          "identity": "iphone_3/0198",
+          "delta": 0.42665783362381227
+        },
+        {
+          "identity": "p40_1/0148",
+          "delta": 0.434256127496889
+        },
+        {
+          "identity": "xiaomi_1/0126",
+          "delta": 0.43987371613662063
+        },
+        {
+          "identity": "iphone_1/0046",
+          "delta": 0.4484443384897059
+        },
+        {
+          "identity": "p40_3/0074",
+          "delta": 0.44959930584279917
+        },
+        {
+          "identity": "p40_2/0196",
+          "delta": 0.5431092232386163
+        },
+        {
+          "identity": "p40_1/0187",
+          "delta": 0.5787330908860113
+        },
+        {
+          "identity": "p40_2/0093",
+          "delta": 0.6280625419650443
+        },
+        {
+          "identity": "iphone_2/0184",
+          "delta": 0.6392735584256073
+        },
+        {
+          "identity": "p40_3/0090",
+          "delta": 0.7745830656998471
+        }
+      ]
+    },
+    "uhdm": {
+      "captures": 23,
+      "losses_gt_020": 0,
+      "gains_gt_020": 3,
+      "worst": {
+        "identity": "uhdm/0416",
+        "delta": 0.0016550996453998934
+      },
+      "median_example": {
+        "identity": "uhdm/0012",
+        "delta": 0.06389875087478725
+      },
+      "ranked_deltas": [
+        {
+          "identity": "uhdm/0416",
+          "delta": 0.0016550996453998934
+        },
+        {
+          "identity": "uhdm/0100",
+          "delta": 0.011668592591512095
+        },
+        {
+          "identity": "uhdm/0220",
+          "delta": 0.031457760062961526
+        },
+        {
+          "identity": "uhdm/0052",
+          "delta": 0.04107084497710556
+        },
+        {
+          "identity": "uhdm/0414",
+          "delta": 0.05024620698986215
+        },
+        {
+          "identity": "uhdm/0199",
+          "delta": 0.05353516744989584
+        },
+        {
+          "identity": "uhdm/0102",
+          "delta": 0.05459695931089925
+        },
+        {
+          "identity": "uhdm/0239",
+          "delta": 0.057409505707701314
+        },
+        {
+          "identity": "uhdm/0369",
+          "delta": 0.05967581146281553
+        },
+        {
+          "identity": "uhdm/0074",
+          "delta": 0.059847369581504495
+        },
+        {
+          "identity": "uhdm/0295",
+          "delta": 0.06370215598069873
+        },
+        {
+          "identity": "uhdm/0012",
+          "delta": 0.06389875087478725
+        },
+        {
+          "identity": "uhdm/0250",
+          "delta": 0.07072220265678375
+        },
+        {
+          "identity": "uhdm/0003",
+          "delta": 0.07514341950409253
+        },
+        {
+          "identity": "uhdm/0040",
+          "delta": 0.08114522033490523
+        },
+        {
+          "identity": "uhdm/0088",
+          "delta": 0.09826795305170677
+        },
+        {
+          "identity": "uhdm/0149",
+          "delta": 0.1035163761113127
+        },
+        {
+          "identity": "uhdm/0216",
+          "delta": 0.1389273584055566
+        },
+        {
+          "identity": "uhdm/0437",
+          "delta": 0.1478134483167839
+        },
+        {
+          "identity": "uhdm/0127",
+          "delta": 0.17947017321750458
+        },
+        {
+          "identity": "uhdm/0448",
+          "delta": 0.201681738658257
+        },
+        {
+          "identity": "uhdm/0095",
+          "delta": 0.20817676770989557
+        },
+        {
+          "identity": "uhdm/0232",
+          "delta": 0.2543676842578879
+        }
+      ]
+    }
+  },
+  "max_independently_recomputed_mean_error": 1.0658141036401503e-14,
+  "registered_criteria_rechecked": true,
+  "confirmation_passed": false,
+  "diagnostic_summary": {
+    "dcid": {
+      "clipping_context_scope": "Unweighted context averages, not score-box fractions",
+      "clipping": {
+        "512": {
+          "contexts": 106,
+          "mean_clipped_channel_fraction": 0.01099700447898241,
+          "max_clipped_channel_fraction": 0.0977948506673177,
+          "max_unclipped_rgb_mean_error": 9.437402326284428e-08,
+          "max_final_rgb_mean_error": 0.07692539691925049
+        },
+        "1024": {
+          "contexts": 106,
+          "mean_clipped_channel_fraction": 0.008923779493607814,
+          "max_clipped_channel_fraction": 0.05545266469319662,
+          "max_unclipped_rgb_mean_error": 9.934107225717526e-08,
+          "max_final_rgb_mean_error": 0.08615374565124512
+        }
+      },
+      "aligned_boxes": 86,
+      "total_boxes": 106,
+      "aligned_groups": [
+        "iphone_1",
+        "iphone_2",
+        "iphone_3",
+        "p40_1",
+        "p40_2",
+        "p40_3",
+        "xiaomi_2",
+        "xiaomi_3",
+        "xiaomi_1"
+      ],
+      "candidate_psnr_by_group": {
+        "iphone_1": 0.19597148302248613,
+        "iphone_2": 0.2979288092672654,
+        "iphone_3": 0.2593002692874151,
+        "p40_1": 0.3116162397537323,
+        "p40_2": 0.37874158166530947,
+        "p40_3": 0.29087887739332174,
+        "xiaomi_2": 0.20326898727067189,
+        "xiaomi_3": 0.16797444865503053,
+        "xiaomi_1": 0.22817259939317935
+      },
+      "candidate_texture_gradient": {
+        "mean": 0.027628362399560125,
+        "ci95": [
+          0.01222242307726138,
+          0.04531413568781344
+        ]
+      },
+      "candidate_aligned_psnr": {
+        "mean": 0.2271912238453666,
+        "ci95": [
+          0.17869980811415687,
+          0.27742724090739845
+        ]
+      }
+    },
+    "uhdm": {
+      "clipping_context_scope": "Unweighted context averages, not score-box fractions",
+      "clipping": {
+        "512": {
+          "contexts": 46,
+          "mean_clipped_channel_fraction": 0.01836793319038723,
+          "max_clipped_channel_fraction": 0.10886001586914062,
+          "max_unclipped_rgb_mean_error": 8.133550721822758e-08,
+          "max_final_rgb_mean_error": 0.045050859451293945
+        },
+        "1024": {
+          "contexts": 46,
+          "mean_clipped_channel_fraction": 0.016374698583630547,
+          "max_clipped_channel_fraction": 0.08282820383707683,
+          "max_unclipped_rgb_mean_error": 8.44399110633276e-08,
+          "max_final_rgb_mean_error": 0.05328553169965744
+        }
+      },
+      "aligned_boxes": 33,
+      "total_boxes": 46,
+      "aligned_groups": [
+        "uhdm"
+      ],
+      "candidate_psnr_by_group": {
+        "uhdm": 0.09165202464607347
+      },
+      "candidate_texture_gradient": {
+        "mean": -0.014024734497070312,
+        "ci95": [
+          -0.047663738239893984,
+          0.01655805612152349
+        ]
+      },
+      "candidate_aligned_psnr": {
+        "mean": 0.11954551546889647,
+        "ci95": [
+          0.080733811105787,
+          0.1639782285926806
+        ]
+      }
+    }
+  },
+  "cross_dataset_overlap": {
+    "scope": "Post-selection cross-dataset audit; no exclusion, pooling, or gate changes",
+    "matches": [],
+    "scored_sample_set_unchanged": true
+  },
+  "archive_amendment_sha256": "7b40833f290fc082ac061be0bfcd0ca2d924a7f93c78a86828c1c0fff470b0c7"
+}

@@ -192,7 +192,7 @@ def update_html_and_paper_and_word(data):
 
 1. **双轴线性光域卷帘快门 AC 频闪去条带（`remove_rolling_shutter_banding`）**：
    - **物理模型**：CMOS 卷帘快门逐行/逐列曝光在交流灯具下产生**乘性曝光增益调制** $Y_c^{\gamma}(y, x) \approx g_c(y)\cdot X_c^{\gamma}(y, x)$（$\gamma=2.2$），主频常位于低频区 `2.5–28 cyc/H`（低于原高通截止 `7`）。
-   - **估计与防误触发门控**：自动检测并掩蔽白/黑留白边框；在去极值中位对数剖面上先锁定石英晶振基频 $f_0$，再通过 Huber-IRLS 拟合 `4` 阶谐波与慢变纵向包络，并加软膝盖高光保护（`knee=0.92`）。门控要求左/中/右三条带相量余弦相似度 $\ge 0.85$ 且留一条带交叉验证 $R^2 \ge 0.40$，支持 `axis="auto"` 水平（横拍）与垂直（竖拍/90° 旋转）双轴自动择优。
+   - **估计与防误触发门控**：自动检测并掩蔽白/黑留白边框；在去极值中位对数剖面上先锁定石英晶振基频 $f_0$，再通过 Huber-IRLS 拟合 `4` 阶谐波与慢变纵向包络，并加软膝盖高光保护（`knee=0.92`）。门控要求左/中/右三条带相量余弦相似度 $\ge 0.90$ 且留一条带交叉验证 $R^2 \ge 0.30$，支持 `axis="auto"` 水平（横拍）与垂直（竖拍/90° 旋转）双轴自动择优。
    - **实测结果**：在家乐福超市实拍图（`832×1024`，主频 `f0 = 5.73 cyc/H`，周期 `145.1 px`）上，原系统基线因频段截止与非乘性失配触发 `bypass`；本模块在横拍及 `rot90` 竖拍测试中均稳定将主频 1D FFT 峰值由 `155.8` 降至 `24.8`（**`-84.1%`**），左右 `17 px` 留白边框零畸变。
 2. **夜间 CCD 垂直电荷转移拖影抑制（`remove_ccd_vertical_smear`）**：
    - **物理模型**：隔行传输 CCD 强饱和光源（车灯/雾灯）沿垂直移位寄存器产生非周期局部亮线 $Y_c^{\gamma}(y, x) \approx X_c^{\gamma}(y, x) + S_c(y, x)$（中灰线性化 $\gamma = 1.5$）。
@@ -201,6 +201,14 @@ def update_html_and_paper_and_word(data):
 3. **跨 36 场景负对照零误触发审计**：在 30 张未见 V2 干净自然图 + 6 张 Urban100 建筑负对照上，双轴卷帘与 CCD 拖影的误触发率均为 **`0/36`（0%）**。
 
 ![真实相机传感器实拍扩展验证](results/paper_extension/fig7_real_sensor_artifacts.png)
+
+## 4.6 科研进阶扩展（方向 2+3）：分块局部多项式弯曲彩纹与闭环复 I/Q PnP-VarPro
+
+针对超出全局三阶多项式相位表征上限的强弯曲非多项式彩纹与开环标量锁相的残余相位漂移，本文在不改动任何冻结协议脚本的前提下新增 [curved_local_varpro.py](curved_local_varpro.py) 与 [pnp_varpro.py](pnp_varpro.py)（集成于 `restore_rank2.py --pnp-iq --curved-tiles`），在 30 张未见 V2 场景上完成受控证伪对照（[results/paper_extension/direction23/summary.json](results/paper_extension/direction23/summary.json)）：
+1. **方向 3（2-DOF 复正交 I/Q 锁相 + 3 步闭环交替 PnP-VarPro）**：对每个载波构造精确 $90^\circ$ 正交载波 $v_k$，在偶像素上联立求解局部 $2\times 2$ 正规方程 $(I_k, Q_k)$，并以递进窄带（$\sigma_{\text{frac}}: 0.095 \to 0.070 \to 0.055$）在去噪残差 $(Y - X^{(t-1)}) - S^{(t)}$ 上重锁局域相位，复用单次 VarPro（`256×256` 均值仅增 `253 ms`）。中度四阶+正弦弯曲工况下，`CourseCNN` 达 **`25.84 dB`（相对全局 V2 `+0.324 dB`，95% CI `[+0.272, +0.374]`，`30/30` 全胜）**，`SpectralResUNet` 达 **`25.25 dB`（`+0.190 dB`，`30/30` 全胜）**；在标准 V2 三阶变幅 `CV`（`N=30`）零回归校验中亦稳定微增 **`+0.016 dB`** `[+0.005, +0.027]`（`23/30` 胜）。
+2. **方向 2+3（`128×128` 重叠分块局部 Rank-2 VarPro + 复 I/Q + 2D Hann 融合）**：在全局 V2 失锁（检出 `0/30`）的强非多项式弯曲彩纹工况上，将检出率提升至 **`30/30`**，`CourseCNN` 由 `24.18` 跃升至 **`25.63 dB`（`+1.450 dB`，95% CI `[+1.151, +1.729]`，`29/30` 胜，均值/P95 耗时 `5.50 / 10.45 s`，峰值内存 `449.8 MiB`）**，`SpectralResUNet` 达 **`25.11 dB`（`+0.880 dB`，`29/30` 胜）**；44 个负对照审计为经典纹理 `0/8`、Urban `1/6`（`urban_081.png`）、洁净 V2 `1/30`（`29/30` 完全旁路，仅玻璃幕墙 `urban_023.png` `1/9` 块误检 `-1.93 dB`，`N=30` 均值 `-0.064 dB`）。在实拍 `02_polar_bear` 上因粉绿宽环呈反相 1D 秩-1 特征而干净旁路（`0/20` 块）。
+
+![方向 2+3 闭环复 I/Q PnP-VarPro 与分块局部弯曲彩纹 N=30 对照](results/paper_extension/fig10_direction23_curved_pnp.png)
 """
     insert_at = base_md.index("## 5. 局限性与有效性威胁分析")
     lim_extra = r"""
@@ -236,10 +244,10 @@ def update_html_and_paper_and_word(data):
         + "\n---\n\n"
         + base_md[end_lim:]
     )
-    new_md = new_md.replace("52 项单元测试", "60 项单元测试").replace("54 项单元测试", "60 项单元测试")
+    new_md = new_md.replace("52 项单元测试", "76 项单元测试").replace("54 项单元测试", "76 项单元测试").replace("60 项单元测试", "76 项单元测试")
     paper_p.write_text(new_md, encoding="utf-8")
 
-    # 2. Update results/paper_extension/index.html to include Fig 5, 6, 7, 8
+    # 2. Update results/paper_extension/index.html to include Fig 5, 6, 7, 8, 10
     html_p = EXT / "index.html"
     htxt = html_p.read_text(encoding="utf-8")
     if "fig5_v2_universality_demod.png" not in htxt:
@@ -266,6 +274,12 @@ def update_html_and_paper_and_word(data):
 <h2>8. 分布外实拍莫尔纹压力测试：能力边界与三类失效模式剖析</h2>
 <p>在 5 张分布外实拍莫尔纹图上原样评测现有已训练模型：<code>ScreenMoire DSP</code> 在 Win10 白底界面有效压制彩带 <b>-35.8%</b> 且保持小字锐利；同时如实暴露三类典型失效边界——① 高饱和强弯曲局部彩纹（北极熊）、② 大尺度单色弯曲波纹（鲨鱼）、③ 布料高频物理混叠（条纹衬衫，DSP 正确旁路而 84 图端到端网络过平滑），明确界定后续大规模蒸馏与语义先验改进方向。</p>
 <img src="fig8_moire_boundary_taxonomy.png" alt="分布外实拍莫尔纹边界剖析">
+</div>
+
+<div class="card">
+<h2>9. 科研进阶（方向 2+3）：分块局部弯曲彩纹与闭环复 I/Q PnP-VarPro</h2>
+<p>在不改动冻结协议前提下，新增 <code>curved_local_varpro.py</code>（128×128 重叠分块 Rank-2 + 2D Hann 单位分解）与 <code>pnp_varpro.py</code>（2-DOF 复正交 I/Q 锁相 + 3 步闭环交替 PnP-VarPro）。在 30 张未见 V2 非多项式弯曲场景上，方向 3 闭环 PnP-IQ 相对全局 V2 <b>+0.324 dB</b>（95% CI [+0.272, +0.374]，<b>30/30 全胜</b>；标准 V2 CV 零回归 <b>+0.016 dB</b>），方向 2+3 将强非多项式弯曲检出率从 <b>0/30 提升至 30/30</b>（<b>+1.450 dB</b>，29/30 胜；44 负对照：经典纹理 0/8、Urban 1/6、洁净 V2 1/30，其中 29/30 完全旁路，仅玻璃幕墙 urban_023 1/9 块 -1.93 dB）。</p>
+<img src="fig10_direction23_curved_pnp.png" alt="方向 2+3 分块弯曲彩纹与闭环 PnP-IQ 对照">
 </div>
 """
         htxt = htxt.replace('<p><a href="generalization/summary.json">', v2_html + '\n<p><a href="generalization/summary.json">')
@@ -353,7 +367,7 @@ def update_html_and_paper_and_word(data):
     doc.add_heading("2.3 多尺度 2D-FFT 残差网络（SpectralResUNet）与双分辨率全局网络（DualResSpectralNet）", level=2)
     doc.add_paragraph(
         "构建参数精确对等（57,227 vs 57,539）的 3 尺度 2D-FFT 瓶颈残差 U-Net（SpectralResUNet-Matched）用于排除弱基线质疑；"
-        "并针对 UHDM 实拍中占比 33.5% 的整图全局色偏设计 DualResSpectralNet（197,578 参数，仅为 ESDNet 3.26M 的 1/16.5），结合整图 192×192 全局仿射色彩校准与原生局部细化分支，采用空间 Charbonnier + 2D-FFT 频谱幅值复合损失："
+        "并针对 UHDM 实拍中占比 33.5% 的整图全局色偏设计 DualResSpectralNet（197,578 参数，仅为 ESDNet 5.93M 的 1/30.0），结合整图 192×192 全局仿射色彩校准与原生局部细化分支，采用空间 Charbonnier + 2D-FFT 频谱幅值复合损失："
     )
     add_omml_equation(doc, "L = Charb(Y_hi, X_hi) + 0.08 · || |F(Y_hi)| - |F(X_hi)| ||_1 + 0.5 · Charb(Y_coarse, X_coarse)", "7")
 
@@ -397,7 +411,7 @@ def update_html_and_paper_and_word(data):
             ["CourseCNN 强实拍+频谱", "57,539", "19.018", f"{um['test']['means']['course_real_fft']['psnr']:.3f}", "21.22", "4.48 / 27.7%"],
             ["SpectralUNet 强实拍+频谱", "150,915", "18.806", f"{um['test']['means']['unet_real_fft']['psnr']:.3f}", "21.16", "5.63 / 39.9%"],
             ["DualResNet 强实拍+频谱", "197,578", "19.988", f"{dual['test']['means']['dualres_real_fft']['psnr']:.3f}", "19.34", "1.02 (-93.5%) / 47.0%"],
-            ["官方 ESDNet (30对参照)", "3,262,080", "—", "22.519", "—", "—"],
+            ["官方 ESDNet (30对参照)", "5,934,156", "—", "22.519", "—", "—"],
         ],
     )
     add_figure(doc, EXT / "fig4_uhdm_text_pareto.png", "图 7  课堂实拍 SQL 去彩纹与保小字帕累托前沿及 UHDM 跨架构复现")
@@ -406,7 +420,7 @@ def update_html_and_paper_and_word(data):
     doc.add_heading("5. 真实相机传感器实拍扩展：双轴卷帘快门频闪与夜间 CCD 垂直拖影", level=1)
     doc.add_paragraph(
         "针对实拍照片中超出“高频 2D 加性周期条纹（hypot(ky, kx) > 7）”假设的两类典型相机硬件退化，本文在不改动任何冻结协议脚本的前提下新增独立物理 DSP 模块 real_sensor_artifacts.py（集成于 restore_rank2.py --sensor-artifacts）："
-        "（1）CMOS 卷帘快门 AC 频闪表现为线性光域的 1D 乘性行/列曝光增益调制，采用自动留白边框掩蔽、定频多谐波 Huber-IRLS 拟合与三条带硬件相位锁定门控（最小相量余弦 ≥ 0.85 且留一条带交叉验证 R² ≥ 0.40），支持水平/垂直双轴自动择优；"
+        "（1）CMOS 卷帘快门 AC 频闪表现为线性光域的 1D 乘性行/列曝光增益调制，采用自动留白边框掩蔽、定频多谐波 Huber-IRLS 拟合与三条带硬件相位锁定门控（最小相量余弦 ≥ 0.90 且留一条带交叉验证 R² ≥ 0.30），支持水平/垂直双轴自动择优；"
         "（2）夜间隔行 CCD 饱和车灯引发的垂直拖影为局部非周期加性电荷泄漏，采用饱和列区间检测、上下暗区相关性门控（相关性 ≥ 0.40、暗区中位亮度 ≤ 0.30）与中灰线性化（γ=1.5）纵向 Tikhonov 平滑 Huber-IRLS 估计并平滑保护饱和灯芯。"
     )
     add_omml_equation(doc, "Y_c^γ(y, x) ≈ g_c(y) · X_c^γ(y, x),   log g_c(y) = Σ_{m=1..4} [ a_{c,m} cos(2π m f_0 y/H) + b_{c,m} sin(2π m f_0 y/H) ]", "8")
@@ -452,6 +466,35 @@ def update_html_and_paper_and_word(data):
         )
         add_figure(doc, EXT / "fig9_paper_supplements.png", "图 10  论文补充实验：(a) τ_rank 敏感性平台；(b) N=30 传感器定量基准；(c) 4 个 PyTorch 线程下的单图耗时")
 
+    d23_p = EXT / "direction23/summary.json"
+    if d23_p.is_file():
+        d23 = json.loads(d23_p.read_text(encoding="utf-8"))
+        r1 = d23["regime1_pnp_iq"]
+        r2 = d23["regime2_tiled_curved"]
+        r3 = d23["regime3_controls"]
+        r4 = d23["regime4_v2_cv_regression"]
+        doc.add_heading("5.2 科研进阶扩展（方向 2+3）：分块局部弯曲彩纹与闭环复 I/Q PnP-VarPro", level=2)
+        doc.add_paragraph(
+            "为突破全局三阶多项式在强弯曲非多项式彩纹上的表征上限及开环标量锁相的相位漂移局限，本文新增两项正交信号处理模块（curved_local_varpro.py 与 pnp_varpro.py，集成于 restore_rank2.py --pnp-iq --curved-tiles，经 audit_direction23.py SHA-256 锁定）："
+            "（1）方向 3 构造载波的精确 90° 正交分量 v_k，在偶像素联立求解局部 2×2 基带正规方程 (I_k, Q_k)，并以递进窄带与轻量 CNN 在残差 (Y - X^(t-1)) - S^(t) 上交替重锁局域相位，所有更新由原始 Y 的奇像素门控，零额外 L-BFGS-B 开销（256px 均值仅增 253 ms）；"
+            "（2）方向 2 采用 128×128（stride=64）重叠分块局部 Rank-2 VarPro（τ_rank=0.10）+ 复 I/Q 精修 + 2D Hann 单位分解融合（均值/P95 耗时 5.50 / 10.45 s，峰值内存 449.8 MiB），支持可选亮度完全锁定（preserve_luma=True）。"
+        )
+        add_omml_equation(doc, "[ I_k, Q_k ]^T = ( G_σ * (M_even · [u_k, v_k]^T [u_k, v_k]) + εI )^(-1) G_σ * (M_even · [u_k, v_k]^T R^(t))", "10")
+        add_omml_equation(doc, "φ_k^(t+1) = φ_k^(t) + G_σ * atan2( -Q_k, max(0.25, 1 + I_k) ),   S_tiled = ( Σ_m W_Hann,m · S_m ) / ( Σ_m W_Hann,m )", "11")
+        add_table(
+            doc,
+            ["非多项式与零回归基准（N=30 未见 V2 / N=44 负对照）", "全局 V2 (标量)", "中间消融", "方向 2+3 完整方法", "相对 V2 增益 (95% CI) / 胜率"],
+            [
+                ["工况 1（方向 3）· CourseCNN", f"{r1['means']['v2_course']['psnr']:.2f}", f"{r1['means']['iq1_course']['psnr']:.2f} (1步I/Q)", f"{r1['means']['pnp3_course']['psnr']:.2f} (SSIM {r1['means']['pnp3_course']['ssim']:.4f})", f"+{r1['contrasts']['pnp3_minus_v2_course']['mean']:.3f} dB [{r1['contrasts']['pnp3_minus_v2_course']['ci95'][0]:.3f}, {r1['contrasts']['pnp3_minus_v2_course']['ci95'][1]:.3f}] · {r1['wins_pnp_over_v2']['course']}/30"],
+                ["工况 1（方向 3）· SpectralUNet", f"{r1['means']['v2_unet']['psnr']:.2f}", "—", f"{r1['means']['pnp3_unet']['psnr']:.2f} (SSIM {r1['means']['pnp3_unet']['ssim']:.4f})", f"+{r1['contrasts']['pnp3_minus_v2_unet']['mean']:.3f} dB [{r1['contrasts']['pnp3_minus_v2_unet']['ci95'][0]:.3f}, {r1['contrasts']['pnp3_minus_v2_unet']['ci95'][1]:.3f}] · {r1['wins_pnp_over_v2']['unet']}/30"],
+                ["工况 2（方向 2+3）· CourseCNN", f"{r2['means']['v2_course']['psnr']:.2f} (检出0/30)", f"{r2['means']['tiled_const_course']['psnr']:.2f} (常幅块)", f"{r2['means']['tiled_iq_course']['psnr']:.2f} (检出{r2['tiled_detected']}/30)", f"+{r2['contrasts']['tiled_iq_minus_v2_course']['mean']:.3f} dB [{r2['contrasts']['tiled_iq_minus_v2_course']['ci95'][0]:.3f}, {r2['contrasts']['tiled_iq_minus_v2_course']['ci95'][1]:.3f}] · {r2['wins_tiled_over_v2']['course']}/30"],
+                ["工况 2（方向 2+3）· SpectralUNet", f"{r2['means']['v2_unet']['psnr']:.2f}", "—", f"{r2['means']['tiled_iq_unet']['psnr']:.2f} (SSIM {r2['means']['tiled_iq_unet']['ssim']:.4f})", f"+{r2['contrasts']['tiled_iq_minus_v2_unet']['mean']:.3f} dB [{r2['contrasts']['tiled_iq_minus_v2_unet']['ci95'][0]:.3f}, {r2['contrasts']['tiled_iq_minus_v2_unet']['ci95'][1]:.3f}] · {r2['wins_tiled_over_v2']['unet']}/30"],
+                ["工况 4（标准 V2 CV 零回归）", f"{r4['v2_course']['psnr']:.2f}", "—", f"{r4['unified_pnp_course']['psnr']:.2f} (SSIM {r4['unified_pnp_course']['ssim']:.4f})", f"+{r4['unified_minus_v2']['mean']:.3f} dB [{r4['unified_minus_v2']['ci95'][0]:.3f}, {r4['unified_minus_v2']['ci95'][1]:.3f}] · {r4['wins']}/30"],
+                ["工况 3（44 负对照审计）", "—", "—", f"经典 {r3['classic_fp_unified']}/{r3['classic_n']} · Urban {r3['urban_fp_unified']}/{r3['urban_n']}", f"洁净 V2 {r3['clean_v2_fp_unified']}/{r3['clean_v2_n']}（29/30 旁路，仅 urban_023 1/9 块 -1.93 dB，均值 {r3['clean_v2_mean_delta_vs_v2']:+.3f} dB）"],
+            ],
+        )
+        add_figure(doc, EXT / "fig10_direction23_curved_pnp.png", "图 11  方向 2+3 进阶对照：(a) 闭环复 I/Q PnP-VarPro 30/30 全胜；(b) 分块局部 Rank-2+I/Q 强弯曲彩纹 0→30/30 检出与视觉恢复")
+
     doc.add_heading("6. 局限性、分布外莫尔纹失效模式剖析与未来展望", level=1)
     doc.add_paragraph(
         "本文严格区分经验事实与外推边界，在 5 张未见分布外（OOD）实拍莫尔纹图（PPT 文字、北极熊强弯曲红绿彩纹、鲨鱼大尺度蓝水弧纹、Win10 设置界面、高密条纹衬衫）上直接运行现有已训练模型，形成如下失效模式剖析："
@@ -467,7 +510,7 @@ def update_html_and_paper_and_word(data):
             ["条纹衬衫 (720×404)", "高密竖纹布料光学莫尔纹", "未触发 (正确保护)", "2.89 (边缘 26.8% 毁纹)", "失效模式③：布料高频物理混叠，拍屏网络抹平原生衣纹"],
         ],
     )
-    add_figure(doc, EXT / "fig8_moire_boundary_taxonomy.png", "图 11  分布外实拍莫尔纹压力测试：能力命中区（左一）与三类典型失效边界（右三）")
+    add_figure(doc, EXT / "fig8_moire_boundary_taxonomy.png", "图 12  分布外实拍莫尔纹压力测试：能力命中区（左一）与三类典型失效边界（右三）")
     doc.add_paragraph(
         "基于上述实验证据，总结项目核心局限与后续研究展望："
         "（1）在极端含真实光学色散的建筑图（如 urban_081.png）与高密条纹布料上，物理色散/织物纹与莫尔纹在底层频域存在固有不可辨识边界，未来需引入语义分割或生成式纹理先验加以区分；"

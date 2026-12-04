@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-04T04:46:58.487204+00:00",
+  "files": {
+    "paper_v3/experiments/exp13_simple_controls.py": "f8179a98544cf43a833a14419819c7fd686c49a5c18aca9d34c84beb9b498b79",
+    "paper_v3/results/exp12/protocol.json": "48f30b8a28fa6c4f5c31779863d27684393de819b387b14a7d3a41a63c9fac10",
+    "paper_v3/results/exp12/audit.json": "1bd55fd100691a87b1c2dc48166e22ae76ed333632af8c819300161aa91bc3f2",
+    "paper_v3/results/exp12/official_padding.json": "d3113f96cebaaef3609927ec921cca436adf6c9a6682b53ad5426f7162aa9d43",
+    "paper_v3/results/exp12/integrity.json": "b093553a80bb6a2eca8f237f07184927d855516b8957fb98a4d3d38a63c76cbb"
+  },
+  "purpose": "Diagnostic reuse only. Test whether learned tone-preserving corrections exceed simple fixed smoothing. No new independent confirmation or model selection.",
+  "data": "All 206 captures and all 412 score boxes registered in Exp12, without exclusions.",
+  "controls": "Gaussian sigma 1 and 2 pixels, applied either to RGB or arithmetic-mean chroma. For each raw correction, subtract its Gaussian sigma-8 component, then clip RGB. Use original 512px context and score central 256px. No optimized parameter, per-photo oracle selection, dataset-specific threshold or reference at inference.",
+  "comparisons": "Reused frozen tone512 and esd_tone512 scores use the same input support and same tone constraint. Report every control and all seven metrics, plus alignment and original-round sensitivity using the Exp12 aggregation. These intervals are descriptive and unadjusted for multiple contrasts.",
+  "decision": "Do not promote a new method on these consumed scenes. If learned gains can be matched by a fixed control, treat this as evidence that restoration scores alone do not establish a learned or periodic-specific benefit. Even superiority to all controls requires new scenes and texture-specific evidence for confirmation."
+}

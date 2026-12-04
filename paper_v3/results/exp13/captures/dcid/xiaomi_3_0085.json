@@ -1,0 +1,160 @@
+{
+  "protocol_sha256": "55a12c39455e06001c58403f125e01fbdedb88d3a24be418b1996d21f9022603",
+  "record": {
+    "dataset": "dcid",
+    "split": "exp11",
+    "identity": "xiaomi_3/0085",
+    "family": "xiaomi_3/0085",
+    "group": "xiaomi_3",
+    "views": [
+      {
+        "label": "center",
+        "alignment": {
+          "dx": null,
+          "dy": null,
+          "correlation": null,
+          "usable": false
+        },
+        "scores": {
+          "input": {
+            "psnr": 14.242223286227297,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 6.356670036302385,
+            "ssim": 0.0695541575551033,
+            "interior_psnr": 14.130189846219828,
+            "lowpass_rms": 27.87398938097712
+          },
+          "tone512": {
+            "psnr": 17.816073137847106,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 5.4986072459715825,
+            "ssim": 0.4737826883792877,
+            "interior_psnr": 17.770272067558995,
+            "lowpass_rms": 28.00136033937071
+          },
+          "esd_tone512": {
+            "psnr": 19.242883622151496,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 2.8196767698886114,
+            "ssim": 0.8790791630744934,
+            "interior_psnr": 19.334365816525583,
+            "lowpass_rms": 25.81494333969645
+          },
+          "rgb_s1": {
+            "psnr": 18.2426043363793,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 6.026474389704275,
+            "ssim": 0.7286916375160217,
+            "interior_psnr": 18.167537828372254,
+            "lowpass_rms": 27.868839351702512
+          },
+          "chroma_s1": {
+            "psnr": 14.265932020701284,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 6.03270967627738,
+            "ssim": 0.07004454731941223,
+            "interior_psnr": 14.152693563584755,
+            "lowpass_rms": 27.81219650891461
+          },
+          "rgb_s2": {
+            "psnr": 18.321329061289696,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 5.435687049691564,
+            "ssim": 0.8038714528083801,
+            "interior_psnr": 18.252000918232284,
+            "lowpass_rms": 27.852207521259558
+          },
+          "chroma_s2": {
+            "psnr": 14.283930212354575,
+            "texture_psnr": null,
+            "texture_gradient_mae": null,
+            "flat_chroma_rms": 5.450971915095673,
+            "ssim": 0.07022910565137863,
+            "interior_psnr": 14.171743426812677,
+            "lowpass_rms": 27.793212566374635
+          }
+        }
+      },
+      {
+        "label": "offset",
+        "alignment": {
+          "dx": 0,
+          "dy": 0,
+          "correlation": 0.982589066028595,
+          "usable": true
+        },
+        "scores": {
+          "input": {
+            "psnr": 18.286420302945157,
+            "texture_psnr": 15.907248640572378,
+            "texture_gradient_mae": 11.632097244262695,
+            "flat_chroma_rms": 2.03761467574171,
+            "ssim": 0.5550103783607483,
+            "interior_psnr": 17.462976292933416,
+            "lowpass_rms": 17.481995152025974
+          },
+          "tone512": {
+            "psnr": 18.49644040321921,
+            "texture_psnr": 15.89983242585313,
+            "texture_gradient_mae": 12.437586784362793,
+            "flat_chroma_rms": 1.8854642190186692,
+            "ssim": 0.6204793453216553,
+            "interior_psnr": 17.90654139902656,
+            "lowpass_rms": 17.99840489465254
+          },
+          "esd_tone512": {
+            "psnr": 20.81807679831352,
+            "texture_psnr": 18.275381493341175,
+            "texture_gradient_mae": 9.421706199645996,
+            "flat_chroma_rms": 1.5746910482005827,
+            "ssim": 0.6762390732765198,
+            "interior_psnr": 20.12492784793857,
+            "lowpass_rms": 16.052523492821983
+          },
+          "rgb_s1": {
+            "psnr": 19.478546349278812,
+            "texture_psnr": 17.084239636425224,
+            "texture_gradient_mae": 10.57654094696045,
+            "flat_chroma_rms": 1.9269972697049913,
+            "ssim": 0.659430742263794,
+            "interior_psnr": 18.830877134608752,
+            "lowpass_rms": 17.4543138352039
+          },
+          "chroma_s1": {
+            "psnr": 18.29220723569186,
+            "texture_psnr": 15.912930515106238,
+            "texture_gradient_mae": 11.627972602844238,
+            "flat_chroma_rms": 1.9273165313425793,
+            "ssim": 0.5554600358009338,
+            "interior_psnr": 17.468380072106008,
+            "lowpass_rms": 17.480626494581905
+          },
+          "rgb_s2": {
+            "psnr": 19.717223829771648,
+            "texture_psnr": 17.37830087889581,
+            "texture_gradient_mae": 10.59253215789795,
+            "flat_chroma_rms": 1.8169540954108323,
+            "ssim": 0.6032840609550476,
+            "interior_psnr": 18.991312210068607,
+            "lowpass_rms": 17.37589852557597
+          },
+          "chroma_s2": {
+            "psnr": 18.30042060744764,
+            "texture_psnr": 15.922740329489022,
+            "texture_gradient_mae": 11.620540618896484,
+            "flat_chroma_rms": 1.8172371301683956,
+            "ssim": 0.5557242035865784,
+            "interior_psnr": 17.476012732071588,
+            "lowpass_rms": 17.477667070344204
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2006 @@
+{
+  "purpose": "Exploratory paired ablation on already evaluated scenes, chosen after Exp15. No Exp15 images.",
+  "sample": "Four distinct reference families per Exp10 DCID group by hash of identity, eight Exp10 video sequences by hash of family with both cameras. One fixed center box.",
+  "intervention": "Run the original periodic estimator on the full native 512 context. Feed either that output or the original to the same frozen ESDNet. Both chroma projections anchor their residual and final output to the original observation. Also compare the two raw network outputs and the isolated filter with the original.",
+  "statistics": "Exp12 equal-group, paired-family 5000 draws for all registered metrics. Report every capture, activity, worst losses and subgroup sizes. Primary contrast filtered_candidate minus candidate. No model or parameter selection.",
+  "files": {
+    "paper_v3/experiments/exp16_periodic_ablation.py": "39473d081880a50c9775a9719ac3ff3283d22b19c2ac962f974dfa2f24e551c8",
+    "paper_v3/results/exp12/protocol.json": "48f30b8a28fa6c4f5c31779863d27684393de819b387b14a7d3a41a63c9fac10",
+    "paper_v3/results/exp14/projection.json": "4e9b871bbfa22a79de2b5b0a752e77ef38b9e806d8c966f5932d30065466e4ce",
+    "paper_v3/results/exp14/protocol.json": "dce2bad72e716fa73faccd2546e5aaa3f5302efa9f59c23d16357b84c040c829"
+  },
+  "captures": [
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_1/0122",
+      "group": "iphone_1",
+      "size": [
+        3260,
+        2129
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1502,
+          936,
+          1758,
+          1192
+        ],
+        "offset": [
+          2317,
+          1468,
+          2573,
+          1724
+        ]
+      },
+      "family": "iphone_1/0122",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_1/0122_gt.jpg",
+          "sha256": "4c52784186f2bdacc4e61cd0543a30013d3ff97a5492463c2f60160c3fbbcb71"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_1/0122_m.jpg",
+          "sha256": "3f8eaab16327d8af2239865c8023616d25f6bade79f723f59088d2ed57e36b4d"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.58627928308464,
+          "cnn": 18.16036666436492,
+          "esd": 20.525336372966677
+        },
+        "offset": {
+          "input": 26.05721767572097,
+          "cnn": 25.610933905770352,
+          "esd": 18.767005681161674
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_1/0003",
+      "group": "iphone_1",
+      "size": [
+        2933,
+        2181
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1338,
+          962,
+          1594,
+          1218
+        ],
+        "offset": [
+          2071,
+          1507,
+          2327,
+          1763
+        ]
+      },
+      "family": "iphone_1/0003",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_1/0003_gt.jpg",
+          "sha256": "5aacdb068df51a3bb9c6dfd5003c1001a5b49444c74bf1c7943d6bee4374ef02"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_1/0003_m.jpg",
+          "sha256": "ec1b089d5e75d57c6726d460c24ed501a319c6a73ce6349445d1f23a2160eca9"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.52383284093318,
+          "cnn": 19.43714067532452,
+          "esd": 14.76385947506498
+        },
+        "offset": {
+          "input": 26.11794708003744,
+          "cnn": 23.451013320468466,
+          "esd": 14.766282214687136
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_1/0040",
+      "group": "iphone_1",
+      "size": [
+        2879,
+        2087
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1311,
+          915,
+          1567,
+          1171
+        ],
+        "offset": [
+          591,
+          1437,
+          847,
+          1693
+        ]
+      },
+      "family": "iphone_1/0040",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_1/0040_gt.jpg",
+          "sha256": "a05863b494acae724037c934548c3ecec00194f8a62bfe60d970769c8e7c59ec"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_1/0040_m.jpg",
+          "sha256": "3eac8ef22a926f0fc8d41f8267bab19226a0c726d692fec9b6dbb0d36dafeaf7"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.699614921570713,
+          "cnn": 21.618517520464952,
+          "esd": 14.696265923826354
+        },
+        "offset": {
+          "input": 21.48008627672482,
+          "cnn": 22.666144063683294,
+          "esd": 21.077984011929022
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_1/0109",
+      "group": "iphone_1",
+      "size": [
+        2869,
+        2144
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1306,
+          944,
+          1562,
+          1200
+        ],
+        "offset": [
+          589,
+          408,
+          845,
+          664
+        ]
+      },
+      "family": "iphone_1/0109",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_1/0109_gt.jpg",
+          "sha256": "ba9907ef01a1cc2086830759dcf73d19472c3bb558fa7c598c5463d84e2cfc0f"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_1/0109_m.jpg",
+          "sha256": "ae14d33551475f63c617eb604d0a4d7866d4c25575eef1f4dbffd70e8ed95a38"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 18.118724538215467,
+          "cnn": 20.122277065541954,
+          "esd": 16.121653603952456
+        },
+        "offset": {
+          "input": 24.086003798135657,
+          "cnn": 25.3993635669731,
+          "esd": 20.78791771867879
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_2/0142",
+      "group": "iphone_2",
+      "size": [
+        3199,
+        2062
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1471,
+          903,
+          1727,
+          1159
+        ],
+        "offset": [
+          2271,
+          1418,
+          2527,
+          1674
+        ]
+      },
+      "family": "iphone_2/0142",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_2/0142_gt.jpg",
+          "sha256": "53f56de2e598892c7b7527fdc268f5dab037ada123f8387e2040227c450268fe"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_2/0142_m.jpg",
+          "sha256": "4d12e02e2718cd442fbf9f21df605cd7daf5a4bcf9364796258194ea2140133e"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 18.131302409318856,
+          "cnn": 18.349159272880865,
+          "esd": 23.698300121699617
+        },
+        "offset": {
+          "input": 26.152038779680495,
+          "cnn": 24.49835299247907,
+          "esd": 28.947331176213524
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_2/0114",
+      "group": "iphone_2",
+      "size": [
+        3227,
+        2127
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1485,
+          935,
+          1741,
+          1191
+        ],
+        "offset": [
+          678,
+          1467,
+          934,
+          1723
+        ]
+      },
+      "family": "iphone_2/0114",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_2/0114_gt.jpg",
+          "sha256": "910f447b7d1d61d949246085fe0946eef6f3c8f98aaa3ce26d9e6c44339eb06e"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_2/0114_m.jpg",
+          "sha256": "c18db1e082b43548a412e85b2b095499201b6792952f7012f12970104ed4fd5e"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.678806530302758,
+          "cnn": 19.3340781395173,
+          "esd": 20.804890481922747
+        },
+        "offset": {
+          "input": 22.177576757577448,
+          "cnn": 22.303827252402904,
+          "esd": 21.898715881355677
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_2/0045",
+      "group": "iphone_2",
+      "size": [
+        2919,
+        2183
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1331,
+          963,
+          1587,
+          1219
+        ],
+        "offset": [
+          601,
+          417,
+          857,
+          673
+        ]
+      },
+      "family": "iphone_2/0045",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_2/0045_gt.jpg",
+          "sha256": "e65620507bda07bd6f6b45079f13d2180b1ce3e60a6a6dfcd49dd2024eb2ff55"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_2/0045_m.jpg",
+          "sha256": "02ae94adfcbbf948beffe3617d6d983284765a1debee56162d798f8dbbb0f823"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.338703804661893,
+          "cnn": 18.07755767228451,
+          "esd": 19.73917272592278
+        },
+        "offset": {
+          "input": 21.44303162500702,
+          "cnn": 20.575944585287296,
+          "esd": 17.38286936577143
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "iphone_2/0181",
+      "group": "iphone_2",
+      "size": [
+        2695,
+        2007
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1219,
+          875,
+          1475,
+          1131
+        ],
+        "offset": [
+          1893,
+          1377,
+          2149,
+          1633
+        ]
+      },
+      "family": "iphone_2/0181",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/iphone_2/0181_gt.jpg",
+          "sha256": "fcc2ec6b73f5811e91f3369336bd4cebcbb9ec7707592692431c4301e28b9622"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/iphone_2/0181_m.jpg",
+          "sha256": "feee5a297a390eed7faf853737aa2fdaae0f7810e3cdb19aa8154a16071eccee"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.050492120504153,
+          "cnn": 20.030503960048158,
+          "esd": 26.007040677335468
+        },
+        "offset": {
+          "input": 24.665621881221504,
+          "cnn": 23.649458618599105,
+          "esd": 21.71626371242159
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_1/0183",
+      "group": "p40_1",
+      "size": [
+        3103,
+        2309
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1423,
+          1026,
+          1679,
+          1282
+        ],
+        "offset": [
+          2199,
+          1603,
+          2455,
+          1859
+        ]
+      },
+      "family": "p40_1/0183",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_1/0183_gt.jpg",
+          "sha256": "7bd48edc1a95050ba5d16f9f464a5d47a766e748d15d19f426c1402c2f508d86"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_1/0183_m.jpg",
+          "sha256": "ab6b795c3f4a64a6f523f71b8ada3fbac6c35a14cc3f9dcb5b8ca78ee40bda6e"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 20.733537489347707,
+          "cnn": 20.78884520809079,
+          "esd": 26.95532729069805
+        },
+        "offset": {
+          "input": 26.746549899267457,
+          "cnn": 26.29572976193208,
+          "esd": 20.157649847369946
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_1/0135",
+      "group": "p40_1",
+      "size": [
+        3372,
+        2553
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1558,
+          1148,
+          1814,
+          1404
+        ],
+        "offset": [
+          2401,
+          510,
+          2657,
+          766
+        ]
+      },
+      "family": "p40_1/0135",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_1/0135_gt.jpg",
+          "sha256": "504bc675870954930cc6307a8f94aae2738c9077d95a429fe7fcb610c5c0fcc0"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_1/0135_m.jpg",
+          "sha256": "493f44e6ce4b49be9ee508b118e9c7903e157ff60ba5d948ad5b65ae8180db25"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.57107136345883,
+          "cnn": 20.6215130087446,
+          "esd": 11.683975004319237
+        },
+        "offset": {
+          "input": 19.598925879150638,
+          "cnn": 19.74832926601372,
+          "esd": 11.2001391668675
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_1/0153",
+      "group": "p40_1",
+      "size": [
+        2996,
+        2153
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1370,
+          948,
+          1626,
+          1204
+        ],
+        "offset": [
+          2119,
+          1486,
+          2375,
+          1742
+        ]
+      },
+      "family": "p40_1/0153",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_1/0153_gt.jpg",
+          "sha256": "f64c8453d2216e0063b44e68a7c6ca704180e87098233a4b9661626f29a2654f"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_1/0153_m.jpg",
+          "sha256": "946f2a3080673c7991d809f5926808a2bd2698d879492b0727c4cf5e27bbbf54"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 19.790359687421063,
+          "cnn": 19.387976285977384,
+          "esd": 10.752141201291076
+        },
+        "offset": {
+          "input": 24.901274710834617,
+          "cnn": 25.634170338706276,
+          "esd": 10.297131113499207
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_1/0191",
+      "group": "p40_1",
+      "size": [
+        2959,
+        2172
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1351,
+          958,
+          1607,
+          1214
+        ],
+        "offset": [
+          2091,
+          415,
+          2347,
+          671
+        ]
+      },
+      "family": "p40_1/0191",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_1/0191_gt.jpg",
+          "sha256": "205ad88d5bb8c0ec25fd4fd265060e4d179ceffa360427829f6778de3afac8ed"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_1/0191_m.jpg",
+          "sha256": "bb7ee4029372687d04d2ab21c60d0b900421ed085e4a06ad81850db4c21ddcef"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 21.63870975280764,
+          "cnn": 20.422909574759252,
+          "esd": 18.104606502307156
+        },
+        "offset": {
+          "input": 29.46483687917106,
+          "cnn": 29.75393107607349,
+          "esd": 23.51551346259912
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_2/0129",
+      "group": "p40_2",
+      "size": [
+        3315,
+        2469
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1529,
+          1106,
+          1785,
+          1362
+        ],
+        "offset": [
+          700,
+          1723,
+          956,
+          1979
+        ]
+      },
+      "family": "p40_2/0129",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_2/0129_gt.jpg",
+          "sha256": "b5f48f453db603ccbdb2c6dda326c870080288dff501558015a968ef4921a434"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_2/0129_m.jpg",
+          "sha256": "e9d2c120c0a450f11f9bc5f6ddbd4e78fa218e845bf917d2731ff4facbb3ee84"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 20.97092514409493,
+          "cnn": 21.286473765200597,
+          "esd": 24.31847957330873
+        },
+        "offset": {
+          "input": 31.14041355459582,
+          "cnn": 26.051597957844983,
+          "esd": 24.610256343179127
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_2/0110",
+      "group": "p40_2",
+      "size": [
+        3380,
+        2599
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1562,
+          1171,
+          1818,
+          1427
+        ],
+        "offset": [
+          2407,
+          1821,
+          2663,
+          2077
+        ]
+      },
+      "family": "p40_2/0110",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_2/0110_gt.jpg",
+          "sha256": "37f6650fa99b729c62d6a955f7180dc67885e12b5931de03bdf21741f613a711"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_2/0110_m.jpg",
+          "sha256": "d6592ac9f3973b732a6824be27e27cede0e08019b19826f861d317e88cc50658"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 23.291915791070284,
+          "cnn": 22.10861128660526,
+          "esd": 21.861255528442676
+        },
+        "offset": {
+          "input": 32.182723494269425,
+          "cnn": 28.732427988188434,
+          "esd": 18.066695601784204
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_2/0190",
+      "group": "p40_2",
+      "size": [
+        3314,
+        2515
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1529,
+          1129,
+          1785,
+          1385
+        ],
+        "offset": [
+          2357,
+          500,
+          2613,
+          756
+        ]
+      },
+      "family": "p40_2/0190",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_2/0190_gt.jpg",
+          "sha256": "1311a8256afb72f9a3a5179a3aecbd858110a9ede388905e17bff3af8577de1e"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_2/0190_m.jpg",
+          "sha256": "924f643549c4cdee4e80fb7e1de63d5d9eac820458865fad19c2305ba16a790a"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 21.039673286810796,
+          "cnn": 19.53778092407424,
+          "esd": 21.16744287848228
+        },
+        "offset": {
+          "input": 27.240026948196206,
+          "cnn": 25.060812952445303,
+          "esd": 23.869055882551287
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "p40_2/0108",
+      "group": "p40_2",
+      "size": [
+        3351,
+        2530
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1547,
+          1137,
+          1803,
+          1393
+        ],
+        "offset": [
+          2385,
+          504,
+          2641,
+          760
+        ]
+      },
+      "family": "p40_2/0108",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/p40_2/0108_gt.jpg",
+          "sha256": "c84547d5ef4d3a1bbe6ed411353d2d02d18a27cdd7df1983cc557794281a3e25"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/p40_2/0108_m.jpg",
+          "sha256": "6896175613d8df0f5a46a46d8569f2057b8923634f4975c035c0b9186c5c8cc1"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 21.707963522150493,
+          "cnn": 21.20208977080036,
+          "esd": 22.696207537858903
+        },
+        "offset": {
+          "input": 32.8339398745028,
+          "cnn": 27.703246966993106,
+          "esd": 31.90436449214412
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_1/0195",
+      "group": "xiaomi_1",
+      "size": [
+        3739,
+        2103
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1741,
+          923,
+          1997,
+          1179
+        ],
+        "offset": [
+          2676,
+          397,
+          2932,
+          653
+        ]
+      },
+      "family": "xiaomi_1/0195",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0195_gt.jpg",
+          "sha256": "a0af706b91c39d6a00ba2e3c1d8b1e11ccb786f0a0175ce20a476e4b354670e9"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0195_m.jpg",
+          "sha256": "c904f8c0163f0a5f368ca07972c4cbb9698587804cd69734691c935b72842468"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 17.43778078579307,
+          "cnn": 17.93433381931992,
+          "esd": 20.734853003555358
+        },
+        "offset": {
+          "input": 21.483619546496232,
+          "cnn": 24.806135069730143,
+          "esd": 24.595949264509827
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_1/0081",
+      "group": "xiaomi_1",
+      "size": [
+        2863,
+        2114
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1303,
+          929,
+          1559,
+          1185
+        ],
+        "offset": [
+          2019,
+          1457,
+          2275,
+          1713
+        ]
+      },
+      "family": "xiaomi_1/0081",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0081_gt.jpg",
+          "sha256": "fc94f6835d94d955c08ba3d2ae0b379abb6770612f49eb3f6ac5062d327c26fb"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0081_m.jpg",
+          "sha256": "7194e535a5a9c89716f00bc9d5411c05f3650dbbd6da0703d833b58d766117c4"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 20.338522924078504,
+          "cnn": 21.425992920720898,
+          "esd": 21.912799853336352
+        },
+        "offset": {
+          "input": 31.448690609384464,
+          "cnn": 24.468230383016774,
+          "esd": 28.761428486174086
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_1/0062",
+      "group": "xiaomi_1",
+      "size": [
+        3709,
+        2066
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1726,
+          905,
+          1982,
+          1161
+        ],
+        "offset": [
+          799,
+          388,
+          1055,
+          644
+        ]
+      },
+      "family": "xiaomi_1/0062",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0062_gt.jpg",
+          "sha256": "dccb656cad3fe74bffc63f752d4590f84686ed8399ea55049b5b3d7fe2ce8c1f"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0062_m.jpg",
+          "sha256": "5c2532d299613492fb766faa8c81f6674458a96b054a2dc2af8b2432ebac0c61"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 17.950180637155214,
+          "cnn": 17.793729317241272,
+          "esd": 21.53567537560809
+        },
+        "offset": {
+          "input": 20.4808458679177,
+          "cnn": 23.351433287128533,
+          "esd": 23.98892141982533
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_1/0194",
+      "group": "xiaomi_1",
+      "size": [
+        3693,
+        2053
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1718,
+          898,
+          1974,
+          1154
+        ],
+        "offset": [
+          795,
+          385,
+          1051,
+          641
+        ]
+      },
+      "family": "xiaomi_1/0194",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0194_gt.jpg",
+          "sha256": "a4514f1f939c7c051d5f6769f9568317a7c25a7a0efce477840fc8c495eb3f2c"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_1/0194_m.jpg",
+          "sha256": "0802d08c1e4906b55f1466a1bff84b1944f5f68ab584523677dafaf5b5530151"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 18.604270497327185,
+          "cnn": 20.353736492612246,
+          "esd": 22.444381594622985
+        },
+        "offset": {
+          "input": 22.72717167748958,
+          "cnn": 23.022864888014787,
+          "esd": 28.13952549900754
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_2/0138",
+      "group": "xiaomi_2",
+      "size": [
+        3159,
+        2453
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1451,
+          1098,
+          1707,
+          1354
+        ],
+        "offset": [
+          2241,
+          485,
+          2497,
+          741
+        ]
+      },
+      "family": "xiaomi_2/0138",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0138_gt.jpg",
+          "sha256": "e13017799ecb25a18c5ebe0fa3795493e4461c24d63ed2d0f14036aea79175fe"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0138_m.jpg",
+          "sha256": "71ab76092670d5912f1d3d135e8f5ec9494ed86232c857027f4ab3ccf3eda89e"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 18.39966050563282,
+          "cnn": 18.026949835025167,
+          "esd": 21.110444259435575
+        },
+        "offset": {
+          "input": 20.854278806778424,
+          "cnn": 21.732138712136972,
+          "esd": 19.7845505758715
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_2/0060",
+      "group": "xiaomi_2",
+      "size": [
+        2839,
+        2135
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1291,
+          939,
+          1547,
+          1195
+        ],
+        "offset": [
+          2001,
+          405,
+          2257,
+          661
+        ]
+      },
+      "family": "xiaomi_2/0060",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0060_gt.jpg",
+          "sha256": "325426c852780ea5d0db2099cf5c57624c1130dc52d22b6b9d1375b33c144602"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0060_m.jpg",
+          "sha256": "9ab5d986c1e9e90f979256372f288b1ddda60da7733b7925aad8e41462485693"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 14.573453308018376,
+          "cnn": 15.757260170009666,
+          "esd": 20.73113385326058
+        },
+        "offset": {
+          "input": 25.621809914219767,
+          "cnn": 25.480468775648433,
+          "esd": 24.63006462337217
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_2/0013",
+      "group": "xiaomi_2",
+      "size": [
+        3182,
+        2074
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1463,
+          909,
+          1719,
+          1165
+        ],
+        "offset": [
+          667,
+          1427,
+          923,
+          1683
+        ]
+      },
+      "family": "xiaomi_2/0013",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0013_gt.jpg",
+          "sha256": "cf619f3cf0fca8c6fb835bcacc54ee0612c2c4f7072a0afeadd752a5faddbcb6"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0013_m.jpg",
+          "sha256": "d82d8bfbe399551005db26ffc33131461f1b59302724e57aef5642db3c5cc9a3"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 18.934044525861943,
+          "cnn": 19.30297911521279,
+          "esd": 20.88836286034228
+        },
+        "offset": {
+          "input": 21.8135337312542,
+          "cnn": 20.202769629147838,
+          "esd": 23.36639497447717
+        }
+      }
+    },
+    {
+      "dataset": "dcid",
+      "split": "exp10",
+      "identity": "xiaomi_2/0095",
+      "group": "xiaomi_2",
+      "size": [
+        2823,
+        2092
+      ],
+      "icc_sha256": {
+        "gt": null,
+        "m": null
+      },
+      "boxes": {
+        "center": [
+          1283,
+          918,
+          1539,
+          1174
+        ],
+        "offset": [
+          577,
+          395,
+          833,
+          651
+        ]
+      },
+      "family": "xiaomi_2/0095",
+      "files": {
+        "gt": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0095_gt.jpg",
+          "sha256": "85cf904badbfa2e74fa1b28020143ba804995c32de67fffa8ea929e76549c724"
+        },
+        "m": {
+          "path": "data/exp10_dcid/test/xiaomi_2/0095_m.jpg",
+          "sha256": "54564ebc12cb077701fb2f464b248ac6a3adaffb6d5c496ef164e5cd00907271"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 17.893763921565174,
+          "cnn": 16.481005521658258,
+          "esd": 15.543418831899327
+        },
+        "offset": {
+          "input": 24.54856204136828,
+          "cnn": 22.557388123198805,
+          "esd": 26.65972564211878
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v10011",
+      "sequence": "v10011",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v10011",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v10011_00030_source.jpg",
+          "sha256": "cced808b7f95691c936492b4c745788a4ec78dd6b6d6fbaaec04a6ee281a4fae"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v10011_00030_target.jpg",
+          "sha256": "7630fa589cb771b26d8459dd53cac23630faa274cc2ea86707fc6d32a9b735ce"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 22.539242035042456,
+          "cnn": 21.77093650195994,
+          "esd": 17.666840124837165
+        },
+        "offset": {
+          "input": 19.899556780435883,
+          "cnn": 19.190422949152094,
+          "esd": 14.5240513907883
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v10011",
+      "sequence": "v10011",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v10011",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v10011_00030_source.jpg",
+          "sha256": "5f5f20432e3b8b76b072505cffe70c737c01a07ba3b7b5bcbbf6de538123fae9"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v10011_00030_target.jpg",
+          "sha256": "7630fa589cb771b26d8459dd53cac23630faa274cc2ea86707fc6d32a9b735ce"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 22.141500723063498,
+          "cnn": 20.61795343564828,
+          "esd": 20.329104282770487
+        },
+        "offset": {
+          "input": 17.74632776103102,
+          "cnn": 17.031100391926127,
+          "esd": 12.260612419801703
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v21040",
+      "sequence": "v21040",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          52,
+          448,
+          308
+        ]
+      },
+      "family": "v21040",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v21040_00030_source.jpg",
+          "sha256": "70351903c0d90bf2eede821f57f0d64e048a96d2edb9cc3e68f6ece5af55a58b"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v21040_00030_target.jpg",
+          "sha256": "72f517f9e882ecfcf50e7c4312815e1ddff2dac652de1f22552ffd4560ebf50a"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 21.92254100444883,
+          "cnn": 22.34591886164068,
+          "esd": 20.168508731688547
+        },
+        "offset": {
+          "input": 18.751063927674913,
+          "cnn": 20.69492421465492,
+          "esd": 14.52503531074657
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v21040",
+      "sequence": "v21040",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          52,
+          448,
+          308
+        ]
+      },
+      "family": "v21040",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v21040_00030_source.jpg",
+          "sha256": "a41110b239e1abbc66e9f4b76ec0bc97ce330708c358928653c50dab25f4e09f"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v21040_00030_target.jpg",
+          "sha256": "72f517f9e882ecfcf50e7c4312815e1ddff2dac652de1f22552ffd4560ebf50a"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 11.734722438237204,
+          "cnn": 11.663827613120672,
+          "esd": 14.669938339557401
+        },
+        "offset": {
+          "input": 9.804679213000442,
+          "cnn": 9.8831627264357,
+          "esd": 21.195049914153145
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v21032",
+      "sequence": "v21032",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          52,
+          448,
+          308
+        ]
+      },
+      "family": "v21032",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v21032_00030_source.jpg",
+          "sha256": "eb70c4673b1c1dceffdd09b8080a4a5166c514e152354514c1e830ca53335a0f"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v21032_00030_target.jpg",
+          "sha256": "ed934eea0db382cb96b626d08a0ad910b20404e620a53df414b132d47c48c991"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 27.15105033044718,
+          "cnn": 26.700823182903285,
+          "esd": 26.364385856313177
+        },
+        "offset": {
+          "input": 25.190677694524002,
+          "cnn": 27.336403418991452,
+          "esd": 14.604187323008276
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v21032",
+      "sequence": "v21032",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          52,
+          448,
+          308
+        ]
+      },
+      "family": "v21032",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v21032_00030_source.jpg",
+          "sha256": "9fc27e5e62e406904733479581dae0fd6c09a06f4ba172d40f0714a612fc6521"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v21032_00030_target.jpg",
+          "sha256": "ed934eea0db382cb96b626d08a0ad910b20404e620a53df414b132d47c48c991"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 17.751806439135237,
+          "cnn": 16.122191835253446,
+          "esd": 22.155779621864333
+        },
+        "offset": {
+          "input": 9.456105954870829,
+          "cnn": 9.390461955410595,
+          "esd": 14.697204209877953
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v21016",
+      "sequence": "v21016",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          832,
+          412,
+          1088,
+          668
+        ]
+      },
+      "family": "v21016",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v21016_00030_source.jpg",
+          "sha256": "a43f63334b9683a99016fbdf126f2c024a62beafd9622ae167dfdfc33ad90e13"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v21016_00030_target.jpg",
+          "sha256": "4a2c4b224fa27a5783b9e119466784a2b8c239242c93b270d227aacfbcd3b190"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 20.32135866156608,
+          "cnn": 22.26839762039441,
+          "esd": 13.498649835765292
+        },
+        "offset": {
+          "input": 18.88432486112289,
+          "cnn": 18.048127278829057,
+          "esd": 19.459580973257232
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v21016",
+      "sequence": "v21016",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          832,
+          412,
+          1088,
+          668
+        ]
+      },
+      "family": "v21016",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v21016_00030_source.jpg",
+          "sha256": "e3ee6c7ad93cc844b432cb8a8267efd1023f240c9eca29d316513ffcdf9e6011"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v21016_00030_target.jpg",
+          "sha256": "4a2c4b224fa27a5783b9e119466784a2b8c239242c93b270d227aacfbcd3b190"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 12.404889978024187,
+          "cnn": 12.929774430610951,
+          "esd": 13.996366130480462
+        },
+        "offset": {
+          "input": 18.250002904646436,
+          "cnn": 18.291273501454707,
+          "esd": 14.347218591411547
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v21024",
+      "sequence": "v21024",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          832,
+          412,
+          1088,
+          668
+        ]
+      },
+      "family": "v21024",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v21024_00030_source.jpg",
+          "sha256": "9c47c02a0068785b4ea84ee01a7ffb1aea7ee6dfaa47be0d71346cef47364970"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v21024_00030_target.jpg",
+          "sha256": "fae4679962c0888a6edbb586fae9dcd86809bd25ee6c0bae371ab84d1cc5e6eb"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 21.950002230278013,
+          "cnn": 21.77809737214097,
+          "esd": 20.247164752881886
+        },
+        "offset": {
+          "input": 18.178973606412384,
+          "cnn": 17.267468616425322,
+          "esd": 24.121046744688343
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v21024",
+      "sequence": "v21024",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          832,
+          412,
+          1088,
+          668
+        ]
+      },
+      "family": "v21024",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v21024_00030_source.jpg",
+          "sha256": "8f5757a0d6d014f729cd5d50a65b93bb446d21431147089e896fcb745524a1b3"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v21024_00030_target.jpg",
+          "sha256": "fae4679962c0888a6edbb586fae9dcd86809bd25ee6c0bae371ab84d1cc5e6eb"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 15.511137612820878,
+          "cnn": 15.191426386174406,
+          "esd": 20.101813129107413
+        },
+        "offset": {
+          "input": 17.122339507352777,
+          "cnn": 16.221454564257996,
+          "esd": 23.149001810353038
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v21008",
+      "sequence": "v21008",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v21008",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v21008_00030_source.jpg",
+          "sha256": "d2dfb11e8d754af02ed5e8fffa9024e386868b82e36783cb17032bf37d398611"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v21008_00030_target.jpg",
+          "sha256": "b06d3b56bdc07b4bff9a7e3da8d086d1a8217a6d56b72b252502445987f12155"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 24.814220139523332,
+          "cnn": 24.320961491137627,
+          "esd": 25.11598605454008
+        },
+        "offset": {
+          "input": 24.65678729211565,
+          "cnn": 24.050668377234654,
+          "esd": 19.914406686016818
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v21008",
+      "sequence": "v21008",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v21008",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v21008_00030_source.jpg",
+          "sha256": "7b293367a3002cca4f494532013e2b42f9eb666a8c7af213d9a275364fbeb541"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v21008_00030_target.jpg",
+          "sha256": "b06d3b56bdc07b4bff9a7e3da8d086d1a8217a6d56b72b252502445987f12155"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 18.256669265855543,
+          "cnn": 17.98123742793072,
+          "esd": 18.26461974135468
+        },
+        "offset": {
+          "input": 20.182676507501583,
+          "cnn": 20.026673402446598,
+          "esd": 14.84871027203856
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v20000",
+      "sequence": "v20000",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v20000",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v20000_00030_source.jpg",
+          "sha256": "6f89208c131d5fccc7590f4195bd38267fab8bd5f48afbf39fd36404243efe0f"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v20000_00030_target.jpg",
+          "sha256": "66cc778be60eebaf2a24d3a9848cba98cfd2538a1bd7a835290cc35368faf49f"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 25.804023931753747,
+          "cnn": 23.618307936490638,
+          "esd": 16.469600622402268
+        },
+        "offset": {
+          "input": 22.861438226951204,
+          "cnn": 20.343780551774863,
+          "esd": 22.78379629894291
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v20000",
+      "sequence": "v20000",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v20000",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v20000_00030_source.jpg",
+          "sha256": "6575b8b1984b2ea9164e6ad126d2ae262654fdda0125adcb67bafd5c7485821a"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v20000_00030_target.jpg",
+          "sha256": "66cc778be60eebaf2a24d3a9848cba98cfd2538a1bd7a835290cc35368faf49f"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 17.203696730619466,
+          "cnn": 17.30180808263161,
+          "esd": 19.08570417123554
+        },
+        "offset": {
+          "input": 19.845488557563865,
+          "cnn": 19.19601856997542,
+          "esd": 21.40930715067762
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "iphone/v10013",
+      "sequence": "v10013",
+      "group": "iphone",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v10013",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/iphone/v10013_00030_source.jpg",
+          "sha256": "c5aeefd891d30a0624912ce381c92745c9685b8ac1404e8b4fe304312687efab"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/iphone/v10013_00030_target.jpg",
+          "sha256": "d289c219c4847a641352c5c5b56c0b2036ea0d60e34295446bb293fee75b7205"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 21.262214077153814,
+          "cnn": 20.990315318433005,
+          "esd": 19.96876645144146
+        },
+        "offset": {
+          "input": 23.45318862711747,
+          "cnn": 23.33767690899686,
+          "esd": 23.17417891784386
+        }
+      }
+    },
+    {
+      "dataset": "vdmoire",
+      "split": "exp10",
+      "identity": "tcl/v10013",
+      "sequence": "v10013",
+      "group": "tcl",
+      "size": [
+        1280,
+        720
+      ],
+      "boxes": {
+        "center": [
+          512,
+          232,
+          768,
+          488
+        ],
+        "offset": [
+          192,
+          412,
+          448,
+          668
+        ]
+      },
+      "family": "v10013",
+      "files": {
+        "m": {
+          "path": "data/exp10_vdmoire/tcl/v10013_00030_source.jpg",
+          "sha256": "932d443edaa9ea91befdfb7816f2429c91c15db2e674923213b694dfe55593ff"
+        },
+        "gt": {
+          "path": "data/exp10_vdmoire/tcl/v10013_00030_target.jpg",
+          "sha256": "d289c219c4847a641352c5c5b56c0b2036ea0d60e34295446bb293fee75b7205"
+        }
+      },
+      "replay_psnr": {
+        "center": {
+          "input": 20.947754098315436,
+          "cnn": 20.15342218275756,
+          "esd": 18.251734044883612
+        },
+        "offset": {
+          "input": 20.41400778243064,
+          "cnn": 19.305765942935167,
+          "esd": 19.68220875899548
+        }
+      }
+    }
+  ]
+}

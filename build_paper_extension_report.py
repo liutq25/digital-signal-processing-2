@@ -404,7 +404,7 @@ $$C^*(\Theta) = \big(\Phi(\Theta)^\top W \Phi(\Theta) + \lambda I\big)^{-1} \Phi
 - 输出卷积零初始化，保证训练起点为精确恒等映射；
 - 配置两个受控规模：
   - **`SpectralResUNet-Matched`**（通道 `14/16/22`，**57,227 参数**，较 `CourseCNN` 略少 `0.54%`），用于 JPEG 强基线公平对照；
-  - **`SpectralResUNet-Moire`**（通道 `20/28/36`，**150,915 参数**，仅为 ESDNet 3.26M 参数的 `4.6%`），结合 `128×128` 裁剪与保边复合损失 $\mathcal{L} = \mathcal{L}_1 + 0.25 \cdot \mathcal{L}_{\text{Sobel}}$，用于 UHDM 真实拍屏与课堂小字实验。
+  - **`SpectralResUNet-Moire`**（通道 `20/28/36`，**150,915 参数**，仅为 ESDNet 5.93M 参数的 `2.5%`），结合 `128×128` 裁剪与保边复合损失 $\mathcal{L} = \mathcal{L}_1 + 0.25 \cdot \mathcal{L}_{\text{Sobel}}$，用于 UHDM 真实拍屏与课堂小字实验。
 
 ---
 
@@ -461,7 +461,7 @@ $$C^*(\Theta) = \big(\Phi(\Theta)^\top W \Phi(\Theta) + \lambda I\big)^{-1} \Phi
 | `CourseCNN` 强实拍 + 频谱（MSE） | 57,539 | **{um['test']['means']['course_real_fft']['psnr']:.3f}** | **{um['test']['means']['course_real_fft']['ssim']:.4f}** | {um['test']['means']['course_real_fft']['mean_color_rmse']:.2f} | 0.78 | 26.4% | 53.7% |
 | `SpectralResUNet` 强实拍 + 原图（L1+Edge） | 150,915 | {um['test']['means']['unet_real_raw']['psnr']:.3f} | {um['test']['means']['unet_real_raw']['ssim']:.4f} | {um['test']['means']['unet_real_raw']['mean_color_rmse']:.2f} | 10.18 | 36.2% | 49.1% |
 | `SpectralResUNet` 强实拍 + 频谱（L1+Edge） | 150,915 | {um['test']['means']['unet_real_fft']['psnr']:.3f} | {um['test']['means']['unet_real_fft']['ssim']:.4f} | **{um['test']['means']['unet_real_fft']['mean_color_rmse']:.2f}** | **1.17**（-89.7%） | 38.3% | 48.9% |
-| 外部大型参照：官方 ESDNet（30 对 UHDM） | 3,262,080 | 22.519（+6.149） | 0.8045 | — | — | — | — |
+| 外部大型参照：官方 ESDNet（30 对 UHDM） | 5,934,156 | 22.519（+6.149） | 0.8045 | — | — | — | — |
 
 **三项关键实证结论**：
 1. **强度混杂解耦（[moire_strength](results/moire_strength/README.md)）**：逐图对齐 84 训练对误差至 `≤0.0477 dB` 后，强实拍相对强合成的优势由未匹配的 `+0.894 dB` 收敛至 `+0.346 dB`（95% CI `[-0.349, +1.003]`，跨零），证明此前观察到的约 `+0.548 dB` 增益来自退化强度差异而非纯粹的真实成像分布差异。
@@ -679,7 +679,7 @@ def build_word_thesis(data):
     doc.add_paragraph(
         "为验证 DSP 前端的不可替代性，设计 3 尺度编解码残差网络并在 1/4 尺度瓶颈层引入 2D-FFT 实虚通道混合块（rfft2 → 1×1 复数通道融合 → irfft2），"
         "感受野超过 80×80 像素。其中 Matched 版本仅含 57,227 参数（略低于 CourseCNN 的 57,539 参数），512px CPU 推理耗时 0.049 秒（较 CourseCNN 快 27%）；"
-        "Moire 版本含 150,915 参数（仅为官方 ESDNet 3.26M 参数的 4.6%），配合 128×128 裁剪与保边复合损失："
+        "Moire 版本含 150,915 参数（仅为官方 ESDNet 5.93M 参数的 2.5%），配合 128×128 裁剪与保边复合损失："
     )
     add_omml_equation(doc, "L(Y_hat, X) = || Y_hat - X ||_1 + 0.25 · ( || ∇_x Y_hat_Y - ∇_x X_Y ||_1 + || ∇_y Y_hat_Y - ∇_y X_Y ||_1 )", "6")
 
@@ -760,7 +760,7 @@ def build_word_thesis(data):
             ["CourseCNN 强实拍+频谱", "57,539", f"{um['test']['means']['course_real_fft']['psnr']:.3f}", f"{um['test']['means']['course_real_fft']['ssim']:.4f}", "0.78", "26.4%", "53.7%"],
             ["SpectralUNet 强实拍+原图", "150,915", f"{um['test']['means']['unet_real_raw']['psnr']:.3f}", f"{um['test']['means']['unet_real_raw']['ssim']:.4f}", "10.18", "36.2%", "49.1%"],
             ["SpectralUNet 强实拍+频谱", "150,915", f"{um['test']['means']['unet_real_fft']['psnr']:.3f}", f"{um['test']['means']['unet_real_fft']['ssim']:.4f}", "1.17 (-89.7%)", "38.3%", "48.9%"],
-            ["官方 ESDNet (30对参照)", "3,262,080", "22.519", "0.8045", "—", "—", "—"],
+            ["官方 ESDNet (30对参照)", "5,934,156", "22.519", "0.8045", "—", "—", "—"],
         ],
     )
     add_figure(doc, EXT / "fig4_uhdm_text_pareto.png", "图 6  课堂实拍 SQL 去彩纹与保小字帕累托前沿及 UHDM 36 场景跨架构对比")
@@ -768,8 +768,8 @@ def build_word_thesis(data):
     doc.add_heading("5. 局限性、有效性威胁与结题结论", level=1)
     doc.add_paragraph(
         "本文严格区分经验事实与外推边界：（1）Rank-2 门控将经典纹理误检清零，但在 256px 下会保守放行少量三通道相位近似共线的合成分量（252/280 vs 274/280），且对本身含强烈真实光学色散的百叶窗（urban_081.png）存在物理不可辨识边界；"
-        "（2）UHDM 真实拍屏的轻量化模型（57k–151k）在整体 PSNR 上仍明显落后于 3.26M 参数专用模型 ESDNet（+6.15 dB），且仍缺真实物理可开关周期干扰源的三脚架配对实拍确认；"
-        "（3）全项目 12 份自动化哈希审计脚本与 52 项单元测试全部通过，满足高标准课程大作业及可复现工程交付要求。"
+        "（2）UHDM 真实拍屏的轻量化模型（57k–151k）在整体 PSNR 上仍明显落后于 5.93M 参数专用模型 ESDNet（+6.15 dB），且仍缺真实物理可开关周期干扰源的三脚架配对实拍确认；"
+        "（3）全项目 12 份自动化哈希审计脚本与 76 项单元测试全部通过，满足高标准课程大作业及可复现工程交付要求。"
     )
 
     doc.add_heading("参考文献", level=1)

@@ -1,0 +1,10 @@
+{
+  "exp8_protocol": "e5b876f3c8f0c26b7fad71d215a230deb9c199c73dbc8682d4a9ec6d025d5e47",
+  "code": "d06b36f52168ea7a10e9d35e27e28281275f9e9bc4010ee45116d5a600e756f6",
+  "groups": [
+    "embedded_texture",
+    "mixed",
+    "local"
+  ],
+  "design": "Exp8 alternates source domains, coupling them to the mask shape. Each photo now also receives its neighbor's draw. Average both draws within photo, then both photos within each of the 24 independent pairs. Bootstrap pairs. Report primary and crossover separately."
+}

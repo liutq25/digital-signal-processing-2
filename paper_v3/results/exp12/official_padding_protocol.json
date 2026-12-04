@@ -1,0 +1,16 @@
+{
+  "files": {
+    "paper_v3/experiments/exp12_official_padding.py": "49dc9c46d21a890fcbb41e7f2faec52dbfe43f7e2f585cc83fb821cca34db721",
+    "paper_v3/results/exp12/protocol.json": "48f30b8a28fa6c4f5c31779863d27684393de819b387b14a7d3a41a63c9fac10",
+    "paper_v3/experiments/exp12_context_audit.py": "312bf146d0673a7accd91b2bb4aa77991c38cd5f7daeedd109bccd9c714367e1"
+  },
+  "scope": "All VDMoire frames already listed in the context audit, scored on exactly the same native boxes.",
+  "constants": [
+    0.3827,
+    0.4141,
+    0.3912
+  ],
+  "metrics": "Same clipped RGB scores as all other arms.",
+  "source": "https://github.com/CVMI-Lab/UHDM/blob/fa70a92d3d4f35d5c4e3fa7a54e3b2e5b995f1cd/utils/common.py",
+  "purpose": "Verify author padding alongside the explicitly registered reflection variant, before inspecting full-frame video results. Preserve the context-audit protocol and all original runs."
+}

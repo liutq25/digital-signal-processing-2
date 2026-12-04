@@ -1,0 +1,42 @@
+{
+  "scope": "Post-Exp20 diagnostic on the same red/green panel and four different base phases.",
+  "phases_deg": [
+    30,
+    120,
+    210,
+    300
+  ],
+  "schedules": {
+    "stable": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      -90,
+      0,
+      90
+    ],
+    "middle_only": [
+      0,
+      90,
+      0
+    ]
+  },
+  "extent": [
+    "whole_chart",
+    "panel_only"
+  ],
+  "definition": "Endpoint flag as Exp20. Side flag requires both registered strips to show a raw middle-minus-interpolated-blank carrier >10% of panel print, with relative complex disagreement <=0.5. Combine by OR. Report all channels; a negative flag cannot certify stability.",
+  "target": "Absolute error in measured Exp9 retention >0.10 versus generating same-time blank. Also report exactly preserved print with removed nuisance as privileged 100% target.",
+  "files": {
+    "paper_v3/experiments/exp21_side_control.py": "2c6a3d58d018abc48c6e72942d088a5baaa87edf729e1353f2730724d4928a62",
+    "paper_v3/check_capture_drift.py": "f2e78c997377626815073cc365df1820adecca2a669762a96bcd4ff561f973d9",
+    "paper_v3/measure_capture_bracket.py": "52c1a70497a5459b78481ac532e46111fce794f06f71d6a62cbdc3922f75728e",
+    "paper_v3/measure_capture_pair.py": "6b2119ba8072df0e531a787162a8a27aa2d370e4058dc89b6fa703f2f5df5121",
+    "paper_v3/experiments/exp20_bracket_drift.py": "40f4ddaba88331ecbb3b72ca71638fc6ea6ab8cc86a448c24765a9eb9b1b1cb6",
+    "paper_v3/results/exp20/drift.json": "cc7081141ce8ce08b6b4e278a1162ab2c74648f58500f83c15a44b2a2f232e61",
+    "paper_v3/results/exp11/capture_target/target.json": "086bb705eb28a752a1042ae44f2cb600cdf76133269769abe013d941be53603a",
+    "paper_v3/src/structured_rank2.py": "ae800c26241773db44f90434cb9277bc6c169e16ff7b42f7ff20477b8dbaa228"
+  }
+}

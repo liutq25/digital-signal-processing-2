@@ -4,6 +4,8 @@
 1. **受控含噪 JPEG 变频彩色条纹盲恢复**（五组等预算因子实验 → 相位阶数/幅值失效追因 → 三阶盲估计确认）；
 2. **真实拍屏莫尔纹与界面小字保真**（公开 UHDM 实拍验证 → 训练来源消融 → 逐图等强度匹配消融 → 课堂实拍界面对照）。
 
+后续研究已完成 Exp1–21，包括 48 张留出底图的合成确认、76 张新实拍的候选检验、周期滤波开关对照，以及纹样保留率与拍摄漂移的校准。已知纹样的真实标靶原片待采集。[项目执行记录、复现命令与拍摄步骤](paper_v3/EXECUTION.md) · [研究结果](paper_v3/RESEARCH_SUMMARY.md)
+
 ## 从 GitHub 克隆后运行
 
 在项目根目录使用原生 Windows PowerShell，已验证的解释器为 Python 3.13.5。下面的示例使用仓库内的输入图、冻结权重和 CourseCNN，输出恢复图 `restored.png` 与推理记录 `inference.json`。
@@ -27,8 +29,9 @@ Get-ChildItem ../dsp-course-assets -Filter '*.zip' | ForEach-Object { Expand-Arc
 
 | 板块 | 核心问题与验证规模 | 关键实测指标（均来自锁定 `summary.json`） | 汇报页与报告 |
 |---|---|---|---|
-| **0. 论文级终稿：学术论文手稿 + LaTeX + 全量展厅**（最新） | 21 组锁定/实测归档（`>2,000` 观测）+ `S1` 敏感性平台 + `S2a/S2b` `N=30` 传感器定量基准 + `S3` P95 延迟/内存剖析 | V2 四条管线的整体增益 `BM3D +6.53` / `DRUNet +6.44` / `Course +2.46` / `UNet +2.01 dB`；512px `CV` **`25.94 dB`**（`+5.46 dB`）；受控卷帘 **`+4.75 dB`**（实拍 `-84.4%`）、CCD 拖影 **`+11.30 / +15.71 dB`**（亮部过扣 `-49.5%`）；经典纹理 0/16、Urban 纹理 2/12，传感器负对照 0/36 | [全量成果展厅](EXPERIMENT_COMPENDIUM.html) · [完整学术论文](ACADEMIC_PAPER_FULL.md) · [LaTeX 源码](paper_manuscript.tex) · [Word 论文](课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx) · [答辩 PPTX](答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx) |
+| **0. 论文级终稿：学术论文手稿 + LaTeX + 全量展厅**（最新） | 21 组锁定/实测归档（`>2,000` 观测）+ `S1` 敏感性平台 + `S2a/S2b` `N=30` 传感器定量基准 + `S3` P95 延迟/内存剖析 | V2 四条管线的整体增益 `BM3D +6.53` / `DRUNet +6.44` / `Course +2.46` / `UNet +2.01 dB`；512px `CV` **`25.94 dB`**（`+5.46 dB`）；受控卷帘 **`+4.75 dB`**（实拍 `-84.1%`）、CCD 拖影 **`+11.30 / +15.71 dB`**（亮部过扣 `-49.5%`）；经典纹理 0/16、Urban 纹理 2/12，传感器负对照 0/36 | [全量成果展厅](EXPERIMENT_COMPENDIUM.html) · [完整学术论文](ACADEMIC_PAPER_FULL.md) · [LaTeX 源码](paper_manuscript.tex) · [Word 论文](课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx) · [答辩 PPTX](答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx) |
 | **0b. 真实相机传感器扩展与分布外莫尔纹边界测试**（新增） | 2 张真实相机硬件退化图（超市卷帘频闪、夜间车灯 CCD 拖影）+ 36 张干净/Urban 负对照 + 5 张分布外实拍莫尔纹压力测试 | 双轴卷帘去频闪主频峰值 **`-84.1%`**（横/竖拍一致）；夜间车灯 CCD 垂直拖影抑制 **`-90.7%～-97.9%`**；36 张负对照误触发 **`0/36`**；5 张 OOD 莫尔纹明确归档能力命中区（Win10 UI `-35.8%` 锐利）与强弯曲彩纹/单色弧纹/布料混叠三类失效边界 | [传感器模块](real_sensor_artifacts.py) · [实测结果图](results/paper_extension/fig7_real_sensor_artifacts.png) · [边界剖析图](results/paper_extension/fig8_moire_boundary_taxonomy.png) |
+| **0c. 方向 2+3 科研进阶：分块局部弯曲彩纹与闭环复 I/Q PnP-VarPro**（最新） | `N=30` 未见 V2 非多项式双工况 × 双骨干 + `N=30` 标准 `CV` 零回归 + `44` 负对照（SHA-256 锁定） | 方向 3 闭环 3 步 PnP-IQ 相对全局 V2 **`+0.324 dB`**（95% CI `[+0.272, +0.374]`，**`30/30` 全胜**，`SpectralUNet` **`30/30` 全胜 `+0.190 dB`**），标准 V2 `CV` 零回归 **`+0.016 dB`** `[+0.005, +0.027]`；方向 2+3 强弯曲检出率 **`0→30/30`**，**`+1.450 dB`**（`[+1.151, +1.729]`，**`29/30` 胜**）；44 负对照为经典纹理 **`0/8`**、Urban `1/6`、洁净 V2 **`1/30`**（`29/30` 完全旁路，仅玻璃幕墙 `urban_023.png` `1/9` 块 `-1.93 dB`，均值 `-0.064 dB`） | [分块局部模块](curved_local_varpro.py) · [闭环 PnP-IQ 模块](pnp_varpro.py) · [进阶对比图](results/paper_extension/fig10_direction23_curved_pnp.png) · [指标 JSON](results/paper_extension/direction23/summary.json) · [协议锁](results/paper_extension/direction23/protocol.json) |
 | **1. 强度匹配拍屏莫尔纹消融** | 84 训练对逐图对齐 RGB PSNR（最大误差 0.0477 dB ≤ 0.05 dB），36 个全新 UHDM 场景 | 强档匹配（实拍 − 合成，含频谱）**+0.346 dB**（95% CI **−0.349 至 +1.003**，跨零）；原未匹配配方 **+0.894 dB**（**+0.343 至 +1.493**）；验证选定权重 **18.427 dB**（相对输入 **+1.482 dB**） | [汇报图页](results/moire_strength/index.html) · [实验报告](results/moire_strength/README.md) |
 | **2. 拍屏训练来源与频谱消融** | 相同 84 底图、28 验证、36 新 UHDM 场景 | 均开频谱时实拍微调比合成微调高 **0.798 dB**（95% CI **+0.203 至 +1.425**，24/36 改善）；实拍微调后频谱差 **−0.051 dB**（跨零）；交付权重相对输入 **+1.235 dB** | [汇报图页](results/moire_training_ablation/index.html) · [六组消融](results/moire_training_ablation/README.md) |
 | **3. 公开拍屏验证与课堂保字** | 30 对 UHDM 实拍 + 30 合成界面 + 30 干净界面 + 2 张课堂拍屏 | 课程方法实拍 **+0.041 dB**（官方 ESDNet **+6.149 dB**）；SQL 课堂图预选平坦区背景彩纹下降 **90.3%**（`11.33 → 1.10`），小字梯度保留 **99.9%** | [对照页](results/paired_moire/index.html) · [实验报告](results/paired_moire/README.md) |
@@ -72,10 +75,11 @@ python run_paper_supplements.py --profile-only
 $env:MKL_THREADING_LAYER='SEQUENTIAL'
 # 1. 单元测试
 python -m unittest discover -p "test_*.py" -v
-# 2. 冻结协议与交付校验（全部 12 项审计脚本）
+# 2. 冻结协议与交付校验（全部 13 项审计脚本，含 audit_direction23.py）
 foreach ($s in Get-ChildItem audit_*.py, verify_*.py | Sort-Object Name) { python $s.Name }
 # 3. 命令行单图推理示例（Rank-2 防误删 / 真实卷帘频闪与 CCD 拖影 / 历史冻结入口 / 强度匹配莫尔纹模型）
 python restore_rank2.py --noisy results/paper_extension/generalization/examples/512/Urban100_urban_017_CV/input.jpg --backbone course --out results/my_rank2
+python restore_rank2.py --noisy results/paper_extension/generalization/examples/512/Urban100_urban_017_CV/input.jpg --pnp-iq --curved-tiles --backbone course --out results/my_d23
 python restore_rank2.py --noisy <实拍频闪或拖影图.jpg> --sensor-artifacts --backbone course --out results/my_sensor
 python restore_rank2.py --noisy <高清干净卷帘频闪图.jpg> --sensor-artifacts --dsp-only --out results/my_flicker_dsp
 python restore_image.py --noisy results/cubic/examples/CV/input.jpg --cubic-stripes --out results/cubic/demo
