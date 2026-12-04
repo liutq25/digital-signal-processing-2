@@ -1,0 +1,33 @@
+{
+  "scope": "Retrospective ablation on the 76 previously evaluated Exp15 captures. No parameter search.",
+  "sample": "All 53 DCID and 23 UHDM captures remaining under the original exclusions. Both fixed views.",
+  "intervention": "Reuse Exp16 score_capture on each registered 512 context and its inner 256 score box. The chroma projection in both branches uses the original observation as its anchor.",
+  "primary": "Filtered candidate minus candidate PSNR. Compare each domain interval to +0.20 dB, used here as a practical benchmark adopted from Exp15. Report even if all deltas are zero.",
+  "secondary": "Standalone filter minus input and filtered raw ESDNet minus raw ESDNet. Report all Exp12 metrics, changed contexts and captures, and extreme per-capture PSNR changes.",
+  "statistics": "Exp12 pooled: mean within capture then family, equal group weights, 5000 paired family bootstrap draws per domain. Aligned-only PSNR as sensitivity analysis.",
+  "checks": "Decode and check source hashes. Recompute no-filter controls for both views against Exp15 to 1e-6. Verify unchanged inputs have identical paired scores.",
+  "files": {
+    "paper_v3/experiments/exp22_scene_ablation.py": "f2924135eae53c4e1752d25c6945ec67d06f69da4d42bf1c281a48e5e7af30b3",
+    "paper_v3/experiments/exp16_periodic_ablation.py": "39473d081880a50c9775a9719ac3ff3283d22b19c2ac962f974dfa2f24e551c8",
+    "paper_v3/results/exp15/protocol.json": "0442c41f31eb580d5fe1d9a2d23bb6d9a63f3293e20c8f8a4422225d374a9e5c",
+    "paper_v3/results/exp15/confirmation.json": "94de42f3854e10d3d7b004807d22ef7118ec639f881dfe370e08100472fe0a0a",
+    "paper_v3/results/exp16/protocol.json": "d5c9192486feaf2d6cc64ff18fdcad1ae8cc4fa3442d2ec11d8e1a9bf30081a6",
+    "third_party/esdnet/uhdm_checkpoint.pth": "254235cd25f90a3f1785885385dc6cb3f2178e053291ab53d1943bd7c2f7de65",
+    "paper_v3/src/adaptive_varpro.py": "c50e44a21bc301e3db70dd9978bc9def11da98de9c60c2094ccd2a642b9d8b91",
+    "paper_v3/src/classical_baselines.py": "624087f720f5650093dd880504c2062fdfbea3cfa9565014a198e85376521f39",
+    "paper_v3/src/component_varpro.py": "65ef721d098b1364215e119cb911bf4a6709ab34f3378ad9ecc9ecb189056b2f",
+    "paper_v3/src/context_inference.py": "e4f18964537072dbba38b0cddc2ce7a7a41aa09a3043f4df92391002ddce4123",
+    "paper_v3/src/contextual_varpro.py": "4768ea081098430b739bbf063645c08d9d8d4d93f6a82fb403ed0181b611831e",
+    "paper_v3/src/cycle_validation.py": "aa8e1c1d718dc9ef146e7f2495ac0a8faf91cca9005d244a4c48fb193565b899",
+    "paper_v3/src/gpu_varpro.py": "c95239fd8d53c804d56e8537525b1ee4db2a034d7beb160e250f130b211416d7",
+    "paper_v3/src/j_invariant_pnp.py": "29c681f0a9cf53884050b18ab572819890dc572fd0e1020d11ae4b24d38acb53",
+    "paper_v3/src/metrics_v3.py": "5b2cb083fa1fead761beea30028d36f31ec5bcbf398b5ddffcefbcab654de3c4",
+    "paper_v3/src/outer_periodic.py": "2fc9e1681447cc90c82e00a8659c8837483dbd1282d30ac9764698a4f5cd83e1",
+    "paper_v3/src/positive_cone_gate.py": "b4f8aad2e17e0d969468e172ad3ad7805a26ed70f9265dca60235135539ea5d7",
+    "paper_v3/src/real_screen.py": "f69f9e2d47b80ac3b82bc6753c5aee383c2a54d2b336f7b46834d1bc7a7a41d5",
+    "paper_v3/src/regional_amplitude.py": "d0a42a92c2f14d43575346220931068b9ab0ff650c8aaf14981e98e8a716c688",
+    "paper_v3/src/setup_workspace.py": "52e67be6711b61dd384e4a5bb8e25d72c8002bdd979179135882de525ee367a7",
+    "paper_v3/src/stationary_ring.py": "d60d0d6162512f80a90bc5f65e79d6f6220d730cbe7f38fb1bd457e2153e3772",
+    "paper_v3/src/structured_rank2.py": "ae800c26241773db44f90434cb9277bc6c169e16ff7b42f7ff20477b8dbaa228"
+  }
+}
