@@ -6,6 +6,8 @@
 
 后续研究已完成 Exp1–23。在 76 张公开实拍的 152 个固定区域上，单独周期滤波使 DCID / UHDM 的平均 PSNR 分别提高 0.108 / 0.054 dB，对应的原始参考图全部保持原样。在相同参考图上叠加数字彩条，局部纹样全部保留；同一纹样覆盖整个上下文时，中央平均保留系数降至 4.99% / 7.33%。已知纹样的实拍标靶待采集。[拍屏开关对照](paper_v3/results/exp22/README.md) · [参考图与彩条对照](paper_v3/results/exp23/README.md) · [执行记录、复现命令与拍摄步骤](paper_v3/EXECUTION.md) · [研究总结](paper_v3/RESEARCH_SUMMARY.md)
 
+课程结题可从[主要工作、创新点和三组效果图](paper_v3/PROJECT_OVERVIEW.md)开始查看。
+
 ## 从 GitHub 克隆后运行
 
 在项目根目录使用原生 Windows PowerShell，已验证的解释器为 Python 3.13.5。下面的示例使用仓库内的输入图、冻结权重和 CourseCNN，输出恢复图 `restored.png` 与推理记录 `inference.json`。
