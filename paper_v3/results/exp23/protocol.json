@@ -1,0 +1,32 @@
+{
+  "purpose": "Exploratory reference-image controls on all 76 previously scored Exp15 captures, both fixed views. Use released references as the preservation targets; no physical known-print claim.",
+  "design": "Apply the frozen Exp9 standalone estimator to each 512 reference context, a global patterned version and a version with the same patterned center. Use a 24px, 45-degree wave, phase zero at context pixel (0,0), from the Exp20 RGB vectors [13,-8,-5] and [-2,10,-8] in 8-bit units. Add in sRGB float, clip to [0,1]. The local wave has full strength out to radius 96 and a cosine taper to zero at 112 around (255.5,255.5). Score a radius-80 disk on identical pixels.",
+  "primary": "For references, count exact changes on context and inner 256 pixels and report RGB8 RMSE and high-gradient RMSE against the original. For both patterned arms, report signed retention <F(ref+wave)-F(ref),actual clipped wave>/||actual clipped wave||^2 on the disk. Primary paired difference is local minus global retention; also count retention below 0.90.",
+  "secondary": "Report RGB8 RMS errors on disk against original reference (nuisance interpretation) and against the pattern-bearing input (intentional texture). Report actual paired output gap. Match reference triggers with the prior photographed contexts.",
+  "statistics": "Per domain, average the two views per capture and then average within each release group, with equal group weights. One unique family per capture; 5000 paired bootstrap draws of whole captures within each group, seed 230120. Counts refer to views unless specified.",
+  "files": {
+    "paper_v3/experiments/exp23_reference_controls.py": "38854cf88fe880c8f2b76ce5b3b40712010501875d4f50caf9bf58f2b43967c1",
+    "paper_v3/results/exp15/protocol.json": "0442c41f31eb580d5fe1d9a2d23bb6d9a63f3293e20c8f8a4422225d374a9e5c",
+    "paper_v3/results/exp22/ablation.json": "39fe209b2abb9dfc93d117a64d06f35c0280aaebdb9109f0a237d769a1601dbf",
+    "paper_v3/results/exp22/protocol.json": "560537cf04a97655527508e569091f86cc7585754611ded3ad53f27e8187942a",
+    "paper_v3/experiments/exp12_context_audit.py": "312bf146d0673a7accd91b2bb4aa77991c38cd5f7daeedd109bccd9c714367e1",
+    "paper_v3/experiments/exp10_dcid.py": "c48ec80ab8db229c48e516bd90582f1b46c54c3a362423f8abe48ba34aa659f4",
+    "paper_v3/experiments/exp16_periodic_ablation.py": "39473d081880a50c9775a9719ac3ff3283d22b19c2ac962f974dfa2f24e551c8",
+    "paper_v3/src/adaptive_varpro.py": "c50e44a21bc301e3db70dd9978bc9def11da98de9c60c2094ccd2a642b9d8b91",
+    "paper_v3/src/classical_baselines.py": "624087f720f5650093dd880504c2062fdfbea3cfa9565014a198e85376521f39",
+    "paper_v3/src/component_varpro.py": "65ef721d098b1364215e119cb911bf4a6709ab34f3378ad9ecc9ecb189056b2f",
+    "paper_v3/src/context_inference.py": "e4f18964537072dbba38b0cddc2ce7a7a41aa09a3043f4df92391002ddce4123",
+    "paper_v3/src/contextual_varpro.py": "4768ea081098430b739bbf063645c08d9d8d4d93f6a82fb403ed0181b611831e",
+    "paper_v3/src/cycle_validation.py": "aa8e1c1d718dc9ef146e7f2495ac0a8faf91cca9005d244a4c48fb193565b899",
+    "paper_v3/src/gpu_varpro.py": "c95239fd8d53c804d56e8537525b1ee4db2a034d7beb160e250f130b211416d7",
+    "paper_v3/src/j_invariant_pnp.py": "29c681f0a9cf53884050b18ab572819890dc572fd0e1020d11ae4b24d38acb53",
+    "paper_v3/src/metrics_v3.py": "5b2cb083fa1fead761beea30028d36f31ec5bcbf398b5ddffcefbcab654de3c4",
+    "paper_v3/src/outer_periodic.py": "2fc9e1681447cc90c82e00a8659c8837483dbd1282d30ac9764698a4f5cd83e1",
+    "paper_v3/src/positive_cone_gate.py": "b4f8aad2e17e0d969468e172ad3ad7805a26ed70f9265dca60235135539ea5d7",
+    "paper_v3/src/real_screen.py": "f69f9e2d47b80ac3b82bc6753c5aee383c2a54d2b336f7b46834d1bc7a7a41d5",
+    "paper_v3/src/regional_amplitude.py": "d0a42a92c2f14d43575346220931068b9ab0ff650c8aaf14981e98e8a716c688",
+    "paper_v3/src/setup_workspace.py": "52e67be6711b61dd384e4a5bb8e25d72c8002bdd979179135882de525ee367a7",
+    "paper_v3/src/stationary_ring.py": "d60d0d6162512f80a90bc5f65e79d6f6220d730cbe7f38fb1bd457e2153e3772",
+    "paper_v3/src/structured_rank2.py": "ae800c26241773db44f90434cb9277bc6c169e16ff7b42f7ff20477b8dbaa228"
+  }
+}
