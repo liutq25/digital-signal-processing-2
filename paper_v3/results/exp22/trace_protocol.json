@@ -1,0 +1,11 @@
+{
+  "scope": "Post-hoc explanatory analysis of all and only Exp22 changed contexts; no fitted parameters.",
+  "measure": "Compare on-off network RGB difference, residual after RGB mean removal, after sigma-8 Gaussian high-pass and after clipping. Score only the inner 256x256. Pool energy by summing squared differences over all pixels and channels of equally sized active views. Reference is network RGB difference energy, not error to ground truth.",
+  "checks": "Reproduce six PSNRs in each active view to 1e-6 dB. Use linearity through both projections to reconstruct the filtered-branch clipped output to 1e-6 in [0,1].",
+  "files": {
+    "paper_v3/experiments/exp22_projection_trace.py": "323ea4b5b0d60933198a168bee433fffdf6533d2381b15be3bd2da2372dcf33b",
+    "paper_v3/results/exp22/ablation.json": "39fe209b2abb9dfc93d117a64d06f35c0280aaebdb9109f0a237d769a1601dbf",
+    "paper_v3/results/exp22/protocol.json": "560537cf04a97655527508e569091f86cc7585754611ded3ad53f27e8187942a",
+    "paper_v3/experiments/exp14_chroma_projection.py": "9ff4bb73fa828b5cf8fbd0375cfa5d329b4259f259e0439e088dbeac99cf46a5"
+  }
+}

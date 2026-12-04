@@ -18,6 +18,19 @@ DCID 只有 14/106 个输入区域触发滤波，来自 13/53 张照片；UHDM �
 
 独立核验覆盖 76 张、152 个固定区域和 3,051 个有效历史对照值，最大复算差为 0。以逐区域配对差值独立重建六个 PSNR 区间，各端点与归档相差小于 10⁻¹⁰ dB。结果支持两套已测数据上有小幅的独立滤波收益；将“接入现有网络后有实质性平均增益”列为投稿贡献，仍缺乏证据。[对照核验入口](../../experiments/exp22_verify.py)
 
+## 滤波引起的变化在哪一步减小
+
+主实验完成后，对全部 20 个触发区域重新推理。先计算开启和关闭滤波时网络在同一像素上的 RGB 输出差，再沿色差投影的各步测量这份差异还剩多少。表中每一列以该数据集原版网络的输出差异平方和为 100%，在相同大小的区域上累加后计算比例。变化越大的区域权重越大。这个量衡量滤波开关对输出的影响，图像是否更接近参考由上表的 PSNR 衡量。[追加分析设计](trace_protocol.json) · [20 个区域的逐步测量](projection_trace.json)
+
+| 处理后保留的输出差异能量 | DCID，14 个触发区域 | UHDM，6 个触发区域 |
+|---|---:|---:|
+| 原版 ESDNet 输出 | 100% | 100% |
+| 去除 RGB 三通道共同变化 | 27.83% | 47.47% |
+| 再去除缓慢变化的色差（高斯尺度 8） | 3.39% | 1.88% |
+| 截断至可显示范围后的最终输出 | 3.38% | 1.83% |
+
+由此可见，串联后平均作用小有两个原因。152 个区域中有 132 个未触发滤波；即使在其余 20 个区域中，色差投影也去掉了大部分由滤波引起的网络输出变化。末端截断只占很小一部分。此前损失最大的照片中心区域，开关引起的差异 RMS 从网络输出的 24.38 降到投影后的 1.32（8 位强度单位）。这同时限制了滤波的收益和损伤，单凭保留比例无法判断放宽投影是否有益。20 个触发区域均复核了六个方法的 PSNR，并用两个分支的线性差值重建了最终输出，最大像素误差低于 10⁻⁶（0–1 标度）。
+
 ## 对照设计
 
 同一张照片、同一位置、同一套网络权重分别运行开启与关闭滤波的两个分支。对 512 × 512 原生像素执行恢复，只为中心的 256 × 256 像素打分。主比较是在 ESDNet 前加周期滤波后，最终色差输出的 PSNR 变化。色差投影始终以原始输入为底图。另记录单独滤波及滤波后直接使用原版 ESDNet 的结果，以定位收益出现在哪一步。实验沿用 Exp15 的 +0.20 dB 作为解释平均增益大小的参照。
@@ -30,10 +43,13 @@ DCID 只有 14/106 个输入区域触发滤波，来自 13/53 张照片；UHDM �
 
 ```powershell
 python -m paper_v3.experiments.exp22_verify
+python -m paper_v3.experiments.exp22_verify --trace paper_v3/results/exp22/projection_trace.json
 $py = 'D:\RuanJianKaiFa\Anaconda\envs\pytorch-cuda\python.exe'
 $env:OPENBLAS_NUM_THREADS = '1'
 $env:OMP_NUM_THREADS = '2'
 $env:USE_PYTORCH_KERNEL_CACHE = '0'
 & $py -m paper_v3.experiments.exp22_scene_ablation run --out results/my_exp22/ablation.json
 & $py -m paper_v3.experiments.exp22_verify --result results/my_exp22/ablation.json
+& $py -m paper_v3.experiments.exp22_projection_trace --out results/my_exp22/trace.json
+& $py -m paper_v3.experiments.exp22_verify --trace results/my_exp22/trace.json
 ```

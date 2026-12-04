@@ -3,6 +3,7 @@ from argparse import ArgumentParser
 from collections import defaultdict
 from hashlib import sha256
 import json
+from math import sqrt
 from pathlib import Path
 from statistics import fmean
 
@@ -102,7 +103,44 @@ def verify(path):
           f"max replay error {max_error:g}. Result SHA-256 {fingerprint(path)}")
 
 
+def verify_trace(parent_path, path):
+    parent = json.loads(parent_path.read_bytes())
+    result = json.loads(path.read_bytes())
+    check_finite(result)
+    plan = OUT / "trace_protocol.json"
+    hashes = json.loads(plan.read_bytes())["files"]
+    require(result["protocol_sha256"] == fingerprint(plan) and
+            hashes["paper_v3/results/exp22/ablation.json"] == fingerprint(parent_path), "Trace parent differs")
+    expected = {(r["dataset"], r["identity"], v["label"]) for r in parent["rows"]
+                for v in r["views"] if v["context_changed"]}
+    keys = [(r["dataset"], r["identity"], r["label"]) for r in result["rows"]]
+    require(set(keys) == expected and len(keys) == len(expected), "Trace misses or duplicates active views")
+    stages = ("network_rgb", "chroma", "highpass_chroma", "final")
+    for row in result["rows"]:
+        rms = row["rms_rgb8"]
+        require(set(rms) == set(stages) and min(rms.values()) >= 0, "Invalid stage record")
+        require(rms["chroma"] <= rms["network_rgb"] + 1e-5 and rms["final"] <= rms["highpass_chroma"] + 1e-5,
+                "Color projection or clipping increased difference energy")
+        require(0 <= row["replay_psnr_max_error"] <= 1e-6 and
+                0 <= row["reconstruction_max_error"] < 1e-6, "Trace replay exceeded tolerance")
+    for domain in ("dcid", "uhdm"):
+        rows = [r for r in result["rows"] if r["dataset"] == domain]
+        summary = result["summary"][domain]
+        require(len(rows) == summary["regions"], "Trace region count differs")
+        power = {s: fmean(r["rms_rgb8"][s] ** 2 for r in rows) for s in stages}
+        for stage in stages:
+            require(abs(sqrt(power[stage]) - summary["pooled_rms_rgb8"][stage]) < 1e-10 and
+                    abs(power[stage] / power["network_rgb"] -
+                        summary["fraction_of_network_difference_energy"][stage]) < 1e-10,
+                    "Trace energy differs: " + domain + "/" + stage)
+    print(f"Verified projection trace for all {len(keys)} active views. Trace SHA-256 {fingerprint(path)}")
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--result", type=Path, default=OUT / "ablation.json")
-    verify(parser.parse_args().result)
+    parser.add_argument("--trace", type=Path)
+    args = parser.parse_args()
+    verify(args.result)
+    if args.trace is not None:
+        verify_trace(args.result, args.trace)
