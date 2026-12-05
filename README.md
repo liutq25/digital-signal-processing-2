@@ -4,6 +4,8 @@
 
 [项目工作与创新点](paper_v3/PROJECT_OVERVIEW.md) · [统计图表和纯 CNN 对照](paper_v3/results/stripe_gallery/metrics/README.md) · [队友接手指南](paper_v3/TEAM_HANDOFF.md) · [执行与复现记录](paper_v3/EXECUTION.md)
 
+**一次下载所需材料**：[课程完整交付包 ZIP](https://github.com/liutq25/dsp-cnn-image-restoration/releases/download/course-bundle-v1/dsp-cnn-course-bundle.zip)。解压后从 [交付包使用说明](START_HERE.md) 开始。包内有源码、项目训练权重、ESDNet 和 DRUNet 基线权重、输入和结果样例、统计图表、逐图记录及答辩材料。
+
 ## 看效果
 
 下图是受控三阶彩条实验中的恢复样例。可直接在 GitHub 打开[输入图、纯 CNN、项目输出和干净参考](paper_v3/results/exp9/example)，或查看[课堂拍屏与公开实拍对照](paper_v3/PROJECT_OVERVIEW.md#三组效果图)。
@@ -46,7 +48,7 @@ $env:MKL_THREADING_LAYER = 'SEQUENTIAL'
 
 完整 120 组原尺寸对照可按[图库复现说明](paper_v3/results/stripe_gallery/README.md)从固定来源下载或生成。程序读取来源清单、校验图像、处理并生成本机的 `results/my_stripe_collection/index.html`。Exp15 的实拍原片使用[单独的来源清单](paper_v3/results/exp15/README.md#复现)。
 
-[课程交接版](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-team-v1)提供本次交付的源代码快照。早期大型图库、训练缓存及外部权重可在[课程附件 v1](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-project-v1)下载，[课程提交包 v2](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-project-v2)对应当时的代码快照。
+[完整交付版发布页](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-bundle-v1)记录 ZIP 的内容和校验值。早期大型图库和训练缓存可按需从[课程附件 v1](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-project-v1)恢复。
 
 ## 如何提交修改
 
