@@ -37,4 +37,4 @@ $env:USE_PYTORCH_KERNEL_CACHE = '0'
 
 另一个诊断对照使用已知的生成频率和方向，在远离中心纹样的外圈拟合干扰的 RGB 系数。全局条纹下的纹样保留率约为 100%，无纹样残差剩 4.78%–4.86%。局部条纹在外圈没有可用证据，此时残差几乎保持 100%。这个对照说明外围观测在此构造中能区分中心纹样与全局干扰。频率由生成器提供，结果不能用于宣称盲恢复性能。[冻结的诊断条件](phase_protocol.json) · [16 种相位与范围组合的逐项结果](phase_sweep.json)
 
-从项目根目录可用 `python -m paper_v3.experiments.exp17_capture_calibration prepare` 重建两组合成输入，用同一模块的 `calibrate` 操作复算仪器校准。初始三组滤波结果使用上述测量入口，选择 `--origin synthetic`，分别输入干净源图或 `synthetic/` 下相应的图片对，并指定新的 JSON 输出文件。相位试验入口为 `python -m paper_v3.experiments.exp17_phase_sweep`。
+从项目根目录可用 `python -m paper_v3.experiments.exp17_capture_calibration prepare` 重建两组合成输入，用同一模块的 `calibrate` 操作复算仪器校准。同频组的带纹图也可直接使用 [Exp20 的中间帧](../exp20/synthetic/printed.png)，其文件散列与原记录一致。初始三组滤波结果使用上述测量入口，选择 `--origin synthetic`，分别输入干净源图或对应的合成图片对，并指定新的 JSON 输出文件。相位试验入口为 `python -m paper_v3.experiments.exp17_phase_sweep`。

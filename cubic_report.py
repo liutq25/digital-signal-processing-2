@@ -131,7 +131,7 @@ def make_report(s,verification,packets,texture_rows):
         lines.append(f'| {TEXTURE_NAMES[c["name"]]} | {c["sigma"]} | {c["old_removed_8bit"]:.2f} | {c["new_removed_8bit"]:.2f} | '+("三阶" if c["selected"]=="cubic" else "二阶")+" |")
     lines += ["", f'扣除 RMS 使用 0 至 255 单位，直接测量输入与 DSP 输出之间的变化。“二阶”也包括原前端未检出分量、原样送入 CNN 的情况。'
               f'人为构造的弯曲彩纹完全属于目标内容，噪声为 25 时新前端扣除了 {ambiguous["new_removed_8bit"]:.2f} 个灰度级 RMS。'
-              "单张图中，全局一致的真实图案和加性干扰可能具有相同的数学表达。已知要保留此类图案时，可在命令中加入 --no-periodic，旁路周期扣除。[该对照的旁路结果](cli/intentional_grating_no-periodic/restored.png)", "",
+              "单张图中，全局一致的真实图案和加性干扰可能具有相同的数学表达。已知要保留此类图案时，可在命令中加入 --no-periodic，旁路周期扣除。[该对照的旁路结果](cli/intentional_grating_no-periodic/restored.png) · [旁路推理记录](cli/brick_no-periodic/inference.json)", "",
               "![纹理负对照](textures.png)","",
               "对全部超限案例补做操作对照，使用演示种子 511 的同一套 CNN，旁路周期扣除后重新评分。这是看到负对照结果后的复核，单列于冻结主比较之外。", "",
               "| 应当保留的内容 | 噪声标准差 | 自动选阶 PSNR | 跳过周期扣除 PSNR |",

@@ -65,9 +65,13 @@ def main():
         require(row['max_error']<=2e-6,'Tiling output error')
         require(max(row['optimized_info']['max_input_shape'])<=512,'Tiling input limit exceeded')
         require(row['optimized_info']['cnn_calls']<row['v2_cnn_calls'],'No tile call reduction')
-    page=(OUT/'index.html').read_text(encoding='utf-8');refs=re.findall(r'(?:href|src)="([^"#]+)"',page)
-    for ref in refs:require((OUT/ref).is_file(),'Missing gallery resource '+ref)
-    require((ROOT/'EXTREME_OPTIMIZATION.md').is_file(),'Missing explanation')
+    page=(OUT/'index.html').read_text(encoding='utf-8');refs=re.findall(r'(?:href|src)="([^"]+)"',page)
+    for ref in refs:
+        path = ref.partition('#')[0]
+        if path:
+            require((OUT/path).is_file(),'Missing gallery resource '+ref)
+    report = (ROOT/'FINAL_REPORT.md').read_text(encoding='utf-8')
+    require('## 18 饱和截断感知恢复与推理优化' in report,'Missing explanation')
     result=dict(passed=True,checks=checks,regression=38,new_noise_verification=76,verified_case_pngs=pngs,
                 scope='New noise only, exposed scene identities',frozen_code_and_weights_verified=True)
     (OUT/'audit.json').write_text(json.dumps(result,indent=2),encoding='utf-8');print(json.dumps(result,indent=2))

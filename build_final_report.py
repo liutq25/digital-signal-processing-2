@@ -102,8 +102,11 @@ def content():
     p(f'近邻组四线程 CPU 平均端到端时延：V1 加 DRUNet {close["seconds"]["V1_DRUNet"]:.3f} 秒，联合 DSP 加 DRUNet {close["seconds"]["Joint_DRUNet"]:.3f} 秒，联合 DSP 加自训练 CNN {close["seconds"]["Joint_CourseCNN"]:.3f} 秒。更复杂的联合估计可能增加 DSP 时间，不能只报告 CNN 前向时间来声称整个系统更快。')
     heading('11 多图与原失败案例回归')
     p('展示图库默认包含全部 19 张高噪声近邻条纹图，也可切换全部 152 次观测、旧版或单 CNN 基线以及两种 CNN 后端。文档抽取图像序号排序后的固定六张图，展示输入、旧版和新版，以覆盖场景差异。图库保留完整六种方法与同位置中心裁剪；完整案例与种子均可核对。')
-    fixed=sorted(D.glob('report_comparison_*.png'))
-    for i,path in enumerate(fixed):image(path.name,f'图 {10+i} 固定序号场景对比 从左至右为输入 V1加DRUNet 联合加DRUNet 完整六方法与裁剪见图库')
+    fixed = load('visual_selection.json').get('report_examples')
+    if fixed is None:
+        fixed = [path.name for path in sorted(D.glob('report_comparison_*.png'))]
+    for i,name in enumerate(fixed):
+        image(name,f'图 {10+i} 固定序号场景对比 从左至右为输入 V1加DRUNet 联合加DRUNet 完整六方法与裁剪见图库')
     table(['原失败图','V1分量','新版分量','V1 PSNR','新版 PSNR'],[[r['image'],f'{r["matching"]["V1"]["matched"]}/{len(r["truth"])}',f'{r["matching"]["Joint"]["matched"]}/{len(r["truth"])}',num(r['metrics']['V1_DRUNet']['psnr']),num(r['metrics']['Joint_DRUNet']['psnr'])] for r in regression],[1.3,1.15,1.15,1.4,1.4])
     p('0050、0054、0067 的三个旧版漏检观测都恢复了全部真实分量。它们用于排查和回归，不能纳入新增冻结图像的泛化成绩。无需隐去旧失败；展示失败机制和修复验证能体现工程深度。')
     image('report_regression_0050.png','图 16 已暴露的 0050 失败修复回归 另外两例见交互图库')
@@ -245,6 +248,8 @@ def main():
     for kind,value in blocks:
         if kind=='heading':
             doc.add_heading(value,level=1);md.extend(['## '+value,''])
+            if value == '18 饱和截断感知恢复与推理优化':
+                md.extend(['[完整 114 次交互图库](results/extreme/index.html)', ''])
         elif kind=='p':doc.add_paragraph(value);md.extend([value,''])
         elif kind=='equation':
             key,latex=value;equation(doc,key);md.extend(['$$'+latex+'$$',''])
@@ -258,7 +263,9 @@ def main():
             drawing=run._r.find(qn('w:drawing'))
             for node in drawing.iter():
                 if node.tag.endswith('docPr'):node.set('descr',caption)
-            doc.add_paragraph(caption,style='Caption');md.extend([f'![{caption}]({(D/name).as_posix()})',''])
+            doc.add_paragraph(caption,style='Caption')
+            relative = (D/name).resolve().relative_to(ROOT).as_posix()
+            md.extend([f'![{caption}]({relative})', ''])
         elif kind=='code':
             lines=value.splitlines()
             for i,line in enumerate(lines):

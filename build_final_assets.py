@@ -107,10 +107,17 @@ def main():
     hero=sorted_cases[len(sorted_cases)//2];comparison(hero,'hero.png',['Input','V1_DRUNet','Joint_DRUNet'])
     triptych(hero,'cover.png')
     write_selection=dict(hero=dict(image=hero['image'],seed=hero['seed'],mode=hero['mode'],rule='median paired gain among all19 high-sigma close cases'))
+    report_examples = []
     for i in (0,2,6,10,14,18):
         row=next(r for r in mixed if r['repeat']==1 and r['image']==sorted(set(v['image'] for v in mixed))[i])
         comparison(row,f'comparison_{Path(row["image"]).stem}.png')
-        triptych(row,f'report_comparison_{Path(row["image"]).stem}.png')
+        if row is hero:
+            report_examples.append('cover.png')
+        else:
+            path = f'report_comparison_{Path(row["image"]).stem}.png'
+            triptych(row,path)
+            report_examples.append(path)
+    write_selection['report_examples'] = report_examples
     with (DIRECTORY/'visual_selection.json').open('w',encoding='utf-8') as f:json.dump(write_selection,f,ensure_ascii=False,indent=2)
     from joint_spectral import estimate_interference_joint
     folder=DIRECTORY/hero['artifacts']; observation=np.load(folder/'observation.npy');filtered,peaks=estimate_interference_joint(observation)

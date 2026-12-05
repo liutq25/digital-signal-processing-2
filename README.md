@@ -4,7 +4,7 @@
 
 [项目工作与创新点](paper_v3/PROJECT_OVERVIEW.md) · [统计图表和纯 CNN 对照](paper_v3/results/stripe_gallery/metrics/README.md) · [队友接手指南](paper_v3/TEAM_HANDOFF.md) · [执行与复现记录](paper_v3/EXECUTION.md)
 
-**本仓库的 `main` 是课程交付入口。** 可以在线查看文件，或从 **Code → Download ZIP** 下载源码和课程样例。需要修改代码或获取全部权重时可克隆仓库。[资料导航](START_HERE.md)
+**本仓库的 `main` 是课程交付入口。** 可以在线查看文件，或从 **Code → Download ZIP** 下载源码和课程样例。需要修改代码或获取全部权重时可克隆仓库。
 
 ## 目录导航
 

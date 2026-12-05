@@ -75,3 +75,5 @@ python restore_photo.py --noisy results/photo_cases/paper/synthetic_stripes/inpu
 ```
 
 完整数值包含附图来源哈希、颜色采样区、杆边宽度、纸面与墨迹对比度、扣除量及频点匹配。[逐项数值](measurements.json) · [案例复测代码](../../review_photo_cases.py) · [实拍 JPEG 入口](../../restore_photo.py)
+
+晚霞的 JPEG 旁路推理记录与砖墙、人工纹样的旁路设置相同，归档共用一份[推理记录](../cubic/cli/brick_no-periodic/inference.json)。

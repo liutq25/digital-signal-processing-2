@@ -162,7 +162,7 @@ V2阶段随后冻结核心源码、参数和两个模型权重，使用当时未
 
 ![图 14 固定序号场景对比 从左至右为输入 V1加DRUNet 联合加DRUNet 完整六方法与裁剪见图库](results/final/report_comparison_kodim18.png)
 
-![图 15 固定序号场景对比 从左至右为输入 V1加DRUNet 联合加DRUNet 完整六方法与裁剪见图库](results/final/report_comparison_kodim24.png)
+![图 15 固定序号场景 Kodak 24 的输入、旧版和新版对比](results/final/cover.png)
 
 | 原失败图 | V1分量 | 新版分量 | V1 PSNR | 新版 PSNR |
 | --- | --- | --- | --- | --- |
@@ -269,6 +269,8 @@ BM3D作者项目页：https://webpages.tuni.fi/foi/GCF-BM3D/ 。本项目采用P
 Kodak图像来源：https://r0k.us/graphics/kodak/ 。本次下载与图像哈希见 data/final_kodak/PROVENANCE.json；正式训练和确认协议分别见 results/course_training/training_protocol.json 与 results/final/frozen_protocol.json。
 
 ## 18 饱和截断感知恢复与推理优化
+
+[完整 114 次交互图库](results/extreme/index.html)
 
 V3 沿用 V2 的谱估计与两个 CNN 权重，将饱和输入纳入恢复模型。全部38次已暴露的饱和近邻回归，公开 DRUNet 后端平均 PSNR 由 27.52 提升到 29.92 dB，自训练后端由 26.07 提升到 27.41 dB。改善来自测量模型和推理流程，没有重新训练、替换权重或混入参考图。未截断输入继续使用 V2 主线。
 
