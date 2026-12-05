@@ -1,0 +1,121 @@
+{
+  "real": {
+    "n": 40,
+    "mean_gain_db": 0.0,
+    "median_gain_db": 0.0,
+    "min_gain_db": 0.0,
+    "max_gain_db": 0.0,
+    "improvements": 0,
+    "worse": 0,
+    "mean_psnr_db": {
+      "input": 15.130332073296316,
+      "output": 15.130332073296316
+    },
+    "accepted": 0,
+    "fallback_reasons": {
+      "failed_phase_lock_gate": 39,
+      "f0_out_of_band": 1
+    },
+    "alignment_usable": 35,
+    "activated": 0,
+    "mean_gain_over_cnn_db": null
+  },
+  "rifle": {
+    "n": 40,
+    "mean_gain_db": -0.0404436846896429,
+    "median_gain_db": 0.0,
+    "min_gain_db": -1.617747387585716,
+    "max_gain_db": 0.0,
+    "improvements": 0,
+    "worse": 1,
+    "mean_psnr_db": {
+      "input": 19.690090125489114,
+      "output": 19.64964644079947
+    },
+    "accepted": 1,
+    "fallback_reasons": {
+      "failed_phase_lock_gate": 35,
+      "f0_out_of_band": 4
+    },
+    "alignment_usable": 35,
+    "activated": 0,
+    "mean_gain_over_cnn_db": null
+  },
+  "regular": {
+    "n": 10,
+    "mean_gain_db": 7.09961651325022,
+    "median_gain_db": 6.978501089118307,
+    "min_gain_db": 3.7025135504789652,
+    "max_gain_db": 11.528539151345136,
+    "improvements": 10,
+    "worse": 0,
+    "mean_psnr_db": {
+      "input": 22.38454709173133,
+      "cnn": 24.689285273565023,
+      "output": 29.484163604981553
+    },
+    "accepted": 0,
+    "fallback_reasons": {},
+    "alignment_usable": 0,
+    "activated": 10,
+    "mean_gain_over_cnn_db": 4.79487833141653
+  },
+  "flicker": {
+    "n": 10,
+    "mean_gain_db": 6.030382252603809,
+    "median_gain_db": 8.49916347282934,
+    "min_gain_db": 0.0,
+    "max_gain_db": 12.784238242629453,
+    "improvements": 6,
+    "worse": 0,
+    "mean_psnr_db": {
+      "input": 24.404523707527556,
+      "output": 30.434905960131367
+    },
+    "accepted": 6,
+    "fallback_reasons": {
+      "failed_phase_lock_gate": 4
+    },
+    "alignment_usable": 0,
+    "activated": 0,
+    "mean_gain_over_cnn_db": null
+  },
+  "moire": {
+    "n": 10,
+    "mean_gain_db": 3.5410505116494897,
+    "median_gain_db": 3.763870992150281,
+    "min_gain_db": 0.39242144357961806,
+    "max_gain_db": 5.412042113152843,
+    "improvements": 10,
+    "worse": 0,
+    "mean_psnr_db": {
+      "input": 24.425874014822096,
+      "cnn": 26.157943790011387,
+      "output": 27.966924526471587
+    },
+    "accepted": 0,
+    "fallback_reasons": {},
+    "alignment_usable": 0,
+    "activated": 10,
+    "mean_gain_over_cnn_db": 1.8089807364601995
+  },
+  "gaussian": {
+    "n": 10,
+    "mean_gain_db": 2.9029751638464454,
+    "median_gain_db": 2.569405245581187,
+    "min_gain_db": 0.33902006348400704,
+    "max_gain_db": 6.644806954009741,
+    "improvements": 10,
+    "worse": 0,
+    "mean_psnr_db": {
+      "input": 23.690991618233294,
+      "cnn": 26.59396678207974,
+      "output": 26.59396678207974
+    },
+    "accepted": 0,
+    "fallback_reasons": {},
+    "alignment_usable": 0,
+    "activated": 0,
+    "mean_gain_over_cnn_db": 0.0
+  }
+}
