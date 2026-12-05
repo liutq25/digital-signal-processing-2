@@ -1,6 +1,6 @@
 # 队友接手指南
 
-先看[项目结题总览](PROJECT_OVERVIEW.md)，其中有方法、创新点和三组效果对照。当前研究版在 `codex/reviewer-corrections` 分支，涵盖 Exp1–23。仓库为私有，访问者需要仓库权限。[研究执行记录](EXECUTION.md)
+先看[项目首页](../README.md)和[项目结题总览](PROJECT_OVERVIEW.md)。默认分支 `main` 汇集了课程实现、Exp1–23、公开频闪、四类仿真和后续统计。更改可通过 Fork 和 Pull Request 提交。[研究执行记录](EXECUTION.md)
 
 ## GitHub 保留哪些文件
 
@@ -10,6 +10,7 @@
 | 固定模型权重 | [D_511.pt](../results/factorial/D_511.pt) · [初始 CourseCNN 权重](../results/checkpoints/course_cnn.pth) · [SHA-256 校验清单](../results/factorial/frozen_weights.json) | 主线用 `D_511.pt` 做恢复。加载时还会读初始权重构建 CourseCNN。历史实验的不同权重各有来源，复算时以对应协议为准。 |
 | 代表图和失败图 | [Exp9 完整样例](results/exp9/example) · [真实拍屏成功与失败对照](PROJECT_OVERVIEW.md#三组效果图) | 样例要保留处理输入、项目输出、对照方法输出、可用的干净参考和同位置对比图。标明真实拍摄或人工退化、评分位置与指标。课堂拍屏的两例缺少同机位干净参考。 |
 | 支撑结论的记录 | [实验代码](experiments) · [固定协议](results/exp9/protocol.json) · [合成逐图结果](results/exp9/confirmation.json) · [实拍开关对照](results/exp22/ablation.json) · [纹样对照](results/exp23/controls.json) | 保留选样、来源、数据划分、权重指纹和全部逐图结果。答辩图可以从中选择代表例，整体结论按全部预定样本计算。 |
+| 最新可视化与完整图库 | [四指标和残纹图](results/stripe_gallery/metrics/README.md) · [120 组图库生成说明](results/stripe_gallery/README.md) | 图表及逐图指标可在 GitHub 查看。完整原尺寸图库按清单下载和生成，可打开 `results/my_stripe_collection/index.html`。 |
 | 批量原片与大型附件 | [课程实验附件](https://github.com/liutq25/dsp-cnn-image-restoration/releases/tag/course-project-v1) · [后续实拍下载与来源清单](results/exp15/README.md#复现) | 课程 Release 提供批量数据、图库、训练缓存及 ESDNet 权重。后续实验的全量原片按各实验来源清单获取。自采原片保存于团队有权限的数据目录，仓库记录来源、编号、授权、校验值和获取方式。 |
 
 展示新样例时，可用同一个样例编号关联以下四种图。已有文件可保持其归档名称，索引写清各自含义。
@@ -25,7 +26,7 @@
 
 ## 在 Windows 上跑一张
 
-在上述分支的项目根目录，用已经安装项目依赖的 Python 环境运行。命令读取仓库中的 Exp9 合成输入及权重，在新目录生成 `restored.png` 和 `inference.json`。可把结果和仓库归档的对照图并排查看。
+在 `main` 的项目根目录，用已经安装项目依赖的 Python 环境运行。命令读取仓库中的 Exp9 合成输入及权重，在输出目录生成 `restored.png` 和 `inference.json`。可把结果和仓库归档的对照图并排查看。
 
 ```powershell
 $env:MKL_THREADING_LAYER = 'SEQUENTIAL'
