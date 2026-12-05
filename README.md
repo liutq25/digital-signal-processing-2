@@ -6,6 +6,21 @@
 
 **本仓库的 `main` 是课程交付入口。** 可以在线查看文件，或从 **Code → Download ZIP** 下载源码和课程样例。需要修改代码或获取全部权重时可克隆仓库。[资料导航](START_HERE.md)
 
+## 目录导航
+
+| 目录或位置 | 里面有什么 | 常用入口 |
+|---|---|---|
+| 仓库根目录 | 课程训练与推理脚本、依赖清单、论文和答辩稿。 | [CourseCNN](tiny_cnn.py) · [训练](train_course_cnn.py) · [频闪估计](real_sensor_artifacts.py) · [拍屏恢复](color_guard_moire.py) |
+| [paper_v3/](paper_v3) | 研究版代码和文档。`src/` 是算法实现，`experiments/` 是实验与复算脚本，`tests/` 是测试，`figures/` 存研究图。 | [主线推理](paper_v3/restore_periodic.py) · [算法](paper_v3/src) · [实验脚本](paper_v3/experiments) · [测试](paper_v3/tests) |
+| [paper_v3/results/](paper_v3/results) | 研究实验的协议、逐图记录、对照样例和统计图。样例提供处理输入、恢复输出、纯 CNN 对照和干净参考。 | [Exp9 四张样例图](paper_v3/results/exp9/example) · [120 组统计和可视化](paper_v3/results/stripe_gallery/metrics/README.md) |
+| [results/](results) | 课程实验结果和模型权重。`checkpoints/` 存基础模型，`factorial/` 存冻结的 CourseCNN 和因子实验记录，其他子目录按实验分组。 | [基础 CourseCNN](results/checkpoints/course_cnn.pth) · [主线 D_511.pt](results/factorial/D_511.pt) · [权重校验清单](results/factorial/frozen_weights.json) · [SpectralUNet](results/paper_extension/unet_jpeg) · [拍屏微调权重](results/moire_strength/weights) |
+| [data/](data) | 数据集来源、划分、选样规则和校验清单。批量原片可按各实验说明获取。 | [拍屏数据清单](data/paired_moire) · [公开频闪与仿真数据说明](paper_v3/results/stripe_gallery/README.md) |
+| [third_party/](third_party) | 外部基线代码、来源和许可。 | [ESDNet 权重](third_party/esdnet/uhdm_checkpoint.pth) · [DRUNet 来源](third_party/dpir/PROVENANCE.md) · [DRUNet 权重（Git LFS）](results/checkpoints/drunet_color.pth) |
+| [utils/](utils) | 多个实验共用的 PSNR、SSIM 计算函数。 | [指标代码](utils/metrics.py) |
+| [report_assets/](report_assets) | 课程报告使用的流程图、公式图和实验插图。 | [系统流程图](report_assets/system_flow.png) |
+
+汇报材料见[课程论文 Word](课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx)、[答辩 PPTX](答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx)和[历史实验索引](COURSE_ARCHIVE.md)。
+
 ## 看效果
 
 下图是受控三阶彩条实验中的恢复样例。可直接在 GitHub 打开[输入图、纯 CNN、项目输出和干净参考](paper_v3/results/exp9/example)，或查看[课堂拍屏与公开实拍对照](paper_v3/PROJECT_OVERVIEW.md#三组效果图)。
@@ -35,17 +50,7 @@ $env:MKL_THREADING_LAYER = 'SEQUENTIAL'
 
 在 `results/my_team_demo/` 打开 `restored.png` 和 `inference.json`。运行自己的图时，把 `--noisy` 换成图像路径，并给每次运行指定输出目录。内置 Exp9 样例可用[归档参考图](paper_v3/results/exp9/example/target.png)评分。
 
-## 文件与下载
-
-| 需要的材料 | GitHub 入口 |
-|---|---|
-| 周期条纹推理、训练和方法代码 | [主线入口](paper_v3/restore_periodic.py) · [周期滤波实现](paper_v3/src) · [CourseCNN](tiny_cnn.py) · [权重加载](restore_rank2.py) · [课程模型训练](train_course_cnn.py) |
-| 频闪与拍屏实验代码 | [频闪估计](real_sensor_artifacts.py) · [颜色保护拍屏入口](color_guard_moire.py) · [研究实验脚本](paper_v3/experiments) |
-| 主线模型权重 | [冻结 CourseCNN D_511.pt](results/factorial/D_511.pt) · [基础 CourseCNN 权重](results/checkpoints/course_cnn.pth) · [SHA-256 清单](results/factorial/frozen_weights.json)。主线加载两份权重，克隆时一并获取。 |
-| 其他实验权重 | [SpectralUNet 权重和清单](results/paper_extension/unet_jpeg) · [拍屏微调权重](results/moire_strength/weights) · [ESDNet 权重](third_party/esdnet/uhdm_checkpoint.pth) · [DRUNet 权重](results/checkpoints/drunet_color.pth)（Git LFS，可在文件页下载） |
-| 处理输入、输出、对照与干净参考 | [Exp9 样例四张图与推理记录](paper_v3/results/exp9/example) · [三阶恢复对比](results/cubic/recovery.png) · [课堂图对比](results/paired_moire/user_captures/comparison.png) · [公开实拍失败对比](results/paired_moire/esdnet_reference/median_case.png) |
-| 统计图表、数据和分析脚本 | [总体和分组统计](paper_v3/results/stripe_gallery/metrics) · [逐图分数](paper_v3/results/stripe_gallery/metrics/per_case.json) · [批量计算](paper_v3/experiments/stripe_gallery_metrics.py) · [绘图代码](paper_v3/experiments/stripe_gallery_metric_figures.py) |
-| 论文和答辩 | [研究总结](paper_v3/RESEARCH_SUMMARY.md) · [课程论文 Word](课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx) · [答辩 PPTX](答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx) · [历史实验索引](COURSE_ARCHIVE.md) |
+## 批量数据与实验附件
 
 完整 120 组原尺寸对照可按[图库复现说明](paper_v3/results/stripe_gallery/README.md)从固定来源下载或生成。程序读取来源清单、校验图像、处理并生成本机的 `results/my_stripe_collection/index.html`。Exp15 的实拍原片使用[单独的来源清单](paper_v3/results/exp15/README.md#复现)。
 
