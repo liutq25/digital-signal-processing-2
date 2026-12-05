@@ -55,15 +55,15 @@ def plot_quality(path, rows, summary, baseline):
         title = "处理前后，画质变化有多大"
         subtitle = "四项指标统一用正数表示改善。小点是逐图变化，菱形是组均值。"
         footnote = "仿真 40 个观测复用 10 张底图。实拍 80 对含 79 对逐像素回退。浅色行是各自数据来源的总体。"
-        figsize, font_size = (13.4, 8.8), 9
+        figsize, top = (13.4, 8.8), .834
     else:
         keys = ("regular", "moire", "gaussian_iid", "gaussian_correlated")
         title = "周期滤波相对纯 CNN 的额外收益"
         subtitle = "同一输入、同一权重。四项指标统一用正数表示项目输出比纯 CNN 更好。"
         footnote = "小点是逐图变化，菱形是组均值。此图涵盖有纯 CNN 对照的 30 个仿真观测。"
-        figsize, font_size = (13.4, 7.3), 9
+        figsize, top = (13.4, 7.3), .812
     fig, axes = plt.subplots(2, 2, figsize=figsize)
-    fig.subplots_adjust(left=.142, right=.91, top=.855, bottom=.112, wspace=.66, hspace=.49)
+    fig.subplots_adjust(left=.142, right=.91, top=top, bottom=.112, wspace=.66, hspace=.49)
     headline(fig, title, subtitle, footnote)
     for ax, (metric, label, unit, factor, precision) in zip(axes.flat, QUALITY, strict=True):
         axes_style(ax, label, unit)
@@ -83,7 +83,7 @@ def plot_quality(path, rows, summary, baseline):
             mean_label = f"{mean:+.{precision}f}" if abs(mean) >= .5 * (10**-precision) else (f"≈{zero}" if mean else zero)
             ax.text(1.025, i, mean_label,
                     transform=ax.get_yaxis_transform(), va="center", color=color, fontweight="bold",
-                    fontsize=font_size, clip_on=False)
+                    fontsize=9, clip_on=False)
             labels.append(f"{GROUPS[key]}  {len(values)}")
         ax.text(1.025, 1.025, "均值", transform=ax.transAxes, fontsize=9, color=MUTED, va="bottom")
         ax.set_yticks(range(len(keys)), labels=labels, fontsize=10)
