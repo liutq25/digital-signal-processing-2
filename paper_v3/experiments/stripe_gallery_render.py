@@ -1,5 +1,6 @@
 """Verify the stripe evaluation and build a local, self-contained image index."""
 from collections import Counter
+from hashlib import sha256
 from html import escape
 import json
 from pathlib import Path
@@ -56,54 +57,67 @@ def verify_row(folder, row, reference_hashes=None):
                 f"Zero-component output differs from CNN: {folder}")
     require(abs(row["gain"] - row["psnr"]["output"] + row["psnr"]["input"]) < 1e-8,
             f"PSNR gain mismatch: {folder}")
+    return target
 
 
-def verify():
-    real = {}
-    for key in DATASETS:
-        base = OUT / key
-        sources = read(base / "sources.json")
-        record = read(base / "results.json")
-        require(record["sources_sha256"] == digest(base / "sources.json"), f"Source manifest mismatch: {key}")
-        require(record["estimator_sha256"] == digest(ROOT / "real_sensor_artifacts.py"), f"Estimator mismatch: {key}")
-        rows = record["rows"]
-        pins = {row["case"]: row["files"] for row in sources["rows"]}
-        require(len(rows) == 40 and len(pins) == 40 and {r["case"] for r in rows} == pins.keys(),
-                f"Expected 40 unique paired photographs or crops: {key}")
-        if key == "rifle":
-            require(len({r["parent_reference_sha256"] for r in sources["rows"]}) == 40,
-                    "Duplicate RIFLE parent reference")
-        for row in rows:
-            verify_row(base / "cases" / row["case"], row, pins[row["case"]])
-        real[key] = rows
+def verify_real(key):
+    base = OUT / key
+    sources = read(base / "sources.json")
+    record = read(base / "results.json")
+    require(record["sources_sha256"] == digest(base / "sources.json"), f"Source manifest mismatch: {key}")
+    require(record["estimator_sha256"] == digest(ROOT / "real_sensor_artifacts.py"), f"Estimator mismatch: {key}")
+    rows = record["rows"]
+    pins = {row["case"]: row["files"] for row in sources["rows"]}
+    require(len(rows) == 40 and len(pins) == 40 and {r["case"] for r in rows} == pins.keys(),
+            f"Expected 40 unique paired photographs or crops: {key}")
+    if key == "rifle":
+        require(len({r["parent_reference_sha256"] for r in sources["rows"]}) == 40,
+                "Duplicate RIFLE parent reference")
+    for row in rows:
+        verify_row(base / "cases" / row["case"], row, pins[row["case"]])
+    return rows
 
+
+def verify_synthetic():
     base = OUT / "synthetic"
     record = read(base / "results.json")
     require(record["protocol_sha256"] == digest(base / "protocol.json"), "Synthetic protocol hash mismatch")
     protocol = read(base / "protocol.json")
     generator = ROOT / "paper_v3/experiments/stripe_gallery_synthetic.py"
-    require(protocol["code_sha256"] == digest(generator), "Synthetic generator hash mismatch")
+    published = ROOT / "paper_v3/results/stripe_gallery"
+    legacy = protocol["code_sha256"] == read(published / "synthetic/protocol.json")["code_sha256"]
+    require(legacy or protocol["code_sha256"] == digest(generator), "Synthetic generator hash mismatch")
     require(record["weight_sha256"] == digest(ROOT / "results/factorial" / record["weight"]),
             "Synthetic checkpoint hash mismatch")
-    clean = {}
+    spec = read(published / "synthetic_sources.json")
+    expected_files = {f"data/exp9_bsds/test/{name}": pin for name, pin in spec["files"].items()}
+    require(protocol["files"] == expected_files, "Synthetic base photo inventory mismatch")
+    crops = {Path(name).stem: pin for name, pin in spec["crop_rgb_sha256"].items()}
     for source, expected in protocol["files"].items():
         require(digest(ROOT / source) == expected, f"Synthetic base photo hash mismatch: {source}")
-        with Image.open(ROOT / source) as im:
-            x, y = ((size - 256) // 2 for size in im.size)
-            clean[Path(source).stem] = np.array(im.convert("RGB").crop((x, y, x + 256, y + 256)))
     groups = record["groups"]
     require(groups.keys() == KINDS.keys(), "Unexpected synthetic conditions")
     require(len({r["parameters"]["seed"] for rows in groups.values() for r in rows}) == 40,
             "Expected 40 distinct synthetic seeds")
     for key, rows in groups.items():
-        require(len(rows) == 10 and len({r["case"] for r in rows}) == 10,
+        require(len(rows) == 10 and {r["case"] for r in rows} == crops.keys(),
                 f"Expected ten different base photos: {key}")
         for row in rows:
             folder = base / "cases" / key / row["case"]
-            require(np.array_equal(pixels(folder / "reference.png"), clean[row["case"]]),
-                    f"Synthetic reference differs from its base photo: {folder}")
-            verify_row(folder, row)
-    return real, groups
+            target = verify_row(folder, row)
+            require(target.shape == (256, 256, 3), f"Unexpected synthetic reference dimensions: {folder}")
+            if sha256(target.tobytes()).hexdigest() != crops[row["case"]]:
+                # Older local runs used the installed Pillow JPEG decoder.
+                require(legacy, f"Synthetic reference crop hash mismatch: {folder}")
+                with Image.open(ROOT / "data/exp9_bsds/test" / (row["case"] + ".jpg")) as im:
+                    x, y = ((size - 256) // 2 for size in im.size)
+                    crop = np.asarray(im.convert("RGB").crop((x, y, x+256, y+256)))
+                require(np.array_equal(target, crop), f"Legacy reference differs from its base photo: {folder}")
+    return groups
+
+
+def verify():
+    return {key: verify_real(key) for key in DATASETS}, verify_synthetic()
 
 
 def statistics(rows):

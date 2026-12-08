@@ -1,4 +1,6 @@
 """Measure paired image-quality changes and residual simulated stripe amplitude."""
+import argparse
+from pathlib import Path
 from statistics import fmean
 
 import numpy as np
@@ -169,12 +171,15 @@ def summarize(rows):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--report-dir", type=Path, default=REPORT)
+    args = parser.parse_args()
     real, groups = verify()
     rows = []
     for key, subset in (real | groups).items():
         rows.extend(measure(key, row) for row in subset)
         print(f"{key}: {len(subset)} rows measured", flush=True)
     provenance = {key: digest(OUT / key / "results.json") for key in ("real", "rifle", "synthetic")}
-    write_json(REPORT / "per_case.json", dict(gallery_result_sha256=provenance, rows=rows))
-    write_json(REPORT / "summary.json", dict(gallery_result_sha256=provenance,
+    write_json(args.report_dir / "per_case.json", dict(gallery_result_sha256=provenance, rows=rows))
+    write_json(args.report_dir / "summary.json", dict(gallery_result_sha256=provenance,
                                            positive_is_better=True, tolerance=TOLERANCE, groups=summarize(rows)))

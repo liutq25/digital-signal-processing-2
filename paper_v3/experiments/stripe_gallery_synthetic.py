@@ -3,15 +3,18 @@ import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+from shutil import copyfileobj
 from statistics import fmean
 import tarfile
+from tempfile import TemporaryDirectory, TemporaryFile
 
 from PIL import Image
 import cv2
 import numpy as np
+import requests
 import torch
 
-from fetch_paired_moire import digest, pin, write_json
+from fetch_paired_moire import digest, write_json
 from paper_v3.src.structured_rank2 import estimate_structured_rank2
 from real_sensor_artifacts import remove_rolling_shutter_banding
 from restore_rank2 import infer, input_array, load_verified_backbone, tensor_features
@@ -24,6 +27,34 @@ SOURCES = ROOT / "paper_v3/results/stripe_gallery/synthetic_sources.json"
 KINDS = ("regular", "flicker", "moire", "gaussian")
 
 
+def extract_photos(handle, spec, missing):
+    checksum = sha256()
+    for block in iter(lambda: handle.read(1 << 20), b""):
+        checksum.update(block)
+    formats = {spec["archive_sha256"]: "r|gz", spec["archive_tar_sha256"]: "r|"}
+    if checksum.hexdigest() not in formats:
+        raise ValueError("Unexpected BSDS500 archive SHA-256. Omit --bsds-archive to download the official file.")
+    handle.seek(0)
+    members = {f'{spec["member_folder"]}/{p.name}': p for p in missing}
+    with tarfile.open(fileobj=handle, mode=formats[checksum.hexdigest()]) as bundle:
+        for member in bundle:
+            if member.name not in members or not member.isfile():
+                continue
+            path = members.pop(member.name)
+            with bundle.extractfile(member) as source:
+                payload = source.read()
+            if sha256(payload).hexdigest() != spec["files"][path.name]:
+                raise ValueError(f"Unexpected photo SHA-256: {path.name}")
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=path.parent) as folder:
+                tmp = Path(folder) / path.name
+                tmp.write_bytes(payload)
+                tmp.replace(path)
+            if not members:
+                return
+    raise FileNotFoundError(", ".join(members))
+
+
 def base_sources(archive):
     spec = json.loads(SOURCES.read_bytes())
     folder = ROOT / "data/exp9_bsds/test"
@@ -31,31 +62,17 @@ def base_sources(archive):
     missing = [p for p in paths if not p.is_file()]
     if missing:
         if archive is None:
-            raise FileNotFoundError("Pass --bsds-archive with the official BSR_bsds500.tgz file.")
-        with archive.open("rb") as handle:
-            archive_hash = sha256()
-            for block in iter(lambda: handle.read(1 << 20), b""):
-                archive_hash.update(block)
-            if archive_hash.hexdigest() != spec["archive_sha256"]:
-                raise ValueError("Unexpected BSDS500 archive SHA-256")
-            handle.seek(0)
-            members = {f'{spec["member_folder"]}/{p.name}': p for p in missing}
-            with tarfile.open(fileobj=handle, mode="r|gz") as bundle:
-                for member in bundle:
-                    if member.name not in members or not member.isfile():
-                        continue
-                    p = members.pop(member.name)
-                    with bundle.extractfile(member) as file:
-                        payload = file.read()
-                    if sha256(payload).hexdigest() != spec["files"][p.name]:
-                        raise ValueError(f"Unexpected photo SHA-256: {p.name}")
-                    p.parent.mkdir(parents=True, exist_ok=True)
-                    with p.open("xb") as dest:
-                        dest.write(payload)
-                    if not members:
-                        break
-            if members:
-                raise FileNotFoundError(", ".join(members))
+            print("Downloading the official BSDS500 archive (about 68 MiB)...", flush=True)
+            with TemporaryFile() as handle:
+                with requests.get(spec["archive_url"], stream=True, timeout=(10, 60)) as response:
+                    response.raise_for_status()
+                    # Berkeley labels the .tgz with Content-Encoding: gzip.
+                    copyfileobj(response.raw, handle, length=1 << 20)
+                handle.seek(0)
+                extract_photos(handle, spec, missing)
+        else:
+            with archive.open("rb") as handle:
+                extract_photos(handle, spec, missing)
     for p in paths:
         if digest(p) != spec["files"][p.name]:
             raise ValueError(f"Unexpected photo SHA-256: {p}")
@@ -113,10 +130,21 @@ def psnr(image, clean):
 
 
 def photo(path):
+    expected = json.loads(SOURCES.read_bytes())["crop_rgb_sha256"][path.name]
+    image = cv2.imdecode(np.frombuffer(path.read_bytes(), dtype=np.uint8),
+                         cv2.IMREAD_COLOR | cv2.IMREAD_IGNORE_ORIENTATION)
+    if image is not None:
+        h, w = image.shape[:2]
+        x, y = (w-256)//2, (h-256)//2
+        crop = cv2.cvtColor(image[y:y+256, x:x+256], cv2.COLOR_BGR2RGB)
+        if sha256(crop.tobytes()).hexdigest() == expected:
+            return crop
     with Image.open(path) as im:
         x, y = ((n-256)//2 for n in im.size)
-        assert min(x, y)>=0
-        return np.array(im.convert("RGB").crop((x,y,x+256,y+256)))
+        crop = np.array(im.convert("RGB").crop((x, y, x+256, y+256)))
+    if sha256(crop.tobytes()).hexdigest() != expected:
+        raise ValueError(f"JPEG decoders did not reproduce the registered RGB crop: {path}")
+    return crop
 
 
 def process(kind, paths, model, device):
@@ -152,9 +180,12 @@ if __name__=="__main__":
     args = parser.parse_args()
     output=OUT/"results.json"
     if output.exists():
-        raise FileExistsError(output)
+        from paper_v3.experiments.stripe_gallery_render import verify_synthetic
+        verify_synthetic()
+        print("Verified existing 40 synthetic cases.")
+        raise SystemExit(0)
     paths=base_sources(args.bsds_archive)
-    pin(OUT/"protocol.json",dict(cases=list(KINDS), selection="Ten BSDS Test sources by fixed SHA-256 rank",
+    write_json(OUT/"protocol.json",dict(cases=list(KINDS), selection="Ten BSDS Test sources by fixed SHA-256 rank",
         provenance="Synthetic degradations on ten previously archived Exp9 source photos, 256px center. "
                    "Seeds vary by scene and degradation. Equal spacing and moire-like waves are digital models.",
         code_sha256=digest(Path(__file__)), files={p.relative_to(ROOT).as_posix():digest(p) for p in paths}))

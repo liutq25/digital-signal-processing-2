@@ -59,14 +59,15 @@
 - **梯度 L1** 计算亮度 Sobel 横向及纵向梯度与参考的平均绝对误差，单轴核归一化系数为 8。全图评分会同时受景物边缘和残留干扰影响。
 - 三项新增画质指标计算在归档的全尺寸配对图上。仿真为 256 × 256，实拍沿用各自的整幅 RGB 或官方 512 × 512 裁剪。真实参考和输入的小位移、曝光、色调差异也会影响分数。所有汇总是本批描述统计，仿真的四个条件复用了同一组底图。
 
-在项目根目录执行以下命令。先根据[原始数据复现说明](../README.md#windows-复现与查看)生成本机已有的配对图库，指标脚本会再次校验配对文件、参考图和原 PSNR。
+完整图库命令已包含指标和图表。若已生成配对图库，只需重算统计，可在项目根目录执行以下命令。结果写入本机图库的 `metrics/`。指标脚本会再次校验配对文件、参考图和原 PSNR。[完整图库与环境安装](../README.md#windows-复现与查看)
 
 ```powershell
 $env:OPENBLAS_NUM_THREADS = '1'
 $env:OMP_NUM_THREADS = '2'
 $env:MKL_THREADING_LAYER = 'SEQUENTIAL'
-python -m paper_v3.experiments.stripe_gallery_metrics
-python -m paper_v3.experiments.stripe_gallery_metric_figures
+$report = 'results/my_stripe_collection/metrics'
+.\.venv\Scripts\python.exe -m paper_v3.experiments.stripe_gallery_metrics --report-dir $report
+.\.venv\Scripts\python.exe -m paper_v3.experiments.stripe_gallery_metric_figures --report-dir $report
 ```
 
 [逐图分数与目标分量残差](per_case.json) · [分组均值、中位数、四分位区间和胜平负](summary.json) · [原始图库协议](../README.md)

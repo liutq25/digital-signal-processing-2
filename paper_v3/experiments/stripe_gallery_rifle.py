@@ -67,7 +67,10 @@ def register():
 if __name__ == "__main__":
     output = OUT / "results.json"
     if output.exists():
-        raise FileExistsError(output)
+        from paper_v3.experiments.stripe_gallery_render import verify_real
+        verify_real("rifle")
+        print("Verified existing 40 RIFLE cases.")
+        raise SystemExit(0)
     cv2.setNumThreads(1)
     records = register()
     rows = []

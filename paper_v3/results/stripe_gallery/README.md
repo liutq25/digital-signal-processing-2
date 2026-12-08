@@ -32,17 +32,23 @@
 
 ## Windows 复现与查看
 
-从项目根目录运行以下命令。使用能够运行现有 Exp9 的 Python 环境和仓库内的固定 CourseCNN 权重。若十张底图已在 `data/exp9_bsds/test`，第三条可省略归档参数。也可下载官方归档并传入本地路径，由脚本校验归档散列并提取这十张图。[官方 BSDS500 归档](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/BSR/BSR_bsds500.tgz)
+在 **Windows PowerShell** 中打开解压或克隆后的仓库根目录，当前目录应能看到 `requirements.txt`。首次使用时用 64 位 Python 3.13 建环境并安装依赖。已按仓库首页装好 `.venv` 的同学可直接执行第二个代码块。
 
 ```powershell
-$env:OPENBLAS_NUM_THREADS = '1'
-$env:OMP_NUM_THREADS = '2'
-$env:MKL_THREADING_LAYER = 'SEQUENTIAL'
-$env:USE_PYTORCH_KERNEL_CACHE = '0'
-python -m paper_v3.experiments.stripe_gallery_bricker
-python -m paper_v3.experiments.stripe_gallery_rifle
-python -m paper_v3.experiments.stripe_gallery_synthetic --bsds-archive "C:\path\to\BSR_bsds500.tgz"
-python -m paper_v3.experiments.stripe_gallery_render
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --index-url https://pypi.org/simple -r requirements.txt
 ```
 
-图库写到本机 `results/my_stripe_collection/index.html`。每组包含处理前、输出和参考，仿真有对应纯 CNN 时一并展示。图可以点开原尺寸。实拍以逐对可下载来源、文件散列、完整指标和脚本复现。本机持有全量图像。Bricker 官方许可为 CC BY-NC-SA 4.0，作者要求同时尊重上游内容条款。[Bricker 许可](https://huggingface.co/datasets/ZZH-qwq/Bricker#licensing)
+运行完整图库。CPU 即可运行，所有步骤使用同一个 Python 解释器。
+
+```powershell
+.\.venv\Scripts\python.exe -m paper_v3.experiments.stripe_gallery
+```
+
+程序从 Hugging Face 下载 Bricker、RIFLE 各 40 对图像。缺少仿真底图时，它会从 Berkeley 下载约 68 MiB 的 BSDS500 归档，校验归档和十张 JPEG，再用固定权重生成 40 组仿真。十张底图已备齐时会直接使用本地文件。已有官方归档也可以通过 `--bsds-archive` 指定实际文件路径。中途下载失败后重跑同一命令即可，已完成的分组通过校验后会跳过。[官方 BSDS500 归档](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/BSR/BSR_bsds500.tgz)
+
+运行成功后打开 `results/my_stripe_collection/index.html` 查看 120 组对照，图片可点开原尺寸。本次复算的逐图指标、分类汇总和三张统计图在同目录的 `metrics/` 中。只想先试一张图，可以直接运行[仓库自带的 CPU 样例](../../../README.md#在-windows-上跑第一张)。
+
+**2026-12-08 Windows 复算记录。** 在全新 Python 3.13.5 虚拟环境中，从上游重新下载两批实拍和 BSDS500，在 CPU 上生成了全部 120 组结果。图库 407 个本地资源链接均能打开，三张统计图均已生成。仿真平均 PSNR 增益为 +4.8935 dB，实拍为 −0.0202 dB，与发布值在四位小数上一致。生成和复核时均检查十张底图中央 256 × 256 区域的 RGB 像素散列，以避免不同 JPEG 解码器影响比较。[底图和裁剪散列](synthetic_sources.json)
+
+Bricker 官方许可为 CC BY-NC-SA 4.0，作者要求同时尊重上游内容条款。[Bricker 许可](https://huggingface.co/datasets/ZZH-qwq/Bricker#licensing)

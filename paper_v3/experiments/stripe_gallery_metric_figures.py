@@ -139,12 +139,14 @@ def plot_stripe(path, rows, summary):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--report-dir", type=Path, default=REPORT)
     parser.add_argument("--font", type=Path, default=Path("C:/Windows/Fonts/msyh.ttc"),
                         help="Font file with Simplified Chinese glyphs")
     args = parser.parse_args()
     configure(args.font)
-    rows = read(REPORT / "per_case.json")["rows"]
-    summary = read(REPORT / "summary.json")["groups"]
-    plot_quality(REPORT / "quality_changes.png", rows, summary, "input")
-    plot_quality(REPORT / "cnn_ablation.png", rows, summary, "cnn")
-    plot_stripe(REPORT / "stripe_residual.png", rows, summary)
+    report = args.report_dir
+    rows = read(report / "per_case.json")["rows"]
+    summary = read(report / "summary.json")["groups"]
+    plot_quality(report / "quality_changes.png", rows, summary, "input")
+    plot_quality(report / "cnn_ablation.png", rows, summary, "cnn")
+    plot_stripe(report / "stripe_residual.png", rows, summary)
